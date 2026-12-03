@@ -1,6 +1,9 @@
 /**
  * docs/gas-invoice-userid-fallback.js
  *
+ * ⚠ この中の appendInvoice_ は古い版。貼らないこと。
+ *   現行版は docs/gas-invoice-email-column.js（INVOICES に email 列あり）。
+ *
  * INVOICES.user_id が空のままになる問題（生リンク決済等で
  * SUBSCRIPTIONS.user_id が空 → 既存の lookupUserIdByCustomer_ が ''
  * を返してしまう）への対症療法。3 段階フォールバックで解決する。

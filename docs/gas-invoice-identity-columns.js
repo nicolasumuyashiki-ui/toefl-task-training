@@ -1,6 +1,12 @@
 /**
  * gas-invoice-identity-columns.js
  *
+ * ⚠ 2026-12-02: このファイルは使わない（未実施のまま置き換えた）。
+ *   INVOICES の email 列は user_id の右隣に入れ、GAS は
+ *   docs/gas-invoice-email-column.js の appendInvoice_ を使う。
+ *   下の appendInvoice_ は同じ請求書の再通知（status の更新など）を
+ *   捨ててしまうので、**貼らないこと**。
+ *
  * INVOICES タブに **email と user_name の列を足して、誰の請求書なのか
  * 一目で分かるようにする**ための追加。
  *
