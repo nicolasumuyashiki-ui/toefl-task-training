@@ -330,7 +330,21 @@ function doRegister() {
       setLoading('btnRegister','spinReg',false);
     }
     else if (r.error === 'duplicate_email') {
-      err.textContent = tMsg('このメールアドレスはすでに登録されています。「パスワードを忘れた」からログインしてください。','This email is already registered. Please use "Forgot password" to sign in.');
+      var regEm = document.getElementById('regEmail');
+      if (regEm && regEm.readOnly) {
+        // 支払い案内メールのリンク（?email=）で固定したメールが、すでに登録済み。
+        // ご家族が同じメールで支払った場合などに起きる。固定を外して、
+        // 別のメールで登録できるようにする（固定のままだと先へ進めない）。
+        regEm.readOnly = false;
+        regEm.style.background = '';
+        regEm.style.cursor = '';
+        err.textContent = tMsg(
+          'このメールアドレスはすでに登録されています。ご家族で別々にご利用の場合は、別のメールアドレスを入力して登録してください（Gmail なら「name+2@gmail.com」のように「+」と文字を足したアドレスでも登録でき、メールは同じ受信箱に届きます）。登録後、reps-support@tckworkshop.co.jp までご連絡いただければ、お支払いをそのアカウントに紐づけます。ご本人の場合は「パスワードを忘れた」からログインしてください。',
+          'This email is already registered. If a family member is signing up separately, enter a different email address (for Gmail, an address like "name+2@gmail.com" works and arrives in the same inbox). After registering, contact reps-support@tckworkshop.co.jp and we will link the payment to the new account. If this is your own account, use "Forgot password" to sign in.');
+        try { regEm.focus(); regEm.select(); } catch (e) {}
+      } else {
+        err.textContent = tMsg('このメールアドレスはすでに登録されています。「パスワードを忘れた」からログインしてください。','This email is already registered. Please use "Forgot password" to sign in.');
+      }
       setLoading('btnRegister','spinReg',false);
     }
     else if (r.error === 'missing_params') {
