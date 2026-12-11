@@ -118,3 +118,7 @@ iframe[id^="hs-web-interactives-"]:not([id*="form"]) {
   body{background:#fff!important;color:#000!important}
   a{color:#000!important;text-decoration:none}
 }
+
+/* ボタン・入力欄はブラウザ既定の別フォントになりがちなので、ページの文字に合わせる。
+   :where() で詳細度 0 にしてあるので、各ページで個別に指定したフォントはそのまま優先される。 */
+:where(button, input, select, textarea, optgroup) { font-family: inherit; }

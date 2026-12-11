@@ -279,3 +279,7 @@ body[data-lang="en"] .jp{display:none}
   text-underline-offset:3px;
 }
 .exit-link:hover{color:var(--green-deep)}
+
+/* ボタン・入力欄はブラウザ既定の別フォントになりがちなので、ページの文字に合わせる。
+   :where() で詳細度 0 にしてあるので、各ページで個別に指定したフォントはそのまま優先される。 */
+:where(button, input, select, textarea, optgroup) { font-family: inherit; }

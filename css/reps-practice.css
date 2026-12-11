@@ -31,3 +31,7 @@
 a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,[tabindex]:focus-visible{
   outline:3px solid #0a3d3d;outline-offset:3px;
 }
+
+/* ボタン・入力欄はブラウザ既定の別フォントになりがちなので、ページの文字に合わせる。
+   :where() で詳細度 0 にしてあるので、各ページで個別に指定したフォントはそのまま優先される。 */
+:where(button, input, select, textarea, optgroup) { font-family: inherit; }

@@ -21,7 +21,7 @@
     var css = [
       'box-sizing:border-box', 'width:100%', 'margin:0', 'padding:12px 22px 16px',
       'text-align:center', 'font-size:10px', 'line-height:1.6', 'color:#9AA39C',
-      'font-family:system-ui,-apple-system,"Hiragino Kaku Gothic ProN","Noto Sans JP",sans-serif',
+      'font-family:Meiryo,Hiragino Sans,Yu Gothic,"Noto Sans JP",sans-serif',
       'background:transparent', 'border-top:1px solid rgba(0,0,0,.05)'
     ];
     // CRITICAL: never pin the disclaimer with position:fixed. A fixed footer

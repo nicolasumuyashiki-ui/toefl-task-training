@@ -199,7 +199,7 @@
           '<span>' + (i === 0 ? '🆕 ' : '#' + (attempts.length - i) + '  ') + escapeHtml(dt) + '</span>' +
           '<span style="font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;font-size:.82em;color:#4f6f69;font-weight:500">語数 ' + escapeHtml(String(w)) + ' ／ ' + escapeHtml(String(tm)) + '</span>' +
         '</summary>' +
-        '<div style="margin-top:10px;padding:14px;background:#fff;border-radius:8px;border:1px solid #d6ebe6;font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,Georgia,serif;font-size:.92em;line-height:1.7;white-space:pre-wrap;color:#1F2622">' +
+        '<div style="margin-top:10px;padding:14px;background:#fff;border-radius:8px;border:1px solid #d6ebe6;font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;font-size:.92em;line-height:1.7;white-space:pre-wrap;color:#1F2622">' +
           escapeHtml(t || '(本文なし)') +
         '</div>' +
       '</details>';

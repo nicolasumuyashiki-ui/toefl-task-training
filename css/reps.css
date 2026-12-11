@@ -201,3 +201,7 @@ a.r-card:hover .r-arrow{transform:translateX(3px);background:var(--r-green);colo
 @media (prefers-reduced-motion: reduce){
   .r-app *{transition:none !important;animation:none !important}
 }
+
+/* ボタン・入力欄はブラウザ既定の別フォントになりがちなので、ページの文字に合わせる。
+   :where() で詳細度 0 にしてあるので、各ページで個別に指定したフォントはそのまま優先される。 */
+:where(button, input, select, textarea, optgroup) { font-family: inherit; }
