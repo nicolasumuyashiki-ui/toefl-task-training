@@ -75,6 +75,8 @@ GitHub Pages は静的配信で、ブラウザは `js/*.js` を**数日キャッ
 などの**挙動修正をマージしても、お客様のブラウザが古いJSを掴んでいると新コードが走らない**（「日頃のPCで変化なし」
 の主因。Pages 再ビルドは数分で終わるので半日後の不具合は再ビルド遅延では説明できない＝ブラウザキャッシュが原因）。
 - 全 HTML の共有JS `<script src="…js/NAME.js">` には `?v=YYYYMMDD` を付ける（例 `js/auth.js?v=20260624`）。
+- **共有CSS `<link href="…css/NAME.css">` にも同じ `?v=` を付ける**（2026-12 のデザイン刷新で追加）。`css/` を変更した時も版上げが必須で、
+  `tools/bump-cache-version.py` が js と css の両方の `?v=` を更新し、CI も `css/` の変更を検知する。
 - **`js/` 配下を変更したら必ず** `python3 tools/bump-cache-version.py <YYYYMMDD>` を実行してバージョンを上げ、
   同じコミットに含める。これで全クライアントが新コードを1回だけ再取得する。
 - 動的ロード（`auth.js→api.js`、`progress.js→api.js`、`admin-answer-overlay.js`/`student-history.js`）は
@@ -267,6 +269,14 @@ free-response タスク（Email / Discussion）の練習ページは、**完了�
 - **生成フロー**: ① スクリプトを確定 → ② スクリプトファイルを保存 → ③ ElevenLabsで音声生成 → ④ 同じスクリプトを解答ページにコピー → ⑤ base64化してHTMLに埋め込み
 - **検証**: 音声埋め込み後、解答ページの問題文とスクリプトファイルの内容が完全一致するか必ず確認すること
 - **ポーズ仕様**: ターン交代・節間の沈黙時間は `docs/audio-pause-spec.md` の標準（デフォルト 400–600 ms、上限 1500 ms）に従う。SSML `<break time="500ms"/>` をスクリプトに必ず明示すること。生成後は `audit_audio.py` で検証、外れ値が出れば `normalize_audio.py` で正規化。
+
+## 画面デザイン（2026-12 刷新）
+- 色・文字は TCK Workshop デザインシステムに準拠。共通部品は `css/reps.css`（`.r-` で始まるクラス：ヘッダー・カード・
+  リング・スタンプ・ステッカー等）、技能メニューは `css/reps-menu.css`、問題／解答ページの控えめなアクセントは `css/reps-practice.css`。
+- `css/common.css` の変数（`--green` `--paper` `--font-en` 等）は名前を残して値だけデザインシステムの色・端末内フォント
+  （Meiryo → Hiragino Sans → Yu Gothic → Noto Sans JP）に置き換えてある。**外部フォント（Google Fonts）は読み込まない**。
+- 新しいページ・部品でも旧パレット（#007646 / #F5E9D3 / #FBF6EC / Manrope 等）や絵文字アイコンは使わない。アイコンは Lucide の inline SVG。
+- 文字はアプリ全体で1書体。例外は問題文の中で本物の書類に見せるための書体（RDL のレシート・新聞記事・サイン）のみ。
 
 ## HTML 生成時の再発防止チェック（過去のバグ）
 - **`\u####` リテラル**: HTML テキスト（`<script>` の外側）に `✅` 等の Unicode escape を埋め込まない。実際の文字（✅、→ など）を直接書くこと。JS 文字列内の `'✅'` は OK（パーサが解釈する）。
