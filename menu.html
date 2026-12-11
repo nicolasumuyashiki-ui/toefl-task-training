@@ -28,21 +28,19 @@ body[data-lang="jp"] .en{display:none}
 body[data-lang="en"] .jp{display:none}
 
 /* ---- あいさつ ---- */
-.home-hero{padding:40px 0 8px;display:grid;grid-template-columns:1fr auto;gap:24px;align-items:end}
+.home-hero{padding:40px 0 8px;display:grid;grid-template-columns:1fr auto;gap:24px;align-items:center}
 .home-hello{font-size:.95em;font-weight:700;color:var(--r-green-dark);margin-bottom:8px}
 .home-title{font-size:2.1em;font-weight:800;line-height:1.35;letter-spacing:.01em}
-.home-total{background:#fff;border:1px solid var(--r-line);border-radius:var(--r-radius-card);box-shadow:var(--r-shadow-sm);padding:16px 20px;min-width:260px}
-.home-total-num{font-size:2em;font-weight:800;color:var(--r-green-dark);line-height:1}
-.home-total-num small{font-size:.45em;font-weight:700;color:var(--r-ink-hint);margin-left:4px}
-.home-total .r-progress{margin-top:10px}
-.home-total-cap{font-size:.76em;font-weight:700;color:var(--r-ink-hint);margin-bottom:6px}
-@media(max-width:720px){.home-hero{grid-template-columns:1fr;padding-top:26px}.home-title{font-size:1.6em}.home-total{min-width:0}}
+.home-total{display:flex;flex-direction:column;align-items:center;gap:14px}
+.home-total .r-sticker{margin-top:2px}
+@media(max-width:720px){.home-hero{grid-template-columns:1fr;padding-top:26px}.home-title{font-size:1.6em}.home-total{align-items:flex-start}}
 
 /* ---- 模試 ---- */
-.mock{margin-top:28px;display:flex;align-items:center;gap:20px;padding:22px 26px;border-radius:var(--r-radius-lg);background:var(--r-green-dark);color:#fff;text-decoration:none;
+.mock{margin-top:28px;display:flex;align-items:center;gap:20px;padding:22px 34px;border-radius:var(--r-radius-card);background:var(--r-green);color:#fff;text-decoration:none;
   box-shadow:var(--r-shadow-md);transition:transform .18s ease,box-shadow .18s ease}
 .mock:hover{transform:translateY(-3px);box-shadow:var(--r-shadow-lg)}
-.mock-body{flex:1;min-width:0}
+.mock-body{flex:1;min-width:0;border-right:2px dashed rgba(255,255,255,.35);padding-right:18px}
+.mock .r-icon-tile{background:rgba(255,255,255,.14);color:#fff;border-color:var(--r-green-deep);box-shadow:3px 3px 0 var(--r-green-deep)}
 .mock-eyebrow{font-size:.78em;font-weight:800;color:var(--r-marker);letter-spacing:.08em;margin-bottom:4px}
 .mock-title{font-size:1.45em;font-weight:800;line-height:1.3}
 .mock-sub{font-size:.88em;color:#d9ece8;margin-top:2px}
@@ -56,14 +54,15 @@ body[data-lang="en"] .jp{display:none}
 /* ---- 技能 ---- */
 .skill-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
 @media(max-width:720px){.skill-grid{grid-template-columns:1fr}}
-.skill-card{flex-direction:column;gap:16px;padding:22px 22px 20px}
-.skill-top{display:flex;align-items:center;gap:14px}
+.skill-card{flex-direction:column;padding:0;overflow:hidden}
+.skill-top{display:flex;align-items:center;gap:14px;padding:18px 20px;background:var(--r-green-50);border-bottom:1px solid var(--r-green-200)}
+.skill-card[data-skill="listening"] .skill-top{background:var(--r-green-100)}
+.skill-card[data-skill="writing"] .skill-top{background:var(--r-cta-50);border-color:var(--r-cta-100)}
+.skill-card[data-skill="speaking"] .skill-top{background:var(--r-gold-100);border-color:var(--r-gold-200)}
 .skill-name{flex:1;min-width:0}
 .skill-title{font-size:1.5em;font-weight:800;line-height:1.2;letter-spacing:.01em}
 .skill-title-jp{font-size:.8em;font-weight:700;color:var(--r-ink-hint)}
-.skill-tasks{list-style:none;display:flex;flex-wrap:wrap;gap:6px}
-.skill-tasks li{font-size:.8em;font-weight:700;color:var(--r-ink-muted);background:var(--r-green-50);border:1px solid var(--r-green-200);border-radius:var(--r-radius-chip);padding:3px 10px}
-.skill-progress{margin-top:auto}
+.skill-progress{padding:14px 20px 18px}
 
 /* ---- そのほか ---- */
 .extras-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
@@ -115,9 +114,13 @@ body[data-lang="en"] .jp{display:none}
       </h1>
     </div>
     <div class="home-total" aria-live="polite">
-      <p class="home-total-cap"><span class="jp">これまでに終えた Practice</span><span class="en">Practices completed</span></p>
-      <p class="home-total-num"><span id="totalDone">0</span><small>/ <span id="totalAll">120</span></small></p>
-      <div class="r-progress"><span id="totalBar" style="width:0%"></span></div>
+      <div class="r-ring" id="totalRing" role="img" aria-label="Practices completed">
+        <div class="r-ring-in">
+          <div class="r-ring-num" id="totalDone">0</div>
+          <div class="r-ring-cap">/ <span id="totalAll">120</span> Practice</div>
+        </div>
+      </div>
+      <span class="r-sticker" id="totalNext"></span>
     </div>
   </section>
 
@@ -135,8 +138,8 @@ body[data-lang="en"] .jp{display:none}
   </div>
 
   <!-- 本番形式テスト -->
-  <a class="mock flt-card" href="practice-test/test-select.html">
-    <span class="r-icon-tile r-icon-tile--deep" style="background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.2)">
+  <a class="mock r-ticket flt-card" href="practice-test/test-select.html">
+    <span class="r-icon-tile">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="10" x2="14" y1="2" y2="2"/><line x1="12" x2="15" y1="14" y2="11"/><circle cx="12" cy="14" r="8"/></svg>
     </span>
     <span class="mock-body">
@@ -162,7 +165,6 @@ body[data-lang="en"] .jp{display:none}
           <div class="skill-name"><div class="skill-title">Reading</div><div class="skill-title-jp"><span class="jp">リーディング・3タスク</span><span class="en">3 tasks</span></div></div>
           <span class="r-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
         </div>
-        <ul class="skill-tasks"><li>Complete the Words</li><li>Read in Daily Life</li><li>Read an Academic Passage</li></ul>
         <div class="skill-progress" data-tasks="ctw,rdl,academic"></div>
       </a>
 
@@ -172,7 +174,6 @@ body[data-lang="en"] .jp{display:none}
           <div class="skill-name"><div class="skill-title">Listening</div><div class="skill-title-jp"><span class="jp">リスニング・4タスク</span><span class="en">4 tasks</span></div></div>
           <span class="r-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
         </div>
-        <ul class="skill-tasks"><li>Listen and Choose a Response</li><li>Listen to a Conversation</li><li>Listen to an Announcement</li><li>Listen to an Academic Talk</li></ul>
         <div class="skill-progress" data-tasks="lcr,conv,announce,talk"></div>
       </a>
 
@@ -182,17 +183,15 @@ body[data-lang="en"] .jp{display:none}
           <div class="skill-name"><div class="skill-title">Writing</div><div class="skill-title-jp"><span class="jp">ライティング・3タスク</span><span class="en">3 tasks</span></div></div>
           <span class="r-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
         </div>
-        <ul class="skill-tasks"><li>Build a Sentence</li><li>Write an Email</li><li>Academic Discussion</li></ul>
         <div class="skill-progress" data-tasks="sentence,email,discussion"></div>
       </a>
 
       <a class="r-card skill-card" data-skill="speaking" href="speaking/menu.html">
         <div class="skill-top">
-          <span class="r-icon-tile r-icon-tile--gold"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><line x1="12" x2="12" y1="19" y2="22"/></svg></span>
+          <span class="r-icon-tile r-icon-tile--mint"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><line x1="12" x2="12" y1="19" y2="22"/></svg></span>
           <div class="skill-name"><div class="skill-title">Speaking</div><div class="skill-title-jp"><span class="jp">スピーキング・2タスク</span><span class="en">2 tasks</span></div></div>
           <span class="r-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
         </div>
-        <ul class="skill-tasks"><li>Listen and Repeat</li><li>Take an Interview</li></ul>
         <div class="skill-progress" data-tasks="lr,ti"></div>
       </a>
 
@@ -216,7 +215,7 @@ body[data-lang="en"] .jp{display:none}
       </a>
 
       <a class="r-card extras-card" href="private-coaching.html">
-        <span class="r-icon-tile r-icon-tile--gold"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><polyline points="16 11 18 13 22 9"/></svg></span>
+        <span class="r-icon-tile r-icon-tile--mint"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><polyline points="16 11 18 13 22 9"/></svg></span>
         <span class="extras-body">
           <span class="extras-title" style="display:block"><span class="jp">個別指導オプション</span><span class="en">Private Coaching</span><span class="r-chip r-chip--gold"><span class="jp">プレミアム</span><span class="en">Premium</span></span></span>
           <span class="extras-sub" style="display:block">
@@ -297,31 +296,44 @@ if(u.userName){
   document.getElementById('helloNameEn').textContent=u.userName;
 }
 
-/* 技能ごとの進み具合。各 Practice は 10 回分。採点済み（training_score_*）か
+/* 技能ごとの進み具合をスタンプで見せる。各タスク Practice 1〜10。採点済み（training_score_*）か
    提出済み（tck_done_*）を「終えた」と数える。表示だけで、履歴には触れない。 */
 (function(){
   if (!window.TCKHistory) return;
-  var PER_TASK = 10;
+  var PER_TASK = 10, GOALS = [10, 30, 60, 90, 120];
+  var NAMES = {ctw:'Complete the Words', rdl:'Read in Daily Life', academic:'Academic Passage',
+    lcr:'Choose a Response', conv:'Conversation', announce:'Announcement', talk:'Academic Talk',
+    sentence:'Build a Sentence', email:'Write an Email', discussion:'Academic Discussion',
+    lr:'Listen and Repeat', ti:'Take an Interview'};
+  var TONE = {listening:' r-stamps--deep', writing:' r-stamps--pink', speaking:' r-stamps--gold'};
+  var CHECK = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>';
   function draw(){
     var total = 0, all = 0;
     document.querySelectorAll('.skill-progress').forEach(function(box){
-      var tasks = box.getAttribute('data-tasks').split(',');
-      var done = 0, max = tasks.length * PER_TASK;
-      tasks.forEach(function(t){
+      var skill = box.closest('.skill-card').getAttribute('data-skill');
+      var html = '';
+      box.getAttribute('data-tasks').split(',').forEach(function(t){
+        var row = '', done = 0;
         for (var i = 1; i <= PER_TASK; i++) {
-          if (TCKHistory.readScore(t, i) || TCKHistory.isDone(t, i)) done++;
+          var on = !!(TCKHistory.readScore(t, i) || TCKHistory.isDone(t, i));
+          if (on) done++;
+          row += '<span class="r-stamp' + (on ? ' on' : '') + '">' + (on ? CHECK : i) + '</span>';
         }
+        total += done; all += PER_TASK;
+        html += '<div class="r-stamp-row"><span class="r-stamp-task">' + NAMES[t] + '</span>' +
+          '<span class="r-stamps' + (TONE[skill] || '') + '" role="img" aria-label="' + NAMES[t] + ': ' + done + ' / ' + PER_TASK + '">' + row + '</span></div>';
       });
-      total += done; all += max;
-      var pct = Math.round(done / max * 100);
-      box.innerHTML =
-        '<div class="r-progress-label"><span><span class="jp">終えた Practice</span><span class="en">Completed</span></span>' +
-        '<span><strong>' + done + '</strong> / ' + max + '</span></div>' +
-        '<div class="r-progress"><span style="width:' + pct + '%"></span></div>';
+      box.innerHTML = html;
     });
     document.getElementById('totalDone').textContent = total;
     document.getElementById('totalAll').textContent = all;
-    document.getElementById('totalBar').style.width = (all ? Math.round(total / all * 100) : 0) + '%';
+    var ring = document.getElementById('totalRing');
+    ring.style.setProperty('--p', all ? Math.round(total / all * 100) : 0);
+    ring.setAttribute('aria-label', total + ' / ' + all + ' Practice');
+    var next = GOALS.filter(function(g){ return g > total; })[0];
+    document.getElementById('totalNext').innerHTML = next
+      ? '<span class="jp">あと ' + (next - total) + ' で ' + next + ' 達成</span><span class="en">' + (next - total) + ' more to ' + next + '</span>'
+      : '<span class="jp">全 Practice 達成</span><span class="en">All practices done</span>';
   }
   TCKHistory.mount(draw);
 })();

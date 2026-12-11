@@ -51,7 +51,10 @@
 /* ---------- 地と文字 ---------- */
 body.r-app{
   font-family:var(--r-sans);
-  background:var(--r-green-50);
+  background-color:var(--r-green-50);
+  /* うすいドット地（ノートのような手触り） */
+  background-image:radial-gradient(var(--r-green-200) 1.4px,transparent 1.6px);
+  background-size:22px 22px;
   color:var(--r-ink);
   line-height:1.7;
   letter-spacing:.02em;
@@ -100,6 +103,8 @@ body.r-app .jp,body.r-app .en{font-family:var(--r-sans)}
 .r-section{margin:36px 0}
 .r-section-label{display:flex;align-items:center;gap:10px;font-size:1.05em;font-weight:800;color:var(--r-ink);margin-bottom:14px}
 .r-section-label svg{color:var(--r-green)}
+.r-section-label{font-size:1.2em}
+.r-section-label::after{content:"";flex:1;height:2px;background:var(--r-ink);opacity:.85;margin-left:6px}
 
 /* ---------- 語の強調（マーカーの太い下線） ---------- */
 .r-mark{background:linear-gradient(transparent 62%,var(--r-marker) 62%,var(--r-marker) 92%,transparent 92%);padding:0 .08em}
@@ -111,18 +116,20 @@ body.r-app .jp,body.r-app .en{font-family:var(--r-sans)}
 .r-chip--pink{background:var(--r-cta-50);color:var(--r-cta-strong);border-color:var(--r-cta-100)}
 .r-chip--solid{background:var(--r-green);color:#fff;border-color:var(--r-green)}
 
-/* ---------- アイコンタイル ---------- */
-.r-icon-tile{width:52px;height:52px;border-radius:var(--r-radius-icon);display:flex;align-items:center;justify-content:center;flex-shrink:0;
-  background:var(--r-green-50);color:var(--r-green);border:1px solid var(--r-green-200)}
+/* ---------- アイコンタイル（少し傾けたステッカー） ---------- */
+.r-icon-tile{width:52px;height:52px;border-radius:14px;display:flex;align-items:center;justify-content:center;flex-shrink:0;
+  background:var(--r-marker);color:var(--r-ink);border:2px solid var(--r-ink);box-shadow:3px 3px 0 var(--r-ink);transform:rotate(-6deg)}
 .r-icon-tile svg{width:26px;height:26px}
-.r-icon-tile--gold{background:var(--r-gold-100);color:var(--r-gold-ink);border-color:var(--r-gold-200)}
-.r-icon-tile--pink{background:var(--r-cta-50);color:var(--r-cta-strong);border-color:var(--r-cta-100)}
-.r-icon-tile--deep{background:var(--r-green-dark);color:var(--r-marker);border-color:var(--r-green-dark)}
+.r-icon-tile--deep{background:var(--r-green);color:#fff}
+.r-icon-tile--pink{background:var(--r-cta-100)}
+.r-icon-tile--mint{background:var(--r-green-200)}
+.r-icon-tile--gold{background:var(--r-gold-100)}
+.r-icon-tile--flat{transform:none}
 
 /* ---------- カード ---------- */
 .r-card{display:flex;background:#fff;border:1px solid var(--r-line);border-radius:var(--r-radius-card);box-shadow:var(--r-shadow-sm);
   text-decoration:none;color:inherit;transition:transform .18s ease,box-shadow .18s ease,border-color .18s ease}
-a.r-card:hover{transform:translateY(-3px);box-shadow:var(--r-shadow-lg);border-color:var(--r-green-200)}
+a.r-card:hover{transform:translate(-2px,-2px);box-shadow:5px 5px 0 var(--r-green-200);border-color:var(--r-green-200)}
 .r-arrow{flex-shrink:0;width:36px;height:36px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:var(--r-green-50);color:var(--r-green);transition:transform .18s ease,background .18s ease,color .18s ease}
 .r-arrow svg{width:18px;height:18px}
 a.r-card:hover .r-arrow{transform:translateX(3px);background:var(--r-green);color:#fff}
@@ -132,6 +139,43 @@ a.r-card:hover .r-arrow{transform:translateX(3px);background:var(--r-green);colo
 .r-progress > span{display:block;height:100%;border-radius:999px;background:var(--r-green-light);transition:width .4s ease}
 .r-progress-label{display:flex;justify-content:space-between;align-items:baseline;font-size:.78em;font-weight:700;color:var(--r-ink-hint);margin-bottom:6px}
 .r-progress-label strong{font-size:1.25em;color:var(--r-green-dark)}
+
+/* ---------- 進み具合のリング ---------- */
+/* --p に 0〜100 を入れる。中の数字は .r-ring-num / .r-ring-cap */
+.r-ring{--p:0;width:170px;height:170px;border-radius:50%;display:grid;place-items:center;position:relative;flex-shrink:0;
+  background:conic-gradient(var(--r-green-light) calc(var(--p)*1%),var(--r-green-100) 0)}
+.r-ring::before{content:"";position:absolute;inset:16px;border-radius:50%;background:#fff;box-shadow:var(--r-shadow-sm)}
+.r-ring::after{content:"";position:absolute;inset:-6px;border-radius:50%;border:2px solid var(--r-ink);pointer-events:none}
+.r-ring-in{position:relative;text-align:center;line-height:1.2}
+.r-ring-num{font-size:2.3em;font-weight:800;color:var(--r-green-dark)}
+.r-ring-cap{font-size:.72em;font-weight:700;color:var(--r-ink-hint)}
+.r-ring--sm{width:96px;height:96px}
+.r-ring--sm::before{inset:10px}
+.r-ring--sm::after{inset:-4px}
+.r-ring--sm .r-ring-num{font-size:1.4em}
+.r-ring--sm .r-ring-cap{font-size:.62em}
+
+/* ---------- ステッカー型のラベル（目標・達成など） ---------- */
+.r-sticker{display:inline-block;font-size:.84em;font-weight:800;color:var(--r-ink);background:var(--r-marker);border:2px solid var(--r-ink);
+  border-radius:999px;padding:5px 14px;box-shadow:3px 3px 0 var(--r-ink);transform:rotate(-3deg);white-space:nowrap}
+
+/* ---------- スタンプ（Practice 1 回分＝1 個） ---------- */
+.r-stamp-row{display:grid;grid-template-columns:10.5em 1fr;align-items:center;gap:10px;padding:7px 0;border-bottom:1px dashed var(--r-line)}
+.r-stamp-row:last-child{border-bottom:0}
+.r-stamp-task{font-size:.78em;font-weight:700;color:var(--r-ink-muted);line-height:1.3}
+.r-stamps{display:grid;grid-template-columns:repeat(10,1fr);gap:4px}
+.r-stamp{aspect-ratio:1;border-radius:50%;border:1.5px dashed var(--r-green-200);display:grid;place-items:center;font-size:.62em;font-weight:800;color:var(--r-ink-hint);background:#fff}
+.r-stamp.on{border:0;background:var(--r-green);color:#fff;transform:rotate(-12deg);box-shadow:1.5px 1.5px 0 var(--r-ink)}
+.r-stamp.on svg{width:70%;height:70%}
+.r-stamps--deep .r-stamp.on{background:var(--r-green-dark)}
+.r-stamps--pink .r-stamp.on{background:var(--r-cta-strong)}
+.r-stamps--gold .r-stamp.on{background:var(--r-gold-ink)}
+@media(max-width:720px){.r-stamp-row{grid-template-columns:1fr}}
+
+/* ---------- チケット型（左右に切り欠き・点線の区切り） ---------- */
+.r-ticket{position:relative;
+  -webkit-mask:radial-gradient(circle 12px at 0 50%,#0000 98%,#000) left/51% 100% no-repeat,radial-gradient(circle 12px at 100% 50%,#0000 98%,#000) right/51% 100% no-repeat;
+          mask:radial-gradient(circle 12px at 0 50%,#0000 98%,#000) left/51% 100% no-repeat,radial-gradient(circle 12px at 100% 50%,#0000 98%,#000) right/51% 100% no-repeat}
 
 /* ---------- ボタン ---------- */
 .r-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:12px 26px;border-radius:999px;border:2px solid var(--r-green);
