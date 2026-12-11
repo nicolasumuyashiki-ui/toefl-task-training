@@ -21,73 +21,95 @@
 <meta name="twitter:image" content="https://apps.tckworkshop.co.jp/toefl-task-training/assets/ogp-card.jpg">
 
   <title>TCK Workshop — Sign in</title>
-  <link rel="stylesheet" href="css/common.css">
+  <link rel="stylesheet" href="css/common.css?v=20261109">
+  <link rel="stylesheet" href="css/reps.css?v=20261109">
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
-body{font-family:var(--font-en),var(--font-jp);background:var(--cream);min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;color:var(--ink-900);padding:20px;-webkit-font-smoothing:antialiased}
+body{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:28px 16px}
+body[data-lang="jp"] .en{display:none}
+body[data-lang="en"] .jp{display:none}
 
-.lang-floater{position:absolute;top:12px;right:12px;z-index:10}
+.lang-floater{position:absolute;top:14px;right:14px;z-index:10}
+.tck-lang-toggle{display:inline-flex;background:var(--r-green-50);border:1px solid var(--r-green-200);border-radius:999px;padding:3px;font-size:.74em;font-weight:700}
+.tck-lang-toggle button{white-space:nowrap;border:0;background:transparent;padding:5px 11px;border-radius:999px;cursor:pointer;color:var(--r-ink-hint);font:inherit}
+.tck-lang-toggle button.active{background:var(--r-green);color:#fff}
 
-.card{background:var(--white);border:1px solid var(--paper);border-radius:18px;box-shadow:0 16px 48px rgba(0,40,23,.08);padding:48px 40px 38px;width:100%;max-width:420px;position:relative;overflow:hidden}
-.card::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:var(--green)}
+/* 4技能のステッカー（飾り） */
+.skill-stickers{display:flex;justify-content:center;gap:12px;margin:4px 0 18px}
+.skill-stickers .r-icon-tile{width:44px;height:44px;border-radius:12px}
+.skill-stickers .r-icon-tile svg{width:22px;height:22px}
+.skill-stickers .r-icon-tile:nth-child(2){transform:rotate(5deg) translateY(-4px)}
+.skill-stickers .r-icon-tile:nth-child(3){transform:rotate(-4deg) translateY(2px)}
+.skill-stickers .r-icon-tile:nth-child(4){transform:rotate(7deg) translateY(-2px)}
 
-.brand{display:flex;align-items:center;justify-content:center;gap:8px;margin-bottom:24px}
-.brand-dot{width:8px;height:8px;border-radius:50%;background:var(--green)}
-.brand-name{font-family:var(--font-en);font-size:.74em;font-weight:800;color:var(--green);letter-spacing:.16em;text-transform:uppercase}
-/* Product wordmark — the parent brand "TCK" set as a filled chip next
-   to "Reps." in display weight, giving the product a mark distinct from
-   the TCK Workshop pill above it. */
-.product-logo{display:flex;align-items:center;justify-content:center;gap:9px;margin:-4px 0 8px;user-select:none}
-.product-logo .pl-chip{font-family:var(--font-en);font-size:.82em;font-weight:900;letter-spacing:.13em;color:#fff;background:var(--green-deep);padding:4px 10px 3px;border-radius:5px;line-height:1}
-.product-logo .pl-name{font-family:var(--font-en);font-size:1.7em;font-weight:800;color:var(--green-deep);letter-spacing:-0.015em;line-height:1}
-.product-logo .pl-name .dot{color:var(--green);margin-left:1px}
-.product-tagline{text-align:center;font-size:.74em;color:var(--ink-500);margin:0 0 20px;font-weight:600;letter-spacing:.01em}
+.card{background:#fff;border:1px solid var(--r-line);border-radius:var(--r-radius-xl);box-shadow:8px 8px 0 var(--r-green-200),var(--r-shadow-md);
+  padding:54px 40px 44px;width:100%;max-width:440px;position:relative}
 
-h1{font-family:var(--font-en);font-size:1.85em;font-weight:800;color:var(--green-deep);letter-spacing:-0.015em;line-height:1.2;margin-bottom:6px;text-align:center}
-.sub{font-size:.88em;color:var(--ink-500);margin-bottom:28px;text-align:center}
+.brand{display:flex;align-items:center;justify-content:center;margin-bottom:22px}
+.product-logo{display:flex;align-items:center;justify-content:center;gap:9px;margin:0 0 8px;user-select:none}
+.product-logo .pl-chip{font-size:.82em;font-weight:800;letter-spacing:.14em;color:#fff;background:var(--r-green);padding:5px 10px 4px;border-radius:6px;line-height:1}
+.product-logo .pl-name{font-size:1.9em;font-weight:800;color:var(--r-ink);line-height:1}
+.product-logo .pl-name .dot{color:var(--r-green-light);margin-left:1px}
+.product-tagline{text-align:center;font-size:.8em;color:var(--r-ink-hint);margin:0 0 18px;font-weight:700}
+
+h1{font-size:1.6em;font-weight:800;color:var(--r-ink);line-height:1.3;margin-bottom:6px;text-align:center}
+h1 .jp,h1 .en{background:linear-gradient(transparent 62%,var(--r-marker) 62%,var(--r-marker) 92%,transparent 92%);padding:0 .12em}
+.sub{font-size:.88em;color:var(--r-ink-muted);margin-bottom:28px;text-align:center}
 
 .field{text-align:left;margin-bottom:16px}
-.field label{display:block;font-family:var(--font-en);font-size:.72em;font-weight:700;color:var(--ink-500);margin-bottom:6px;letter-spacing:.08em;text-transform:uppercase}
-.field input{width:100%;padding:12px 14px;border:1.5px solid var(--paper);border-radius:10px;font-size:.95em;font-family:inherit;color:var(--ink-900);transition:all .18s;background:var(--cream)}
-.field input:focus{outline:none;border-color:var(--green);background:var(--white);box-shadow:0 0 0 3px rgba(0,118,70,.10)}
-.field .hint{font-size:.72em;color:var(--ink-500);margin-top:4px}
-.agree{display:flex;align-items:flex-start;gap:9px;margin:4px 0 4px;font-size:.8em;color:var(--ink-900);line-height:1.55;cursor:pointer;font-weight:500;text-align:left}
-.agree input{margin-top:2px;flex-shrink:0;width:16px;height:16px;accent-color:var(--green);cursor:pointer}
-.agree a{color:var(--green-dark);font-weight:600;text-decoration:underline}
+.field label{display:block;font-size:.8em;font-weight:800;color:var(--r-ink);margin-bottom:6px}
+.field input{width:100%;padding:12px 14px;border:1.5px solid #b9cfca;border-radius:12px;font-size:1em;font-family:inherit;color:var(--r-ink);background:#fff;transition:border-color .15s,box-shadow .15s}
+.field input:hover{border-color:var(--r-green)}
+.field input:focus{outline:none;border-color:var(--r-green);box-shadow:0 0 0 3px var(--r-green-100)}
+.field input:focus-visible{outline:3px solid var(--r-green-deep);outline-offset:2px}
+.field input[readonly]{background:var(--r-green-50)}
+.field .hint{font-size:.76em;color:var(--r-ink-hint);margin-top:5px}
+.agree{display:flex;align-items:flex-start;gap:9px;margin:4px 0;font-size:.84em;color:var(--r-ink);line-height:1.6;cursor:pointer;text-align:left}
+.agree input{margin-top:3px;flex-shrink:0;width:18px;height:18px;accent-color:var(--r-green);cursor:pointer}
+.agree a{color:var(--r-green-dark);font-weight:700;text-decoration:underline;text-underline-offset:2px}
 
-.btn{width:100%;padding:13px 18px;border:none;border-radius:999px;font-size:.95em;font-weight:600;font-family:var(--font-en);cursor:pointer;transition:all .18s;position:relative;letter-spacing:.01em}
-.btn-primary{background:var(--green);color:var(--white);margin-top:6px}
-.btn-primary:hover{background:var(--green-dark);transform:translateY(-1px);box-shadow:0 6px 18px rgba(0,118,70,.18)}
-.btn-primary:disabled{background:#A8C9B8;cursor:not-allowed;transform:none;box-shadow:none}
-.btn-outline{background:var(--white);color:var(--green-dark);border:1.5px solid var(--green);margin-top:6px}
-.btn-outline:hover{background:var(--green);color:var(--white)}
+.btn{width:100%;min-height:50px;padding:13px 18px;border-radius:999px;font:inherit;font-size:1em;font-weight:800;letter-spacing:.04em;cursor:pointer;position:relative;
+  transition:transform .15s ease,box-shadow .15s ease,background .15s ease}
+.btn-primary{background:var(--r-green);color:#fff;border:2px solid var(--r-ink);box-shadow:4px 4px 0 var(--r-ink);margin-top:8px}
+.btn-primary:hover{background:var(--r-green-dark);transform:translate(-2px,-2px);box-shadow:6px 6px 0 var(--r-ink)}
+.btn-primary:active{transform:translate(2px,2px);box-shadow:1px 1px 0 var(--r-ink)}
+.btn-primary:disabled{background:#9fbdb7;cursor:not-allowed;transform:none;box-shadow:2px 2px 0 var(--r-ink)}
+.btn-outline{background:#fff;color:var(--r-ink);border:2px solid var(--r-ink);margin-top:6px}
+.btn-outline:hover{background:var(--r-marker);transform:translate(-2px,-2px);box-shadow:4px 4px 0 var(--r-ink)}
+.btn:focus-visible,.back-link:focus-visible,.links a:focus-visible{outline:3px solid var(--r-green-deep);outline-offset:3px}
 
-.msg{font-size:.84em;margin-top:12px;min-height:1.2em;font-family:var(--font-en)}
-.msg.error{color:var(--terracotta)}
-.msg.success{color:var(--green-dark)}
+.msg{font-size:.86em;margin-top:12px;min-height:1.2em;line-height:1.6}
+.msg.error{color:#b3261e;font-weight:700}
+.msg.success{color:var(--r-green-dark);font-weight:700}
 
-.divider{margin:22px 0 16px;display:flex;align-items:center;gap:12px}
-.divider::before,.divider::after{content:'';flex:1;height:1px;background:var(--paper)}
-.divider span{font-size:.74em;color:var(--ink-500);font-weight:600;white-space:nowrap}
+.divider{margin:24px 0 14px;display:flex;align-items:center;gap:12px}
+.divider::before,.divider::after{content:'';flex:1;height:1px;background:var(--r-line)}
+.divider span{font-size:.78em;color:var(--r-ink-hint);font-weight:700;white-space:nowrap}
 
-.links{margin-top:14px;font-size:.84em;text-align:center}
-.links a{color:var(--green-dark);text-decoration:none;font-weight:600;transition:color .15s}
-.links a:hover{color:var(--green);text-decoration:underline}
+.links{margin-top:16px;font-size:.86em;text-align:center}
+.links a{color:var(--r-green-dark);font-weight:700;text-decoration:underline;text-underline-offset:3px}
+.links a:hover{color:var(--r-green)}
 
 .spinner{display:none;width:18px;height:18px;border:2.5px solid rgba(255,255,255,.3);border-top-color:#fff;border-radius:50%;animation:spin .6s linear infinite;margin:0 auto}
 @keyframes spin{to{transform:rotate(360deg)}}
 
 .view{display:none}.view.active{display:block}
 
-.back-link{display:inline-flex;align-items:center;gap:6px;font-size:.82em;color:var(--ink-500);font-weight:600;cursor:pointer;margin-bottom:18px;transition:color .15s;background:none;border:none;font-family:var(--font-en);padding:0}
-.back-link:hover{color:var(--green-dark)}
+.back-link{display:inline-flex;align-items:center;gap:6px;font-size:.86em;color:var(--r-green-dark);font-weight:700;cursor:pointer;margin-bottom:18px;background:none;border:none;font-family:inherit;padding:4px 0}
+.back-link:hover{text-decoration:underline;text-underline-offset:3px}
 
-.view h2{font-family:var(--font-en);font-size:1.1em;font-weight:700;color:var(--green-deep);margin-bottom:4px;letter-spacing:-0.005em}
-.view .view-sub{font-size:.82em;color:var(--ink-500);margin-bottom:18px}
+.view h2{font-size:1.25em;font-weight:800;color:var(--r-ink);margin-bottom:4px}
+.view .view-sub{font-size:.86em;color:var(--r-ink-muted);margin-bottom:18px}
+
+#gateNotice{background:var(--r-gold-50)!important;border:1px solid var(--r-gold-200)!important;border-radius:var(--r-radius-md)!important;color:var(--r-gold-ink)!important}
+.legal{max-width:440px;margin:22px auto 8px;text-align:center;font-size:.76em;color:var(--r-ink-hint);line-height:1.8}
+.legal a{color:inherit;text-decoration:underline;text-underline-offset:3px;margin:0 6px}
+
+@media(max-width:480px){.card{padding:50px 22px 40px;border-radius:var(--r-radius-lg)}}
 </style>
 <!-- Start of HubSpot Embed Code --><script type="text/javascript" id="hs-script-loader" async defer src="//js-na2.hs-scripts.com/242729130.js"></script><!-- End of HubSpot Embed Code -->
 </head>
-<body data-lang="jp">
+<body class="r-app" data-lang="jp">
 
 <div class="card">
   <div class="lang-floater">
@@ -98,6 +120,13 @@ h1{font-family:var(--font-en);font-size:1.85em;font-weight:800;color:var(--green
   </div>
   <div class="brand">
     <img class="brand-logo" src="assets/tck-logo.png" alt="TCK Workshop" title="TCK Workshop ホームページへ" onclick="if(confirm('TCK Workshop のホームページへ移動しますか？')) window.open('https://www.tckwshop.com/','_blank');" style="cursor:pointer;height:28px;width:auto">
+  </div>
+
+  <div class="skill-stickers" aria-hidden="true">
+    <span class="r-icon-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 7v14"/><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"/></svg></span>
+    <span class="r-icon-tile r-icon-tile--deep"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 14h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-7a9 9 0 0 1 18 0v7a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3"/></svg></span>
+    <span class="r-icon-tile r-icon-tile--pink"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.376 3.622a1 1 0 0 1 3.002 3.002L7.368 18.635a2 2 0 0 1-.855.506l-2.872.838a.5.5 0 0 1-.62-.62l.838-2.872a2 2 0 0 1 .506-.854z"/></svg></span>
+    <span class="r-icon-tile r-icon-tile--mint"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><line x1="12" x2="12" y1="19" y2="22"/></svg></span>
   </div>
 
   <div class="product-logo" aria-label="TCK Reps">
@@ -214,17 +243,17 @@ h1{font-family:var(--font-en);font-size:1.85em;font-weight:800;color:var(--green
 </div>
 
 <!-- Legal footer — required by 特商法 §11 to keep these links easy to find. -->
-<div style="max-width:440px;margin:16px auto 32px;padding:0 28px;text-align:center;font-family:var(--font-en);font-size:.72em;color:var(--ink-500);line-height:1.7">
-  <a href="terms.html" style="color:inherit;text-decoration:none;border-bottom:1px solid var(--ink-200);margin:0 6px"><span class="jp">利用規約</span><span class="en">Terms</span></a>
+<div class="legal">
+  <a href="terms.html"><span class="jp">利用規約</span><span class="en">Terms</span></a>
   ·
-  <a href="https://www.tckwshop.com/privacypolicy/" target="_blank" rel="noopener" style="color:inherit;text-decoration:none;border-bottom:1px solid var(--ink-200);margin:0 6px"><span class="jp">プライバシーポリシー</span><span class="en">Privacy</span></a>
+  <a href="https://www.tckwshop.com/privacypolicy/" target="_blank" rel="noopener"><span class="jp">プライバシーポリシー</span><span class="en">Privacy</span></a>
   ·
-  <a href="tokutei.html" style="color:inherit;text-decoration:none;border-bottom:1px solid var(--ink-200);margin:0 6px"><span class="jp">特定商取引法に基づく表記</span><span class="en">Legal (SCTA)</span></a>
+  <a href="tokutei.html"><span class="jp">特定商取引法に基づく表記</span><span class="en">Legal (SCTA)</span></a>
 </div>
 
-<script src="js/version-guard.js?v=20261108"></script>
-<script src="js/auth.js?v=20261108"></script>
-<script src="js/api.js?v=20261108"></script>
+<script src="js/version-guard.js?v=20261109"></script>
+<script src="js/auth.js?v=20261109"></script>
+<script src="js/api.js?v=20261109"></script>
 <script>
 /* Language toggle */
 (function(){
@@ -380,6 +409,6 @@ document.getElementById('loginPass').addEventListener('keydown',function(e){if(e
 document.getElementById('regPass').addEventListener('keydown',function(e){if(e.key==='Enter')doRegister();});
 document.getElementById('recoverEmail').addEventListener('keydown',function(e){if(e.key==='Enter')doRecover();});
 </script>
-<script defer src="js/tm-footer.js?v=20261108"></script>
+<script defer src="js/tm-footer.js?v=20261109"></script>
 </body>
 </html>

@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Admin Dashboard — TCK Workshop</title>
-<link rel="stylesheet" href="../css/common.css">
+<link rel="stylesheet" href="../css/common.css?v=20261109">
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
 html,body{height:100%}
@@ -563,8 +563,8 @@ td.task-tag{font-family:var(--font-en);font-size:.78em;color:var(--green-dark);b
   </div>
 </div>
 
-<script src="../js/api.js?v=20261108"></script>
-<script src="../js/auth.js?v=20261108"></script>
+<script src="../js/api.js?v=20261109"></script>
+<script src="../js/auth.js?v=20261109"></script>
 <script>
 /* ============================================================
    Access gate — staff only
@@ -2936,6 +2936,6 @@ if (__currentUser && isAdmin(__currentUser)) {
   document.getElementById('adminUser').textContent = __currentUser.email || __currentUser.userId || '';
 }
 </script>
-<script defer src="../js/tm-footer.js?v=20261108"></script>
+<script defer src="../js/tm-footer.js?v=20261109"></script>
 </body>
 </html>

@@ -330,11 +330,11 @@
     }
     var box = document.createElement('div');
     box.id = 'tckRecoveryBanner';
-    box.style.cssText = 'margin:14px auto;max-width:920px;background:#FFF4D6;border:2px solid #E3C871;border-radius:12px;padding:14px 18px;font-family:"Zen Kaku Gothic New","Noto Sans JP",sans-serif;font-size:.9em;line-height:1.7;color:#6B5A1E;display:flex;align-items:center;gap:14px;flex-wrap:wrap';
+    box.style.cssText = 'margin:14px auto;max-width:920px;background:#FFF4D6;border:2px solid #E3C871;border-radius:12px;padding:14px 18px;font-family:Meiryo,Hiragino Sans,Yu Gothic,"Noto Sans JP",sans-serif;font-size:.9em;line-height:1.7;color:#6B5A1E;display:flex;align-items:center;gap:14px;flex-wrap:wrap';
     box.innerHTML =
       '<div style="flex:1;min-width:240px"><span class="jp">💾 この端末に、アカウント（' + uid.replace(/[<>&"]/g, '') + '）へ未保存の学習記録が <strong data-recover-count>' + items.length + '</strong> 件あります。保存しておくと、他の端末でも同じ成績が表示され、端末のデータが消えても記録が守られます。</span>' +
       '<span class="en">💾 This device holds <strong data-recover-count>' + items.length + '</strong> study record(s) not yet saved to your account (' + uid.replace(/[<>&"]/g, '') + '). Saving protects them and syncs every device.</span></div>' +
-      '<button type="button" data-recover-btn style="background:#007646;color:#fff;border:none;border-radius:999px;padding:10px 22px;font-weight:800;cursor:pointer;font-family:inherit;font-size:.95em"><span class="jp">アカウントに保存する</span><span class="en">Save to my account</span></button>';
+      '<button type="button" data-recover-btn style="background:#00796b;color:#fff;border:none;border-radius:999px;padding:10px 22px;font-weight:800;cursor:pointer;font-family:inherit;font-size:.95em"><span class="jp">アカウントに保存する</span><span class="en">Save to my account</span></button>';
     var btn = box.querySelector('[data-recover-btn]');
     btn.addEventListener('click', function () {
       btn.disabled = true;

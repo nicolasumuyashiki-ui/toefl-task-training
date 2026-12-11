@@ -15,7 +15,7 @@
 <meta property="og:site_name" content="TCK Workshop">
 
 <title>[旧版] Complete the Words Practice 1 — Answers · TCK Workshop</title>
-<link rel="stylesheet" href="../../../css/common.css">
+<link rel="stylesheet" href="../../../css/common.css?v=20261109">
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
 body{font-family:var(--font-en),var(--font-jp);background:var(--cream);color:var(--ink-900);line-height:1.7;-webkit-font-smoothing:antialiased}
@@ -100,9 +100,10 @@ body{font-family:var(--font-en),var(--font-jp);background:var(--cream);color:var
 .scoring-reminder .text p strong{color:var(--green-dark);font-weight:700}
 </style>
 <!-- Start of HubSpot Embed Code --><script type="text/javascript" id="hs-script-loader" async defer src="//js-na2.hs-scripts.com/242729130.js"></script><!-- End of HubSpot Embed Code -->
+<link rel="stylesheet" href="../../../css/reps-practice.css?v=20261109">
 </head>
 <body data-lang="jp">
-<div style="background:#FFF4D6;border-bottom:2px solid #E3C871;color:#6B5A1E;padding:10px 18px;font-size:.9em;line-height:1.6;text-align:center;font-family:'Zen Kaku Gothic New','Noto Sans JP',sans-serif"><strong><span class="jp">旧版アーカイブ（2026-07-02 改訂前の問題）</span><span class="en">Legacy archive (pre-2026-07-02 questions)</span></strong><span class="jp"> — 当時の問題をそのまま保存しています。ここでの取り組みは<strong>成績・履歴に影響しません</strong>（復習専用）。</span><span class="en"> — Preserved as they were. Attempts here <strong>never affect your scores</strong> (review only).</span> <a href="../practice-1-answers.html" style="color:#8A3E24;font-weight:700"><span class="jp">現行版はこちら</span><span class="en">Current version</span></a><br><a href="practice-1-set-1.html" style="display:inline-block;margin-top:8px;background:#007646;color:#fff;padding:8px 22px;border-radius:999px;font-weight:800;text-decoration:none;font-size:1.02em"><span class="jp">▶ 復習する（この旧版問題を解き直す）</span><span class="en">▶ Retry these legacy questions</span></a><span style="display:block;margin-top:4px;font-size:.82em"><span class="jp">※ 解き直しの結果はその場で採点表示されますが、成績・履歴には影響しません</span><span class="en">※ Retakes are graded on the spot and never affect your recorded scores</span></span></div>
+<div style="background:#FFF4D6;border-bottom:2px solid #E3C871;color:#6B5A1E;padding:10px 18px;font-size:.9em;line-height:1.6;text-align:center;font-family:Meiryo,Hiragino Sans,Yu Gothic,'Noto Sans JP',sans-serif"><strong><span class="jp">旧版アーカイブ（2026-07-02 改訂前の問題）</span><span class="en">Legacy archive (pre-2026-07-02 questions)</span></strong><span class="jp"> — 当時の問題をそのまま保存しています。ここでの取り組みは<strong>成績・履歴に影響しません</strong>（復習専用）。</span><span class="en"> — Preserved as they were. Attempts here <strong>never affect your scores</strong> (review only).</span> <a href="../practice-1-answers.html" style="color:#8A3E24;font-weight:700"><span class="jp">現行版はこちら</span><span class="en">Current version</span></a><br><a href="practice-1-set-1.html" style="display:inline-block;margin-top:8px;background:#00796b;color:#fff;padding:8px 22px;border-radius:999px;font-weight:800;text-decoration:none;font-size:1.02em"><span class="jp">▶ 復習する（この旧版問題を解き直す）</span><span class="en">▶ Retry these legacy questions</span></a><span style="display:block;margin-top:4px;font-size:.82em"><span class="jp">※ 解き直しの結果はその場で採点表示されますが、成績・履歴には影響しません</span><span class="en">※ Retakes are graded on the spot and never affect your recorded scores</span></span></div>
 
 <div class="top-nav">
   <div class="top-nav-left">
@@ -184,7 +185,7 @@ body{font-family:var(--font-en),var(--font-jp);background:var(--cream);color:var
   </div>
 </div>
 
-<script src="../../../js/auth.js?v=20261108"></script>
+<script src="../../../js/auth.js?v=20261109"></script>
 <script>
 /* i18n toggle */
 (function(){
@@ -265,7 +266,7 @@ function renderAll(){
       var ok=uans.toLowerCase()===savedA.toLowerCase();
       var dt=ex.d==='HARD'?'<span class="q-tag tag-hard">HARD</span>':'<span class="q-tag tag-mod">MOD</span>';
       var ul='';
-      if(st&&!mismatched){if(ok){ul='<div class="q-user" style="color:#007646">✓ <span class="jp">正解！ あなたの回答: </span><span class="en">Correct! Your answer: </span>'+savedS+uans+'</div>';}else if(!uans.trim()){ul='<div class="q-user" style="color:#B85C3C">□ <span class="jp">未回答 — 推測でも必ず埋めよう！</span><span class="en">Blank — always guess, never leave it empty!</span></div>';}else{ul='<div class="q-user" style="color:#B85C3C">✗ <span class="jp">あなた: </span><span class="en">You: </span><span style="text-decoration:line-through">'+savedS+uans+'</span> <span class="jp">→ 正解: </span><span class="en">→ Correct: </span>'+b.w+'</div>';}}
+      if(st&&!mismatched){if(ok){ul='<div class="q-user" style="color:#00796b">✓ <span class="jp">正解！ あなたの回答: </span><span class="en">Correct! Your answer: </span>'+savedS+uans+'</div>';}else if(!uans.trim()){ul='<div class="q-user" style="color:#B85C3C">□ <span class="jp">未回答 — 推測でも必ず埋めよう！</span><span class="en">Blank — always guess, never leave it empty!</span></div>';}else{ul='<div class="q-user" style="color:#B85C3C">✗ <span class="jp">あなた: </span><span class="en">You: </span><span style="text-decoration:line-through">'+savedS+uans+'</span> <span class="jp">→ 正解: </span><span class="en">→ Correct: </span>'+b.w+'</div>';}}
       ag+='<div class="answer-row'+(st&&!mismatched&&!ok?' incorrect':'')+'"><div class="q-num '+((st&&!mismatched)?(ok?'correct':'wrong'):'correct')+'">'+(qi+1)+'</div><div class="q-content"><div class="q-word"><span class="shown">'+savedS+'</span><span class="ans">'+savedA+'</span> = '+b.w+' '+dt+'</div>'+ul+'<div class="q-explain"><strong><span class="jp">品詞：'+ex.pos+'</span><span class="en">POS: '+(posEn[ex.pos]||ex.pos)+'</span></strong> <span class="jp">'+ex.e+'</span><span class="en">'+(ex.e_en||ex.e)+'</span></div></div></div>';
     });
     document.getElementById('ag'+si).innerHTML=ag;
@@ -279,7 +280,7 @@ renderAll();
 </script>
 
 <script>if(typeof __i18n==='undefined'){window.__i18n=function(jp,en){return (localStorage.getItem('tck_lang')||'jp')==='en'?en:jp;};}</script>
-<script defer src="../../../js/tm-footer.js?v=20261108"></script>
+<script defer src="../../../js/tm-footer.js?v=20261109"></script>
 
 <script>
 /* 旧版アーカイブ: サーバに残る改訂前（2026-07-02以前）の自分の回答を復元して表示する。
@@ -308,7 +309,7 @@ renderAll();
     }).catch(function(){});
   }
   if(typeof Api!=='undefined'&&Api.getMyAnswers){go();return;}
-  var s=document.createElement('script');s.src='../../../js/api.js?v=20261108';s.onload=go;document.head.appendChild(s);
+  var s=document.createElement('script');s.src='../../../js/api.js?v=20261109';s.onload=go;document.head.appendChild(s);
 })();
 </script>
 </body>

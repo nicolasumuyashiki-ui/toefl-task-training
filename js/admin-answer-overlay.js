@@ -202,7 +202,7 @@
   function makeSubmissionPanel(innerHtml) {
     var panel = document.createElement('div');
     panel.id = 'tckAdminSubmissionPanel';
-    panel.style.cssText = 'background:#fff;border:2px solid #B85C3C;border-radius:14px;padding:20px 24px;margin:18px auto;max-width:900px;box-shadow:0 4px 14px rgba(0,0,0,.08);font-family:Manrope,"Noto Sans JP",sans-serif';
+    panel.style.cssText = 'background:#fff;border:2px solid #B85C3C;border-radius:14px;padding:20px 24px;margin:18px auto;max-width:900px;box-shadow:0 4px 14px rgba(0,0,0,.08);font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif';
     panel.innerHTML =
       '<div style="font-weight:800;color:#8A3E24;font-size:1em;letter-spacing:.04em;margin-bottom:14px">📝 学生の回答 — ' + escapeHtml(userName || userId) + '</div>'
       + innerHtml;
@@ -212,7 +212,7 @@
   function makePromptPanel(innerHtml, label) {
     var panel = document.createElement('div');
     panel.id = 'tckAdminPromptPanel';
-    panel.style.cssText = 'background:#FBF6EC;border:2px solid #007646;border-radius:14px;padding:20px 24px;margin:18px auto;max-width:900px;box-shadow:0 4px 14px rgba(0,0,0,.08);font-family:Manrope,"Noto Sans JP",sans-serif';
+    panel.style.cssText = 'background:#f3faf9;border:2px solid #00796b;border-radius:14px;padding:20px 24px;margin:18px auto;max-width:900px;box-shadow:0 4px 14px rgba(0,0,0,.08);font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif';
     panel.innerHTML =
       '<div style="font-weight:800;color:#005434;font-size:1em;letter-spacing:.04em;margin-bottom:14px">📄 ' + escapeHtml(label) + '</div>'
       + '<div class="tckAdminPromptBody">' + innerHtml + '</div>';
@@ -258,7 +258,7 @@
   function panelRows(obj1, marks) {
     return Object.keys(obj1).sort(function(a,b){ return Number(a) - Number(b); }).map(function(n){
       var mark = marks && (n in marks) && marks[n] !== null
-        ? (marks[n] ? ' <span style="color:#007646;font-weight:700">✓</span>' : ' <span style="color:#B85C3C;font-weight:700">✗</span>')
+        ? (marks[n] ? ' <span style="color:#00796b;font-weight:700">✓</span>' : ' <span style="color:#B85C3C;font-weight:700">✗</span>')
         : '';
       return '<div style="padding:4px 0">Q' + escapeHtml(n) + ': <strong style="color:#005434">' + escapeHtml(obj1[n] == null ? '—' : obj1[n]) + '</strong>' + mark + '</div>';
     }).join('');
@@ -281,7 +281,7 @@
       var wrote = false;
       rawSet(storageKey, JSON.stringify(obj1)); wrote = true;
       if (wrote && maybeReloadForPage(idx)) return;
-      insertPanel(makeSubmissionPanel(allBlank(raw) ? SCORE_ONLY_NOTE : (panelRows(obj1) || '<div style="color:#5A6861">回答データなし</div>')));
+      insertPanel(makeSubmissionPanel(allBlank(raw) ? SCORE_ONLY_NOTE : (panelRows(obj1) || '<div style="color:#4f6f69">回答データなし</div>')));
     };
   }
 
@@ -297,7 +297,7 @@
       if (attempts.some(function(a){ return a.timestamp && String(a.timestamp) < CTW_REBUILD_ISO; })) {
         var note = document.createElement('div');
         note.id = 'tckAdminLegacyNote';
-        note.style.cssText = 'background:#FFF4D6;border:2px solid #E3C871;border-radius:14px;padding:14px 20px;margin:18px auto;max-width:900px;color:#6B5A1E;font-size:.9em;line-height:1.6;font-family:Manrope,"Noto Sans JP",sans-serif';
+        note.style.cssText = 'background:#FFF4D6;border:2px solid #E3C871;border-radius:14px;padding:14px 20px;margin:18px auto;max-width:900px;color:#6B5A1E;font-size:.9em;line-height:1.6;font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif';
         note.innerHTML = '⚠ この生徒の記録には <strong>CTW 全面リビルド（2026-07-02・v3.5.2）以前</strong>の取り組みが含まれます。当時の問題文への回答のため、現在の解答ページ上では選択内容が問題と一致して見えません（<strong>得点は保存時のまま有効</strong>です）。&nbsp;<a href="legacy/practice-' + practice + '-answers.html' + location.search + '" style="color:#8A3E24;font-weight:700">当時の問題・回答を旧版アーカイブで見る →</a>';
         insertPanel(note);
       }
@@ -360,7 +360,7 @@
       var wrote = false;
       rawSet('lcrAnswers', JSON.stringify(lifted)); wrote = true;
       if (wrote && maybeReloadForPage(idx)) return;
-      insertPanel(makeSubmissionPanel(allBlank(raw) ? SCORE_ONLY_NOTE : (panelRows(obj1, marks) || '<div style="color:#5A6861">回答データなし</div>')));
+      insertPanel(makeSubmissionPanel(allBlank(raw) ? SCORE_ONLY_NOTE : (panelRows(obj1, marks) || '<div style="color:#4f6f69">回答データなし</div>')));
     },
 
     /* ---------- Conv / Announce / Talk ---------- */
@@ -410,9 +410,9 @@
       var rows = arr.map(function(v, i){
         v = unwrap(v);
         var txt = isBlankVal(v) ? '—' : (typeof v === 'string' ? v : JSON.stringify(v));
-        return '<div style="padding:6px 0;border-bottom:1px solid #F5E9D3"><strong>Q' + (i + 1) + '</strong>: ' + escapeHtml(txt) + '</div>';
+        return '<div style="padding:6px 0;border-bottom:1px solid #d6ebe6"><strong>Q' + (i + 1) + '</strong>: ' + escapeHtml(txt) + '</div>';
       }).join('');
-      insertPanel(makeSubmissionPanel((preCapture(att) || allBlank(raw) || allZero(raw)) ? SCORE_ONLY_NOTE : (rows || '<div style="color:#5A6861">回答データなし</div>')));
+      insertPanel(makeSubmissionPanel((preCapture(att) || allBlank(raw) || allZero(raw)) ? SCORE_ONLY_NOTE : (rows || '<div style="color:#4f6f69">回答データなし</div>')));
     }
   };
 
@@ -438,7 +438,7 @@
     }).join('');
     var body = allBlank(raw)
       ? SCORE_ONLY_NOTE
-      : (rows || '<div style="color:#5A6861">回答データなし</div>') + (allZero(raw) ? ZERO_CAUTION : '');
+      : (rows || '<div style="color:#4f6f69">回答データなし</div>') + (allZero(raw) ? ZERO_CAUTION : '');
     insertPanel(makeSubmissionPanel(body));
   }
 
@@ -493,19 +493,19 @@
 
       var panel = document.createElement('div');
       panel.id = 'tckAdminRecPanel';
-      panel.style.cssText = 'background:#fff;border:2px solid #007646;border-radius:14px;padding:20px 24px;margin:18px auto;max-width:900px;box-shadow:0 4px 14px rgba(0,0,0,.08);font-family:Manrope,"Noto Sans JP",sans-serif';
-      var html = '<div style="font-weight:800;color:#005434;font-size:1em;letter-spacing:.04em;margin-bottom:14px">🎤 生徒の録音 <span style="color:#5A6861;font-weight:600">(' + recs.length + ' 件)</span></div>';
+      panel.style.cssText = 'background:#fff;border:2px solid #00796b;border-radius:14px;padding:20px 24px;margin:18px auto;max-width:900px;box-shadow:0 4px 14px rgba(0,0,0,.08);font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif';
+      var html = '<div style="font-weight:800;color:#005434;font-size:1em;letter-spacing:.04em;margin-bottom:14px">🎤 生徒の録音 <span style="color:#4f6f69;font-weight:600">(' + recs.length + ' 件)</span></div>';
       html += recs.map(function(rc){
         var previewUrl = rc.fileId ? 'https://drive.google.com/file/d/' + rc.fileId + '/preview' : '';
         var dur = rc.durationSec ? (Math.floor(rc.durationSec/60) + ':' + String(rc.durationSec%60).padStart(2,'0')) : '—';
         var dt = fmtJp(rc.timestamp);
         var driveLink = rc.fileUrl ? '<a href="' + rc.fileUrl + '" target="_blank" rel="noopener" style="color:#005434;font-size:.82em;margin-left:8px;white-space:nowrap">Drive →</a>' : '';
-        return '<div style="border-top:1px solid #F5E9D3;padding:14px 0;display:flex;align-items:center;gap:14px;flex-wrap:wrap">' +
+        return '<div style="border-top:1px solid #d6ebe6;padding:14px 0;display:flex;align-items:center;gap:14px;flex-wrap:wrap">' +
           '<div style="font-weight:800;color:#005434;font-size:.95em;min-width:48px">Q' + rc.questionIndex + '</div>' +
-          '<div style="font-size:.78em;color:#5A6861;min-width:140px">' + escapeHtml(dt) + '<br>長さ ' + escapeHtml(dur) + '</div>' +
+          '<div style="font-size:.78em;color:#4f6f69;min-width:140px">' + escapeHtml(dt) + '<br>長さ ' + escapeHtml(dur) + '</div>' +
           (previewUrl
             ? '<iframe src="' + previewUrl + '" style="flex:1;min-width:280px;height:80px;border:0;border-radius:6px" allow="autoplay"></iframe>'
-            : '<span style="color:#5A6861">音声ファイルなし</span>') +
+            : '<span style="color:#4f6f69">音声ファイルなし</span>') +
           driveLink +
         '</div>';
       }).join('');
@@ -540,7 +540,7 @@
     if (old && old.parentNode) old.parentNode.removeChild(old);
     var banner = document.createElement('div');
     banner.id = 'tckAdminBanner';
-    banner.style.cssText = 'position:sticky;top:0;z-index:200;background:linear-gradient(135deg,#0F4E2A,#1A6F3F);color:#fff;padding:12px 20px;font-family:Manrope,sans-serif;font-size:.86em;display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;box-shadow:0 4px 14px rgba(0,0,0,.18)';
+    banner.style.cssText = 'position:sticky;top:0;z-index:200;background:linear-gradient(135deg,#0F4E2A,#1A6F3F);color:#fff;padding:12px 20px;font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;font-size:.86em;display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;box-shadow:0 4px 14px rgba(0,0,0,.18)';
     var shown = attempts[useIdx] || attempts[0];
     var shownLabel = useIdx === 0 ? '最新を表示中' : ('表示中: ' + fmtJp(shown && shown.timestamp));
     var label = '<strong style="font-weight:800;letter-spacing:.04em">ADMIN VIEW</strong> · ' +
@@ -575,7 +575,7 @@
 
   function showError(msg) {
     var bar = document.createElement('div');
-    bar.style.cssText = 'background:#7F1D1D;color:#fff;padding:14px 20px;font-family:Manrope,sans-serif;font-size:.9em;text-align:center';
+    bar.style.cssText = 'background:#7F1D1D;color:#fff;padding:14px 20px;font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;font-size:.9em;text-align:center';
     bar.textContent = '[Admin] ' + msg;
     document.body.insertBefore(bar, document.body.firstChild);
   }

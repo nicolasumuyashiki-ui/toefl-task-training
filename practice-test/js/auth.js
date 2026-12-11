@@ -96,7 +96,7 @@ const Auth = {
         b.id = 'pt-preview-banner';
         b.textContent = '👁 プレビュー表示（Admin）— 採点も保存もされません';
         b.style.cssText = 'position:fixed;top:0;left:0;right:0;z-index:99999;background:#0F5C3A;color:#fff;' +
-          'font:600 13px/1.4 system-ui,sans-serif;text-align:center;padding:6px 10px;letter-spacing:.02em';
+          'font:600 13px/1.4 Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;text-align:center;padding:6px 10px;letter-spacing:.02em';
         document.body.appendChild(b);
         document.body.style.paddingTop = (b.offsetHeight || 30) + 'px';
       };

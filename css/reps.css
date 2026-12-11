@@ -1,0 +1,207 @@
+/* ==========================================================================
+   TCK Reps — UI kit
+   TCK Workshop デザインシステム（https://claude.ai/artifact/1QA7dd6HaDiL7G1WsRgRRf）
+   の色・文字・余白・角丸・影をアプリ用にまとめたもの。
+   ラベル・注釈・ステップの型はデジタル庁デザインシステムにそろえる。
+
+   使い方: <link rel="stylesheet" href="(相対パス)css/reps.css?v=…"> をページの
+   <style> より後ろに置く。部品は .r- で始まるクラスで使う。
+   ========================================================================== */
+
+:root{
+  /* 色（デザインシステムの tokens.json と同じ値） */
+  --r-green:#00796b;        /* 主色。文字にも使える（白地 5.3:1） */
+  --r-green-light:#009688;  /* 図形・装飾だけ（文字には使わない） */
+  --r-green-dark:#004d40;   /* 濃い面・ホバー */
+  --r-green-deep:#0a3d3d;   /* フォーカス枠 */
+  --r-green-50:#f3faf9;     /* 薄い地 */
+  --r-green-100:#e4f3f0;
+  --r-green-200:#d6ebe6;    /* green-50 の地の枠 */
+  --r-ink:#1f2d2b;          /* 本文・見出し */
+  --r-ink-muted:#35433f;    /* リード・説明 */
+  --r-ink-hint:#4f6f69;     /* 小さな補足 */
+  --r-line:#e3eceb;
+  --r-surface:#ffffff;
+  --r-cta:#d01f58;          /* ページの目的になるボタンだけ */
+  --r-cta-strong:#c41a52;
+  --r-cta-50:#fff0f4;
+  --r-cta-100:#f8ccdb;
+  --r-marker:#ffe27a;       /* 語を目立たせる太い下線 */
+  --r-gold-50:#fffaf0;
+  --r-gold-100:#fff3d6;
+  --r-gold-200:#f3d98a;
+  --r-gold-ink:#5c4400;
+
+  /* 文字 */
+  --r-sans:Meiryo,"メイリオ","Hiragino Sans","Yu Gothic","Noto Sans JP",sans-serif;
+
+  /* 角丸・影 */
+  --r-radius-chip:8px;
+  --r-radius-icon:12px;
+  --r-radius-md:16px;
+  --r-radius-card:18px;
+  --r-radius-lg:22px;
+  --r-radius-xl:26px;
+  --r-shadow-sm:0 6px 16px rgba(0,77,64,.06);
+  --r-shadow-md:0 12px 32px rgba(0,77,64,.12);
+  --r-shadow-lg:0 20px 44px rgba(0,77,64,.2);
+  --r-shadow-cta:0 10px 24px rgba(208,31,88,.35);
+}
+
+/* ---------- 地と文字 ---------- */
+body.r-app{
+  font-family:var(--r-sans);
+  background-color:var(--r-green-50);
+  /* うすいドット地（ノートのような手触り） */
+  background-image:radial-gradient(var(--r-green-200) 1.4px,transparent 1.6px);
+  background-size:22px 22px;
+  color:var(--r-ink);
+  line-height:1.7;
+  letter-spacing:.02em;
+  -webkit-font-smoothing:antialiased;
+}
+body.r-app .jp,body.r-app .en{font-family:var(--r-sans)}
+.r-app h1,.r-app h2,.r-app h3{text-wrap:balance;word-break:auto-phrase}
+.r-app p{text-wrap:pretty}
+.r-nowrap{white-space:nowrap}
+
+/* キーボード操作のフォーカス（green-deep の3pxの枠・3px外） */
+.r-app a:focus-visible,.r-app button:focus-visible,.r-app input:focus-visible,
+.r-app [tabindex]:focus-visible{outline:3px solid var(--r-green-deep);outline-offset:3px}
+
+/* ---------- ヘッダー ---------- */
+.r-header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.96);
+  border-bottom:1px solid var(--r-line);padding:12px 28px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.r-header-left{display:flex;align-items:center;gap:14px;min-width:0}
+.r-header-right{display:flex;align-items:center;gap:10px}
+.r-wordmark{display:inline-flex;align-items:center;gap:6px;white-space:nowrap;font-weight:800;font-size:1.05em;color:var(--r-ink);letter-spacing:0;line-height:1;user-select:none}
+.r-wordmark-chip{background:var(--r-green);color:#fff;font-size:.62em;letter-spacing:.14em;padding:4px 7px 3px;border-radius:6px}
+.r-wordmark-dot{color:var(--r-green-light)}
+.r-divider{width:1px;height:18px;background:var(--r-line)}
+
+/* 言語切替（ピル型・デジタル庁のセグメントボタンに近い形） */
+.r-lang{display:inline-flex;background:var(--r-green-50);border:1px solid var(--r-green-200);border-radius:999px;padding:3px;font-size:.78em;font-weight:700}
+.r-lang button{white-space:nowrap;border:0;background:transparent;padding:6px 13px;border-radius:999px;cursor:pointer;color:var(--r-ink-hint);font:inherit;letter-spacing:.04em}
+.r-lang button.active{background:var(--r-green);color:#fff}
+
+.r-user{display:flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--r-line);padding:4px 14px 4px 4px;border-radius:999px;font-size:.82em;font-weight:700;color:var(--r-ink)}
+.r-avatar{width:28px;height:28px;border-radius:50%;background:var(--r-marker);color:var(--r-green-dark);display:flex;align-items:center;justify-content:center;font-size:.86em;font-weight:800}
+.r-link-btn{white-space:nowrap;background:transparent;border:0;font:inherit;font-size:.8em;font-weight:700;color:var(--r-ink-hint);cursor:pointer;padding:8px 10px;border-radius:8px}
+.r-link-btn:hover{color:var(--r-green-dark);background:var(--r-green-50)}
+
+@media(max-width:720px){
+  .r-header{padding:10px 14px}
+  .r-header-left{gap:8px}
+  .r-divider,.r-user-name,.r-wordmark{display:none}
+  .r-user{padding:4px}
+  .r-lang button{padding:6px 10px}
+}
+
+/* ---------- レイアウト ---------- */
+.r-wrap{max-width:1040px;margin:0 auto;padding:0 28px}
+@media(max-width:720px){.r-wrap{padding:0 18px}}
+.r-section{margin:36px 0}
+.r-section-label{display:flex;align-items:center;gap:10px;font-size:1.05em;font-weight:800;color:var(--r-ink);margin-bottom:14px}
+.r-section-label svg{color:var(--r-green)}
+.r-section-label{font-size:1.2em}
+.r-section-label::after{content:"";flex:1;height:2px;background:var(--r-ink);opacity:.85;margin-left:6px}
+
+/* ---------- 語の強調（マーカーの太い下線） ---------- */
+.r-mark{background:linear-gradient(transparent 62%,var(--r-marker) 62%,var(--r-marker) 92%,transparent 92%);padding:0 .08em}
+
+/* ---------- チップ（デジタル庁の四角型） ---------- */
+.r-chip{display:inline-flex;align-items:center;gap:4px;font-size:.74em;font-weight:700;line-height:1.4;padding:3px 10px;border-radius:var(--r-radius-chip);
+  background:var(--r-green-50);color:var(--r-green-dark);border:1px solid var(--r-green-200);white-space:nowrap}
+.r-chip--gold{background:var(--r-gold-50);color:var(--r-gold-ink);border-color:var(--r-gold-200)}
+.r-chip--pink{background:var(--r-cta-50);color:var(--r-cta-strong);border-color:var(--r-cta-100)}
+.r-chip--solid{background:var(--r-green);color:#fff;border-color:var(--r-green)}
+
+/* ---------- アイコンタイル（少し傾けたステッカー） ---------- */
+.r-icon-tile{width:52px;height:52px;border-radius:14px;display:flex;align-items:center;justify-content:center;flex-shrink:0;
+  background:var(--r-marker);color:var(--r-ink);border:2px solid var(--r-ink);box-shadow:3px 3px 0 var(--r-ink);transform:rotate(-6deg)}
+.r-icon-tile svg{width:26px;height:26px}
+.r-icon-tile--deep{background:var(--r-green);color:#fff}
+.r-icon-tile--pink{background:var(--r-cta-100)}
+.r-icon-tile--mint{background:var(--r-green-200)}
+.r-icon-tile--gold{background:var(--r-gold-100)}
+.r-icon-tile--flat{transform:none}
+
+/* ---------- カード ---------- */
+.r-card{display:flex;background:#fff;border:1px solid var(--r-line);border-radius:var(--r-radius-card);box-shadow:var(--r-shadow-sm);
+  text-decoration:none;color:inherit;transition:transform .18s ease,box-shadow .18s ease,border-color .18s ease}
+a.r-card:hover{transform:translate(-2px,-2px);box-shadow:5px 5px 0 var(--r-green-200);border-color:var(--r-green-200)}
+.r-arrow{flex-shrink:0;width:36px;height:36px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:var(--r-green-50);color:var(--r-green);transition:transform .18s ease,background .18s ease,color .18s ease}
+.r-arrow svg{width:18px;height:18px}
+a.r-card:hover .r-arrow{transform:translateX(3px);background:var(--r-green);color:#fff}
+
+/* ---------- 進み具合のバー ---------- */
+.r-progress{height:8px;border-radius:999px;background:var(--r-green-100);overflow:hidden}
+.r-progress > span{display:block;height:100%;border-radius:999px;background:var(--r-green-light);transition:width .4s ease}
+.r-progress-label{display:flex;justify-content:space-between;align-items:baseline;font-size:.78em;font-weight:700;color:var(--r-ink-hint);margin-bottom:6px}
+.r-progress-label strong{font-size:1.25em;color:var(--r-green-dark)}
+
+/* ---------- 進み具合のリング ---------- */
+/* --p に 0〜100 を入れる。中の数字は .r-ring-num / .r-ring-cap */
+.r-ring{--p:0;width:170px;height:170px;border-radius:50%;display:grid;place-items:center;position:relative;flex-shrink:0;
+  background:conic-gradient(var(--r-green-light) calc(var(--p)*1%),var(--r-green-100) 0)}
+.r-ring::before{content:"";position:absolute;inset:16px;border-radius:50%;background:#fff;box-shadow:var(--r-shadow-sm)}
+.r-ring::after{content:"";position:absolute;inset:-6px;border-radius:50%;border:2px solid var(--r-ink);pointer-events:none}
+.r-ring-in{position:relative;text-align:center;line-height:1.2}
+.r-ring-num{font-size:2.3em;font-weight:800;color:var(--r-green-dark)}
+.r-ring-cap{font-size:.72em;font-weight:700;color:var(--r-ink-hint)}
+.r-ring--sm{width:96px;height:96px}
+.r-ring--sm::before{inset:10px}
+.r-ring--sm::after{inset:-4px}
+.r-ring--sm .r-ring-num{font-size:1.4em}
+.r-ring--sm .r-ring-cap{font-size:.62em}
+
+/* ---------- ステッカー型のラベル（目標・達成など） ---------- */
+.r-sticker{display:inline-block;font-size:.84em;font-weight:800;color:var(--r-ink);background:var(--r-marker);border:2px solid var(--r-ink);
+  border-radius:999px;padding:5px 14px;box-shadow:3px 3px 0 var(--r-ink);transform:rotate(-3deg);white-space:nowrap}
+
+/* ---------- スタンプ（Practice 1 回分＝1 個） ---------- */
+.r-stamp-row{display:grid;grid-template-columns:10.5em 1fr;align-items:center;gap:10px;padding:7px 0;border-bottom:1px dashed var(--r-line)}
+.r-stamp-row:last-child{border-bottom:0}
+.r-stamp-task{font-size:.78em;font-weight:700;color:var(--r-ink-muted);line-height:1.3}
+.r-stamps{display:grid;grid-template-columns:repeat(10,1fr);gap:4px}
+.r-stamp{aspect-ratio:1;border-radius:50%;border:1.5px dashed var(--r-green-200);display:grid;place-items:center;font-size:.62em;font-weight:800;color:var(--r-ink-hint);background:#fff}
+.r-stamp.on{border:0;background:var(--r-green);color:#fff;transform:rotate(-12deg);box-shadow:1.5px 1.5px 0 var(--r-ink)}
+.r-stamp.on svg{width:70%;height:70%}
+.r-stamps--deep .r-stamp.on{background:var(--r-green-dark)}
+.r-stamps--pink .r-stamp.on{background:var(--r-cta-strong)}
+.r-stamps--gold .r-stamp.on{background:var(--r-gold-ink)}
+@media(max-width:720px){.r-stamp-row{grid-template-columns:1fr}}
+
+/* ---------- チケット型（左右に切り欠き・点線の区切り） ---------- */
+.r-ticket{position:relative;
+  -webkit-mask:radial-gradient(circle 12px at 0 50%,#0000 98%,#000) left/51% 100% no-repeat,radial-gradient(circle 12px at 100% 50%,#0000 98%,#000) right/51% 100% no-repeat;
+          mask:radial-gradient(circle 12px at 0 50%,#0000 98%,#000) left/51% 100% no-repeat,radial-gradient(circle 12px at 100% 50%,#0000 98%,#000) right/51% 100% no-repeat}
+
+/* ---------- ボタン ---------- */
+.r-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:12px 26px;border-radius:999px;border:2px solid var(--r-green);
+  background:var(--r-green);color:#fff;font:inherit;font-weight:800;font-size:.95em;letter-spacing:.04em;text-decoration:none;cursor:pointer;
+  transition:transform .15s ease,box-shadow .15s ease,background .15s ease}
+.r-btn:hover{background:var(--r-green-dark);border-color:var(--r-green-dark);transform:translateY(-2px);box-shadow:var(--r-shadow-md)}
+.r-btn--outline{background:#fff;color:var(--r-green)}
+.r-btn--outline:hover{background:var(--r-green-50);color:var(--r-green-dark)}
+.r-btn--cta{background:linear-gradient(135deg,#e0245e,var(--r-cta) 55%,var(--r-cta-strong));border-color:var(--r-cta);box-shadow:var(--r-shadow-cta)}
+.r-btn--cta:hover{background:var(--r-cta-strong);border-color:var(--r-cta-strong)}
+
+/* ---------- 知らせ（デジタル庁の注釈ブロックに合わせた形） ---------- */
+.r-notice{display:flex;gap:14px;align-items:flex-start;background:var(--r-gold-50);border:1px solid var(--r-gold-200);border-radius:var(--r-radius-md);padding:16px 20px;color:var(--r-gold-ink)}
+.r-notice svg{flex-shrink:0;width:22px;height:22px;margin-top:2px}
+.r-notice--info{background:#fff;border-color:var(--r-green-200);color:var(--r-ink)}
+.r-notice--info svg{color:var(--r-green)}
+
+/* ---------- フッター ---------- */
+.r-footer{border-top:1px solid var(--r-line);background:#fff;margin-top:48px}
+.r-footer-inner{max-width:1040px;margin:0 auto;padding:22px 28px 40px;font-size:.78em;color:var(--r-ink-hint);display:flex;flex-wrap:wrap;gap:6px 16px}
+.r-footer a{color:inherit;text-decoration:underline;text-underline-offset:3px}
+
+@media (prefers-reduced-motion: reduce){
+  .r-app *{transition:none !important;animation:none !important}
+}
+
+/* ボタン・入力欄はブラウザ既定の別フォントになりがちなので、ページの文字に合わせる。
+   :where() で詳細度 0 にしてあるので、各ページで個別に指定したフォントはそのまま優先される。 */
+:where(button, input, select, textarea, optgroup) { font-family: inherit; }
