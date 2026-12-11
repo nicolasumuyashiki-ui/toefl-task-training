@@ -19,48 +19,49 @@
 <link rel="stylesheet" href="../../css/common.css?v=20261109">
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
-body{font-family:'Manrope','Zen Kaku Gothic New','Noto Sans JP',sans-serif;background:#FBF6EC;min-height:100vh;color:#0F1511;line-height:1.7}
-.answers-header{background:#002817;color:#fff;padding:20px 28px;text-align:center;position:relative}
+body{font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;background:#f3faf9;min-height:100vh;color:#1f2d2b;line-height:1.7}
+.answers-header{background:#0a3d3d;color:#fff;padding:20px 28px;text-align:center;position:relative}
 .answers-header h1{font-size:1.2em;font-weight:600;margin-bottom:4px}
 .answers-header p{font-size:.9em;color:rgba(255,255,255,.7)}
 .lang-floater{position:absolute;top:14px;right:18px;z-index:10}
-.tck-lang-toggle{display:inline-flex;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.3);border-radius:999px;padding:3px;font-family:'Manrope',sans-serif;font-size:.72em;font-weight:600}
+.tck-lang-toggle{display:inline-flex;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.3);border-radius:999px;padding:3px;font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;font-size:.72em;font-weight:600}
 .tck-lang-toggle button{border:none;background:transparent;padding:5px 12px;border-radius:999px;cursor:pointer;color:rgba(255,255,255,.7);font-family:inherit;font-weight:inherit;letter-spacing:.04em}
-.tck-lang-toggle button.active{background:#fff;color:#002817}
+.tck-lang-toggle button.active{background:#fff;color:#0a3d3d}
 .answers-body{max-width:780px;margin:0 auto;padding:28px 20px 100px}
 
 /* TIPS */
 .tips-section{margin-bottom:36px}
-.tips-title{font-size:1.1em;font-weight:700;color:#0F1511;padding:14px 0;border-bottom:2px solid #F5E9D3;margin-bottom:20px}
-.tip-card{background:#fff;border:1px solid #F5E9D3;border-radius:10px;padding:20px;margin-bottom:14px;box-shadow:0 1px 3px rgba(0,0,0,.04)}
+.tips-title{font-size:1.1em;font-weight:700;color:#1f2d2b;padding:14px 0;border-bottom:2px solid #d6ebe6;margin-bottom:20px}
+.tip-card{background:#fff;border:1px solid #d6ebe6;border-radius:10px;padding:20px;margin-bottom:14px;box-shadow:0 1px 3px rgba(0,0,0,.04)}
 .tip-card-title{font-weight:700;font-size:.95em;margin-bottom:10px;display:flex;align-items:center;gap:8px}
-.tip-num{background:#C9A961;color:#fff;width:24px;height:24px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font-size:.75em;flex-shrink:0}
-.tip-card-body{font-size:.88em;line-height:1.65;color:#5A6861}
-.tip-card-body strong{color:#0F1511}
-.tip-card-body code{background:#F5E9D3;padding:2px 6px;border-radius:3px;font-size:.9em;color:#004D2E}
-.tip-example{background:#F5E9D3;border:1px solid #C9A961;border-radius:6px;padding:10px 14px;margin-top:10px;font-size:.85em;color:#8A6D2A;line-height:1.5}
+.tip-num{background:#f3d98a;color:#fff;width:24px;height:24px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font-size:.75em;flex-shrink:0}
+.tip-card-body{font-size:.88em;line-height:1.65;color:#4f6f69}
+.tip-card-body strong{color:#1f2d2b}
+.tip-card-body code{background:#d6ebe6;padding:2px 6px;border-radius:3px;font-size:.9em;color:#004d40}
+.tip-example{background:#d6ebe6;border:1px solid #f3d98a;border-radius:6px;padding:10px 14px;margin-top:10px;font-size:.85em;color:#5c4400;line-height:1.5}
 .tip-warn{background:#FDF4F0;border:1px solid #E6B8A5;border-radius:6px;padding:10px 14px;margin-top:10px;font-size:.85em;color:#8A3E24;line-height:1.5}
 
 /* CHECKPOINT */
 .checkpoint-section{margin-bottom:36px}
-.checkpoint-title{font-size:1.05em;font-weight:700;color:#0F1511;padding:12px 0;border-bottom:2px solid #F5E9D3;margin-bottom:20px}
-.checkpoint-card{background:#fff;border:1px solid #F5E9D3;border-radius:10px;padding:18px 20px;margin-bottom:12px;box-shadow:0 1px 3px rgba(0,0,0,.04);display:flex;align-items:flex-start;gap:12px}
-.checkpoint-num{background:#007646;color:#fff;width:26px;height:26px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font-size:.75em;font-weight:700;flex-shrink:0;margin-top:2px}
-.checkpoint-text{font-size:.9em;font-weight:600;color:#0F1511}
-.checkpoint-text span{font-weight:400;color:#5A6861;display:block;font-size:.92em;margin-top:2px}
+.checkpoint-title{font-size:1.05em;font-weight:700;color:#1f2d2b;padding:12px 0;border-bottom:2px solid #d6ebe6;margin-bottom:20px}
+.checkpoint-card{background:#fff;border:1px solid #d6ebe6;border-radius:10px;padding:18px 20px;margin-bottom:12px;box-shadow:0 1px 3px rgba(0,0,0,.04);display:flex;align-items:flex-start;gap:12px}
+.checkpoint-num{background:#00796b;color:#fff;width:26px;height:26px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font-size:.75em;font-weight:700;flex-shrink:0;margin-top:2px}
+.checkpoint-text{font-size:.9em;font-weight:600;color:#1f2d2b}
+.checkpoint-text span{font-weight:400;color:#4f6f69;display:block;font-size:.92em;margin-top:2px}
 
 /* FOOTER */
-.nav-footer{position:fixed;bottom:0;left:0;right:0;background:#fff;border-top:1px solid #F5E9D3;padding:14px 24px;display:flex;justify-content:center;gap:12px;z-index:100}
-.btn-menu{display:inline-flex;align-items:center;gap:8px;padding:12px 32px;font-size:.95em;font-family:inherit;font-weight:600;border:none;border-radius:8px;cursor:pointer;color:#fff;background:#002817;transition:all .2s;text-decoration:none}
-.btn-menu:hover{background:#4a5568}
+.nav-footer{position:fixed;bottom:0;left:0;right:0;background:#fff;border-top:1px solid #d6ebe6;padding:14px 24px;display:flex;justify-content:center;gap:12px;z-index:100}
+.btn-menu{display:inline-flex;align-items:center;gap:8px;padding:12px 32px;font-size:.95em;font-family:inherit;font-weight:600;border:none;border-radius:8px;cursor:pointer;color:#fff;background:#0a3d3d;transition:all .2s;text-decoration:none}
+.btn-menu:hover{background:#35433f}
 
 /* i18n */
-.jp{font-family:"Zen Kaku Gothic New","Noto Sans JP",sans-serif}
-.en{font-family:"Manrope",sans-serif;letter-spacing:-0.005em}
+.jp{font-family:"Noto Sans JP",sans-serif}
+.en{font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;letter-spacing:-0.005em}
 body[data-lang="jp"] .en{display:none}
 body[data-lang="en"] .jp{display:none}
 </style>
 <!-- Start of HubSpot Embed Code --><script type="text/javascript" id="hs-script-loader" async defer src="//js-na2.hs-scripts.com/242729130.js"></script><!-- End of HubSpot Embed Code -->
+<link rel="stylesheet" href="../../css/reps-practice.css?v=20261109">
 </head>
 <body data-lang="jp">
 
@@ -157,8 +158,8 @@ body[data-lang="en"] .jp{display:none}
   </div>
 
   <!-- ========== PRACTICE ADVICE ========== -->
-  <div class="tip-card" style="border:2px solid #C9A961;background:#fffaf0">
-    <div class="tip-card-title" style="color:#C9A961;font-size:1em">🏋️ <span class="jp">自主練習の方法</span><span class="en">How to practice on your own</span></div>
+  <div class="tip-card" style="border:2px solid #f3d98a;background:#fffaf0">
+    <div class="tip-card-title" style="color:#f3d98a;font-size:1em">🏋️ <span class="jp">自主練習の方法</span><span class="en">How to practice on your own</span></div>
     <div class="tip-card-body">
       <span class="jp"><strong>Step 1:</strong> 各文を、チャンクごとに区切って音読する（ゆっくり）<br><strong>Step 2:</strong> チャンクを繋げて、文全体を通して音読する（自然なスピード）<br><strong>Step 3:</strong> スマホのタイマーを制限時間にセットし、音読する → 時間内に言い切れるか確認<br><strong>Step 4:</strong> スマホの録音機能で自分の声を録音し、聞き返す → イントネーションやリズムをチェック<br><br><strong>目標：</strong> 短い文がスムーズに言えるようになれば、本番でも十分対応できる。長い文は完璧でなくてもOK — 途中で止まらず最後まで言い切ることが最優先！</span>
       <span class="en"><strong>Step 1:</strong> Read each sentence aloud, pausing at every chunk boundary (slowly).<br><strong>Step 2:</strong> Connect the chunks and read the whole sentence at natural speed.<br><strong>Step 3:</strong> Set your phone timer to the test limit and read aloud — check whether you can finish in time.<br><strong>Step 4:</strong> Record yourself with your phone, then listen back and check intonation and rhythm.<br><br><strong>Goal:</strong> Once short sentences flow smoothly, you'll handle the real test fine. Long sentences don't need to be perfect — what matters most is finishing without stopping.</span>
