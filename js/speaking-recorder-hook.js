@@ -70,11 +70,11 @@
       : 'クリックで録音 ON / OFF を切り替え（ページ再読み込み）';
     bar.setAttribute('style',
       'position:fixed;top:14px;left:14px;z-index:2147483646;' +
-      'background:#fff;border:1.5px solid ' + (skip ? '#D6DAD7' : '#007646') + ';' +
+      'background:#fff;border:1.5px solid ' + (skip ? '#e3eceb' : '#00796b') + ';' +
       'border-radius:999px;padding:6px 14px;font-size:.78em;font-weight:600;' +
-      'color:' + (skip ? '#5A6861' : '#007646') + ';' +
+      'color:' + (skip ? '#4f6f69' : '#00796b') + ';' +
       'box-shadow:0 4px 12px rgba(0,0,0,.08);cursor:pointer;' +
-      'font-family:Manrope,"Zen Kaku Gothic New","Noto Sans JP",system-ui,sans-serif;' +
+      'font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,system-ui,sans-serif;' +
       'user-select:none;display:inline-flex;align-items:center;gap:6px;');
     bar.textContent = label;
     bar.addEventListener('click', function(){

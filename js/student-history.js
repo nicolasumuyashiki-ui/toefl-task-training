@@ -187,19 +187,19 @@
     } catch (e) {}
     var box = document.createElement('div');
     box.id = 'tckMyHistory';
-    box.style.cssText = 'background:#FBF6EC;border:1px solid #F5E9D3;border-radius:14px;padding:18px 22px;margin:22px auto;max-width:840px;font-family:"Zen Kaku Gothic New","Noto Sans JP",sans-serif';
+    box.style.cssText = 'background:#f3faf9;border:1px solid #d6ebe6;border-radius:14px;padding:18px 22px;margin:22px auto;max-width:840px;font-family:Meiryo,Hiragino Sans,Yu Gothic,"Noto Sans JP",sans-serif';
     var header = '<div style="font-weight:800;color:#005434;font-size:1em;margin-bottom:12px"><span class="jp">📜 これまでのあなたの回答（' + attempts.length + ' 件）</span><span class="en">📜 Your past attempts (' + attempts.length + ')</span></div>';
     var rows = attempts.map(function(att, i){
       var t  = (att.answers && att.answers.text) || '';
       var w  = (att.answers && att.answers.words) || '—';
       var tm = (att.answers && (att.answers.time || att.answers.timeUsed)) || '—';
       var dt = att.timestamp ? new Date(att.timestamp).toLocaleString('ja-JP', { hour12:false }) : '';
-      return '<details ' + (i === 0 ? 'open' : '') + ' style="border-top:1px solid #F5E9D3;padding:10px 0">' +
+      return '<details ' + (i === 0 ? 'open' : '') + ' style="border-top:1px solid #d6ebe6;padding:10px 0">' +
         '<summary style="cursor:pointer;font-weight:700;color:#005434;font-size:.92em;display:flex;justify-content:space-between;align-items:center;gap:10px;list-style:none">' +
           '<span>' + (i === 0 ? '🆕 ' : '#' + (attempts.length - i) + '  ') + escapeHtml(dt) + '</span>' +
-          '<span style="font-family:Manrope,sans-serif;font-size:.82em;color:#5A6861;font-weight:500">語数 ' + escapeHtml(String(w)) + ' ／ ' + escapeHtml(String(tm)) + '</span>' +
+          '<span style="font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;font-size:.82em;color:#4f6f69;font-weight:500">語数 ' + escapeHtml(String(w)) + ' ／ ' + escapeHtml(String(tm)) + '</span>' +
         '</summary>' +
-        '<div style="margin-top:10px;padding:14px;background:#fff;border-radius:8px;border:1px solid #F5E9D3;font-family:Manrope,Georgia,serif;font-size:.92em;line-height:1.7;white-space:pre-wrap;color:#1F2622">' +
+        '<div style="margin-top:10px;padding:14px;background:#fff;border-radius:8px;border:1px solid #d6ebe6;font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,Georgia,serif;font-size:.92em;line-height:1.7;white-space:pre-wrap;color:#1F2622">' +
           escapeHtml(t || '(本文なし)') +
         '</div>' +
       '</details>';
@@ -274,21 +274,21 @@
 
     function row(n, yours, corr, ok, isLong){
       var mark = ok === null ? '' : (ok
-        ? '<span style="color:#007646;font-weight:800">✓</span>'
+        ? '<span style="color:#00796b;font-weight:800">✓</span>'
         : '<span style="color:#B85C3C;font-weight:800">✗</span>');
       var corrHtml = (ok === false && corr != null)
-        ? '<span style="color:#5A6861;font-size:.9em"><span class="jp">正解: </span><span class="en">Correct: </span><strong style="color:#007646">' + escapeHtml(String(corr)) + '</strong></span>'
+        ? '<span style="color:#4f6f69;font-size:.9em"><span class="jp">正解: </span><span class="en">Correct: </span><strong style="color:#00796b">' + escapeHtml(String(corr)) + '</strong></span>'
         : '';
-      return '<div data-ok="' + (ok === true ? '1' : '0') + '" style="padding:5px 0;display:flex;gap:10px;align-items:baseline;font-size:.88em;flex-wrap:wrap;border-bottom:1px dashed #F5E9D3">' +
-        '<span style="min-width:38px;color:#5A6861;font-weight:600">Q' + escapeHtml(String(n)) + '</span>' +
+      return '<div data-ok="' + (ok === true ? '1' : '0') + '" style="padding:5px 0;display:flex;gap:10px;align-items:baseline;font-size:.88em;flex-wrap:wrap;border-bottom:1px dashed #d6ebe6">' +
+        '<span style="min-width:38px;color:#4f6f69;font-weight:600">Q' + escapeHtml(String(n)) + '</span>' +
         '<span style="min-width:16px">' + mark + '</span>' +
         '<strong style="color:#005434;' + (isLong ? 'flex:1;min-width:180px' : '') + '">' + escapeHtml(String(yours)) + '</strong>' +
         corrHtml +
       '</div>';
     }
     function wrapRows(r){
-      return '<div style="margin-top:8px;padding:12px 14px;background:#fff;border:1px solid #F5E9D3;border-radius:8px">' +
-        '<div style="font-size:.78em;font-weight:700;color:#8A6D2A;margin-bottom:6px"><span class="jp">あなたが選んだ答え（✗の行に正解を表示）</span><span class="en">Your answers (correct answer shown on ✗ rows)</span></div>' + r + '</div>';
+      return '<div style="margin-top:8px;padding:12px 14px;background:#fff;border:1px solid #d6ebe6;border-radius:8px">' +
+        '<div style="font-size:.78em;font-weight:700;color:#5c4400;margin-bottom:6px"><span class="jp">あなたが選んだ答え（✗の行に正解を表示）</span><span class="en">Your answers (correct answer shown on ✗ rows)</span></div>' + r + '</div>';
     }
   }
 
@@ -453,7 +453,7 @@
     if (!attempts.length) return;
     var box = document.createElement('div');
     box.id = 'tckMyHistory';
-    box.style.cssText = 'background:#FBF6EC;border:1px solid #F5E9D3;border-radius:14px;padding:18px 22px;margin:22px auto;max-width:840px;font-family:"Zen Kaku Gothic New","Noto Sans JP",sans-serif';
+    box.style.cssText = 'background:#f3faf9;border:1px solid #d6ebe6;border-radius:14px;padding:18px 22px;margin:22px auto;max-width:840px;font-family:Meiryo,Hiragino Sans,Yu Gothic,"Noto Sans JP",sans-serif';
 
     var header = '<div style="display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:12px">' +
       '<div style="font-weight:800;color:#005434;font-size:1em"><span class="jp">📊 これまでのあなたの記録（' + attempts.length + ' 回）</span><span class="en">📊 Your past attempts (' + attempts.length + ')</span></div>' +
@@ -475,25 +475,25 @@
       var ans = att.answers;
       var total = Array.isArray(ans) ? ans.length : (ans && typeof ans === 'object' ? Object.keys(ans).length : 0);
       var pct = (sc !== null && total > 0) ? Math.round(sc / total * 100) : null;
-      var color = (pct === null) ? '#5A6861' : (pct >= 80) ? '#005434' : (pct >= 50) ? '#A47A1F' : '#9C3D1F';
+      var color = (pct === null) ? '#4f6f69' : (pct >= 80) ? '#005434' : (pct >= 50) ? '#A47A1F' : '#9C3D1F';
       var icon  = (pct === null) ? '○' : (pct >= 80) ? '🌟' : (pct >= 50) ? '✓' : '↻';
       var isLegacyCtw = (task === 'ctw' && att.timestamp && String(att.timestamp) < CTW_REBUILD_ISO);
       var setLabel = '';
       var setMatch = String(att.set || '').match(/Set\s+(\d+)/);
-      if (setMatch) setLabel = '<span style="color:#5A6861;font-family:Manrope,sans-serif;font-size:.78em;background:#F5E9D3;padding:2px 8px;border-radius:999px">Set ' + setMatch[1] + '</span>';
+      if (setMatch) setLabel = '<span style="color:#4f6f69;font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;font-size:.78em;background:#d6ebe6;padding:2px 8px;border-radius:999px">Set ' + setMatch[1] + '</span>';
       var label = (i === 0 ? '🆕 ' : '#' + (attempts.length - i) + '  ');
-      var scoreHtml = '<div style="font-family:Manrope,sans-serif;font-weight:800;color:' + color + ';font-size:1.05em;margin-left:auto">' +
+      var scoreHtml = '<div style="font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;font-weight:800;color:' + color + ';font-size:1.05em;margin-left:auto">' +
           icon + ' ' + (sc !== null ? sc + (total > 0 ? ' / ' + total : '') : '—') +
-          (pct !== null ? '<span style="font-size:.82em;font-weight:600;margin-left:6px;color:#5A6861">(' + pct + '%)</span>' : '') +
+          (pct !== null ? '<span style="font-size:.82em;font-weight:600;margin-left:6px;color:#4f6f69">(' + pct + '%)</span>' : '') +
         '</div>';
       var body = isLegacyCtw
         ? '<div style="margin-top:8px;padding:8px 12px;background:#FFF4D6;border:1px solid #E3C871;border-radius:8px;color:#6B5A1E;font-size:.84em"><span class="jp">この回は改訂前の問題への回答です → <a href="legacy/practice-' + practice + '-answers.html" style="color:#8A3E24;font-weight:700">旧版アーカイブで見る</a></span><span class="en">This attempt used the pre-rebuild questions → <a href="legacy/practice-' + practice + '-answers.html" style="color:#8A3E24;font-weight:700">view in the legacy archive</a></span></div>'
         : formatSelections(ans, att);
-      return '<details ' + (i === 0 ? 'open' : '') + ' style="border-top:1px solid #F5E9D3;padding:12px 0">' +
+      return '<details ' + (i === 0 ? 'open' : '') + ' style="border-top:1px solid #d6ebe6;padding:12px 0">' +
         '<summary style="cursor:pointer;list-style:none;display:flex;align-items:center;gap:14px;flex-wrap:wrap">' +
-          '<span style="font-family:Manrope,sans-serif;font-size:.82em;color:#5A6861;min-width:170px">' + escapeHtml(label + dt) + '</span>' +
+          '<span style="font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;font-size:.82em;color:#4f6f69;min-width:170px">' + escapeHtml(label + dt) + '</span>' +
           setLabel + scoreHtml +
-          '<span style="font-size:.72em;color:#8A6D2A;font-weight:700;width:100%;margin-top:2px">▼ <span class="jp">答案を見る</span><span class="en">View answers</span></span>' +
+          '<span style="font-size:.72em;color:#5c4400;font-weight:700;width:100%;margin-top:2px">▼ <span class="jp">答案を見る</span><span class="en">View answers</span></span>' +
         '</summary>' + body +
       '</details>';
     }).join('');
@@ -527,18 +527,18 @@
     });
     var box = document.createElement('div');
     box.id = 'tckMyHistory';
-    box.style.cssText = 'background:#FBF6EC;border:1px solid #F5E9D3;border-radius:14px;padding:18px 22px;margin:22px auto;max-width:840px;font-family:"Zen Kaku Gothic New","Noto Sans JP",sans-serif';
+    box.style.cssText = 'background:#f3faf9;border:1px solid #d6ebe6;border-radius:14px;padding:18px 22px;margin:22px auto;max-width:840px;font-family:Meiryo,Hiragino Sans,Yu Gothic,"Noto Sans JP",sans-serif';
     var header = '<div style="font-weight:800;color:#005434;font-size:1em;margin-bottom:12px"><span class="jp">🎤 これまでのあなたの録音（' + recordings.length + ' 件）</span><span class="en">🎤 Your past recordings (' + recordings.length + ')</span></div>';
     var rows = recordings.map(function(rc){
       var previewUrl = rc.fileId ? 'https://drive.google.com/file/d/' + rc.fileId + '/preview' : '';
       var dt  = rc.timestamp ? new Date(rc.timestamp).toLocaleString('ja-JP', { hour12:false }) : '';
       var dur = rc.durationSec ? (Math.floor(rc.durationSec/60) + ':' + String(rc.durationSec%60).padStart(2,'0')) : '—';
-      return '<div style="border-top:1px solid #F5E9D3;padding:12px 0;display:flex;align-items:center;gap:12px;flex-wrap:wrap">' +
+      return '<div style="border-top:1px solid #d6ebe6;padding:12px 0;display:flex;align-items:center;gap:12px;flex-wrap:wrap">' +
         '<div style="font-weight:800;color:#005434;font-size:.95em;min-width:42px">Q' + rc.questionIndex + '</div>' +
-        '<div style="font-family:Manrope,sans-serif;font-size:.78em;color:#5A6861;min-width:130px">' + escapeHtml(dt) + '<br>長さ ' + escapeHtml(dur) + '</div>' +
+        '<div style="font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;font-size:.78em;color:#4f6f69;min-width:130px">' + escapeHtml(dt) + '<br>長さ ' + escapeHtml(dur) + '</div>' +
         (previewUrl
           ? '<iframe src="' + previewUrl + '" style="flex:1;min-width:260px;height:80px;border:0;border-radius:6px" allow="autoplay"></iframe>'
-          : '<span style="color:#5A6861">音声なし</span>') +
+          : '<span style="color:#4f6f69">音声なし</span>') +
       '</div>';
     }).join('');
     box.innerHTML = header + rows;

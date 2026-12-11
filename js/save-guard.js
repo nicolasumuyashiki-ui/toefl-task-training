@@ -59,7 +59,7 @@
       'position:fixed;left:0;right:0;bottom:0;z-index:2147483600;' +
       'background:' + bg + ';border-top:2px solid ' + border + ';color:' + color + ';' +
       'padding:11px 16px;display:flex;align-items:center;justify-content:center;gap:14px;' +
-      'flex-wrap:wrap;font-family:Manrope,"Zen Kaku Gothic New","Noto Sans JP",system-ui,sans-serif;' +
+      'flex-wrap:wrap;font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,system-ui,sans-serif;' +
       'font-size:.86em;font-weight:600;box-shadow:0 -4px 16px rgba(0,0,0,.10)';
     return bar;
   }
@@ -152,11 +152,11 @@
   var chipState = '';
 
   var CHIP_STYLES = {
-    ok:       { bg: '#EAF4EE', bd: '#BFDCCB', fg: '#1F6B47', cur: 'default' },
-    pathwarn: { bg: '#FFF4D6', bd: '#E3C871', fg: '#6B5A1E', cur: 'pointer' },
+    ok:       { bg: '#f3faf9', bd: '#d6ebe6', fg: '#004d40', cur: 'default' },
+    pathwarn: { bg: '#fff3d6', bd: '#f3d98a', fg: '#5c4400', cur: 'pointer' },
     warn:     { bg: '#FCEBE4', bd: '#D98E52', fg: '#8A3E24', cur: 'pointer' },
-    sending:  { bg: '#EDF1F7', bd: '#9FB3CE', fg: '#33517A', cur: 'default' },
-    sent:     { bg: '#E6F3EC', bd: '#0F7A45', fg: '#0F5A33', cur: 'default' }
+    sending:  { bg: '#f3faf9', bd: '#9fbdb7', fg: '#35433f', cur: 'default' },
+    sent:     { bg: '#e4f3f0', bd: '#00796b', fg: '#004d40', cur: 'default' }
   };
 
   function mountChip() {
@@ -168,7 +168,7 @@
     chip.style.cssText =
       'position:fixed;right:14px;bottom:14px;z-index:2147483550;border-radius:999px;' +
       'padding:7px 13px;border:1.5px solid transparent;display:inline-flex;align-items:center;gap:6px;' +
-      'font-family:Manrope,"Zen Kaku Gothic New","Noto Sans JP",system-ui,sans-serif;' +
+      'font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,system-ui,sans-serif;' +
       'font-size:.76em;font-weight:700;line-height:1;box-shadow:0 2px 10px rgba(0,0,0,.12);' +
       'transition:background .2s,color .2s,border-color .2s;-webkit-tap-highlight-color:transparent';
     chip.addEventListener('click', onChipTap);

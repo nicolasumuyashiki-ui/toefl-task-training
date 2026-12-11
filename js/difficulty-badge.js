@@ -31,7 +31,7 @@
       'padding:3px 9px 3px 7px;' +
       'background:linear-gradient(135deg,#E07B39,#C05414);' +
       'color:#fff;border-radius:4px;' +
-      "font-family:'Manrope',system-ui,sans-serif;" +
+      "font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,system-ui,sans-serif;" +
       'font-size:10px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;' +
       'box-shadow:0 2px 6px rgba(192,80,20,.28);' +
       'pointer-events:none;user-select:none;' +
