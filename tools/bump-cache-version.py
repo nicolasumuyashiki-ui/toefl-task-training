@@ -39,15 +39,17 @@ from pathlib import Path
 
 SKIP_DIRS = {".git", "node_modules"}
 
-SRC_RE = re.compile(r'(src=["\'][^"\']*js/[A-Za-z0-9_-]+\.js)(\?v=\d{8})?(["\'])')
+# 共有JS（src=…js/NAME.js）と共有CSS（href=…css/NAME.css）の両方に版を付ける。
+# CSS も JS と同じくブラウザに数日キャッシュされるため（2026-12 デザイン刷新で追加）。
+SRC_RE = re.compile(r'((?:src|href)=["\'][^"\']*(?:js/[A-Za-z0-9_-]+\.js|css/[A-Za-z0-9_-]+\.css))(\?v=\d{8})?(["\'])')
 # 共有JS のトークンだけを対象にする。admin/index.html の
 # `pt-keys.json?v=20260722b` のように英字サフィックス付きの手動トークンは
 # 別系統（version-guard とは無関係なデータファイルのキャッシュ避け）なので、
 # 走査・検証のどちらからも除外する。
 VER_RE = re.compile(r"\?v=(\d{8})(?![0-9A-Za-z])")
 
-# 共有JS の置き場所。ここが変わったら版を上げなければ客に届かない。
-JS_DIRS = ("js/", "practice-test/js/")
+# 共有JS・共有CSS の置き場所。ここが変わったら版を上げなければ客に届かない。
+JS_DIRS = ("js/", "practice-test/js/", "css/")
 
 
 def git(root: Path, *args: str, check: bool = True) -> str:

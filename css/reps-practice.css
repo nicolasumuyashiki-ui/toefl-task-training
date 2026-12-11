@@ -1,0 +1,33 @@
+/* ==========================================================================
+   TCK Reps — 問題ページの控えめなアクセント
+   各問題ページの <style> の後（</head> 直前）に読み込む。
+   問題のレイアウトや設問・選択肢のマークアップ（Admin が読み取るクラス）には触れない。
+   色そのものは各ページ内で TCK Workshop デザインシステムの値に置き換え済み。
+   ========================================================================== */
+
+/* 説明カード：角を丸く、ミントのずらした影で少しだけポップに */
+.overlay-box,.start-card,.instruction-card{
+  border-radius:22px !important;
+  border:1px solid #e3eceb;
+  box-shadow:8px 8px 0 #d6ebe6,0 12px 32px rgba(0,77,64,.12) !important;
+}
+
+/* 説明の見出し：斜体＋下線をやめ、マーカーの太い下線で強調 */
+.tck-instruction-title,.instruction-card h1,.start-card h2{
+  font-style:normal !important;
+  text-decoration:none !important;
+  color:#1f2d2b !important;
+}
+.tck-instruction-title,.instruction-card h1{
+  display:inline;
+  background:linear-gradient(transparent 62%,#ffe27a 62%,#ffe27a 92%,transparent 92%);
+  padding:0 .1em;
+  -webkit-box-decoration-break:clone;box-decoration-break:clone;
+}
+.tck-instruction-title{display:inline-block}
+.instruction-card h1{display:inline-block;margin-bottom:14px !important}
+
+/* キーボード操作のフォーカス */
+a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,[tabindex]:focus-visible{
+  outline:3px solid #0a3d3d;outline-offset:3px;
+}
