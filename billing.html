@@ -75,6 +75,27 @@ body{font-family:var(--font-en),var(--font-jp);background:var(--cream);min-heigh
 .plan-row .field-value .pill.canceled{background:#B85C3C;color:#fff}
 .plan-row .field-value .pill.none{background:var(--ink-200);color:#fff}
 
+.sub-for{padding:16px 28px 0;font-size:.9em;line-height:1.7;color:var(--ink-900)}
+.sub-for strong{font-weight:800}
+.sub-for .sub-for-id{color:var(--ink-500);font-size:.92em}
+.sub-for-note{margin-top:6px;font-size:.84em;color:var(--ink-500)}
+.sub-for-note a{color:var(--green-dark);font-weight:700;text-decoration:underline;text-underline-offset:2px;cursor:pointer}
+#subChecking{font-size:.86em;color:var(--ink-500);align-self:center}
+#tckBuyBd{position:fixed;inset:0;background:rgba(31,45,43,.42);display:flex;align-items:center;justify-content:center;padding:20px;z-index:10000}
+#tckBuyModal{background:#fff;border-radius:22px;max-width:460px;width:100%;box-shadow:0 24px 64px rgba(0,77,64,.28);overflow:hidden;color:var(--ink-900)}
+#tckBuyModal .h{background:var(--green-dark);color:#fff;padding:22px 26px 18px}
+#tckBuyModal .h .t{font-size:1.15em;font-weight:800;line-height:1.4}
+#tckBuyModal .b{padding:20px 26px;font-size:.92em;line-height:1.75}
+#tckBuyModal .who{margin:4px 0 14px;padding:12px 14px;border-radius:12px;background:var(--cream);border:1px solid var(--paper);font-size:1.05em}
+#tckBuyModal .who strong{font-weight:800}
+#tckBuyModal .ac{padding:0 26px 22px;display:flex;flex-direction:column;gap:10px}
+#tckBuyModal .ac button{font:inherit;font-weight:800;font-size:.95em;padding:12px 18px;border-radius:999px;cursor:pointer;border:1.5px solid transparent}
+#tckBuyModal .go{background:#d01f58;color:#fff}
+#tckBuyModal .go:hover{background:#c41a52}
+#tckBuyModal .sw{background:#fff;color:var(--ink-900);border-color:#b9cfca}
+#tckBuyModal .sw:hover{border-color:var(--green)}
+#tckBuyModal .x{background:transparent;color:var(--ink-500);font-weight:700}
+#tckBuyModal button:focus-visible{outline:3px solid #0a3d3d;outline-offset:3px}
 .plan-actions{padding:18px 28px;border-top:1px solid var(--paper);display:flex;gap:10px;flex-wrap:wrap;background:var(--cream)}
 .btn{font-family:var(--font-en);font-size:.88em;font-weight:600;padding:10px 20px;border:1.5px solid transparent;border-radius:999px;cursor:pointer;transition:all .15s;text-decoration:none;display:inline-flex;align-items:center;gap:6px}
 .btn-primary{background:var(--green);color:#fff;border-color:var(--green)}
@@ -201,8 +222,19 @@ body{font-family:var(--font-en),var(--font-jp);background:var(--cream);min-heigh
         <div class="field-value" id="customerId" style="font-family:var(--font-en);font-size:.84em;color:var(--ink-500)">—</div>
       </div>
     </div>
+    <!-- 誰の利用料として申し込むかを決済前に見せる（ご兄弟の分を別のお子さまのログインのまま
+         申し込んでしまい、契約が違うアカウントに付く事故が 2026-12 に2回あったため） -->
+    <div class="sub-for" id="subFor" style="display:none">
+      <div><span class="jp">お申し込みアカウント：</span><span class="en">Subscribing for: </span><strong id="subForName"></strong> <span class="sub-for-id">（ID: <span id="subForId"></span>）</span></div>
+      <div class="sub-for-note">
+        <span class="jp">ご兄弟・ご家族の分は、そのかたのアカウントでログインしてからお申し込みください。まだアカウントがない場合は、ログアウトして「アカウントを作成」から先に作成してください。</span>
+        <span class="en">For a sibling or another family member, sign in with their own account first. If they don't have one yet, log out and create it before subscribing.</span>
+        <a data-switch-account><span class="jp">別のアカウントに切り替える</span><span class="en">Switch account</span></a>
+      </div>
+    </div>
     <div class="plan-actions" id="planActions">
-      <a id="subscribeBtn" class="btn btn-primary" href="https://buy.stripe.com/aFa28rbGj9mYe446Rf1kA3w?prefilled_email=&utm_source=tck_app">
+      <span id="subChecking"><span class="jp">ご契約状況を確認しています…</span><span class="en">Checking your subscription…</span></span>
+      <a id="subscribeBtn" class="btn btn-primary" style="display:none" href="https://buy.stripe.com/aFa28rbGj9mYe446Rf1kA3w?prefilled_email=&utm_source=tck_app">
         <span class="jp">サブスクを開始</span><span class="en">Start subscription</span>
       </a>
       <button type="button" class="btn btn-outline" id="updatePmBtn" style="display:none">
@@ -415,8 +447,24 @@ function newSubscriptionMock() {
 /* ============================================================
    Render subscription state into the UI
    ============================================================ */
+/* サーバ（GAS）から最新の契約状況が届くまで「サブスクを開始」を出さない。
+   以前は初回表示で「未登録」＋開始ボタンを出してから取得していたため、契約中の
+   アカウントでも数秒〜（取得失敗時は）ずっと開始ボタンが押せた。
+   取得できない時は 8 秒で従来どおり表示する（決済できなくなるより安全側）。 */
+var liveChecked = false;
+function markLiveChecked() { if (liveChecked) return; liveChecked = true; render(); }
+setTimeout(markLiveChecked, 8000);
+
 function render() {
   var s = loadState();
+  var checking = document.getElementById('subChecking');
+  if (checking) checking.style.display = liveChecked ? 'none' : '';
+  var subFor = document.getElementById('subFor');
+  if (subFor) {
+    document.getElementById('subForName').textContent = (u && (u.userName || u.userId)) || '';
+    document.getElementById('subForId').textContent = (u && u.userId) || '';
+    subFor.style.display = (liveChecked && u && u.userId) ? '' : 'none';
+  }
   var planStatus = document.getElementById('planStatus');
   var planAmount = document.getElementById('planAmount');
   var planName = document.getElementById('planName');
@@ -440,7 +488,7 @@ function render() {
       planStarted.textContent = s.started || '—';
       customerId.textContent = s.customerId || '—';
     }
-    subscribeBtn.style.display = '';
+    subscribeBtn.style.display = liveChecked ? '' : 'none';
     updatePmBtn.style.display = 'none';
     cancelBtn.style.display = 'none';
     return;
@@ -501,10 +549,11 @@ render();
    Live data — fetch from GAS (Stripe webhook writes → sheets)
    ============================================================ */
 function fetchLiveBilling() {
-  if (typeof Api === 'undefined' || !Api.getSubscription) return;
+  if (typeof Api === 'undefined' || !Api.getSubscription) { markLiveChecked(); return; }
   Promise.all([Api.getSubscription(), Api.listInvoices()]).then(function(results){
     var subRes = results[0], invRes = results[1];
-    if (!subRes || !subRes.success) return; // auth failed etc. — keep local state
+    if (!subRes || !subRes.success) { markLiveChecked(); return; } // auth failed etc. — keep local state
+    liveChecked = true;
     var live = normalizeLiveData(subRes.subscription, invRes && invRes.invoices);
     if (live) {
       saveState(live);
@@ -517,6 +566,7 @@ function fetchLiveBilling() {
   }).catch(function(err){
     // Silent fallback — the cached local state stays visible
     console.warn('[billing] live fetch failed', err);
+    markLiveChecked();
   });
 }
 
@@ -539,7 +589,55 @@ document.getElementById('subscribeBtn').addEventListener('click', function(e){
     + '?prefilled_email=' + encodeURIComponent(u.email || '')
     + '&client_reference_id=' + encodeURIComponent(u.userId || '')
     + '&utm_source=tck_app';
-  location.href = url;
+  showBuyConfirm(url);
+});
+
+/* 決済の直前に「誰の利用料として申し込むか」を確認する。決済はログイン中の
+   アカウント（client_reference_id）に付くため、ご兄弟の分を別のお子さまのログインの
+   まま払うと、契約が違うアカウントに付いてしまう（2026-12 に同じご家族で2回発生）。 */
+function switchAccount() {
+  sessionStorage.removeItem('kickstart_user');
+  location.href = 'index.html';
+}
+function showBuyConfirm(url) {
+  if (document.getElementById('tckBuyBd')) return;
+  var bd = document.createElement('div');
+  bd.id = 'tckBuyBd';
+  bd.innerHTML =
+    '<div id="tckBuyModal" role="dialog" aria-modal="true" aria-labelledby="tckBuyTitle">' +
+      '<div class="h"><div class="t" id="tckBuyTitle"><span class="jp">どなたのお申し込みですか？</span><span class="en">Who is this subscription for?</span></div></div>' +
+      '<div class="b">' +
+        '<div><span class="jp">このお申し込みは、次のアカウントの利用料として登録されます。</span><span class="en">This subscription will be added to this account:</span></div>' +
+        '<div class="who"><strong data-who-name></strong>（ID: <span data-who-id></span>）</div>' +
+        '<div><span class="jp">ご兄弟・ご家族の分をお申し込みの場合は、「別のアカウントで申し込む」を押し、そのかたのアカウントでログインしてからお申し込みください（アカウントがなければ先に作成してください）。</span>' +
+        '<span class="en">If this is for a sibling or another family member, choose “Use another account” and sign in with their account first (create one if needed).</span></div>' +
+      '</div>' +
+      '<div class="ac">' +
+        '<button type="button" class="go" data-go></button>' +
+        '<button type="button" class="sw" data-sw><span class="jp">別のアカウントで申し込む</span><span class="en">Use another account</span></button>' +
+        '<button type="button" class="x" data-x><span class="jp">やめる</span><span class="en">Cancel</span></button>' +
+      '</div>' +
+    '</div>';
+  var name = (u && (u.userName || u.userId)) || '';
+  bd.querySelector('[data-who-name]').textContent = name;
+  bd.querySelector('[data-who-id]').textContent = (u && u.userId) || '';
+  var go = bd.querySelector('[data-go]');
+  var jp = document.createElement('span'); jp.className = 'jp'; jp.textContent = name + ' さんとして申し込む';
+  var en = document.createElement('span'); en.className = 'en'; en.textContent = 'Subscribe as ' + name;
+  go.appendChild(jp); go.appendChild(en);
+  function close() { if (bd.parentNode) bd.parentNode.removeChild(bd); document.removeEventListener('keydown', onKey); }
+  function onKey(e) { if (e.key === 'Escape') close(); }
+  go.addEventListener('click', function(){ location.href = url; });
+  bd.querySelector('[data-sw]').addEventListener('click', switchAccount);
+  bd.querySelector('[data-x]').addEventListener('click', close);
+  bd.addEventListener('click', function(e){ if (e.target === bd) close(); });
+  document.addEventListener('keydown', onKey);
+  document.body.appendChild(bd);
+  go.focus();
+}
+document.querySelectorAll('[data-switch-account]').forEach(function(a){
+  a.setAttribute('href', 'index.html');
+  a.addEventListener('click', function(e){ e.preventDefault(); switchAccount(); });
 });
 
 /**
