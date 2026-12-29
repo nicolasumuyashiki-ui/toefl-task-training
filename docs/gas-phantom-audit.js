@@ -15,13 +15,20 @@
  */
 
 // ===== 内部（モニター/管理者/テスト）アカウント。お客さん集計から除外 =====
-// 一覧は docs/internal-accounts.md と同期すること。
-var INTERNAL_IDS = ('Nico,marisando,Nico1,andomarisa,mayu,yuna.kitamura,Momotaro,h.sakai,'
-  + 'satoshi.okadome,hananotck,tmashimo,saosao,monitor-kadowaki,monitor-murakami,'
-  + 'monitor-kusunoki,monitor-sato,burton,monitor-nanase,testuser,user01,allZero')
-  .split(',').reduce(function (o, x) { o[x.trim()] = 1; return o; }, {});
-
-function _isInternal_(uid) { return !!INTERNAL_IDS[String(uid || '').trim()]; }
+// 一覧はスクリプト プロパティ INTERNAL_IDS に置く（カンマか改行で区切る）。
+// docs/ は公開されるので、個人の ID をコードに書かない。
+function _propList_(name) {
+  var raw = PropertiesService.getScriptProperties().getProperty(name) || '';
+  return raw.split(/[,\n]/).map(function (x) { return x.trim(); }).filter(function (x) { return x; });
+}
+var _internalIdMap_ = null;   // 1 回の実行の間だけ使い回す
+function _isInternal_(uid) {
+  if (!_internalIdMap_) {
+    _internalIdMap_ = {};
+    _propList_('INTERNAL_IDS').forEach(function (x) { _internalIdMap_[x] = 1; });
+  }
+  return !!_internalIdMap_[String(uid || '').trim()];
+}
 
 // ANSWERS の set 名（"LR P5"）から practice 番号（"P" 前提）
 function _ph_practiceNum_(s) {
