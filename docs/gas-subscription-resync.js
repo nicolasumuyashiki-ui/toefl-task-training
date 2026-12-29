@@ -119,6 +119,7 @@ function resyncSubscriptionsByEmail(email, opts) {
     if (!subs.length) { L('    契約なし（支払いはあるが subscription が作られていない可能性）'); return; }
 
     subs.forEach(function (s) {
+      if (!isToeflRepsEvent_(s)) return;   // 同じ Stripe にある他サービスの契約は対象外
       seen++;
       var inSheet = !!(known.sub[s.id] || known.cust[c.id]);
       L('    - ' + s.id + ' / status=' + s.status + ' / 開始 ' + _srWhen_(s.created) +
@@ -159,7 +160,8 @@ function resyncSubscriptionsByEmail(email, opts) {
  * ============================================================ */
 function auditStripeSubscriptionsNotInSheet(opts) {
   opts = opts || {};
-  var LIMIT = Number(opts.max || 300);
+  var APPLY = opts.apply === true;
+  var LIMIT = Number(opts.max || 3000);
   var L = function (s) { Logger.log(s); };
   if (typeof fetchStripe_ !== 'function') {
     L('⛔ fetchStripe_ がこのプロジェクトにありません。'); return;
@@ -168,14 +170,16 @@ function auditStripeSubscriptionsNotInSheet(opts) {
   var known = _srSheetIds_();
   if (!known.ok) { L('⛔ SUBSCRIPTIONS シートが見つかりません'); return; }
 
-  L('=== Stripe で有効なのにシートに無い契約（確認のみ） ===');
-  var missing = 0, checked = 0, starting = '';
-  for (var page = 0; page < 10; page++) {
-    var url = 'https://api.stripe.com/v1/subscriptions?limit=100&status=all' +
+  L('=== Stripe で有効なのにシートに無い契約（' + (APPLY ? '取り込み実行' : '確認のみ') + '） ===');
+  var missing = 0, checked = 0, imported = 0, starting = '';
+  for (var page = 0; page < 30; page++) {
+    // status を省くと、解約済み以外の契約が返る
+    var url = 'https://api.stripe.com/v1/subscriptions?limit=100' +
               (starting ? ('&starting_after=' + encodeURIComponent(starting)) : '');
     var res;
     try { res = fetchStripe_(url); } catch (err) { L('⛔ 照会に失敗: ' + err); break; }
-    var data = (res && res.data) || [];
+    if (!res) { L('⛔ Stripe に照会できませんでした。結果は不完全です。時間をおいて実行し直してください。'); return -1; }
+    var data = res.data || [];
     if (!data.length) break;
     for (var i = 0; i < data.length; i++) {
       var s = data[i];
@@ -183,19 +187,26 @@ function auditStripeSubscriptionsNotInSheet(opts) {
       starting = s.id;
       if (checked > LIMIT) break;
       if (['active', 'trialing'].indexOf(String(s.status)) === -1) continue;
+      if (!isToeflRepsEvent_(s)) continue;   // 同じ Stripe にある他サービスの契約は対象外
       var cust = typeof s.customer === 'string' ? s.customer : (s.customer && s.customer.id) || '';
       if (known.sub[s.id] || (cust && known.cust[cust])) continue;
       missing++;
       L('  ⛔ ' + s.id + ' / customer=' + cust + ' / status=' + s.status + ' / 開始 ' + _srWhen_(s.created));
+      if (APPLY) {
+        try { upsertSubscriptionFromSub_(s); imported++; L('     ✓ SUBSCRIPTIONS に取り込みました'); }
+        catch (err2) { L('     ⛔ 取り込みに失敗: ' + err2); }
+      }
     }
     if (checked > LIMIT || !res.has_more) break;
   }
   L('--------');
   L('確認 ' + checked + ' 件 / シートに無い有効契約 ' + missing + ' 件');
-  if (missing) {
-    L('→ 1 件ずつ直すなら resyncSubscriptionsByEmail(\'<その方のメール>\', {apply:true})');
-    L('→ 件数が多い場合は webhook（checkout.session.completed / customer.subscription.*）の');
-    L('   受信設定とエラーログを確認してください。取りこぼしが構造的に起きています。');
-  }
+  if (APPLY) L('取り込み ' + imported + ' 件');
+  else if (missing) L('→ 取り込むには RUN_importMissingSubscriptions を実行してください。');
   return missing;
+}
+
+/* 引数なしでエディタから実行できる形。シートに無い有効な契約をすべて取り込む。 */
+function RUN_importMissingSubscriptions() {
+  auditStripeSubscriptionsNotInSheet({ apply: true });
 }
