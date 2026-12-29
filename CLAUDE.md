@@ -162,7 +162,7 @@ docs/ も更新する**。2026-07-25 の監査で、デプロイ済みの `handl
 現在の写しは `docs/gas-save-answers.js`。
 - **`docs/` は GitHub Pages でそのまま公開配信される**（リポジトリ直下に `.nojekyll` があるため
   `_` 始まり以外は全て配信対象）。**顧客のメールアドレス・氏名などの個人情報を docs/ に書かない**。
-  実データが必要な場合は Script Properties か非公開の `docs/internal-accounts.md` 運用に寄せる。
+  実データが必要な場合は GAS の Script Properties に置く。スタッフ・モニターの userId も同じ（`INTERNAL_IDS`）。
 
 ### Practice Test（模試）の履歴
 模試は `practice-test/js/api.js` の `savePtResult`/`listPtResults` で**集約 GAS（REC_URL = 本番 API_URL と同じ）**に保存。

@@ -847,11 +847,10 @@ let MOCK_USERS_LIVE = MOCK_USERS;
 let ATTEMPTS = generateAttempts();
 
 /* 内部（モニター/スタッフ/テスト）アカウント — 集計・一覧から既定で除外する。
-   一覧は docs/internal-accounts.md と同期すること。「内部アカウントを含める」
-   チェックで表示に戻せる。 */
-const INTERNAL_IDS = new Set(('Nico,marisando,Nico1,andomarisa,mayu,yuna.kitamura,Momotaro,h.sakai,'
-  + 'satoshi.okadome,hananotck,tmashimo,saosao,monitor-kadowaki,monitor-murakami,'
-  + 'monitor-kusunoki,monitor-sato,burton,monitor-nanase,testuser,user01,allZero').split(','));
+   一覧は公開ページには書かない。GAS の listUsers（スタッフ認証必須）が返す internalIds を使う。
+   追加・削除は GAS のスクリプト プロパティ INTERNAL_IDS で行う（再デプロイ不要）。
+   「内部アカウントを含める」チェックで表示に戻せる。 */
+let INTERNAL_IDS = new Set();
 let RAW_USERS_LIVE = null, RAW_ATTEMPTS_LIVE = null;
 function isInternalId(uid) { return INTERNAL_IDS.has(String(uid || '').trim()); }
 function applyInternalFilter() {
@@ -973,6 +972,8 @@ function loadLiveData() {
     const users = (ures.users || []).map(u => Object.assign({ displayName: '' }, u));
     const liveAttempts = mapLiveAttempts(ares.attempts || [], users);
     // Overwrite module-level data
+    const hasInternalList = Array.isArray(ures.internalIds) && ures.internalIds.length > 0;
+    INTERNAL_IDS = new Set(hasInternalList ? ures.internalIds.map(x => String(x).trim()) : []);
     RAW_USERS_LIVE = users;
     RAW_ATTEMPTS_LIVE = liveAttempts;
     applyInternalFilter();   // 既定で内部アカウントを除外して MOCK_USERS_LIVE / ATTEMPTS を構築
@@ -981,8 +982,9 @@ function loadLiveData() {
       banner.style.background = '#E6F3EC';
       banner.style.borderBottomColor = 'var(--green)';
       banner.style.color = 'var(--green-dark)';
-      msg.innerHTML = '<strong>LIVE</strong> · GAS から ' + MOCK_USERS_LIVE.length + ' ユーザー / ' + ATTEMPTS.length + ' 件の受験履歴を読み込みました（内部アカウント除外後）。';
-      setTimeout(() => { banner.style.display = 'none'; }, 4000);
+      msg.innerHTML = '<strong>LIVE</strong> · GAS から ' + MOCK_USERS_LIVE.length + ' ユーザー / ' + ATTEMPTS.length + ' 件の受験履歴を読み込みました'
+        + (hasInternalList ? '（内部アカウント除外後）。' : '。⚠ 内部アカウントの一覧を取得できなかったため、スタッフの記録も含まれています。');
+      if (hasInternalList) setTimeout(() => { banner.style.display = 'none'; }, 4000);
     }
     // Re-render all tabs that are already wired
     if (typeof renderOverview === 'function') renderOverview();
