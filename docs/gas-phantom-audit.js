@@ -15,13 +15,10 @@
  */
 
 // ===== 内部（モニター/管理者/テスト）アカウント。お客さん集計から除外 =====
-// 一覧はスクリプト プロパティ INTERNAL_IDS に置く（カンマか改行で区切る）。
-// docs/ は公開されるので、個人の ID をコードに書かない。
-function _propList_(name) {
-  var raw = PropertiesService.getScriptProperties().getProperty(name) || '';
-  return raw.split(/[,\n]/).map(function (x) { return x.trim(); }).filter(function (x) { return x; });
-}
+// 一覧はスクリプト プロパティ INTERNAL_IDS に置く（公開リポジトリには書かない）。
+// _propList_ は docs/gas-list-users.js を参照。
 var _internalIdMap_ = null;   // 1 回の実行の間だけ使い回す
+
 function _isInternal_(uid) {
   if (!_internalIdMap_) {
     _internalIdMap_ = {};

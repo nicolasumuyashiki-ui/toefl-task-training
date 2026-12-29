@@ -8,7 +8,7 @@
  * 該当するメールの方には handleGetSubscription_ が status=active を返すので、
  * 画面側には一覧も判定も置かない。
  *
- * _propList_ は docs/gas-phantom-audit.js と同じもの（GAS 本体には 1 つだけ置く）。
+ * _propList_ は docs/gas-list-users.js を参照（GAS 本体には 1 つだけ置く）。
  * handleGetSubscription_ の現行版は docs/gas-subscription-fallback.js。
  */
 function isMonitorEmail_(email) {
