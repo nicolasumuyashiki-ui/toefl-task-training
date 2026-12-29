@@ -1,38 +1,13 @@
-# 内部アカウント（モニター／管理者）一覧
+# 内部アカウント（モニター／管理者／テスト）の扱い
 
-このファイルは、**お客さん（有料受講者）ではない内部アカウント**（モニター・管理者・テスト用）の
-userId を記録するもの。スコア集計・録音カバレッジ・幽霊行の監査などで「お客さん」の数字を見るときは、
-ここに載っている userId を**除外**して判断する。
+お客さん（有料受講者）ではないアカウントは、スコア集計・録音カバレッジ・幽霊行の監査などで
+「お客さん」の数字を見るときに**除外**する。
 
-> 由来: オーナー（産屋敷）が 2026-06-28 に「これらの ID はモニターもしくは管理者の ID」と明示。
-
-## 内部 userId
-
-```
-Nico
-marisando
-Nico1
-andomarisa
-mayu
-yuna.kitamura
-Momotaro
-h.sakai
-satoshi.okadome
-hananotck
-tmashimo
-saosao
-monitor-kadowaki
-monitor-murakami
-monitor-kusunoki
-monitor-sato
-burton
-monitor-nanase
-```
-
-そのほか、明らかなテスト垢として観測されているもの: `testuser`, `user01`, `allZero` 等。
+**userId の一覧はここには書かない。** `docs/` は公開リポジトリにあり、GitHub Pages でもそのまま配信されるため。
+正本は GAS のスクリプト プロパティ `INTERNAL_IDS`（カンマか改行で区切る）。
 
 ## 使い方
 
-- GAS 監査スクリプト（`docs/gas-phantom-audit.js` ほか）では、この一覧を `INTERNAL_IDS` 集合として
-  持たせ、「お客さんのみ」の集計時に除外する。
-- 新しいモニター／管理者アカウントを追加したら、ここにも追記すること。
+- 追加・削除: Apps Script の「プロジェクトの設定 → スクリプト プロパティ → `INTERNAL_IDS`」を書き換える（再デプロイ不要）。
+- Admin: `listUsers`（スタッフ認証必須）が返す `internalIds` を使って除外する。
+- GAS の監査スクリプト: `_isInternal_(uid)` を使う。
