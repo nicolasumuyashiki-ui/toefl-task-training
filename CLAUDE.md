@@ -161,8 +161,12 @@ docs/ も更新する**。2026-07-25 の監査で、デプロイ済みの `handl
 重複排除を含む）が docs/ に一切存在せず、**「重複排除は未実装」と誤判定した**（実際は実装済み）。
 現在の写しは `docs/gas-save-answers.js`。
 - **`docs/` は GitHub Pages でそのまま公開配信される**（リポジトリ直下に `.nojekyll` があるため
-  `_` 始まり以外は全て配信対象）。**顧客のメールアドレス・氏名などの個人情報を docs/ に書かない**。
-  実データが必要な場合は GAS の Script Properties に置く。スタッフ・モニターの userId も同じ（`INTERNAL_IDS`）。
+  `_` 始まり以外は全て配信対象）。リポジトリ自体も公開なので、**氏名・メールアドレス・ID などの個人情報を、
+  コード・docs/・コミットメッセージ・PR のどこにも書かない**（お客さま・モニター・スタッフのすべて）。
+  一覧が必要な場合は GAS のスクリプト プロパティ（`MONITOR_EMAILS` / `INTERNAL_IDS` / `STAFF_IDS` /
+  `SUB_EMAIL_ALIASES`）に置く。使い方は `docs/internal-accounts.md`。
+- 認証・権限・入力値の扱いなど、GAS 全体の守りの写しは `docs/gas-security.js`。
+- 管理画面で一覧を増やすときは、取得した行を `cleanAdminRows` に通し、氏名と答案は `escapeHtml` で表示する。
 
 ### Practice Test（模試）の履歴
 模試は `practice-test/js/api.js` の `savePtResult`/`listPtResults` で**集約 GAS（REC_URL = 本番 API_URL と同じ）**に保存。

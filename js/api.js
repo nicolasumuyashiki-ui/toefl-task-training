@@ -806,6 +806,25 @@ var Api = {
       + '&pass=' + encodeURIComponent(p));
   },
 
+  /* 「すでにお支払い済みの方」— 決済メールに確認コードを送り、合えば契約を
+     ログイン中のアカウントに紐づける（docs/gas-payment-link.js）。 */
+  requestPaymentLink: function(payEmail) {
+    var u = JSON.parse(sessionStorage.getItem('kickstart_user') || '{}');
+    var p = sessionStorage.getItem('kickstart_pass') || '';
+    return _jsonpRequest(API_URL + '?action=requestPaymentLink'
+      + '&id=' + encodeURIComponent(u.userId || '')
+      + '&pass=' + encodeURIComponent(p)
+      + '&payEmail=' + encodeURIComponent(payEmail));
+  },
+  confirmPaymentLink: function(code) {
+    var u = JSON.parse(sessionStorage.getItem('kickstart_user') || '{}');
+    var p = sessionStorage.getItem('kickstart_pass') || '';
+    return _jsonpRequest(API_URL + '?action=confirmPaymentLink'
+      + '&id=' + encodeURIComponent(u.userId || '')
+      + '&pass=' + encodeURIComponent(p)
+      + '&code=' + encodeURIComponent(code));
+  },
+
   /* Admin (staff-auth) — every student's Stripe subscription status in one call,
      so the karte can show 課金状態 without an N-call sweep. Reads the
      SUBSCRIPTIONS sheet server-side (handleAdminListSubscriptions_). Degrades to

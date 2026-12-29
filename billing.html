@@ -21,7 +21,7 @@
 <meta name="twitter:image" content="https://apps.tckworkshop.co.jp/toefl-task-training/assets/ogp-card.jpg">
 
 <title>Billing — TCK Workshop</title>
-<link rel="stylesheet" href="css/common.css?v=20261109">
+<link rel="stylesheet" href="css/common.css?v=20261227">
 <script src="https://js.stripe.com/v3/"></script>
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
@@ -73,9 +73,9 @@ body{font-family:var(--font-en),var(--font-jp);background:var(--cream);min-heigh
 .plan-row .field-value .pill.active{background:var(--green);color:#fff}
 .plan-row .field-value .pill.trial{background:var(--gold);color:var(--green-deep)}
 .plan-row .field-value .pill.canceled{background:#B85C3C;color:#fff}
-.plan-row .field-value .pill.none{background:var(--ink-200);color:#fff}
+.plan-row .field-value .pill.none{background:var(--ink-200);color:var(--ink-900)}
 
-.sub-for{padding:16px 28px 0;font-size:.9em;line-height:1.7;color:var(--ink-900)}
+.sub-for{padding:0 28px 18px;font-size:.9em;line-height:1.7;color:var(--ink-900)}
 .sub-for strong{font-weight:800}
 .sub-for .sub-for-id{color:var(--ink-500);font-size:.92em}
 .sub-for-note{margin-top:6px;font-size:.84em;color:var(--ink-500)}
@@ -96,6 +96,25 @@ body{font-family:var(--font-en),var(--font-jp);background:var(--cream);min-heigh
 #tckBuyModal .sw:hover{border-color:var(--green)}
 #tckBuyModal .x{background:transparent;color:var(--ink-500);font-weight:700}
 #tckBuyModal button:focus-visible{outline:3px solid #0a3d3d;outline-offset:3px}
+.pay-link{padding:18px 28px 22px;border-top:1px solid var(--paper);font-size:.92em;line-height:1.75}
+.pay-link h3{font-size:1.05em;font-weight:800;margin-bottom:4px}
+.pay-link p{color:var(--ink-500);font-size:.92em}
+.pay-link form{margin-top:12px;display:flex;flex-direction:column;gap:6px;max-width:420px}
+.pay-link label{font-weight:800;font-size:.9em}
+.pay-link input{font:inherit;font-size:16px;padding:11px 14px;border:1.5px solid #b9cfca;border-radius:12px;background:#fff;color:var(--ink-900);width:100%}
+.pay-link input:focus{outline:none;border-color:var(--green);box-shadow:0 0 0 3px #e4f3f0}
+.pay-link #payLinkCode{letter-spacing:.3em;font-variant-numeric:tabular-nums;max-width:200px}
+.pay-link .row{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-top:6px}
+.pay-link .btn[disabled]{opacity:.55;cursor:default}
+.pay-link .msg{margin-top:10px;font-weight:700}
+.pay-link .msg:empty{display:none}
+.pay-link a{color:var(--green-dark);font-weight:700;text-underline-offset:2px}
+.pay-link .msg.err{color:#b3261e}
+.pay-link .msg.ok{color:var(--green-dark)}
+.pay-link button:focus-visible{outline:3px solid #0a3d3d;outline-offset:3px}
+.pay-link [hidden]{display:none}
+#tckBuyModal .paid{margin-top:12px;font-size:.92em}
+#tckBuyModal .paid button{font:inherit;font-weight:700;background:none;border:0;padding:0;color:var(--green-dark);text-decoration:underline;text-underline-offset:2px;cursor:pointer}
 .plan-actions{padding:18px 28px;border-top:1px solid var(--paper);display:flex;gap:10px;flex-wrap:wrap;background:var(--cream)}
 .btn{font-family:var(--font-en);font-size:.88em;font-weight:600;padding:10px 20px;border:1.5px solid transparent;border-radius:999px;cursor:pointer;transition:all .15s;text-decoration:none;display:inline-flex;align-items:center;gap:6px}
 .btn-primary{background:var(--green);color:#fff;border-color:var(--green)}
@@ -244,6 +263,39 @@ body{font-family:var(--font-en),var(--font-jp);background:var(--cream);min-heigh
         <span class="jp">サブスクをキャンセル</span><span class="en">Cancel subscription</span>
       </button>
     </div>
+    <!-- 決済したメールと違うメールで登録すると契約が紐づかず「未登録」に見える。もう一度
+         申し込んで二重決済になる前に、ご自身で紐づけられるようにする（docs/gas-payment-link.js） -->
+    <div class="pay-link" id="payLink" style="display:none">
+      <h3><span class="jp">すでにお支払い済みの方</span><span class="en">Already paid?</span></h3>
+      <p>
+        <span class="jp">お支払いのときと違うメールアドレスで登録すると、契約がこのアカウントに紐づいていないことがあります。もう一度申し込まずに、こちらで紐づけてください。</span>
+        <span class="en">If you registered with a different email from the one you paid with, your payment may not be linked yet. Please link it here instead of paying again.</span>
+      </p>
+      <div class="row" id="payLinkOpenRow">
+        <button type="button" class="btn btn-outline" id="payLinkOpen"><span class="jp">お支払いを紐づける</span><span class="en">Link my payment</span></button>
+      </div>
+      <form id="payLinkEmailForm" hidden novalidate>
+        <label for="payLinkEmail"><span class="jp">お支払いに使ったメールアドレス</span><span class="en">Email used for the payment</span></label>
+        <input type="email" id="payLinkEmail" autocomplete="email" autocapitalize="none" spellcheck="false">
+        <p><span class="jp">領収書のメールが届いたアドレスです。保護者の方がお支払いの場合は、そのかたのアドレスをご入力ください。</span><span class="en">This is the address that received the receipt. If a parent paid, enter theirs.</span></p>
+        <div class="row"><button type="submit" class="btn btn-primary" id="payLinkSend"><span class="jp">確認コードを送る</span><span class="en">Send code</span></button></div>
+      </form>
+      <form id="payLinkCodeForm" hidden novalidate>
+        <p>
+          <span class="jp"><strong data-pay-email></strong> でのお支払いが見つかった場合、6 桁の確認コードをお送りしています（10 分間有効）。</span>
+          <span class="en">If a payment with <strong data-pay-email></strong> was found, we've sent a 6-digit code there (valid for 10 minutes).</span>
+        </p>
+        <label for="payLinkCode"><span class="jp">確認コード</span><span class="en">Confirmation code</span></label>
+        <input type="text" id="payLinkCode" inputmode="numeric" autocomplete="one-time-code" maxlength="6">
+        <div class="row">
+          <button type="submit" class="btn btn-primary" id="payLinkConfirm"><span class="jp">紐づける</span><span class="en">Link payment</span></button>
+          <button type="button" class="btn btn-outline" id="payLinkBack"><span class="jp">メールアドレスを入れ直す</span><span class="en">Change email</span></button>
+        </div>
+        <p><span class="jp">届かないときは、迷惑メールと、メールアドレスの間違いをご確認ください。それでも届かない場合は <a href="mailto:reps-support@tckworkshop.co.jp">reps-support@tckworkshop.co.jp</a> までご連絡ください。</span>
+        <span class="en">No email? Check your spam folder and the address you entered, or contact <a href="mailto:reps-support@tckworkshop.co.jp">reps-support@tckworkshop.co.jp</a>.</span></p>
+      </form>
+      <div class="msg" id="payLinkMsg" role="status" aria-live="polite"></div>
+    </div>
   </div>
 </div>
 
@@ -287,8 +339,8 @@ body{font-family:var(--font-en),var(--font-jp);background:var(--cream);min-heigh
   <a class="footer-cta" href="menu.html"><span class="jp">メニューに戻る</span><span class="en">Back to menu</span><span class="arrow">→</span></a>
 </div>
 
-<script src="js/auth.js?v=20261109"></script>
-<script src="js/api.js?v=20261109"></script>
+<script src="js/auth.js?v=20261227"></script>
+<script src="js/api.js?v=20261227"></script>
 <script>
 /* Language toggle */
 (function(){
@@ -440,7 +492,7 @@ function newSubscriptionMock() {
   if (qs.get('gate') === 'subscribe') {
     banner.style.display = 'block';
     inner.className = 'status-inner canceled';
-    inner.innerHTML = '<span class="icon">🔒</span><div><strong><span class="jp">サブスクリプションが必要です</span><span class="en">Subscription required</span></strong><br><span class="jp">TCK Reps の各タスクをご利用いただくには、月額プランへのご登録が必要です。下の「サブスクを開始」からお手続きください。</span><span class="en">An active subscription is required to use TCK Reps tasks. Tap "Start subscription" below to sign up.</span></div>';
+    inner.innerHTML = '<span class="icon">🔒</span><div><strong><span class="jp">サブスクリプションが必要です</span><span class="en">Subscription required</span></strong><br><span class="jp">TCK Reps の各タスクをご利用いただくには、月額プランへのご登録が必要です。下の「サブスクを開始」からお手続きください。すでにお支払い済みの場合は、もう一度申し込まずに「お支払いを紐づける」をお使いください。</span><span class="en">An active subscription is required to use TCK Reps tasks. Tap "Start subscription" below to sign up. If you have already paid, use "Link my payment" instead of paying again.</span></div>';
   }
 })();
 
@@ -489,12 +541,14 @@ function render() {
       customerId.textContent = s.customerId || '—';
     }
     subscribeBtn.style.display = liveChecked ? '' : 'none';
+    showPayLink(liveChecked);
     updatePmBtn.style.display = 'none';
     cancelBtn.style.display = 'none';
     return;
   }
 
   /* Active */
+  showPayLink(false);
   planStatus.innerHTML = '<span class="pill active">Active</span>';
   planAmount.innerHTML = fmtJpy(s.amount) + '<small>/ 月</small>';
   planName.textContent = s.plan;
@@ -541,6 +595,14 @@ function render() {
       + '</tr>';
     }).join('');
   }
+}
+
+/* 「すでにお支払い済みの方」欄。ログイン情報が無い時は使えないので出さない。 */
+function showPayLink(on) {
+  var el = document.getElementById('payLink');
+  if (!el) return;
+  var pass = ''; try { pass = sessionStorage.getItem('kickstart_pass') || ''; } catch (e) {}
+  el.style.display = (on && pass && u && u.userId && typeof Api !== 'undefined' && Api.requestPaymentLink) ? '' : 'none';
 }
 
 render();
@@ -611,6 +673,7 @@ function showBuyConfirm(url) {
         '<div class="who"><strong data-who-name></strong>（ID: <span data-who-id></span>）</div>' +
         '<div><span class="jp">ご兄弟・ご家族の分をお申し込みの場合は、「別のアカウントで申し込む」を押し、そのかたのアカウントでログインしてからお申し込みください（アカウントがなければ先に作成してください）。</span>' +
         '<span class="en">If this is for a sibling or another family member, choose “Use another account” and sign in with their account first (create one if needed).</span></div>' +
+        '<div class="paid" data-paid-row><button type="button" data-paid><span class="jp">すでにお支払い済みの方はこちら</span><span class="en">Already paid? Link your payment</span></button></div>' +
       '</div>' +
       '<div class="ac">' +
         '<button type="button" class="go" data-go></button>' +
@@ -630,11 +693,98 @@ function showBuyConfirm(url) {
   go.addEventListener('click', function(){ location.href = url; });
   bd.querySelector('[data-sw]').addEventListener('click', switchAccount);
   bd.querySelector('[data-x]').addEventListener('click', close);
+  if (document.getElementById('payLink').style.display === 'none') bd.querySelector('[data-paid-row]').style.display = 'none';
+  bd.querySelector('[data-paid]').addEventListener('click', function(){ close(); openPayLink(); });
   bd.addEventListener('click', function(e){ if (e.target === bd) close(); });
   document.addEventListener('keydown', onKey);
   document.body.appendChild(bd);
   go.focus();
 }
+/* ============================================================
+   すでにお支払い済みの方 — 決済メールの確認コードで契約を紐づける
+   ============================================================ */
+var payLinkBusy = false;
+function plEl(id) { return document.getElementById(id); }
+function plMsg(kind, jp, en) {
+  var m = plEl('payLinkMsg');
+  m.className = 'msg' + (kind ? ' ' + kind : '');
+  m.innerHTML = '';
+  if (!jp) return;
+  var a = document.createElement('span'); a.className = 'jp'; a.textContent = jp;
+  var b = document.createElement('span'); b.className = 'en'; b.textContent = en;
+  m.appendChild(a); m.appendChild(b);
+}
+function plStep(step) {
+  plEl('payLinkOpenRow').hidden = step !== 'closed';
+  plEl('payLinkEmailForm').hidden = step !== 'email';
+  plEl('payLinkCodeForm').hidden = step !== 'code';
+  plMsg('');
+}
+function openPayLink() {
+  plStep('email');
+  plEl('payLink').scrollIntoView({ block: 'center' });
+  plEl('payLinkEmail').focus();
+}
+var PL_ERR = {
+  auth_failed:   ['ログインの有効期限が切れています。一度ログアウトして、ログインし直してください。', 'Please log out and sign in again.'],
+  invalid_email: ['メールアドレスの形式をご確認ください。', 'Please check the email address.'],
+  invalid_code:  ['確認コードが違います。メールに届いた 6 桁の数字をご確認ください。', 'That code is not correct. Please check the 6 digits in the email.'],
+  code_expired:  ['確認コードの有効期限が切れました。もう一度コードを送ってください。', 'The code has expired. Please request a new one.'],
+  too_many:      ['回数の上限に達しました。1 時間ほどあけてお試しいただくか、reps-support@tckworkshop.co.jp までご連絡ください。', 'Too many attempts. Please try again in about an hour, or contact reps-support@tckworkshop.co.jp.'],
+  busy:          ['混み合っています。少し待ってからもう一度お試しください。', 'We are busy right now. Please try again shortly.']
+};
+function plFail(err) {
+  var m = PL_ERR[err] || ['うまくいきませんでした。お手数ですが reps-support@tckworkshop.co.jp までご連絡ください。', 'Something went wrong. Please contact reps-support@tckworkshop.co.jp.'];
+  plMsg('err', m[0], m[1]);
+}
+function plRun(btnId, call, onOk) {
+  if (payLinkBusy) return;
+  payLinkBusy = true;
+  var btn = plEl(btnId); btn.disabled = true;
+  plMsg('', '確認しています…', 'Checking…');
+  call().then(function(r){
+    if (r && r.success) onOk(r);
+    else if (r && r.error === 'already_active') plLinked();
+    else plFail(r && r.error);
+  }).catch(function(err){
+    console.warn('[billing] payment link failed', err);
+    plMsg('err', '通信エラーが発生しました。もう一度お試しください。', 'Network error. Please try again.');
+  }).then(function(){ payLinkBusy = false; btn.disabled = false; });
+}
+function plLinked() {
+  // メニュー側が覚えている「未契約」の結果を消し、すぐに使えるようにする
+  try { sessionStorage.setItem('tck_sub_status_' + u.userId, JSON.stringify({ active: true, checkedAt: Date.now() })); } catch (e) {}
+  var banner = plEl('statusBanner'), inner = plEl('statusInner');
+  banner.style.display = 'block';
+  inner.className = 'status-inner success';
+  inner.innerHTML = '<div><strong><span class="jp">お支払いを紐づけました</span><span class="en">Your payment is linked</span></strong><br><span class="jp">すべてのタスクをご利用いただけます。</span><span class="en">All tasks are now available.</span> <a href="menu.html" style="color:inherit;font-weight:800"><span class="jp">メニューへ進む</span><span class="en">Go to menu</span></a></div>';
+  plStep('closed');
+  showPayLink(false);
+  plEl('subscribeBtn').style.display = 'none';
+  banner.scrollIntoView({ block: 'center' });
+  fetchLiveBilling();
+}
+plEl('payLinkOpen').addEventListener('click', openPayLink);
+plEl('payLinkBack').addEventListener('click', openPayLink);
+plEl('payLinkEmailForm').addEventListener('submit', function(e){
+  e.preventDefault();
+  var em = plEl('payLinkEmail').value.trim();
+  if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(em)) { plFail('invalid_email'); return; }
+  plRun('payLinkSend', function(){ return Api.requestPaymentLink(em); }, function(){
+    document.querySelectorAll('[data-pay-email]').forEach(function(x){ x.textContent = em; });
+    plStep('code');
+    plEl('payLinkCode').value = '';
+    plEl('payLinkCode').focus();
+  });
+});
+plEl('payLinkCodeForm').addEventListener('submit', function(e){
+  e.preventDefault();
+  // 全角数字で入力された場合も受け付ける
+  var code = plEl('payLinkCode').value.replace(/[０-９]/g, function(c){ return String.fromCharCode(c.charCodeAt(0) - 0xFEE0); }).replace(/\D/g, '');
+  if (code.length !== 6) { plFail('invalid_code'); return; }
+  plRun('payLinkConfirm', function(){ return Api.confirmPaymentLink(code); }, plLinked);
+});
+
 document.querySelectorAll('[data-switch-account]').forEach(function(a){
   a.setAttribute('href', 'index.html');
   a.addEventListener('click', function(e){ e.preventDefault(); switchAccount(); });
@@ -694,9 +844,9 @@ document.getElementById('cancelBtn').addEventListener('click', function(){
   openCustomerPortal(this);
 });
 </script>
-<script defer src="js/tm-footer.js?v=20261109"></script>
+<script defer src="js/tm-footer.js?v=20261227"></script>
 <!-- 自動更新: サーバ最新版と照合し、古ければ1回だけ自動リロードする。
      入力中の内容が無いページにのみ入れる（練習・模試の解答中ページには入れない）。 -->
-<script src="js/version-guard.js?v=20261109"></script>
+<script src="js/version-guard.js?v=20261227"></script>
 </body>
 </html>

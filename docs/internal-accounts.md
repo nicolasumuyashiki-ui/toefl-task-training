@@ -11,3 +11,5 @@
 - 追加・削除: Apps Script の「プロジェクトの設定 → スクリプト プロパティ → `INTERNAL_IDS`」を書き換える（再デプロイ不要）。
 - Admin: `listUsers`（スタッフ認証必須）が返す `internalIds` を使って除外する。
 - GAS の監査スクリプト: `_isInternal_(uid)` を使う。
+- 設定画面で保存しても元に戻ってしまうときは、ほかのプロパティの値が長すぎる可能性がある（1 つの値の上限は 9KB）。
+  2026-12 は `STRIPE_SEEN_EVENT_IDS` が 15,501 文字になっていた。`docs/gas-stripe-poll.js` の版にすると約 6,200 文字に収まる。

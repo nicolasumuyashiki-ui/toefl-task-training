@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Admin Dashboard — TCK Workshop</title>
-<link rel="stylesheet" href="../css/common.css?v=20261109">
+<link rel="stylesheet" href="../css/common.css?v=20261227">
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
 html,body{height:100%}
@@ -563,8 +563,8 @@ td.task-tag{font-family:var(--font-en);font-size:.78em;color:var(--green-dark);b
   </div>
 </div>
 
-<script src="../js/api.js?v=20261109"></script>
-<script src="../js/auth.js?v=20261109"></script>
+<script src="../js/api.js?v=20261227"></script>
+<script src="../js/auth.js?v=20261227"></script>
 <script>
 /* ============================================================
    Access gate — staff only
@@ -1417,7 +1417,7 @@ function renderKarteDetail() {
   var activeDot = u.lastSeenAt && (Date.now() - new Date(u.lastSeenAt).getTime()) < 5 * 60 * 1000
     ? '<span style="display:inline-flex;align-items:center;gap:5px;background:#E6F3EC;color:#005434;font-family:var(--font-en);font-size:.7em;font-weight:700;padding:3px 9px;border-radius:999px;margin-left:8px;letter-spacing:.04em"><span style="width:7px;height:7px;background:#22C55E;border-radius:50%;box-shadow:0 0 0 3px rgba(34,197,94,.25);animation:tckPulse 1.6s ease-in-out infinite"></span>ACTIVE NOW</span>'
     : '';
-  el.innerHTML = '<div class="karte-head"><h3>' + escapeHtml(u.userName) + ' <span style="color:var(--ink-500);font-weight:500;font-size:.7em">(' + u.displayName + ')</span>' + activeDot + '</h3><div class="kmeta">' + u.userId + ' · ' + escapeHtml(u.email) + ' · 登録 ' + u.joined + loginTag + '</div></div>'
+  el.innerHTML = '<div class="karte-head"><h3>' + escapeHtml(u.userName) + ' <span style="color:var(--ink-500);font-weight:500;font-size:.7em">(' + escapeHtml(u.displayName) + ')</span>' + activeDot + '</h3><div class="kmeta">' + u.userId + ' · ' + escapeHtml(u.email) + ' · 登録 ' + u.joined + loginTag + '</div></div>'
     + subBlockFor(u)
     + totalPredBlock
     + '<div class="skill-scores">' + sectionBlocks + '</div>'
@@ -1539,6 +1539,28 @@ function exportCSV(kind) {
   URL.revokeObjectURL(a.href);
 }
 function today() { const d = new Date(); return d.toISOString().slice(0, 10); }
+/* サーバから届く一覧の値を表示の前に整える。ID・タスク名・URL などは HTML や onclick の
+   中にそのまま入る箇所が多いので、ここで記号（< > " ' ` \\）を落とす。
+   氏名と答案は自由記述なので変えず、表示する側で escapeHtml を通す。 */
+const ADMIN_FREE_TEXT = new Set(['answers', 'answersJson', 'userName', 'name']);
+function cleanAdminRows(res) {
+  Object.keys(res || {}).forEach(key => {
+    if (!Array.isArray(res[key])) return;
+    res[key].forEach(row => {
+      if (!row || typeof row !== 'object') return;
+      Object.keys(row).forEach(k => {
+        if (typeof row[k] === 'string' && !ADMIN_FREE_TEXT.has(k)) row[k] = row[k].replace(/[<>"'`\\]/g, '');
+      });
+    });
+  });
+  return res;
+}
+['listUsers', 'listAttempts', 'listRecordings', 'listTrialUsers', 'listTrialAttempts', 'listSaveHealth',
+ 'adminListSubscriptions', 'ptResultsAll', 'ptRecordings'].forEach(n => {
+  if (typeof Api === 'undefined' || typeof Api[n] !== 'function') return;
+  const orig = Api[n];
+  Api[n] = function () { return orig.apply(Api, arguments).then(cleanAdminRows); };
+});
 function escapeHtml(s) { return String(s || '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])); }
 
 /* ===== Practice Test (模試) admin viewer =====
@@ -2930,7 +2952,7 @@ function renderWritingDetail() {
 if (__currentUser && isAdmin(__currentUser)) {
   document.getElementById('gate').style.display = 'none';
   document.getElementById('adminApp').classList.add('active');
-  document.getElementById('adminUser').innerHTML = '<strong>' + (__currentUser.userName || 'admin') + '</strong> <span style="opacity:.7">' + (__currentUser.email || '') + '</span>';
+  document.getElementById('adminUser').innerHTML = '<strong>' + escapeHtml(__currentUser.userName || 'admin') + '</strong> <span style="opacity:.7">' + escapeHtml(__currentUser.email || '') + '</span>';
   boot();
 } else if (!__currentUser) {
   document.getElementById('gate').innerHTML = '<div style="display:inline-block;background:var(--gold);color:var(--green-deep);font-family:\'Manrope\',sans-serif;font-size:.7em;font-weight:800;padding:5px 14px;border-radius:999px;letter-spacing:.18em;text-transform:uppercase;margin-bottom:14px">🛠 Staff Portal</div><h2>🔒 ログインが必要です</h2><p>管理画面を見るには <strong>管理用サインインページ</strong>から TCK Workshop スタッフアカウントでログインしてください。</p><a href="login.html">管理用ログインへ →</a>';
@@ -2938,6 +2960,6 @@ if (__currentUser && isAdmin(__currentUser)) {
   document.getElementById('adminUser').textContent = __currentUser.email || __currentUser.userId || '';
 }
 </script>
-<script defer src="../js/tm-footer.js?v=20261109"></script>
+<script defer src="../js/tm-footer.js?v=20261227"></script>
 </body>
 </html>
