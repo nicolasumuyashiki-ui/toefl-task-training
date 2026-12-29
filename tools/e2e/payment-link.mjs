@@ -86,7 +86,23 @@ async function undeployed() {
   check('[スマホ] 横にはみ出さない', await p.evaluate(() => document.documentElement.scrollWidth <= innerWidth));
   await ctx.close();
 }
-const r = await Promise.allSettled([full(), active(), undeployed()]);
+async function menuRefresh() {
+  // 「未契約」を覚えたままにせず、スタッフがシートで紐づけたらメニューの再表示だけで使えること
+  const gas = makeGas(seed()), { ctx, p } = await open(gas, 'child', 'pw-child', { viaMenu: true });
+  const locked = () => p.$('.skill-card[aria-disabled="true"]').then(x => !!x);
+  await p.goto(BASE + '/menu.html');
+  await p.waitForTimeout(600);
+  check('[メニュー] 未契約のうちはロックされたまま', await locked());
+  gas.sheets.SUBSCRIPTIONS.rows[1][1] = 'child';
+  let loads = 0; p.on('load', () => loads++);
+  await p.goto(BASE + '/reading/menu.html');
+  await p.waitForFunction(() => !document.querySelector('.practice-btn[aria-disabled="true"]') && /"active":true/.test(sessionStorage.getItem('tck_sub_status_child') || ''), null, { timeout: 10000 });
+  await p.waitForTimeout(800);
+  check('[メニュー] 紐づけ後は、開き直すだけでロックが外れる', !(await p.$('.practice-btn[aria-disabled="true"]')) && loads <= 2, '読み込み ' + loads + ' 回');
+  check('[メニュー] エラーなし', ctx.errors.length === 0, ctx.errors.join(' | '));
+  await ctx.close();
+}
+const r = await Promise.allSettled([full(), active(), undeployed(), menuRefresh()]);
 r.forEach(x => { if (x.status === 'rejected') { bad++; console.log('  ❌ 例外 ' + x.reason); } });
 await browser.close();
 console.log(bad ? `==== 不合格 ${bad}` : '==== すべて合格');

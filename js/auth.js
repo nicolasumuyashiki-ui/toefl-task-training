@@ -413,16 +413,20 @@ if (typeof window !== 'undefined') {
     var cacheKey = 'tck_sub_status_' + u.userId;
     var cached = null;
     try { cached = JSON.parse(sessionStorage.getItem(cacheKey) || 'null'); } catch (e) {}
-    if (cached && (Date.now() - cached.checkedAt) < 15 * 60 * 1000) {
-      if (!cached.active) applyLockedState();
-      return;
-    }
+    var fresh = cached && (Date.now() - cached.checkedAt) < 15 * 60 * 1000;
+    if (fresh && cached.active) return;
+    // 前回「未契約」だった時は、ちらつかないよう先にロックだけ掛け、契約状況は毎回確認し直す。
+    // 以前は「未契約」を 15 分間そのまま使っていたため、決済や紐づけの直後も
+    // ロックが外れず、紐づいていないように見えていた。
+    var lockedNow = !!(fresh && cached.active === false);
+    if (lockedNow) applyLockedState();
     if (typeof Api === 'undefined' || !Api.getSubscription) return;
     Api.getSubscription().then(function (res) {
       var active = !!(res && res.success && res.subscription &&
         ['active','trialing'].indexOf(String(res.subscription.status || '').toLowerCase()) !== -1);
       try { sessionStorage.setItem(cacheKey, JSON.stringify({ active: active, checkedAt: Date.now() })); } catch (e) {}
-      if (!active) applyLockedState();
+      if (!active) { if (!lockedNow) applyLockedState(); }
+      else if (lockedNow) location.reload();   // 有効になった。次の表示では active が効くので繰り返さない
     }).catch(function () {});
   }
 
