@@ -27,6 +27,8 @@
 | 9 | 2 | M2H | The Neuroscience of Language Learning |
 | 10 | 1 | M1 | The Science of Sleep |
 | 10 | 2 | M2H | The Economics of International Trade |
+| 11 | 1 | M1 | Why Leaves Change Color |
+| 11 | 2 | M2H | Reading the Past in Tree Rings (Dendrochronology) |
 
 ### Read in Daily Life (RDL)
 | Practice | # | Topic |
@@ -51,6 +53,8 @@
 | 9 | 2 | Form — Summer Internship Application (filled), Career Services |
 | 10 | 1 | Notice — Campus Recreation Center Temporary Closure (floor & roof repair) |
 | 10 | 2 | Text Messages — Students canceling cafe meetup in rain, switching to Zoom |
+| 11 | 1 | Invoice — Bicycle repair shop (balance due, storage fee, mechanic's note) |
+| 11 | 2 | Text Chain — Volunteers arranging rides to a Saturday beach event |
 
 ### Read an Academic Passage
 | Practice | # | Module | Topic |
@@ -75,6 +79,8 @@
 | 9 | 2 | — | Symbiosis in Tropical Rainforest Ecosystems (Life Science) |
 | 10 | 1 | — | The Industrial Revolution and Its Social Effects (History) |
 | 10 | 2 | — | The Role of Enzymes in Biological Processes (Life Science) |
+| 11 | 1 | Standard | How Railroads Changed the Clock — standard time zones (History) |
+| 11 | 2 | Harder | The Durability of Roman Concrete (Chemistry / Archaeology) |
 
 ## Listening
 
@@ -171,6 +177,7 @@
 | 8 | Commuting & transportation |
 | 9 | Technology, websites & online learning |
 | 10 | Fitness, gym schedules & sports nutrition |
+| 11 | Apartments, landlords & moving |
 
 ### Write an Email
 | Practice | Scenario |
@@ -185,6 +192,7 @@
 | 8 | Airline compensation request for delayed flight SB402 |
 | 9 | Apology to classmate for damaged textbook |
 | 10 | Friendly request to neighbor about nighttime noise |
+| 11 | Feedback to a community center about a photography workshop (classroom too small) |
 
 ### Academic Discussion
 | Practice | Topic | Field |
@@ -199,6 +207,7 @@
 | 8 | Banning junk food advertising to children | Health Sciences |
 | 9 | Prioritizing parks vs. affordable housing in cities | Urban Planning |
 | 10 | The role of standardized testing in education | Education Policy |
+| 11 | Should most companies adopt a four-day workweek? (Alternative) | Business Management |
 
 ## Speaking
 
