@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Admin Dashboard — TCK Workshop</title>
-<link rel="stylesheet" href="../css/common.css?v=20261228">
+<link rel="stylesheet" href="../css/common.css?v=20261230">
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
 html,body{height:100%}
@@ -128,6 +128,10 @@ td.task-tag{font-family:var(--font-en);font-size:.78em;color:var(--green-dark);b
 .karte-detail{background:#fff;border:1px solid var(--paper);border-radius:10px;padding:24px 28px;min-height:500px}
 .karte-head{border-bottom:1px solid var(--paper);padding-bottom:18px;margin-bottom:20px}
 .karte-head h3{font-family:var(--font-en),var(--font-jp);font-size:1.35em;font-weight:800;color:var(--green-deep);letter-spacing:-0.01em;margin-bottom:4px}
+.pass-view{display:inline-flex;align-items:center;flex-wrap:wrap;gap:10px;margin-top:10px;font-size:.82em;color:var(--ink-500)}
+.pass-view code{font-family:ui-monospace,Consolas,monospace;font-size:1.2em;color:var(--ink-900);background:var(--paper);border-radius:6px;padding:4px 10px;margin-right:8px;overflow-wrap:anywhere;user-select:all}
+#demoPassword{display:flex;align-items:center;flex-wrap:wrap;gap:12px;font-size:.92em}
+#demoPassword .pass-view{margin-top:0}
 .karte-head .kmeta{font-family:var(--font-en);font-size:.82em;color:var(--ink-500)}
 .skill-scores{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-bottom:24px}
 .skill-score{background:var(--cream);border:1px solid var(--paper);border-radius:8px;padding:14px 16px}
@@ -504,6 +508,7 @@ td.task-tag{font-family:var(--font-en);font-size:.78em;color:var(--green-dark);b
       </button>
     </div>
     <div id="demoStatus" style="padding:8px 0;color:var(--ink-500);font-size:.92em"></div>
+    <div id="demoPassword"></div>
     <div class="table-wrap">
       <div class="table-scroll">
         <table id="demoTable">
@@ -563,8 +568,8 @@ td.task-tag{font-family:var(--font-en);font-size:.78em;color:var(--green-dark);b
   </div>
 </div>
 
-<script src="../js/api.js?v=20261228"></script>
-<script src="../js/auth.js?v=20261228"></script>
+<script src="../js/api.js?v=20261230"></script>
+<script src="../js/auth.js?v=20261230"></script>
 <script>
 /* ============================================================
    Access gate — staff only
@@ -974,6 +979,7 @@ function loadLiveData() {
     // Overwrite module-level data
     const hasInternalList = Array.isArray(ures.internalIds) && ures.internalIds.length > 0;
     INTERNAL_IDS = new Set(hasInternalList ? ures.internalIds.map(x => String(x).trim()) : []);
+    CAN_VIEW_PASSWORDS = ures.canViewPasswords === true;
     RAW_USERS_LIVE = users;
     RAW_ATTEMPTS_LIVE = liveAttempts;
     applyInternalFilter();   // 既定で内部アカウントを除外して MOCK_USERS_LIVE / ATTEMPTS を構築
@@ -1326,6 +1332,57 @@ function subBlockFor(u) {
     note + '</div>';
 }
 
+/* パスワードの表示。オーナーが許可した人（GAS の PASSWORD_VIEWERS）にだけボタンを出す。
+   許可の判定と閲覧の記録はサーバが行う。表示は 30 秒で消し、端末には保存しない。 */
+var CAN_VIEW_PASSWORDS = false;
+const PASS_ERRORS = {
+  auth_failed: 'もう一度ログインしてからお試しください', not_allowed: '表示する権限がありません',
+  staff_account: 'スタッフのパスワードは表示できません', not_found: '対象のアカウントが見つかりません',
+  too_many: '1 時間に表示できる件数を超えました。時間をおいてお試しください',
+  unreadable: '保存されている値を読み取れません。パスワードを再設定してください'
+};
+function passwordBlock(userId, pool) {
+  if (!CAN_VIEW_PASSWORDS || !userId) return '';
+  return '<div class="pass-view" data-target="' + escapeHtml(userId) + '" data-pool="' + pool + '">'
+    + '<button type="button" class="btn" onclick="togglePassword(this)">パスワードを表示</button>'
+    + '<span class="pass-out" role="status"></span></div>';
+}
+function hidePassword(box) {
+  clearTimeout(box._timer);
+  box.dataset.shown = '';
+  box.querySelector('.pass-out').textContent = '';
+  box.querySelector('button').textContent = 'パスワードを表示';
+}
+function togglePassword(btn) {
+  const box = btn.closest('.pass-view'), out = box.querySelector('.pass-out');
+  if (box.dataset.shown) { hidePassword(box); return; }
+  btn.disabled = true;
+  out.textContent = '確認中…';
+  Api.adminGetPassword(box.dataset.target, box.dataset.pool).then(res => {
+    if (!res || !res.success) { out.textContent = PASS_ERRORS[res && res.error] || '表示できませんでした'; return; }
+    out.textContent = '';
+    if (res.password === '') { out.textContent = 'パスワードは設定されていません'; return; }
+    const code = document.createElement('code');
+    code.textContent = res.password;
+    out.append(code, res.temporary ? '仮パスワード・30秒で隠れます' : '30秒で隠れます');
+    box.dataset.shown = '1';
+    btn.textContent = '隠す';
+    box._timer = setTimeout(() => hidePassword(box), 30000);
+  }).catch(() => { out.textContent = '通信できませんでした。もう一度お試しください'; })
+    .then(() => { btn.disabled = false; });
+}
+function renderDemoPassword() {
+  const el = document.getElementById('demoPassword');
+  if (!CAN_VIEW_PASSWORDS || !window.__demoUsers.length) { el.innerHTML = ''; return; }
+  el.innerHTML = '<label>体験生 <select class="select">' + window.__demoUsers.map(u =>
+    '<option value="' + escapeHtml(u.userId) + '">' + escapeHtml(u.userName) + '（' + escapeHtml(u.email) + '）</option>').join('')
+    + '</select></label>' + passwordBlock(window.__demoUsers[0].userId, 'trial');
+  el.querySelector('select').onchange = function () {
+    const box = el.querySelector('.pass-view');
+    hidePassword(box);
+    box.dataset.target = this.value;
+  };
+}
 function renderKarteDetail() {
   const u = MOCK_USERS.find(x => x.userId === selectedKarteUser);
   const el = document.getElementById('karteDetail');
@@ -1417,7 +1474,7 @@ function renderKarteDetail() {
   var activeDot = u.lastSeenAt && (Date.now() - new Date(u.lastSeenAt).getTime()) < 5 * 60 * 1000
     ? '<span style="display:inline-flex;align-items:center;gap:5px;background:#E6F3EC;color:#005434;font-family:var(--font-en);font-size:.7em;font-weight:700;padding:3px 9px;border-radius:999px;margin-left:8px;letter-spacing:.04em"><span style="width:7px;height:7px;background:#22C55E;border-radius:50%;box-shadow:0 0 0 3px rgba(34,197,94,.25);animation:tckPulse 1.6s ease-in-out infinite"></span>ACTIVE NOW</span>'
     : '';
-  el.innerHTML = '<div class="karte-head"><h3>' + escapeHtml(u.userName) + ' <span style="color:var(--ink-500);font-weight:500;font-size:.7em">(' + escapeHtml(u.displayName) + ')</span>' + activeDot + '</h3><div class="kmeta">' + u.userId + ' · ' + escapeHtml(u.email) + ' · 登録 ' + u.joined + loginTag + '</div></div>'
+  el.innerHTML = '<div class="karte-head"><h3>' + escapeHtml(u.userName) + ' <span style="color:var(--ink-500);font-weight:500;font-size:.7em">(' + escapeHtml(u.displayName) + ')</span>' + activeDot + '</h3><div class="kmeta">' + u.userId + ' · ' + escapeHtml(u.email) + ' · 登録 ' + (u.joined || String(u.createdAt || '').slice(0, 10) || '—') + loginTag + '</div>' + passwordBlock(u.userId, 'users') + '</div>'
     + subBlockFor(u)
     + totalPredBlock
     + '<div class="skill-scores">' + sectionBlocks + '</div>'
@@ -2490,6 +2547,7 @@ function loadDemoAttempts() {
       }
     });
     statusEl.textContent = window.__demoAttempts.length + ' 件 / 体験生 ' + window.__demoUsers.length + ' 人';
+    renderDemoPassword();
     renderDemoAttempts();
   }).catch(function(err){
     statusEl.innerHTML = '<span style="color:var(--terracotta)">通信エラー：' +
@@ -2960,6 +3018,6 @@ if (__currentUser && isAdmin(__currentUser)) {
   document.getElementById('adminUser').textContent = __currentUser.email || __currentUser.userId || '';
 }
 </script>
-<script defer src="../js/tm-footer.js?v=20261228"></script>
+<script defer src="../js/tm-footer.js?v=20261230"></script>
 </body>
 </html>

@@ -653,6 +653,17 @@ var Api = {
       + '&pass=' + encodeURIComponent(p));
   },
 
+  /* 受講者 1 人分のパスワード。サーバの PASSWORD_VIEWERS に載っている人だけが受け取れ、
+     表示した記録がサーバに残る。値は端末に保存しないこと。 */
+  adminGetPassword: function(target, pool) {
+    var u = JSON.parse(sessionStorage.getItem('kickstart_user') || '{}');
+    return _jsonpRequest(API_URL + '?action=adminGetPassword'
+      + '&id=' + encodeURIComponent(u.userId || '')
+      + '&pass=' + encodeURIComponent(sessionStorage.getItem('kickstart_staff_pass') || '')
+      + '&pool=' + (pool === 'trial' ? 'trial' : 'users')
+      + '&target=' + encodeURIComponent(target));
+  },
+
   listAttempts: function(id, pass) {
     var u = JSON.parse(sessionStorage.getItem('kickstart_user') || '{}');
     var p = pass || sessionStorage.getItem('kickstart_staff_pass') || '';
