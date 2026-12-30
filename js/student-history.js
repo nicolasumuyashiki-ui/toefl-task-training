@@ -138,7 +138,17 @@
     } catch (e) {}
     return null;
   }
-  function normSentence(s){ return String(s || '').replace(/\s+/g, ' ').trim().toLowerCase(); }
+  function normSentence(s){ return String(s || '').toLowerCase().replace(/[^a-z0-9']+/g, ' ').trim(); }
+  /* 保存されているのは、並べた語句の配列（文頭・文末に最初から置いてある語は含まない）。
+     正解の文の中に同じ語順でそのまま出てくれば正解とする。空欄があれば不正解。 */
+  function sentenceOk(v, mdl){
+    var parts = Array.isArray(v) ? v : [v];
+    if (parts.some(function(w){ return !String(w == null ? '' : w).trim(); })) return false;
+    var u = ' ' + normSentence(parts.join(' ')) + ' ';
+    return [mdl.sentence].concat(mdl.alt || []).some(function(m){
+      return (' ' + normSentence(m) + ' ').indexOf(u) !== -1;
+    });
+  }
 
   // Lazy-load api.js if the page doesn't include it.
   function ensureApi(cb){
@@ -251,11 +261,9 @@
         v = unwrap(v);
         var mdl = models && models[i];
         var ok = null;
-        if (mdl && !isBlankVal(v)) {
-          var u = normSentence(v);
-          ok = (u === normSentence(mdl.sentence)) || (mdl.alt ? u === normSentence(mdl.alt) : false);
-        }
-        return row(i + 1, isBlankVal(v) ? '—' : String(v), mdl ? mdl.sentence : null, ok, true);
+        if (mdl && !isBlankVal(v)) ok = sentenceOk(v, mdl);
+        var shown = Array.isArray(v) ? v.map(function(w){ return w || '＿'; }).join(' ') : String(v);
+        return row(i + 1, isBlankVal(v) || !/[a-z]/i.test(shown) ? '—' : shown, mdl ? mdl.sentence : null, ok, true);
       }).join('');
       return wrapRows(rows1);
     }

@@ -173,6 +173,29 @@
       'transition:background .2s,color .2s,border-color .2s;-webkit-tap-highlight-color:transparent';
     chip.addEventListener('click', onChipTap);
     (document.body || document.documentElement).appendChild(chip);
+    placeChip();
+    window.addEventListener('load', placeChip);
+    window.addEventListener('resize', placeChip);
+  }
+
+  // 画面下に固定されたボタン欄（Reading の Back / Next など）があるページでは、その上に出す。
+  // 重ねると「Next」のクリックをこの表示が受けてしまい、次へ進めなくなる。
+  function placeChip() {
+    if (!chip) return;
+    var bars = document.querySelectorAll('.reading-footer, .footer-nav'), h = 0;
+    for (var i = 0; i < bars.length; i++) {
+      var r = bars[i].getBoundingClientRect();
+      if (r.height && getComputedStyle(bars[i]).position === 'fixed') h = Math.max(h, window.innerHeight - r.top);
+    }
+    chip.style.bottom = (h ? Math.round(h) + 10 : 14) + 'px';
+    // 画面が狭いと、左下の「メニューに戻る」とも重なる。そのときはさらに上へ。
+    var menu = document.querySelector('.tck-floating-cluster');
+    if (menu) {
+      var m = menu.getBoundingClientRect(), c = chip.getBoundingClientRect();
+      if (m.width && c.left < m.right && c.top < m.bottom && c.bottom > m.top) {
+        chip.style.bottom = Math.round(window.innerHeight - m.top) + 8 + 'px';
+      }
+    }
   }
 
   function setChip(state, label, title) {

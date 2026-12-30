@@ -26,7 +26,7 @@
   var style = document.createElement('style');
   style.textContent =
     '.tck-harder-badge{' +
-      'position:fixed;top:14px;left:14px;z-index:90;' +
+      'position:fixed;top:60px;right:14px;z-index:90;' +
       'display:inline-flex;align-items:center;gap:3px;' +
       'padding:3px 9px 3px 7px;' +
       'background:linear-gradient(135deg,#E07B39,#C05414);' +
@@ -42,13 +42,20 @@
   (document.head || document.documentElement).appendChild(style);
 
   var badge = null;
+  /* 上のバー（ロゴ・タイマー）に重ならないよう、そのすぐ下に置く。 */
+  function place() {
+    var nav = document.querySelector('.top-nav');
+    if (badge && nav) badge.style.top = Math.round(nav.getBoundingClientRect().height) + 12 + 'px';
+  }
   function ensureBadge() {
-    if (badge) return badge;
+    if (badge) { place(); return badge; }
     badge = document.createElement('div');
     badge.className = 'tck-harder-badge hidden';
     badge.innerHTML = '<span class="spark">⚡</span>HARDER';
     badge.setAttribute('aria-label', 'Harder module content');
     if (document.body) document.body.appendChild(badge);
+    place();
+    window.addEventListener('resize', place);
     return badge;
   }
 

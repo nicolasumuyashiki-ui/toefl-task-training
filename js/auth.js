@@ -875,6 +875,9 @@ if (typeof window !== 'undefined') {
     maybeShowRetryModal: function () {
       var info = this.parseUrl();
       if (!info) return;
+      // CTW の Set 2 は同じ 1 回の続き。Set 1 の完了で回数が 1 になっているため、
+      // ここで判定すると、初めて解いている人にも「2 回目の挑戦です」と出てしまう。
+      if (/-set-[2-9]\.html$/.test(location.pathname)) return;
       var n = this.count(info.task, info.practice);
       if (n < 1) return;  // First time — no modal
       // Show at most ONCE per practice per browser session, so advancing
