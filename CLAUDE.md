@@ -166,6 +166,11 @@ docs/ も更新する**。2026-07-25 の監査で、デプロイ済みの `handl
   一覧が必要な場合は GAS のスクリプト プロパティ（`MONITOR_EMAILS` / `INTERNAL_IDS` / `STAFF_IDS` /
   `SUB_EMAIL_ALIASES`）に置く。使い方は `docs/internal-accounts.md`。
 - 認証・権限・入力値の扱いなど、GAS 全体の守りの写しは `docs/gas-security.js`。
+- **パスワードは暗号化して保存している（2026-12-30〜）。写しは `docs/gas-password.js`。**
+  - `USERS` / `USERS_TRIAL` の B 列を直接比べたり書き込んだりしない。必ず `_passMatches_` / `_passStore_` を通す。
+  - スクリプト プロパティ `PASSWORD_KEY` を消さない・書き換えない（全員がログインできなくなる）。
+  - この処理が入っていない古い版のデプロイに戻さない。戻すときは、先に `RUN_passwordUndo` を実行する。
+  - 管理画面でパスワードを表示できるのは、スクリプト プロパティ `PASSWORD_VIEWERS` に載せた ID だけ。
 - 管理画面で一覧を増やすときは、取得した行を `cleanAdminRows` に通し、氏名と答案は `escapeHtml` で表示する。
 
 ### Practice Test（模試）の履歴
