@@ -8,8 +8,9 @@
  *     載っている ID だけ。登録時にメールの持ち主は確認していないので、メールだけで
  *     権限を与えない。STAFF_IDS が空なら誰も管理画面を使えない（安全側に倒す）。
  *   - doGet / doPost の入口で _secureParams_ を通し、送られた文字がシートの数式として
- *     動かないようにする（stripeWebhook は対象外）。パスワードと ID は _asText_ で
- *     文字列として保存する。
+ *     動かないようにする（stripeWebhook は対象外）。ID は _asText_ で文字列として保存する。
+ *   - パスワードの保存・照合は、必ず _passStore_ / _passMatches_（docs/gas-password.js）を
+ *     通す。シートの B 列を直接比べたり、直接書き込んだりしない。
  *   - 違うパスワードを 15 分間に 10 種類試した ID は、一時的に止める。
  *   - メールを送る処理は _payLinkAllow_（docs/gas-payment-link.js）で回数を制限する。
  *   - 氏名・メール・ID の一覧はコードに書かず、スクリプト プロパティに置く。
@@ -57,7 +58,7 @@ function verifyUser_(id, pass) {
   for (var i = 1; i < d.length; i++) {
     if (String(d[i][0]) !== String(id)) continue;
     known = true;
-    if (String(d[i][1]) !== String(pass)) continue;
+    if (!_passMatches_(d[i][1], pass)) continue;
     if (_passLocked_(id)) return null;
     return { userId: String(d[i][0]), userName: String(d[i][2] || ''), email: String(d[i][3] || '') };
   }
@@ -102,7 +103,7 @@ function handleRegister_(e, callback) {
   }
 
   var now = new Date();
-  sh.appendRow([_asText_(id), _asText_(pass), name, email, now, now, now, '']);
+  sh.appendRow([_asText_(id), _passStore_(pass), name, email, now, now, now, '']);
   try { linkSubscriptionByEmail_(id, email); } catch (e) {}
   sh.getRange(sh.getLastRow(), 5, 1, 3).setNumberFormat(DATETIME_FMT);
   return jsonpResponse_(callback, { success: true, userId: id, userName: name, email: email });

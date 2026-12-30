@@ -66,7 +66,8 @@ function notifyUnlinkedSubscriptions() {
 function runDailyBackfill() {
   [['backfillSubscriptionUserIdsV2', backfillSubscriptionUserIdsV2],
    ['backfillInvoiceUserIdsV2', backfillInvoiceUserIdsV2],
-   ['notifyUnlinkedSubscriptions', notifyUnlinkedSubscriptions]].forEach(function (x) {
+   ['notifyUnlinkedSubscriptions', notifyUnlinkedSubscriptions],
+   ['protectNewPasswords', protectNewPasswords]].forEach(function (x) {
     try { x[1](); } catch (err) { Logger.log('❌ ' + x[0] + ': ' + err); }
   });
 }

@@ -4,6 +4,7 @@
  * internalIds（集計から除く社内・モニター・テスト用の ID）は、スクリプト プロパティ
  * INTERNAL_IDS から読み、スタッフ認証を通った Admin にだけ返す。
  * 実際の ID をこのファイルや公開ページに書かないこと。
+ * canViewPasswords は docs/gas-password.js の _passCanView_ で決まる（Admin のボタンの出し分け用）。
  */
 function _propList_(name) {
   var raw = PropertiesService.getScriptProperties().getProperty(name) || '';
@@ -11,7 +12,8 @@ function _propList_(name) {
 }
 
 function handleListUsers_(e, callback) {
-  if (!verifyStaff_(e.parameter.id, e.parameter.pass))
+  var staff = verifyStaff_(e.parameter.id, e.parameter.pass);
+  if (!staff)
     return jsonpResponse_(callback, { success: false, error: 'auth_failed' });
   var sh = SpreadsheetApp.getActiveSpreadsheet().getSheetByName('USERS');
   var d = sh.getDataRange().getValues();
@@ -27,5 +29,6 @@ function handleListUsers_(e, callback) {
       passTempAt:  d[i][7] ? new Date(d[i][7]).toISOString() : ''
     });
   }
-  return jsonpResponse_(callback, { success: true, users: users, internalIds: _propList_('INTERNAL_IDS') });
+  return jsonpResponse_(callback, { success: true, users: users, internalIds: _propList_('INTERNAL_IDS'),
+    canViewPasswords: _passCanView_(staff) });
 }
