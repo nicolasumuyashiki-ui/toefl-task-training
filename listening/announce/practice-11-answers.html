@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- Favicon -->
+<link rel="icon" type="image/png" sizes="32x32" href="../../assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="../../assets/favicon-16.png">
+<link rel="shortcut icon" href="../../assets/favicon.ico">
+<link rel="apple-touch-icon" sizes="180x180" href="../../assets/favicon-180.png">
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Announcement Practice 11 — 解答解説">
+<meta property="og:description" content="TCK Reps — task-by-task TOEFL iBT® practice.">
+<meta property="og:image" content="https://apps.tckworkshop.co.jp/toefl-task-training/assets/ogp-card.jpg">
+<meta property="og:site_name" content="TCK Workshop">
+
+<title>Announcement Practice 11 — 解答解説</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;background:#f3faf9;color:#1f2d2b;line-height:1.8}
+.header{background:linear-gradient(135deg,#1f2d2b,#35433f);color:#fff;padding:28px 24px;text-align:center}
+.header h1{font-size:1.5em;margin-bottom:4px}
+.header p{font-size:.85em;opacity:.8}
+.score-summary{max-width:880px;margin:24px auto;background:#fff;border-radius:12px;box-shadow:0 2px 12px rgba(0,0,0,.06);padding:24px;text-align:center}
+.score-big{font-size:2.8em;font-weight:700;color:#00796b;margin:8px 0}
+.score-sub{font-size:.85em;color:#4f6f69}
+.score-bar{height:8px;background:#d6ebe6;border-radius:4px;margin:16px auto;max-width:300px}
+.score-bar-fill{height:100%;background:#00796b;border-radius:4px;transition:width .5s}
+.tips-banner{background:#fff;border-left:4px solid #00796b;margin:20px auto;max-width:880px;padding:20px 24px;border-radius:0 8px 8px 0;box-shadow:0 2px 8px rgba(0,0,0,.06)}
+.tips-banner h2{font-size:1em;color:#00796b;margin-bottom:14px}
+.tips-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+@media(max-width:700px){.tips-grid{grid-template-columns:1fr}}
+.tip-card{background:#d6ebe6;border-radius:8px;padding:14px;text-align:center}
+.tip-icon{font-size:1.5em;margin-bottom:6px}
+.tip-card h3{font-size:.85em;margin-bottom:4px}
+.tip-card p{font-size:.75em;color:#4f6f69}
+.ann-section{max-width:880px;margin:20px auto}
+.ann-header{background:#fff;border-radius:10px 10px 0 0;padding:16px 20px;border-bottom:2px solid #00796b;box-shadow:0 2px 8px rgba(0,0,0,.06)}
+.ann-header h3{font-size:1em;color:#00796b}
+.ann-header p{font-size:.82em;color:#4f6f69;margin-top:4px}
+.script-box{background:#fff;padding:16px 20px;margin-bottom:2px;box-shadow:0 1px 4px rgba(0,0,0,.04)}
+.script-box details{cursor:pointer}
+.script-box summary{font-size:.88em;font-weight:600;color:#00796b;padding:8px 0}
+.script-line{font-size:.82em;color:#4f6f69;margin:4px 0;padding-left:12px}
+.script-line strong{color:#1f2d2b}
+.q-card{background:#fff;border-radius:10px;box-shadow:0 2px 8px rgba(0,0,0,.06);margin-bottom:16px;overflow:hidden}
+.q-header{display:flex;align-items:center;gap:12px;padding:16px 20px;border-bottom:1px solid #d6ebe6}
+.q-num{width:36px;height:36px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.85em;color:#fff;flex-shrink:0}
+.q-num.correct{background:#38a169}
+.q-num.wrong{background:#B85C3C}
+.q-num.skip{background:#a0aec0}
+.q-prompt{font-size:.92em;font-weight:600;flex:1}
+.q-badge{font-size:.72em;padding:3px 10px;border-radius:12px;font-weight:600}
+.q-badge.detail{background:#f3faf9;color:#00796b}
+.q-badge.main-idea{background:#f3faf9;color:#276749}
+.q-badge.inference{background:#fefcbf;color:#975a16}
+.q-badge.purpose{background:#faf5ff;color:#6b21a8}
+.q-body{padding:16px 20px}
+.q-user{font-size:.85em;margin-bottom:10px;padding:8px 12px;border-radius:6px}
+.q-user.is-correct{background:#f3faf9;color:#004d40}
+.q-user.is-wrong{background:#FDF4F0;color:#8A3E24}
+.q-user.is-skip{background:#f3faf9;color:#4f6f69}
+.options-list{margin:10px 0}
+.opt-row{display:flex;align-items:flex-start;gap:8px;padding:6px 10px;border-radius:6px;font-size:.85em;margin-bottom:4px}
+.opt-row.is-correct{background:#f3faf9;font-weight:600}
+.opt-row.is-wrong-selected{background:#FDF4F0;text-decoration:line-through;color:#B85C3C}
+.opt-label{font-weight:700;min-width:24px}
+.q-explain{background:#f3faf9;border-left:3px solid #00796b;padding:12px 16px;border-radius:0 6px 6px 0;margin-top:10px;font-size:.82em}
+.q-explain strong{color:#00796b}
+.q-hint{margin-top:6px;font-size:.8em;color:#4f6f69;font-style:italic}
+.nav-bottom{max-width:880px;margin:24px auto;text-align:center;padding-bottom:40px}
+.btn-back{display:inline-block;padding:12px 32px;background:#00796b;color:#fff;border:none;border-radius:8px;font-size:.95em;font-weight:600;cursor:pointer;text-decoration:none;margin:0 8px}
+.btn-back:hover{background:#00796b;}
+
+/* TCK top nav for answer pages (injected by rebrand script) */
+.top-nav{background:#f3faf9;border-bottom:1px solid #d6ebe6;padding:16px 28px;display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:50}
+.top-nav-left{display:flex;align-items:center;gap:14px}
+.logo-mark{display:inline-flex;align-items:center;gap:8px}
+.logo-dot{width:8px;height:8px;border-radius:50%;background:#00796b}
+.tn-logo{font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;font-size:.72em;font-weight:800;color:#00796b;letter-spacing:.14em;text-transform:uppercase}
+.tn-divider{width:1px;height:16px;background:#e3eceb}
+.tn-title{font-size:.88em;color:#4f6f69;font-weight:500}
+.top-nav-right{display:flex;align-items:center;gap:12px}
+.tck-lang-toggle{display:inline-flex;background:#fff;border:1px solid #d6ebe6;border-radius:999px;padding:3px;font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;font-size:.72em;font-weight:600}
+.tck-lang-toggle button{border:none;background:transparent;padding:5px 12px;border-radius:999px;cursor:pointer;color:#4f6f69;font-family:inherit;font-weight:inherit;letter-spacing:.04em}
+.tck-lang-toggle button.active{background:#00796b;color:#fff}
+.back-pill{display:inline-flex;align-items:center;gap:6px;padding:8px 16px;background:#fff;border:1.5px solid #00796b;border-radius:999px;font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;font-size:.8em;font-weight:600;color:#004d40;text-decoration:none;cursor:pointer;transition:all .15s}
+.back-pill:hover{background:#00796b;color:#fff}
+.page-head-answers{max-width:880px;margin:0 auto;padding:32px 28px 16px}
+.page-head-answers .kicker{font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;font-size:.72em;font-weight:700;color:#00796b;letter-spacing:.16em;text-transform:uppercase;margin-bottom:10px}
+.page-head-answers h1{font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;font-size:2.2em;font-weight:800;color:#0a3d3d;line-height:1.15;letter-spacing:-0.02em;margin-bottom:4px}
+.page-head-answers .sub{font-size:.95em;color:#4f6f69}
+.jp{font-family:Meiryo,Hiragino Sans,Yu Gothic,"Noto Sans JP",sans-serif}
+.en{font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;letter-spacing:-0.005em}
+body[data-lang="jp"] .en{display:none}
+body[data-lang="en"] .jp{display:none}
+
+</style>
+<!-- Start of HubSpot Embed Code --><script type="text/javascript" id="hs-script-loader" async defer src="//js-na2.hs-scripts.com/242729130.js"></script><!-- End of HubSpot Embed Code -->
+<link rel="stylesheet" href="../../css/reps-practice.css?v=20261231">
+</head>
+<body data-lang="jp">
+
+<div class="top-nav" style="background:#f3faf9;border-bottom:1px solid #d6ebe6;padding:10px 28px;display:flex;align-items:center;justify-content:flex-end;position:sticky;top:0;z-index:50"><img class="brand-logo" src="../../assets/tck-logo.png" alt="TCK Workshop" style="height:28px;width:auto;margin-right:auto">
+  <div class="tck-lang-toggle" style="display:inline-flex;background:#fff;border:1px solid #d6ebe6;border-radius:999px;padding:3px;font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;font-size:.72em;font-weight:600">
+    <button type="button" data-lang-btn="jp" class="active" style="border:none;background:#00796b;color:#fff;padding:5px 12px;border-radius:999px;cursor:pointer">日本語</button>
+    <button type="button" data-lang-btn="en" style="border:none;background:transparent;color:#4f6f69;padding:5px 12px;border-radius:999px;cursor:pointer">EN</button>
+  </div>
+</div>
+
+
+<div class="header">
+  <h1><span class="jp">📢 Listen to an Announcement — Practice 11 解答解説</span><span class="en">📢 Listen to an Announcement — Practice 11 Answers</span></h1>
+  <p><span class="jp">タスク別トレーニング</span><span class="en">Task-based training</span></p>
+</div>
+
+<div class="score-summary">
+  <p class="score-sub"><span class="jp">あなたのスコア</span><span class="en">Your score</span></p>
+  <div class="score-big" id="scoreBig">— / 4</div>
+  <div class="score-bar"><div class="score-bar-fill" id="scoreBar" style="width:0%"></div></div>
+  <p class="score-sub" id="scoreMsg"></p>
+</div>
+
+<div class="tips-banner">
+  <h2><span class="jp">💡 Announcement 攻略のコツ</span><span class="en">💡 Announcement strategy tips</span></h2>
+  <div class="tips-grid">
+    <div class="tip-card">
+      <div class="tip-icon">🎯</div>
+      <h3><span class="jp">4つの焦点で聞く</span><span class="en">Listen for the four W's</span></h3>
+      <p><span class="jp">WHO（誰が）・WHAT（何を）・WHEN（いつ）・WHERE（どこで）を聞き逃さない</span><span class="en">Don't miss WHO, WHAT, WHEN, WHERE.</span></p>
+    </div>
+    <div class="tip-card">
+      <div class="tip-icon">📍</div>
+      <h3><span class="jp">目的問題は冒頭に答え</span><span class="en">Purpose answers come at the start</span></h3>
+      <p><span class="jp">「What is the announcement about?」の答えは最初の1〜2文にある。冒頭に全集中！</span><span class="en">The answer to 'What is the announcement about?' is in the first one or two sentences. Focus on the opening!</span></p>
+    </div>
+    <div class="tip-card">
+      <div class="tip-icon">🔚</div>
+      <h3><span class="jp">推奨・次のアクションは末尾</span><span class="en">Recommendations come at the end</span></h3>
+      <p><span class="jp">「What does the speaker recommend?」の答えは最後の文に隠れていることが多い</span><span class="en">The answer to 'What does the speaker recommend?' is often hidden in the last line.</span></p>
+    </div>
+  </div>
+</div>
+
+<!-- Announcement 1 -->
+<div class="ann-section">
+  <div class="ann-header">
+    <h3><span class="jp">📢 Announcement 1 — 授業の場所変更</span><span class="en">📢 Announcement 1 — A change of classroom</span></h3>
+    <p><span class="jp">場面：教室 ｜ 話者：授業の先生</span><span class="en">Setting: A classroom | Speaker: Course instructor</span></p>
+  </div>
+  <div class="script-box">
+    <details>
+      <summary><span class="jp">📜 スクリプトを見る（クリックで展開）</span><span class="en">📜 View transcript (click to expand)</span></summary>
+      <div class="script-line"><strong>[NARRATOR]</strong> Listen to an announcement in a classroom.</div>
+      <div class="script-line"><strong>[SPEAKER]</strong> Before we start, there's a change for next Tuesday. Instead of meeting here, we'll meet in the computer lab in Dawson Hall. You'll be learning the mapping software that you need for your final projects. Now, the lab has twenty computers, and there are twenty-six of you, so if you own a laptop, please bring it. Install the software before you come, because the download takes almost an hour. The link is on the course page. On Thursday, we'll be back in this room as usual.</div>
+    </details>
+  </div>
+
+  <div class="q-card">
+    <div class="q-header">
+      <div class="q-num correct" id="q1icon">1</div>
+      <div class="q-prompt">What is the main purpose of the announcement?</div>
+      <span class="q-badge purpose">Purpose</span>
+    </div>
+    <div class="q-body">
+      <div class="q-user is-correct" id="q1user"></div>
+      <div class="options-list">
+        <div class="opt-row"><span class="opt-label">(A)</span> To explain how the final projects will be graded</div>
+        <div class="opt-row"><span class="opt-label">(B)</span> To recommend a new course on making maps</div>
+        <div class="opt-row is-correct"><span class="opt-label">(C)</span> To give students the details of a change to one class</div>
+        <div class="opt-row"><span class="opt-label">(D)</span> To remind students that a computer lab is closing</div>
+      </div>
+      <div class="q-explain"><strong><span class="jp">解説：</span><span class="en">Explanation:</span></strong> <span class="jp">冒頭の「there's a change for next Tuesday」が目的。火曜日の1回だけ場所が変わり、木曜日は元の教室に戻るので、(C) が正解。(A) 期末課題は出てくるが、採点方法は話していない。(B) ソフトは今の授業で使うもので、新しい科目ではない。(D) パソコン室は使う場所で、閉まるわけではない。</span><span class="en">The opening, 'there's a change for next Tuesday,' gives the purpose. Only Tuesday's class moves, and Thursday's is 'as usual,' so (C) is correct. The projects are mentioned, but not how they are graded (A). The software is for this course, not a new one (B). The lab will be used, not closed (D).</span></div>
+      <div class="q-hint">🔑 <span class="jp">目的問題は冒頭に答え。最後の「On Thursday, we'll be back in this room as usual」から、変更は1回だけと分かる。</span><span class="en">Purpose answers come at the start. The last line, 'On Thursday, we'll be back in this room as usual,' shows that only one class changes.</span></div>
+    </div>
+  </div>
+
+  <div class="q-card">
+    <div class="q-header">
+      <div class="q-num correct" id="q2icon">2</div>
+      <div class="q-prompt">Why are some students asked to bring a laptop?</div>
+      <span class="q-badge detail">Detail</span>
+    </div>
+    <div class="q-body">
+      <div class="q-user is-correct" id="q2user"></div>
+      <div class="options-list">
+        <div class="opt-row is-correct"><span class="opt-label">(A)</span> The lab does not have enough computers.</div>
+        <div class="opt-row"><span class="opt-label">(B)</span> The lab computers lack the right software.</div>
+        <div class="opt-row"><span class="opt-label">(C)</span> The class will take a test on the course page.</div>
+        <div class="opt-row"><span class="opt-label">(D)</span> The students will continue working at home.</div>
+      </div>
+      <div class="q-explain"><strong><span class="jp">解説：</span><span class="en">Explanation:</span></strong> <span class="jp">「the lab has twenty computers, and there are twenty-six of you, so 〜」とある。26人に対して20台しかないので、(A) が正解。(B) パソコン室の機械にソフトがないとは言っていない。インストールが必要なのは自分のノートパソコン。(C) テストの話や、(D) 授業の続きを家でするという話は出ていない。</span><span class="en">The speaker says, 'the lab has twenty computers, and there are twenty-six of you, so ...' There are more students than computers, so (A) is correct. The software must be installed on the students' own laptops; nothing is said to be missing from the lab computers (B). A test (C) and continuing the work at home (D) are not mentioned.</span></div>
+      <div class="q-hint">🔑 <span class="jp">数字が2つ出たら比べる。so（だから）の前が理由、後ろがお願いの内容。</span><span class="en">When you hear two numbers, compare them. The reason comes before 'so', and the request comes after it.</span></div>
+    </div>
+  </div>
+</div>
+
+<!-- Announcement 2 -->
+<div class="ann-section">
+  <div class="ann-header">
+    <h3><span class="jp">📢 Announcement 2 — 学生アート展の作品募集</span><span class="en">📢 Announcement 2 — Call for entries: Student Art Show</span></h3>
+    <p><span class="jp">場面：学内ラジオ ｜ 話者：学生アナウンサー</span><span class="en">Setting: Campus radio station | Speaker: Student announcer</span></p>
+  </div>
+  <div class="script-box">
+    <details>
+      <summary><span class="jp">📜 スクリプトを見る（クリックで展開）</span><span class="en">📜 View transcript (click to expand)</span></summary>
+      <div class="script-line"><strong>[NARRATOR]</strong> Listen to an announcement on a campus radio station.</div>
+      <div class="script-line"><strong>[SPEAKER]</strong> If you paint, draw, or take photographs, the Student Art Show needs your work. This year's theme is "Home," and any student can enter up to three pieces, whatever your major. Just drop them off at the Weaver Gallery between Monday and Wednesday next week. Please note that nothing wider than one meter can be accepted, because the gallery is sharing its space with the design department this spring. The show opens on the twentieth, and visitors will vote for their favorite.</div>
+    </details>
+  </div>
+
+  <div class="q-card">
+    <div class="q-header">
+      <div class="q-num correct" id="q3icon">3</div>
+      <div class="q-prompt">Which of the following could NOT be entered in the show?</div>
+      <span class="q-badge detail">Detail</span>
+    </div>
+    <div class="q-body">
+      <div class="q-user is-correct" id="q3user"></div>
+      <div class="options-list">
+        <div class="opt-row"><span class="opt-label">(A)</span> A drawing by a chemistry major</div>
+        <div class="opt-row"><span class="opt-label">(B)</span> A photograph of a family kitchen</div>
+        <div class="opt-row"><span class="opt-label">(C)</span> A third piece by the same student</div>
+        <div class="opt-row is-correct"><span class="opt-label">(D)</span> A painting that is two meters wide</div>
+      </div>
+      <div class="q-explain"><strong><span class="jp">解説：</span><span class="en">Explanation:</span></strong> <span class="jp">「nothing wider than one meter can be accepted」とあるので、幅2メートルの絵 (D) は出せない。(A) は「whatever your major（専攻は問わない）」、(B) はテーマの Home に合い、写真も可。(C) は「up to three pieces（3点まで）」なので出せる。</span><span class="en">The speaker says, 'nothing wider than one meter can be accepted,' so a two-meter painting (D) is not allowed. (A) is fine because any student can enter, 'whatever your major.' (B) fits the theme, 'Home,' and photographs are welcome. (C) is fine because students can enter 'up to three pieces.'</span></div>
+      <div class="q-hint">🔑 <span class="jp">NOT 問題は、条件に合うものを消していく。any / up to / nothing wider than が条件のサイン。</span><span class="en">For NOT questions, cross out the options that meet the rules. 'Any', 'up to', and 'nothing wider than' signal the rules.</span></div>
+    </div>
+  </div>
+
+  <div class="q-card">
+    <div class="q-header">
+      <div class="q-num correct" id="q4icon">4</div>
+      <div class="q-prompt">What can be inferred about the Weaver Gallery this spring?</div>
+      <span class="q-badge inference">Inference</span>
+    </div>
+    <div class="q-body">
+      <div class="q-user is-correct" id="q4user"></div>
+      <div class="options-list">
+        <div class="opt-row"><span class="opt-label">(A)</span> It will stay closed until the twentieth.</div>
+        <div class="opt-row is-correct"><span class="opt-label">(B)</span> It has less room for the show than usual.</div>
+        <div class="opt-row"><span class="opt-label">(C)</span> It is charging visitors an entrance fee.</div>
+        <div class="opt-row"><span class="opt-label">(D)</span> It has moved into the design department.</div>
+      </div>
+      <div class="q-explain"><strong><span class="jp">解説：</span><span class="en">Explanation:</span></strong> <span class="jp">大きさの制限の理由として「because the gallery is sharing its space with the design department this spring」とある。場所を分け合っているので、いつもより狭いと考えられる。(B) が正解。(A) 二十日は展示が始まる日で、来週は作品を持ち込めるので閉まっていない。(C) 入場料、(D) 移転は述べられていない。</span><span class="en">The size limit is explained with 'because the gallery is sharing its space with the design department this spring.' Sharing means less space than usual, so (B) is correct. The gallery accepts work next week, so it is not closed until the twentieth (A). A fee (C) and a move (D) are not mentioned.</span></div>
+      <div class="q-hint">🔑 <span class="jp">推論問題：because の後の理由と、this spring（この春は＝いつもとは違う）を組み合わせる。</span><span class="en">Inference: combine the reason after 'because' with 'this spring', which suggests that the situation is different from usual.</span></div>
+    </div>
+  </div>
+</div>
+
+
+<div class="nav-bottom">
+  <a class="btn-back" href="practice-11.html"><span class="jp">← もう一度解く</span><span class="en">← Try again</span></a>
+  <a class="btn-back" href="../menu.html" style="background:#0a3d3d;color:#fff;border-color:#1f2d2b"><span class="jp">📋 メニューに戻る</span><span class="en">📋 Back to Menu</span></a>
+</div>
+
+<script src="../../js/auth.js?v=20261231"></script>
+<script>if(typeof Auth!=='undefined'){Auth.require();}</script>
+<script>
+const labels = ['A','B','C','D'];
+const correctAnswers = [2, 0, 3, 1];
+
+function render(){
+  const stored = JSON.parse(sessionStorage.getItem('announceAnswers')||'null');
+  let correct = 0, answered = 0;
+
+  if(stored && Array.isArray(stored)){
+    for(let i=0;i<4;i++){
+      const userAns = stored[i];
+      const isCorrect = userAns === correctAnswers[i];
+      const isSkip = userAns === null || userAns === undefined;
+      if(!isSkip) answered++;
+      if(isCorrect) correct++;
+
+      const icon = document.getElementById('q'+(i+1)+'icon');
+      const user = document.getElementById('q'+(i+1)+'user');
+
+      if(isSkip){
+        icon.className = 'q-num skip';
+        user.className = 'q-user is-skip';
+        user.innerHTML = '<span class="jp">⏱️ 未回答（タイムアウト）</span>'+'<span class="en">⏱️ Not answered (timeout)</span>';
+      } else if(isCorrect){
+        icon.className = 'q-num correct';
+        user.className = 'q-user is-correct';
+        user.innerHTML = '<span class="jp">✅ 正解！ あなたの回答: ('+labels[userAns]+')</span>'+'<span class="en">✅ Correct! Your answer: ('+labels[userAns]+')</span>';
+      } else {
+        icon.className = 'q-num wrong';
+        user.className = 'q-user is-wrong';
+        user.innerHTML = '<span class="jp">❌ あなたの回答: ('+labels[userAns]+') → 正解: ('+labels[correctAnswers[i]]+')</span>'+'<span class="en">❌ Your answer: ('+labels[userAns]+') → Correct: ('+labels[correctAnswers[i]]+')</span>';
+      }
+    }
+    document.getElementById('scoreBig').textContent = correct + ' / 4';
+    document.getElementById('scoreBar').style.width = (correct/4*100)+'%';
+    const pct = Math.round(correct/4*100);
+    var __lang=(localStorage.getItem('tck_lang')||'jp');
+    var msgJp = pct >= 75 ? '素晴らしい！🎉' : pct >= 50 ? 'いい調子！' : '復習して次に活かそう💪';
+    var msgEn = pct >= 75 ? 'Excellent! 🎉' : pct >= 50 ? 'Good pace!' : 'Review and use it next time 💪';
+    let msg = __lang==='en' ? msgEn : msgJp;
+    var __pctLabel = __lang==='en' ? '% correct — ' : '% 正答率 — ';
+    document.getElementById('scoreMsg').textContent = pct + __pctLabel + msg;
+  } else {
+    document.getElementById('scoreBig').textContent = '— / 4';
+    document.getElementById('scoreMsg').innerHTML = '<span class="jp">問題を先に解いてからこのページを見ると、スコアが表示されます</span>'+'<span class="en">Complete the practice first to see your score.</span>';
+    for(let i=1;i<=4;i++) document.getElementById('q'+i+'user').style.display='none';
+  }
+}
+render();
+</script>
+
+<script>
+(function(){
+  var stored=localStorage.getItem('tck_lang')||'jp';
+  setLang(stored);
+  document.querySelectorAll('[data-lang-btn]').forEach(function(b){b.addEventListener('click',function(){setLang(b.getAttribute('data-lang-btn'));});});
+  function setLang(l){document.body.setAttribute('data-lang',l);document.documentElement.setAttribute('lang',l==='jp'?'ja':'en');localStorage.setItem('tck_lang',l);document.querySelectorAll('[data-lang-btn]').forEach(function(b){b.classList.toggle('active',b.getAttribute('data-lang-btn')===l);});}
+})();
+</script>
+
+<script>if(typeof __i18n==='undefined'){window.__i18n=function(jp,en){return (localStorage.getItem('tck_lang')||'jp')==='en'?en:jp;};}</script>
+<script defer src="../../js/tm-footer.js?v=20261231"></script>
+</body>
+</html>

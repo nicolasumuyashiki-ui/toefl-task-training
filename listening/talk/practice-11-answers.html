@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- Favicon -->
+<link rel="icon" type="image/png" sizes="32x32" href="../../assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="../../assets/favicon-16.png">
+<link rel="shortcut icon" href="../../assets/favicon.ico">
+<link rel="apple-touch-icon" sizes="180x180" href="../../assets/favicon-180.png">
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Academic Talk Practice 11 — 解答解説">
+<meta property="og:description" content="TCK Reps — task-by-task TOEFL iBT® practice.">
+<meta property="og:image" content="https://apps.tckworkshop.co.jp/toefl-task-training/assets/ogp-card.jpg">
+<meta property="og:site_name" content="TCK Workshop">
+
+<title>Academic Talk Practice 11 — 解答解説</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;background:#f3faf9;color:#1f2d2b;line-height:1.8}
+.header{background:linear-gradient(135deg,#1f2d2b,#35433f);color:#fff;padding:28px 24px;text-align:center}
+.header h1{font-size:1.5em;margin-bottom:4px}
+.header p{font-size:.85em;opacity:.8}
+.score-summary{max-width:880px;margin:24px auto;background:#fff;border-radius:12px;box-shadow:0 2px 12px rgba(0,0,0,.06);padding:24px;text-align:center}
+.score-big{font-size:2.8em;font-weight:700;color:#00796b;margin:8px 0}
+.score-sub{font-size:.85em;color:#4f6f69}
+.score-bar{height:8px;background:#d6ebe6;border-radius:4px;margin:16px auto;max-width:300px}
+.score-bar-fill{height:100%;background:#00796b;border-radius:4px;transition:width .5s}
+.tips-grid{max-width:880px;margin:20px auto;display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.tip-card{background:#fff;border-radius:10px;padding:18px;box-shadow:0 2px 8px rgba(0,0,0,.06);text-align:center}
+.tip-card .icon{font-size:1.6em;margin-bottom:8px}
+.tip-card h3{font-size:.85em;color:#00796b;margin-bottom:6px}
+.tip-card p{font-size:.78em;color:#4f6f69;line-height:1.6}
+.talk-section{max-width:880px;margin:20px auto}
+.talk-header{background:#fff;border-radius:10px 10px 0 0;padding:16px 20px;border-bottom:2px solid #00796b;box-shadow:0 2px 8px rgba(0,0,0,.06)}
+.talk-header h3{font-size:1em;color:#00796b}
+.talk-header p{font-size:.82em;color:#4f6f69;margin-top:4px}
+.script-box{background:#fff;padding:16px 20px;margin-bottom:2px;box-shadow:0 1px 4px rgba(0,0,0,.04)}
+.script-box details{cursor:pointer}
+.script-box summary{font-size:.88em;font-weight:600;color:#00796b;padding:8px 0}
+.script-text{font-size:.82em;color:#4f6f69;line-height:1.8;padding:8px 0}
+.script-text .highlight{background:#fefcbf;padding:1px 4px;border-radius:3px}
+.q-card{background:#fff;border-radius:10px;box-shadow:0 2px 8px rgba(0,0,0,.06);margin-bottom:16px;overflow:hidden}
+.q-header{display:flex;align-items:center;gap:12px;padding:16px 20px;border-bottom:1px solid #d6ebe6}
+.q-num{width:36px;height:36px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.85em;color:#fff;flex-shrink:0}
+.q-num.correct{background:#38a169}
+.q-num.wrong{background:#B85C3C}
+.q-num.skip{background:#a0aec0}
+.q-prompt{font-size:.92em;font-weight:600;flex:1}
+.q-badge{font-size:.72em;padding:3px 10px;border-radius:12px;font-weight:600}
+.q-badge.main-topic{background:#f3faf9;color:#00796b}
+.q-badge.detail{background:#f3faf9;color:#276749}
+.q-badge.purpose{background:#fed7e2;color:#97266d}
+.q-badge.inference{background:#e9d8fd;color:#553c9a}
+.q-badge.not-except{background:#fefcbf;color:#975a16}
+.q-body{padding:16px 20px}
+.q-user{font-size:.85em;margin-bottom:10px;padding:8px 12px;border-radius:6px}
+.q-user.is-correct{background:#f3faf9;color:#004d40}
+.q-user.is-wrong{background:#FDF4F0;color:#8A3E24}
+.q-user.is-skip{background:#f3faf9;color:#4f6f69}
+.options-list{margin:10px 0}
+.opt-row{display:flex;align-items:flex-start;gap:8px;padding:6px 10px;border-radius:6px;font-size:.85em;margin-bottom:4px}
+.opt-row.is-correct{background:#f3faf9;font-weight:600}
+.opt-row.is-wrong-selected{background:#FDF4F0;text-decoration:line-through;color:#B85C3C}
+.opt-label{font-weight:700;min-width:24px}
+.q-explain{background:#f3faf9;border-left:3px solid #00796b;padding:12px 16px;border-radius:0 6px 6px 0;margin-top:10px;font-size:.82em}
+.q-explain strong{color:#00796b}
+.q-hint{margin-top:6px;font-size:.8em;color:#4f6f69;font-style:italic}
+.nav-bottom{max-width:880px;margin:24px auto;text-align:center;padding-bottom:40px}
+.btn-back{display:inline-block;padding:12px 32px;background:#00796b;color:#fff;border:none;border-radius:8px;font-size:.95em;font-weight:600;cursor:pointer;text-decoration:none;margin:0 8px}
+.btn-back:hover{background:#00796b;}
+@media(max-width:640px){.tips-grid{grid-template-columns:1fr}}
+
+/* TCK top nav for answer pages (injected by rebrand script) */
+.top-nav{background:#f3faf9;border-bottom:1px solid #d6ebe6;padding:16px 28px;display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:50}
+.top-nav-left{display:flex;align-items:center;gap:14px}
+.logo-mark{display:inline-flex;align-items:center;gap:8px}
+.logo-dot{width:8px;height:8px;border-radius:50%;background:#00796b}
+.tn-logo{font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;font-size:.72em;font-weight:800;color:#00796b;letter-spacing:.14em;text-transform:uppercase}
+.tn-divider{width:1px;height:16px;background:#e3eceb}
+.tn-title{font-size:.88em;color:#4f6f69;font-weight:500}
+.top-nav-right{display:flex;align-items:center;gap:12px}
+.tck-lang-toggle{display:inline-flex;background:#fff;border:1px solid #d6ebe6;border-radius:999px;padding:3px;font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;font-size:.72em;font-weight:600}
+.tck-lang-toggle button{border:none;background:transparent;padding:5px 12px;border-radius:999px;cursor:pointer;color:#4f6f69;font-family:inherit;font-weight:inherit;letter-spacing:.04em}
+.tck-lang-toggle button.active{background:#00796b;color:#fff}
+.back-pill{display:inline-flex;align-items:center;gap:6px;padding:8px 16px;background:#fff;border:1.5px solid #00796b;border-radius:999px;font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;font-size:.8em;font-weight:600;color:#004d40;text-decoration:none;cursor:pointer;transition:all .15s}
+.back-pill:hover{background:#00796b;color:#fff}
+.page-head-answers{max-width:880px;margin:0 auto;padding:32px 28px 16px}
+.page-head-answers .kicker{font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;font-size:.72em;font-weight:700;color:#00796b;letter-spacing:.16em;text-transform:uppercase;margin-bottom:10px}
+.page-head-answers h1{font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;font-size:2.2em;font-weight:800;color:#0a3d3d;line-height:1.15;letter-spacing:-0.02em;margin-bottom:4px}
+.page-head-answers .sub{font-size:.95em;color:#4f6f69}
+.jp{font-family:Meiryo,Hiragino Sans,Yu Gothic,"Noto Sans JP",sans-serif}
+.en{font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;letter-spacing:-0.005em}
+body[data-lang="jp"] .en{display:none}
+body[data-lang="en"] .jp{display:none}
+
+</style>
+<!-- Start of HubSpot Embed Code --><script type="text/javascript" id="hs-script-loader" async defer src="//js-na2.hs-scripts.com/242729130.js"></script><!-- End of HubSpot Embed Code -->
+<link rel="stylesheet" href="../../css/reps-practice.css?v=20261231">
+</head>
+<body data-lang="jp">
+
+<div class="top-nav" style="background:#f3faf9;border-bottom:1px solid #d6ebe6;padding:10px 28px;display:flex;align-items:center;justify-content:flex-end;position:sticky;top:0;z-index:50"><img class="brand-logo" src="../../assets/tck-logo.png" alt="TCK Workshop" style="height:28px;width:auto;margin-right:auto">
+  <div class="tck-lang-toggle" style="display:inline-flex;background:#fff;border:1px solid #d6ebe6;border-radius:999px;padding:3px;font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;font-size:.72em;font-weight:600">
+    <button type="button" data-lang-btn="jp" class="active" style="border:none;background:#00796b;color:#fff;padding:5px 12px;border-radius:999px;cursor:pointer">日本語</button>
+    <button type="button" data-lang-btn="en" style="border:none;background:transparent;color:#4f6f69;padding:5px 12px;border-radius:999px;cursor:pointer">EN</button>
+  </div>
+</div>
+
+
+<div class="header">
+  <h1><span class="jp">Listen to an Academic Talk — Practice 11 解答解説</span><span class="en">Listen to an Academic Talk — Practice 11 Answers</span></h1>
+  <p>Task Training | Talk 1: Foley: Making Sound for Films | Talk 2: Sharing Resources: Ostrom and the Commons</p>
+</div>
+
+<div class="score-summary">
+  <p class="score-sub"><span class="jp">あなたのスコア</span><span class="en">Your score</span></p>
+  <div class="score-big" id="scoreBig">— / 8</div>
+  <div class="score-bar"><div class="score-bar-fill" id="scoreBar" style="width:0%"></div></div>
+  <p class="score-sub" id="scoreMsg"></p>
+</div>
+
+<div class="tips-grid">
+  <div class="tip-card">
+    <div class="icon">&#9733;</div>
+    <h3><span class="jp">シグナルワードに集中</span><span class="en">Focus on signal words</span></h3>
+    <p><span class="jp">「Today I want to talk about...」「A classic example is...」「However...」が聞こえたら、直後のキーワードだけメモ用紙に書き留めよう（リスニングでは試験官から配られるメモ用紙の使用が認められている）。</span><span class="en">When you hear 'Today I want to talk about...', 'A classic example is...', 'However...', catch it and jot only the keyword that follows on your scratch paper (note-taking on paper is permitted in Listening).</span></p>
+  </div>
+  <div class="tip-card">
+    <div class="icon">&#128221;</div>
+    <h3><span class="jp">ノートはキーワードだけ</span><span class="en">Notes are keywords only</span></h3>
+    <p><span class="jp">全文を書き取ろうとしない。トピック・キーポイント・例・結論を短い単語で記録する。聞くことが最優先。</span><span class="en">Don't try to transcribe everything. Record topic, key points, examples, and conclusion in short words. Listening comes first.</span></p>
+  </div>
+  <div class="tip-card">
+    <div class="icon">&#128269;</div>
+    <h3><span class="jp">NOT問題は消去法</span><span class="en">Solve NOT questions by elimination</span></h3>
+    <p><span class="jp">「NOT mentioned」「EXCEPT」の問題は、本文に言及のある3つを消し、残った1つが正解。メモにチェックを入れると確実。</span><span class="en">For 'NOT mentioned' / 'EXCEPT' questions, cross out the 3 mentioned items; the remaining one is the answer. Adding checkmarks in your notes makes it reliable.</span></p>
+  </div>
+</div>
+
+<!-- ===== Talk 1: Foley: Making Sound for Films ===== -->
+<div class="talk-section">
+  <div class="talk-header">
+    <h3>Talk 1 — Foley: Making Sound for Films (Art and Music)</h3>
+    <p><span class="jp">フォーリー：映画の音を作る仕事 ｜ 話者：教授 ｜ Standard</span><span class="en">Speaker: Professor | Standard</span></p>
+  </div>
+  <div class="script-box">
+    <details>
+      <summary><span class="jp">スクリプトを見る（シグナルワードをハイライト付き）</span><span class="en">View transcript (signal words highlighted)</span></summary>
+      <p style="font-size:.82em;color:#6b7280;margin-bottom:6px;font-style:italic;">Narrator: Listen to part of a talk in a film studies class.</p>
+      <div class="script-text">
+        <span class="highlight">Think about</span> the last movie you saw. When a character walked through the snow, you probably heard every step. <span class="highlight">But here's the surprising part:</span> that sound almost certainly wasn't recorded when the scene was filmed. It was added later, by someone called a Foley artist.<br><br>
+        <span class="highlight">Foley is</span> the art of performing everyday sounds in time with the picture. It's named after Jack Foley, who helped develop the technique at a Hollywood studio in the late 1920s, when silent films were giving way to films with sound.<br><br>
+        <span class="highlight">So why not</span> just use the real sounds? Well, on a film set, the microphones are pointed at the actors' mouths. The goal is clear dialogue, so softer sounds, like footsteps or a coat being taken off, are usually lost.<br><br>
+        And, you know, real sounds aren't always convincing. <span class="highlight">Take snow.</span> If you record someone walking on real snow, it can sound surprisingly dull. So Foley artists often squeeze a leather bag filled with cornstarch instead. It makes the crisp, crunching noise that audiences expect. And for horses, the classic trick is to knock two halves of a coconut shell together.<br><br>
+        So a good Foley track is one that you never notice. <span class="highlight">Next,</span> I'll play you the same scene twice, once with Foley and once without it, and I'd like you to write down what changes.
+      </div>
+    </details>
+  </div>
+
+  <div class="q-card">
+    <div class="q-header">
+      <div class="q-num correct" id="q1icon">1</div>
+      <div class="q-prompt">What is the talk mainly about?</div>
+      <span class="q-badge main-topic">Main Idea</span>
+    </div>
+    <div class="q-body">
+      <div class="q-user is-correct" id="q1user"></div>
+      <div class="options-list">
+        <div class="opt-row"><span class="opt-label">(A)</span> Why silent films lost their popularity</div>
+        <div class="opt-row"><span class="opt-label">(B)</span> How actors learn to speak clearly on a set</div>
+        <div class="opt-row is-correct"><span class="opt-label">(C)</span> How everyday sounds are created for films</div>
+        <div class="opt-row"><span class="opt-label">(D)</span> What makes recorded music sound natural</div>
+      </div>
+      <div class="q-explain"><strong><span class="jp">解説：</span><span class="en">Explanation:</span></strong> <span class="jp">「Foley is the art of performing everyday sounds in time with the picture」と定義し、その後も映画の音をどう作るかを説明している。(C) が正解。(A) 無声映画は、いつ始まったかを示すために一度出るだけ。(B) セリフの録音も理由の一部にすぎない。(D) 音楽の話はない。</span><span class="en">The speaker defines the topic: 'Foley is the art of performing everyday sounds in time with the picture,' and then explains how it is done, so (C) is correct. Silent films (A) appear only to give the date. Clear dialogue (B) is part of one reason. Music (D) is not discussed.</span></div>
+      <div class="q-hint">🔑 <span class="jp">Main Idea：最初の話題（映画の足音）と、定義の文「Foley is 〜」を合わせると主題が分かる。</span><span class="en">Main Idea: put the opening example (footsteps in a film) together with the definition, 'Foley is ...'.</span></div>
+    </div>
+  </div>
+
+  <div class="q-card">
+    <div class="q-header">
+      <div class="q-num correct" id="q2icon">2</div>
+      <div class="q-prompt">According to the speaker, why are many soft sounds lost when a scene is filmed?</div>
+      <span class="q-badge detail">Detail</span>
+    </div>
+    <div class="q-body">
+      <div class="q-user is-correct" id="q2user"></div>
+      <div class="options-list">
+        <div class="opt-row is-correct"><span class="opt-label">(A)</span> The microphones are aimed at the actors' voices</div>
+        <div class="opt-row"><span class="opt-label">(B)</span> The actors are told to move as quietly as possible</div>
+        <div class="opt-row"><span class="opt-label">(C)</span> The sets are built from materials that absorb noise</div>
+        <div class="opt-row"><span class="opt-label">(D)</span> The recordings are damaged when they are edited</div>
+      </div>
+      <div class="q-explain"><strong><span class="jp">解説：</span><span class="en">Explanation:</span></strong> <span class="jp">「the microphones are pointed at the actors' mouths. The goal is clear dialogue, so softer sounds 〜 are usually lost」とある。pointed at を aimed at と言い換えた (A) が正解。(B)(C)(D) は述べられていない。</span><span class="en">The speaker says, 'the microphones are pointed at the actors' mouths. The goal is clear dialogue, so softer sounds ... are usually lost.' (A) restates 'pointed at' as 'aimed at'. (B), (C), and (D) are not mentioned.</span></div>
+      <div class="q-hint">🔑 <span class="jp">Detail：So why not just use the real sounds? という問いかけの直後に理由が来る。</span><span class="en">Detail: the reason follows the speaker's own question, 'So why not just use the real sounds?'</span></div>
+    </div>
+  </div>
+
+  <div class="q-card">
+    <div class="q-header">
+      <div class="q-num correct" id="q3icon">3</div>
+      <div class="q-prompt">Why does the speaker mention cornstarch?</div>
+      <span class="q-badge purpose">Purpose</span>
+    </div>
+    <div class="q-body">
+      <div class="q-user is-correct" id="q3user"></div>
+      <div class="options-list">
+        <div class="opt-row"><span class="opt-label">(A)</span> To explain how artificial snow is made for film sets</div>
+        <div class="opt-row"><span class="opt-label">(B)</span> To describe an early mistake that Jack Foley made</div>
+        <div class="opt-row"><span class="opt-label">(C)</span> To suggest that Foley work requires costly materials</div>
+        <div class="opt-row is-correct"><span class="opt-label">(D)</span> To show that a substitute can sound better than the original</div>
+      </div>
+      <div class="q-explain"><strong><span class="jp">解説：</span><span class="en">Explanation:</span></strong> <span class="jp">「real sounds aren't always convincing」という主張の後、雪の例として出てくる。本物の雪の音は dull（ぼんやりしている）で、コーンスターチのほうが「audiences expect（観客が期待する）」音になる。代わりのもののほうがそれらしく聞こえる、という例なので (D) が正解。(A) は、見た目の雪ではなく音の話なので誤り。(B) 失敗、(C) 材料の値段は出ていない。</span><span class="en">The example follows the claim that 'real sounds aren't always convincing.' Real snow can sound 'dull,' while cornstarch makes the noise 'that audiences expect,' so (D) is correct. (A) is wrong because the talk is about the sound of snow, not its appearance. A mistake (B) and the cost of materials (C) are not mentioned.</span></div>
+      <div class="q-hint">🔑 <span class="jp">Purpose：例の直前にある主張を探す。Take snow.（雪を例にとると）が、例の始まりのサイン。</span><span class="en">Purpose: look for the claim just before the example. 'Take snow' signals that an example is starting.</span></div>
+    </div>
+  </div>
+
+  <div class="q-card">
+    <div class="q-header">
+      <div class="q-num correct" id="q4icon">4</div>
+      <div class="q-prompt">What will the students probably do next?</div>
+      <span class="q-badge inference">Prediction</span>
+    </div>
+    <div class="q-body">
+      <div class="q-user is-correct" id="q4user"></div>
+      <div class="options-list">
+        <div class="opt-row"><span class="opt-label">(A)</span> Record sounds outside the classroom</div>
+        <div class="opt-row is-correct"><span class="opt-label">(B)</span> Compare two versions of a scene</div>
+        <div class="opt-row"><span class="opt-label">(C)</span> Read about the history of a film studio</div>
+        <div class="opt-row"><span class="opt-label">(D)</span> Discuss a movie they saw recently</div>
+      </div>
+      <div class="q-explain"><strong><span class="jp">解説：</span><span class="en">Explanation:</span></strong> <span class="jp">最後に「I'll play you the same scene twice, once with Foley and once without it, and I'd like you to write down what changes」とある。同じ場面の2つの版を比べるので (B) が正解。(D) 最近見た映画は、話の導入に使われただけ。</span><span class="en">The speaker ends with 'I'll play you the same scene twice, once with Foley and once without it, and I'd like you to write down what changes.' The students will compare the two, so (B) is correct. The last movie they saw (D) was only used to open the talk.</span></div>
+      <div class="q-hint">🔑 <span class="jp">Prediction：最後の Next の後を聞く。twice / once with 〜 and once without が「比べる」のサイン。</span><span class="en">Prediction: listen for what follows 'Next' at the end. 'Twice' and 'once with ... and once without' point to a comparison.</span></div>
+    </div>
+  </div>
+</div>
+
+<!-- ===== Talk 2: Sharing Resources: Ostrom and the Commons ===== -->
+<div class="talk-section">
+  <div class="talk-header">
+    <h3>Talk 2 — Sharing Resources: Ostrom and the Commons (Social Science)</h3>
+    <p><span class="jp">共有資源の管理：オストロムの研究 ｜ 話者：教授 ｜ Harder</span><span class="en">Speaker: Professor | Harder</span></p>
+  </div>
+  <div class="script-box">
+    <details>
+      <summary><span class="jp">スクリプトを見る（シグナルワードをハイライト付き）</span><span class="en">View transcript (signal words highlighted)</span></summary>
+      <p style="font-size:.82em;color:#6b7280;margin-bottom:6px;font-style:italic;">Narrator: Listen to part of a talk in a political science class.</p>
+      <div class="script-text">
+        <span class="highlight">Last time,</span> we looked at what Garrett Hardin called the tragedy of the commons. <span class="highlight">Let me recap.</span> Imagine a pasture that's open to a whole village. Each herder gains the full profit from adding one more cow, but the damage to the grass is shared by all. So everyone keeps adding cows, until the pasture is ruined. Hardin concluded that there were really only two ways out: private ownership or government control.<br><br>
+        It's an elegant argument. <span class="highlight">But does it describe</span> what people actually do? The political scientist Elinor Ostrom wasn't convinced, so she studied communities that had been sharing resources for centuries.<br><br>
+        <span class="highlight">One of her cases</span> is Törbel, a village in the Swiss Alps. In 1517, the villagers wrote down a rule: no one could send more cows to the summer pasture than they could feed through the winter. <span class="highlight">Now, notice how clever that is.</span> Nobody has to argue about what's fair, because your own supply of hay sets your limit. And since neighbors can easily count cows, cheating is hard to hide.<br><br>
+        Ostrom <span class="highlight">didn't claim</span> that communities always succeed. Some that she studied failed badly. <span class="highlight">Her point was</span> that success depends on certain conditions, such as rules made by the users themselves, and penalties that start small. In 2009, that work earned her a Nobel Prize in economics. So what Hardin treated as unavoidable is, I think, better seen as one outcome among several.
+      </div>
+    </details>
+  </div>
+
+  <div class="q-card">
+    <div class="q-header">
+      <div class="q-num correct" id="q5icon">5</div>
+      <div class="q-prompt">What is the main point of the talk?</div>
+      <span class="q-badge main-topic">Main Idea</span>
+    </div>
+    <div class="q-body">
+      <div class="q-user is-correct" id="q5user"></div>
+      <div class="options-list">
+        <div class="opt-row"><span class="opt-label">(A)</span> Government control is the safest way to protect shared land</div>
+        <div class="opt-row is-correct"><span class="opt-label">(B)</span> Shared resources can sometimes be managed well by their users</div>
+        <div class="opt-row"><span class="opt-label">(C)</span> Alpine villages preferred private ownership to common land</div>
+        <div class="opt-row"><span class="opt-label">(D)</span> Economic theories should not be applied to farming communities</div>
+      </div>
+      <div class="q-explain"><strong><span class="jp">解説：</span><span class="en">Explanation:</span></strong> <span class="jp">ハーディンの「解決策は私有か政府の管理だけ」という主張に対して、利用者が自分たちで共有資源を守ってきた例を挙げ、条件がそろえばうまくいくと述べている。(B) が正解で、sometimes が「いつも成功するわけではない」に対応する。(A) はハーディンの挙げた方法の一方。(C) テルベルの例は共有の牧草地。(D) 理論を使うなとは言っていない。</span><span class="en">Hardin saw only two solutions, private ownership or government control. The speaker then presents communities that protected shared resources themselves when certain conditions were met, so (B) is correct. 'Sometimes' matches the warning that some communities failed. (A) is only one of Hardin's two solutions. The pasture in Törbel was shared, not private (C). The speaker does not reject economic theory in general (D).</span></div>
+      <div class="q-hint">🔑 <span class="jp">Main Idea：But does it describe what people actually do? で話の向きが変わる。その後の内容が、話し手の言いたいこと。</span><span class="en">Main Idea: the talk turns at 'But does it describe what people actually do?' What follows is the speaker's own point.</span></div>
+    </div>
+  </div>
+
+  <div class="q-card">
+    <div class="q-header">
+      <div class="q-num correct" id="q6icon">6</div>
+      <div class="q-prompt">What did the rule in Törbel require people to do?</div>
+      <span class="q-badge detail">Detail</span>
+    </div>
+    <div class="q-body">
+      <div class="q-user is-correct" id="q6user"></div>
+      <div class="options-list">
+        <div class="opt-row"><span class="opt-label">(A)</span> Share the profits from their cattle equally</div>
+        <div class="opt-row"><span class="opt-label">(B)</span> Leave the pasture empty every other summer</div>
+        <div class="opt-row"><span class="opt-label">(C)</span> Pay the village a fee for each additional cow</div>
+        <div class="opt-row is-correct"><span class="opt-label">(D)</span> Limit their cows to the number they could feed in winter</div>
+      </div>
+      <div class="q-explain"><strong><span class="jp">解説：</span><span class="en">Explanation:</span></strong> <span class="jp">「no one could send more cows to the summer pasture than they could feed through the winter」とある。冬に養える数までに抑える、という (D) が正解。(A) 利益の分配、(B) 1年おきの休み、(C) 料金は出ていない。</span><span class="en">The rule was that 'no one could send more cows to the summer pasture than they could feed through the winter.' (D) restates this limit. Sharing profits (A), resting the pasture (B), and fees (C) are not mentioned.</span></div>
+      <div class="q-hint">🔑 <span class="jp">Detail：a rule: の直後が規則の中身。no one could 〜 more than 〜 は「〜を超えてはならない」＝上限。</span><span class="en">Detail: the content follows 'a rule:'. 'No one could ... more ... than' sets an upper limit.</span></div>
+    </div>
+  </div>
+
+  <div class="q-card">
+    <div class="q-header">
+      <div class="q-num correct" id="q7icon">7</div>
+      <div class="q-prompt">Why does the speaker mention that neighbors can count cows?</div>
+      <span class="q-badge purpose">Purpose</span>
+    </div>
+    <div class="q-body">
+      <div class="q-user is-correct" id="q7user"></div>
+      <div class="options-list">
+        <div class="opt-row is-correct"><span class="opt-label">(A)</span> To explain why the rule was easy to enforce</div>
+        <div class="opt-row"><span class="opt-label">(B)</span> To show that the villagers distrusted outsiders</div>
+        <div class="opt-row"><span class="opt-label">(C)</span> To suggest that the herds were unusually small</div>
+        <div class="opt-row"><span class="opt-label">(D)</span> To describe how Ostrom collected her evidence</div>
+      </div>
+      <div class="q-explain"><strong><span class="jp">解説：</span><span class="en">Explanation:</span></strong> <span class="jp">「since neighbors can easily count cows, cheating is hard to hide（ごまかしが隠しにくい）」とある。規則を守らせやすかった理由の説明なので (A) が正解。(B) よその人への不信、(C) 群れの小ささは述べていない。(D) 数えるのは村人で、オストロムではない。</span><span class="en">The speaker says, 'since neighbors can easily count cows, cheating is hard to hide.' This explains why people were likely to keep the rule, so (A) is correct. Outsiders (B) and small herds (C) are not mentioned. The neighbors do the counting, not Ostrom (D).</span></div>
+      <div class="q-hint">🔑 <span class="jp">Purpose：Now, notice how clever that is. の後に、この規則の良い点が2つ並ぶ。その2つ目。</span><span class="en">Purpose: 'Now, notice how clever that is' introduces two strengths of the rule. This is the second one.</span></div>
+    </div>
+  </div>
+
+  <div class="q-card">
+    <div class="q-header">
+      <div class="q-num correct" id="q8icon">8</div>
+      <div class="q-prompt">What does the speaker imply about Hardin's conclusion?</div>
+      <span class="q-badge inference">Inference</span>
+    </div>
+    <div class="q-body">
+      <div class="q-user is-correct" id="q8user"></div>
+      <div class="options-list">
+        <div class="opt-row"><span class="opt-label">(A)</span> It was based on a false report about one village</div>
+        <div class="opt-row"><span class="opt-label">(B)</span> It has been confirmed by most later research</div>
+        <div class="opt-row is-correct"><span class="opt-label">(C)</span> It treats one possible result as if it were certain</div>
+        <div class="opt-row"><span class="opt-label">(D)</span> It applies only to communities with written rules</div>
+      </div>
+      <div class="q-explain"><strong><span class="jp">解説：</span><span class="en">Explanation:</span></strong> <span class="jp">最後に「what Hardin treated as unavoidable is, I think, better seen as one outcome among several」とある。起こりうる結果の1つを、避けられないものとして扱った、という意味なので (C) が正解。(A) 誤った報告、(B) 多くの研究による裏づけは述べられていない。(D) 規則が文書になっていたテルベルは、ハーディンの結論に合わない例。</span><span class="en">The speaker ends by saying that 'what Hardin treated as unavoidable is, I think, better seen as one outcome among several.' In other words, he presented a possibility as a certainty, so (C) is correct. A false report (A) and support from later research (B) are not mentioned. Törbel, which had a written rule, is an example that does not fit his conclusion (D).</span></div>
+      <div class="q-hint">🔑 <span class="jp">Inference：unavoidable と one outcome among several の対比をつかむ。I think の後が話し手の評価。</span><span class="en">Inference: notice the contrast between 'unavoidable' and 'one outcome among several'. The speaker's judgment follows 'I think'.</span></div>
+    </div>
+  </div>
+</div>
+
+<div class="nav-bottom">
+  <a class="btn-back" href="practice-11.html"><span class="jp">← もう一度解く</span><span class="en">← Try again</span></a>
+  <a class="btn-back" href="../menu.html" style="background:#0a3d3d;color:#fff;border-color:#1f2d2b"><span class="jp">メニューに戻る</span><span class="en">Back to menu</span></a>
+</div>
+
+<script src="../../js/auth.js?v=20261231"></script>
+<script>if(typeof Auth!=='undefined'){Auth.require();}</script>
+<script>if(typeof __i18n==='undefined'){window.__i18n=function(jp,en){return (localStorage.getItem('tck_lang')||'jp')==='en'?en:jp;};}</script>
+<script>
+const labels = ['A','B','C','D'];
+const totalQ = 8;
+// Correct answers: Q1=B(1), Q2=A(0), Q3=D(3), Q4=C(2), Q5=B(1), Q6=A(0), Q7=C(2), Q8=D(3)
+const correctAnswers = [2, 0, 3, 1, 1, 3, 0, 2];
+
+function render(){
+  const stored = JSON.parse(sessionStorage.getItem('talkPractice11Answers')||'null');
+  let correct = 0, answered = 0;
+  if(stored && Array.isArray(stored)){
+    for(let i=0;i<totalQ;i++){
+      const userAns = stored[i];
+      const isCorrect = userAns === correctAnswers[i];
+      const isSkip = userAns === null || userAns === undefined;
+      if(!isSkip) answered++;
+      if(isCorrect) correct++;
+      const icon = document.getElementById('q'+(i+1)+'icon');
+      const user = document.getElementById('q'+(i+1)+'user');
+      if(isSkip){ icon.className='q-num skip'; user.className='q-user is-skip'; user.textContent=__i18n('⏱️ 未回答（タイムアウト）','⏱️ Not answered (timeout)'); }
+      else if(isCorrect){ icon.className='q-num correct'; user.className='q-user is-correct'; user.textContent=__i18n('✅ 正解！ あなたの回答: (','✅ Correct! Your answer: (')+labels[userAns]+')'; }
+      else { icon.className='q-num wrong'; user.className='q-user is-wrong'; user.textContent=__i18n('❌ あなたの回答: (','❌ Your answer: (')+labels[userAns]+__i18n(') → 正解: (',') → Correct: (')+labels[correctAnswers[i]]+')'; }
+    }
+    document.getElementById('scoreBig').textContent = correct + ' / ' + totalQ;
+    document.getElementById('scoreBar').style.width = (correct/totalQ*100)+'%';
+    const pct = Math.round(correct/totalQ*100);
+    var __lang=(localStorage.getItem('tck_lang')||'jp');
+    var msgJp = pct >= 75 ? '素晴らしい！🎉' : pct >= 50 ? 'いい調子！' : '復習して次に活かそう💪';
+    var msgEn = pct >= 75 ? 'Excellent! 🎉' : pct >= 50 ? 'Good pace!' : 'Review and use it next time 💪';
+    let msg = __lang==='en' ? msgEn : msgJp;
+    var __pctLabel = __lang==='en' ? '% correct — ' : '% 正答率 — ';
+    document.getElementById('scoreMsg').textContent = pct + __pctLabel + msg;
+  } else {
+    document.getElementById('scoreBig').textContent = '— / ' + totalQ;
+    document.getElementById('scoreMsg').innerHTML = '<span class="jp">問題を先に解いてからこのページを見ると、スコアが表示されます</span>'+'<span class="en">Complete the practice first to see your score.</span>';
+    for(let i=1;i<=totalQ;i++) document.getElementById('q'+i+'user').style.display='none';
+  }
+}
+render();
+</script>
+
+<script>
+(function(){
+  var stored=localStorage.getItem('tck_lang')||'jp';
+  setLang(stored);
+  document.querySelectorAll('[data-lang-btn]').forEach(function(b){b.addEventListener('click',function(){setLang(b.getAttribute('data-lang-btn'));});});
+  function setLang(l){document.body.setAttribute('data-lang',l);document.documentElement.setAttribute('lang',l==='jp'?'ja':'en');localStorage.setItem('tck_lang',l);document.querySelectorAll('[data-lang-btn]').forEach(function(b){b.classList.toggle('active',b.getAttribute('data-lang-btn')===l);});}
+})();
+</script>
+
+<script defer src="../../js/tm-footer.js?v=20261231"></script>
+</body>
+</html>

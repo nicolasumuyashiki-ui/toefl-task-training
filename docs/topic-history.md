@@ -97,6 +97,7 @@
 | 8 | Printing account top-up, study abroad application deadline, broken washing machines, professor's office location, transfer student lost on campus, student bookstore discounts, weather alert / thunderstorm, photography club meeting |
 | 9 | Homecoming concert tickets, noisy roommate / sleep, library card renewal, recommendation letter request, campus shuttle pass, computer lab hours, student health insurance bill, graduation rehearsal change |
 | 10 | Meal plan balance, locked out of dorm, textbook return (highlighted), calculus homework help, financial aid application deadline, study abroad credit transfer, research assistant application / faculty reference, parking ticket dispute |
+| 11 | Science museum directions, coffee machine, outdoor concert moved, front desk shift, campus newspaper, documentary, hiking trip, tutoring schedule |
 
 #### LCR — Practice 11+ 作成時の禁止ルール（Practice 2-10 監査結果より）
 
@@ -133,6 +134,7 @@
 | 8 | Financial Aid Office — Work-study program eligibility | Chemistry Lab — Discrepant experiment results |
 | 9 | Campus Health Center — Scheduling flu vaccination | Academic Dean's Office — Grade appeal (Economics 201) |
 | 10 | Campus Housing Office — Switching dormitories for spring | Career Services — Preparing for first job interview |
+| 11 | Two students — Projector for an outdoor film night | Professor's Office — Joining a summer archaeological dig |
 
 ### Listen to an Announcement
 | Practice | Topic 1 | Topic 2 |
@@ -147,6 +149,7 @@
 | 8 | North-campus construction notice | NASA JPL guest speaker (Dr. Vasquez) |
 | 9 | New library self-checkout system | Intramural basketball registration |
 | 10 | New dining hall food court opening | Emergency notification system update |
+| 11 | One class moved to a computer lab (mapping software) | Student Art Show call for entries |
 
 ### Listen to an Academic Talk
 | Practice | Topic 1 | Topic 2 |
@@ -161,6 +164,7 @@
 | 8 | The Economics of Supply Chains | How Plants Communicate Through Chemical Signals |
 | 9 | The Bystander Effect in Social Psychology | The Water Cycle and Climate Change |
 | 10 | Symbiosis in Marine Ecosystems | Plate Tectonics and Continental Drift |
+| 11 | Foley: Making Sound for Films (Art and Music) | Sharing Resources: Ostrom and the Commons (Social Science) |
 
 ## Writing
 
@@ -224,6 +228,7 @@
 | 8 | Restaurant Service Training |
 | 9 | Bookstore Customer Service Training |
 | 10 | Movie Theater Staff Training |
+| 11 | Community Garden Volunteer Training |
 
 ### Take an Interview
 | Practice | Theme |
@@ -238,3 +243,4 @@
 | 8 | Food and Cooking |
 | 9 | Friendship and Social Life |
 | 10 | Travel and Vacation |
+| 11 | Shopping and Spending Habits |
