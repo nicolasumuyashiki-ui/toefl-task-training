@@ -1,0 +1,594 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- Favicon -->
+<link rel="icon" type="image/png" sizes="32x32" href="../../assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="../../assets/favicon-16.png">
+<link rel="shortcut icon" href="../../assets/favicon.ico">
+<link rel="apple-touch-icon" sizes="180x180" href="../../assets/favicon-180.png">
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="TOEFL iBT® - Read in Daily Life: Practice 14">
+<meta property="og:description" content="TCK Reps — task-by-task TOEFL iBT® practice.">
+<meta property="og:image" content="https://apps.tckworkshop.co.jp/toefl-task-training/assets/ogp-card.jpg">
+<meta property="og:site_name" content="TCK Workshop">
+
+<title>TOEFL iBT® - Read in Daily Life: Practice 14</title>
+<link rel="stylesheet" href="../../css/common.css?v=20261231">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;background:#fff;min-height:100vh;display:flex;flex-direction:column;color:#1f2d2b;line-height:1.7}
+
+/* TOP NAV */
+.top-nav{background:#fff;border-bottom:1px solid #d6ebe6;padding:10px 24px;display:flex;align-items:center;justify-content:space-between}
+.top-nav-left{display:flex;align-items:center;gap:16px;font-size:.9em;color:#4f6f69}
+.top-nav-left strong{color:#1f2d2b}
+.top-nav-right{display:flex;align-items:center;gap:12px}
+.timer-btn{background:none;border:1px solid #e3eceb;border-radius:6px;padding:6px 14px;font-size:.85em;color:#4f6f69;cursor:pointer;font-family:inherit;transition:all .2s}
+.timer-btn:hover{background:#f3faf9}
+.timer-display{font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;font-variant-numeric:tabular-nums;font-size:.9em;color:#1f2d2b;font-weight:600;min-width:60px;text-align:center}
+.review-btn{background:#00796b;color:#fff;border:none;border-radius:14px;padding:6px 18px;font-size:.85em;cursor:pointer;font-family:inherit;font-weight:500;transition:all .2s}
+.review-btn:hover{background:#004d40}
+.user-badge{font-size:.8em;color:#4f6f69}
+.user-badge strong{color:#1f2d2b}
+
+/* PROGRESS BAR */
+.progress-bar{height:4px;background:#d6ebe6;width:100%}
+.progress-fill{height:100%;background:#00796b;border-radius:2px;transition:width .3s}
+
+/* FOOTER NAV */
+.reading-footer{position:fixed;bottom:0;left:0;right:0;background:#fff;border-top:1px solid #d6ebe6;padding:14px 24px;display:flex;justify-content:flex-end;gap:12px;z-index:100}
+.btn-nav{display:inline-flex;align-items:center;gap:8px;padding:12px 28px;font-size:.95em;font-family:inherit;font-weight:600;border:none;border-radius:8px;cursor:pointer;transition:all .2s}
+.btn-back{color:#4f6f69;background:#fff;border:1px solid #d6ebe6}
+.btn-back:hover{background:#f3faf9}
+.btn-back:disabled{opacity:.5;cursor:not-allowed}
+.btn-next{color:#fff;background:#0a3d3d}
+.btn-next:hover{background:#35433f}
+
+/* SPLIT LAYOUT */
+.split-main{flex:1;display:flex;padding:0 0 80px 0;overflow:hidden}
+.passage-panel{flex:1;padding:32px 28px;overflow-y:auto;border-right:1px solid #d6ebe6;background:#f3faf9}
+.question-panel{flex:1;padding:32px 28px;overflow-y:auto}
+.instruction{font-weight:700;font-size:1em;color:#1f2d2b;margin-bottom:16px}
+
+/* PAGE INDICATOR */
+.page-indicator{display:inline-block;background:#d6ebe6;color:#00796b;font-size:.8em;font-weight:600;padding:4px 12px;border-radius:12px;margin-bottom:16px}
+
+/* QUESTION STYLES */
+.question-page{display:none}
+.question-page.active{display:block}
+.question-text{font-size:.95em;font-weight:600;color:#1f2d2b;margin-bottom:20px;line-height:1.6}
+.question-number{color:#00796b;margin-right:6px}
+.options{display:flex;flex-direction:column;gap:10px}
+.option{display:flex;align-items:flex-start;gap:10px;padding:12px 16px;border:1px solid #d6ebe6;border-radius:8px;cursor:pointer;transition:all .15s;font-size:.92em;line-height:1.5}
+.option:hover{background:#f3faf9;border-color:#e3eceb}
+.option.selected{background:#d6ebe6;border-color:#00796b}
+.option input{display:none}
+.option-label{font-weight:600;color:#00796b;min-width:28px}
+.option-text{flex:1;color:#1f2d2b}
+
+/* NOTICE STYLES */
+.notice-container{background:#fff;border:1px solid #d6ebe6;border-radius:8px;overflow:hidden;box-shadow:0 1px 3px rgba(0,0,0,.06)}
+.notice-header{background:#0a3d3d;color:#fff;padding:16px 20px;text-align:center}
+.notice-header h3{font-size:1em;font-weight:700;margin-bottom:2px}
+.notice-header p{font-size:.8em;color:rgba(255,255,255,.7)}
+.notice-body{padding:18px 20px;font-size:.92em;line-height:1.7;color:#1f2d2b}
+.notice-body p{margin-bottom:10px}
+.notice-body p:last-child{margin-bottom:0}
+.notice-body ul{margin:8px 0 10px 20px}
+.notice-body li{margin-bottom:4px}
+.notice-footer{border-top:1px solid #d6ebe6;padding:12px 20px;font-size:.82em;color:#4f6f69;background:#f3faf9}
+
+/* SMS / PHONE FRAME STYLES */
+.phone-frame{max-width:360px;margin:0 auto;background:#1f2d2b;border-radius:28px;padding:14px 10px;box-shadow:0 4px 14px rgba(0,0,0,.15)}
+.phone-screen{background:#ECE5D8;border-radius:20px;overflow:hidden;min-height:420px;display:flex;flex-direction:column}
+.phone-header{background:#d6ebe6;padding:12px 14px;text-align:center;border-bottom:1px solid #e3eceb}
+.phone-header .contact-name{font-size:.95em;font-weight:700;color:#1f2d2b}
+.phone-header .contact-sub{font-size:.75em;color:#4f6f69;margin-top:1px}
+.message-thread{flex:1;padding:14px 12px;display:flex;flex-direction:column;gap:6px;overflow-y:auto}
+.message-timestamp{text-align:center;font-size:.7em;color:#4f6f69;margin:6px 0 2px;font-weight:500}
+.message-row{display:flex;width:100%}
+.message-row.sent{justify-content:flex-end}
+.message-row.received{justify-content:flex-start}
+.message-bubble{max-width:78%;padding:8px 12px;border-radius:16px;font-size:.88em;line-height:1.45;word-wrap:break-word}
+.message-row.sent .message-bubble{background:#00796b;color:#fff;border-bottom-right-radius:4px}
+.message-row.received .message-bubble{background:#fff;color:#1f2d2b;border-bottom-left-radius:4px;border:1px solid #e3eceb}
+.message-meta{font-size:.68em;color:#4f6f69;margin-top:2px;padding:0 4px}
+.message-row.sent .message-meta{text-align:right}
+
+/* REVIEW OVERLAY */
+.overlay{display:none;position:fixed;top:0;left:0;right:0;bottom:0;background:rgba(0,0,0,.45);z-index:200;justify-content:center;align-items:center}
+.overlay.active{display:flex}
+.overlay-box{background:#fff;border-radius:12px;padding:28px 32px;max-width:520px;width:90%;max-height:80vh;overflow-y:auto;box-shadow:0 8px 30px rgba(0,0,0,.15)}
+.overlay-title{font-size:1.1em;font-weight:700;margin-bottom:16px;color:#1f2d2b}
+.overlay-close{background:#0a3d3d;color:#fff;border:none;border-radius:8px;padding:10px 24px;font-size:.9em;cursor:pointer;margin-top:16px;font-family:inherit}
+.review-item{display:flex;align-items:center;gap:12px;padding:10px 0;border-bottom:1px solid #d6ebe6;font-size:.9em}
+.review-item:last-child{border-bottom:none}
+.review-dot{width:10px;height:10px;border-radius:50%;flex-shrink:0}
+.review-dot.answered{background:#48bb78}
+.review-dot.unanswered{background:#d6ebe6}
+
+.tck-instruction-overlay{position:fixed;inset:0;background:rgba(31,45,43,.82);z-index:9000;display:flex;align-items:center;justify-content:center;padding:24px;font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif}
+.tck-instruction-card{background:#fff;border-radius:16px;max-width:580px;width:100%;padding:36px 40px;box-shadow:0 20px 60px rgba(0,0,0,.3);max-height:85vh;overflow-y:auto}
+.tck-instruction-title{font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;font-size:1.45em;font-weight:800;color:#0a3d3d;font-style:italic;text-decoration:underline;text-decoration-color:#00796b;text-underline-offset:4px;margin-bottom:18px;letter-spacing:-0.01em}
+.tck-instruction-intro{font-size:.95em;color:#1f2d2b;line-height:1.7;margin-bottom:18px}
+.tck-instruction-points{list-style:disc;padding-left:22px;margin-bottom:20px}
+.tck-instruction-points li{font-size:.9em;color:#4f6f69;line-height:1.7;margin-bottom:8px}
+.tck-instruction-notice{background:#d6ebe6;border-left:4px solid #f3d98a;padding:12px 16px;border-radius:4px;margin-bottom:22px;font-size:.88em;color:#5c4400}
+.tck-instruction-start{display:block;margin:0 auto;background:#00796b;color:#fff;border:none;padding:14px 40px;border-radius:999px;font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;font-size:1em;font-weight:600;cursor:pointer;transition:all .18s;letter-spacing:.01em}
+.tck-instruction-start:hover{background:#004d40;transform:translateY(-1px);box-shadow:0 6px 18px rgba(0,121,107,.2)}
+
+.receipt-container{background:#fff;border:1px solid #d6ebe6;border-radius:8px;overflow:hidden;box-shadow:0 1px 3px rgba(0,0,0,.06);font-family:'Courier New',monospace}
+.receipt-header{text-align:center;padding:16px 20px;border-bottom:2px dashed #d6ebe6;background:#f3faf9}
+.receipt-header h3{font-size:1em;font-weight:700;color:#1f2d2b;margin-bottom:2px;font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif}
+.receipt-header p{font-size:.8em;color:#4f6f69;line-height:1.4}
+.receipt-meta{padding:10px 20px;font-size:.82em;color:#4f6f69;border-bottom:1px dashed #d6ebe6;display:flex;justify-content:space-between}
+.receipt-body{padding:12px 20px;font-size:.85em;color:#1f2d2b}
+.receipt-item{display:flex;justify-content:space-between;padding:4px 0;gap:10px}
+.receipt-item .desc{flex:1}
+.receipt-item .price{font-weight:600;white-space:nowrap}
+.receipt-divider{border:none;border-top:1px dashed #d6ebe6;margin:8px 0}
+.receipt-total{display:flex;justify-content:space-between;padding:6px 0;font-weight:700;font-size:.95em;color:#1f2d2b}
+.receipt-total.grand{border-top:2px solid #1f2d2b;padding-top:8px;margin-top:4px;color:#0a3d3d}
+.receipt-footer{padding:10px 20px;border-top:2px dashed #d6ebe6;text-align:center;font-size:.78em;color:#4f6f69;background:#f3faf9;line-height:1.5}
+.chat-container{background:#fff;border:2px solid #c8a951;border-radius:6px;overflow:hidden}
+.chat-header{background:linear-gradient(180deg,#f5e6a3,#e8d174);padding:8px 14px;display:flex;align-items:center;justify-content:space-between;border-bottom:2px solid #c8a951}
+.chat-header-left{display:flex;align-items:center;gap:8px;font-weight:700;font-size:1em;color:#1f2d2b}
+.chat-header-icons{display:flex;gap:4px}
+.chat-header-icon{width:18px;height:18px;border:1px solid #a08930;border-radius:2px;display:flex;align-items:center;justify-content:center;font-size:.65em;color:#6b5a1e;background:#f0d860;cursor:default}
+.chat-body{padding:0}
+.chat-message{padding:12px 16px;border-bottom:1px solid #d0d0d0}
+.chat-message:last-child{border-bottom:none}
+.chat-sender{font-weight:700;color:#1f2d2b;font-size:.92em;margin-bottom:2px}
+.chat-text{font-size:.9em;color:#1f2d2b;line-height:1.55}
+.dx{background:#fff;border:1px solid #cfd8d6;border-radius:8px;padding:22px 24px;font-size:.95em;line-height:1.6;color:#1f2d2b;max-width:620px;margin:0 auto}
+.dx h3{margin:0 0 6px;font-size:1.25em;line-height:1.35}.dx p{margin:0 0 10px}.dx p:last-child{margin-bottom:0}.dx .sm{font-size:.88em;color:#4f6f69}.dx table{width:100%;border-collapse:collapse;margin:10px 0}.dx th,.dx td{border:1px solid #cfd8d6;padding:7px 9px;text-align:left;vertical-align:top;font-size:.93em}.dx th{background:#eef5f3}.dx ul,.dx ol{margin:0 0 10px;padding-left:22px}.dx li{margin-bottom:5px}.dx hr{border:0;border-top:1px solid #cfd8d6;margin:12px 0}
+.dx-c{text-align:center}.dx-head{display:grid;grid-template-columns:auto minmax(0,1fr);gap:2px 12px;padding-bottom:12px;margin-bottom:12px;border-bottom:1px solid #cfd8d6;font-size:.93em}.dx-head b{color:#4f6f69;font-weight:600}
+.dx-row{display:flex;justify-content:space-between;gap:16px;padding:5px 0}.dx-row span:last-child{white-space:nowrap}.dx-news{font-family:Georgia,"Times New Roman",serif}.dx-news h3{font-size:1.45em}.dx-user{display:flex;gap:10px;align-items:center;margin-bottom:10px}.dx-av{flex:none;width:38px;height:38px;border-radius:50%;background:#4f6f69;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700}.dx-cm{background:#f3f6f5;border-radius:8px;padding:8px 12px;margin-top:8px}
+</style>
+<!-- Start of HubSpot Embed Code --><script type="text/javascript" id="hs-script-loader" async defer src="//js-na2.hs-scripts.com/242729130.js"></script><!-- End of HubSpot Embed Code -->
+<link rel="stylesheet" href="../../css/reps-practice.css?v=20261231">
+</head>
+<body>
+<div class="tck-instruction-overlay" id="tckInstructionOverlay"><div class="tck-instruction-card" role="dialog" aria-modal="true"><h2 class="tck-instruction-title">Read in Daily Life</h2><p class="tck-instruction-intro"><span class="jp">日常的な 2 つの文書を読み、それぞれに関する選択肢問題に答えます。</span><span class="en">Read two everyday documents and answer multiple-choice questions about each.</span></p><ul class="tck-instruction-points"><li><span class="jp">左パネルに文書が固定表示、右パネルに 1 問ずつ表示されます。</span><span class="en">The document stays on the left; questions appear one at a time on the right.</span></li><li><span class="jp">各選択肢は 4 択。一番適切なものを選んでください。</span><span class="en">Each question has 4 choices — pick the best one.</span></li><li><span class="jp">迷ったらスキャニング：キーワードの場所から答えを特定。</span><span class="en">Skim first, then scan for keywords when you need the answer.</span></li></ul><div class="tck-instruction-notice">⏱ <span class="jp">制限時間 10 分。「はじめる」をクリックするとタイマーがスタートします。</span><span class="en">Time limit: 10 minutes. The timer starts when you click Start.</span></div><button class="tck-instruction-start" type="button" onclick="tckStartTask()"><span class="jp">はじめる</span><span class="en">Start</span></button></div></div>
+
+<!-- TOP NAV -->
+<div class="top-nav">
+  <div class="top-nav-left">
+    <img class="brand-logo" src="../../assets/tck-logo.png" alt="TCK Workshop" style="height:28px;width:auto;margin-right:12px"><span>Question <span id="qLabel"><strong>1</strong></span> of 6</span>
+    <span>|</span>
+    <span>Reading in Daily Life</span>
+  </div>
+  <div class="top-nav-right">
+    <button class="timer-btn" onclick="toggleTimer()">Hide Time</button>
+    <span class="timer-display" id="timerDisplay">10:00</span>
+    <button class="review-btn" onclick="openReview()">Review</button>
+    <span class="user-badge" id="userBadge"></span>
+  </div>
+</div>
+
+<!-- PROGRESS BAR -->
+<div class="progress-bar"><div class="progress-fill" id="progressFill" style="width:0%"></div></div>
+
+<!-- ========== PAGE 1: Passage 1 — Menu (3 questions) ========== -->
+<div class="split-main" id="passagePage1">
+  <!-- LEFT: PASSAGE -->
+  <div class="passage-panel">
+    <div class="page-indicator">Page 1 of 2</div>
+    <div class="instruction">Read a menu.</div>
+    <div class="dx">
+      <h3 class="dx-c">Saffron Wheels Food Truck</h3>
+      <p class="dx-c sm">Foundry Square &middot; Tuesday to Saturday, 11:00 a.m. to 3:00 p.m.</p>
+      <hr>
+      <p><strong>Rice Bowls</strong></p>
+      <div class="dx-row"><span>Lemon chicken with herbs</span><span>$9.00</span></div>
+      <div class="dx-row"><span>Spiced chickpeas and spinach (vegan)</span><span>$8.00</span></div>
+      <div class="dx-row"><span>Slow-cooked lamb</span><span>$11.00</span></div>
+      <hr>
+      <p><strong>Sides and Drinks</strong></p>
+      <div class="dx-row"><span>Cucumber and yogurt salad</span><span>$4.00</span></div>
+      <div class="dx-row"><span>Flatbread, baked on the truck</span><span>$2.50</span></div>
+      <div class="dx-row"><span>Iced mint tea</span><span>$3.00</span></div>
+      <hr>
+      <p class="sm"><strong>Make it a combo:</strong> Add any side and a drink to your bowl for $5.00.</p>
+      <p class="sm">Each bowl is topped with roasted almonds. If you cannot eat nuts, let us know when you order, and we will leave them off.</p>
+      <p class="sm">Bring back your empty bowl and take $1.00 off your next meal.</p>
+      <p class="sm"><strong>Fridays only:</strong> You will find us at the outdoor concerts on Harbor Street from 5:00 to 9:00 p.m. instead. Cards only, please.</p>
+    </div>
+  </div>
+
+  <!-- RIGHT: QUESTIONS -->
+  <div class="question-panel">
+    <!-- Q1: Factual -->
+    <div class="question-page active" id="page1">
+      <div class="question-text">
+        <span class="question-number">1.</span>What should customers with a nut allergy do?
+      </div>
+      <div class="options">
+        <div class="option" data-q="1" data-v="A" role="button" tabindex="0" onclick="selectOption(this)" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();selectOption(this)}">
+          <input type="radio" name="q1" value="A">
+          <span class="option-label">A</span>
+          <span class="option-text">Choose the one bowl that is made without nuts</span>
+        </div>
+        <div class="option" data-q="1" data-v="B" role="button" tabindex="0" onclick="selectOption(this)" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();selectOption(this)}">
+          <input type="radio" name="q1" value="B">
+          <span class="option-label">B</span>
+          <span class="option-text">Ask the staff to prepare their bowl differently</span>
+        </div>
+        <div class="option" data-q="1" data-v="C" role="button" tabindex="0" onclick="selectOption(this)" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();selectOption(this)}">
+          <input type="radio" name="q1" value="C">
+          <span class="option-label">C</span>
+          <span class="option-text">Avoid the bread that is baked on the truck</span>
+        </div>
+        <div class="option" data-q="1" data-v="D" role="button" tabindex="0" onclick="selectOption(this)" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();selectOption(this)}">
+          <input type="radio" name="q1" value="D">
+          <span class="option-label">D</span>
+          <span class="option-text">Remove the topping themselves before they eat</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Q2: Inference -->
+    <div class="question-page" id="page2">
+      <div class="question-text">
+        <span class="question-number">2.</span>What is the lowest price for a first-time customer who wants the lamb bowl, the salad, and a tea?
+      </div>
+      <div class="options">
+        <div class="option" data-q="2" data-v="A" role="button" tabindex="0" onclick="selectOption(this)" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();selectOption(this)}">
+          <input type="radio" name="q2" value="A">
+          <span class="option-label">A</span>
+          <span class="option-text">$15.00, because the bowl can be returned</span>
+        </div>
+        <div class="option" data-q="2" data-v="B" role="button" tabindex="0" onclick="selectOption(this)" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();selectOption(this)}">
+          <input type="radio" name="q2" value="B">
+          <span class="option-label">B</span>
+          <span class="option-text">$18.00, because each item is sold separately</span>
+        </div>
+        <div class="option" data-q="2" data-v="C" role="button" tabindex="0" onclick="selectOption(this)" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();selectOption(this)}">
+          <input type="radio" name="q2" value="C">
+          <span class="option-label">C</span>
+          <span class="option-text">$16.00, because the side and drink cost less together</span>
+        </div>
+        <div class="option" data-q="2" data-v="D" role="button" tabindex="0" onclick="selectOption(this)" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();selectOption(this)}">
+          <input type="radio" name="q2" value="D">
+          <span class="option-label">D</span>
+          <span class="option-text">$14.00, because the drink comes free with the lamb</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Q3: Factual -->
+    <div class="question-page" id="page3">
+      <div class="question-text">
+        <span class="question-number">3.</span>How are Fridays different from the other days?
+      </div>
+      <div class="options">
+        <div class="option" data-q="3" data-v="A" role="button" tabindex="0" onclick="selectOption(this)" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();selectOption(this)}">
+          <input type="radio" name="q3" value="A">
+          <span class="option-label">A</span>
+          <span class="option-text">The truck serves food in the evening.</span>
+        </div>
+        <div class="option" data-q="3" data-v="B" role="button" tabindex="0" onclick="selectOption(this)" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();selectOption(this)}">
+          <input type="radio" name="q3" value="B">
+          <span class="option-label">B</span>
+          <span class="option-text">The truck accepts cash as well as cards.</span>
+        </div>
+        <div class="option" data-q="3" data-v="C" role="button" tabindex="0" onclick="selectOption(this)" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();selectOption(this)}">
+          <input type="radio" name="q3" value="C">
+          <span class="option-label">C</span>
+          <span class="option-text">The truck offers a discount on combos.</span>
+        </div>
+        <div class="option" data-q="3" data-v="D" role="button" tabindex="0" onclick="selectOption(this)" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();selectOption(this)}">
+          <input type="radio" name="q3" value="D">
+          <span class="option-label">D</span>
+          <span class="option-text">The truck stays longer at Foundry Square.</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ========== PAGE 2: Passage 2 — Email (3 questions) ========== -->
+<div class="split-main" id="passagePage2" style="display:none">
+  <!-- LEFT: PASSAGE -->
+  <div class="passage-panel">
+    <div class="page-indicator">Page 2 of 2</div>
+    <div class="instruction">Read an email.</div>
+    <div class="dx">
+      <div class="dx-head"><b>From:</b><span>Kestrel Art Museum &lt;members@kestrelartmuseum.org&gt;</span><b>To:</b><span>Samira Raman &lt;s.raman@postbright.com&gt;</span><b>Date:</b><span>Monday, October 5</span><b>Subject:</b><span>Your membership expires on October 31</span></div>
+      <p>Dear Samira,</p>
+      <p>Thank you for supporting our museum this year. If you renew online by October 20, your new membership will run for two extra months at no charge. After that date, renewals will last for the usual twelve months.</p>
+      <p>For an additional $25, you may switch to a dual membership, which admits you and one guest.</p>
+      <p>Please note that our third-floor galleries are closed for repairs until spring. In the meantime, members are invited to Saturday tours of the storage rooms, which the public never gets to see. Groups are small, so reserve a place through your account.</p>
+      <p>If you have already renewed, please ignore this message. Your new card will arrive by mail within ten days.</p>
+      <p>Warm regards,<br>Joaquin Fuentes, Membership Office</p>
+    </div>
+  </div>
+
+  <!-- RIGHT: QUESTIONS -->
+  <div class="question-panel">
+    <!-- Q4: Inference -->
+    <div class="question-page active" id="page4">
+      <div class="question-text">
+        <span class="question-number">4.</span>What will happen if Samira renews her membership online on October 15?
+      </div>
+      <div class="options">
+        <div class="option" data-q="4" data-v="A" role="button" tabindex="0" onclick="selectOption(this)" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();selectOption(this)}">
+          <input type="radio" name="q4" value="A">
+          <span class="option-label">A</span>
+          <span class="option-text">She will be able to bring a guest for free.</span>
+        </div>
+        <div class="option" data-q="4" data-v="B" role="button" tabindex="0" onclick="selectOption(this)" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();selectOption(this)}">
+          <input type="radio" name="q4" value="B">
+          <span class="option-label">B</span>
+          <span class="option-text">She will pay $25 less than the regular price.</span>
+        </div>
+        <div class="option" data-q="4" data-v="C" role="button" tabindex="0" onclick="selectOption(this)" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();selectOption(this)}">
+          <input type="radio" name="q4" value="C">
+          <span class="option-label">C</span>
+          <span class="option-text">Her new card will be mailed after October 31.</span>
+        </div>
+        <div class="option" data-q="4" data-v="D" role="button" tabindex="0" onclick="selectOption(this)" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();selectOption(this)}">
+          <input type="radio" name="q4" value="D">
+          <span class="option-label">D</span>
+          <span class="option-text">Her new membership will last for fourteen months.</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Q5: Inference -->
+    <div class="question-page" id="page5">
+      <div class="question-text">
+        <span class="question-number">5.</span>What does the email suggest about the storage rooms?
+      </div>
+      <div class="options">
+        <div class="option" data-q="5" data-v="A" role="button" tabindex="0" onclick="selectOption(this)" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();selectOption(this)}">
+          <input type="radio" name="q5" value="A">
+          <span class="option-label">A</span>
+          <span class="option-text">They are located on the third floor of the building.</span>
+        </div>
+        <div class="option" data-q="5" data-v="B" role="button" tabindex="0" onclick="selectOption(this)" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();selectOption(this)}">
+          <input type="radio" name="q5" value="B">
+          <span class="option-label">B</span>
+          <span class="option-text">People without a membership cannot normally enter them.</span>
+        </div>
+        <div class="option" data-q="5" data-v="C" role="button" tabindex="0" onclick="selectOption(this)" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();selectOption(this)}">
+          <input type="radio" name="q5" value="C">
+          <span class="option-label">C</span>
+          <span class="option-text">They will open to all visitors when the repairs end.</span>
+        </div>
+        <div class="option" data-q="5" data-v="D" role="button" tabindex="0" onclick="selectOption(this)" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();selectOption(this)}">
+          <input type="radio" name="q5" value="D">
+          <span class="option-label">D</span>
+          <span class="option-text">Members can walk through them on any day of the week.</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Q6: Main Idea -->
+    <div class="question-page" id="page6">
+      <div class="question-text">
+        <span class="question-number">6.</span>What is the main purpose of the email?
+      </div>
+      <div class="options">
+        <div class="option" data-q="6" data-v="A" role="button" tabindex="0" onclick="selectOption(this)" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();selectOption(this)}">
+          <input type="radio" name="q6" value="A">
+          <span class="option-label">A</span>
+          <span class="option-text">To encourage a member to continue her membership</span>
+        </div>
+        <div class="option" data-q="6" data-v="B" role="button" tabindex="0" onclick="selectOption(this)" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();selectOption(this)}">
+          <input type="radio" name="q6" value="B">
+          <span class="option-label">B</span>
+          <span class="option-text">To apologize for closing part of the building</span>
+        </div>
+        <div class="option" data-q="6" data-v="C" role="button" tabindex="0" onclick="selectOption(this)" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();selectOption(this)}">
+          <input type="radio" name="q6" value="C">
+          <span class="option-label">C</span>
+          <span class="option-text">To confirm that a payment has been received</span>
+        </div>
+        <div class="option" data-q="6" data-v="D" role="button" tabindex="0" onclick="selectOption(this)" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();selectOption(this)}">
+          <input type="radio" name="q6" value="D">
+          <span class="option-label">D</span>
+          <span class="option-text">To announce an increase in the admission price</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- FOOTER NAV -->
+<div class="reading-footer">
+  <button class="btn-nav btn-back" id="btnBack" onclick="navigate(-1)" disabled>&lsaquo; Back</button>
+  <button class="btn-nav btn-next" id="btnNext" onclick="navigate(1)">Next &rsaquo;</button>
+</div>
+
+<!-- REVIEW OVERLAY -->
+<div class="overlay" id="reviewOverlay">
+  <div class="overlay-box">
+    <div class="overlay-title">Review Questions</div>
+    <div id="reviewList"></div>
+    <button class="overlay-close" onclick="closeReview()">Close</button>
+  </div>
+</div>
+
+<script src="../../js/progress.js?v=20261231"></script>
+<script>
+var currentQ = 1;
+var totalQ = 6;
+var userAnswers = {};
+var timerVisible = true;
+var timeLeft = 600; // 10 minutes
+var timerInterval;
+var storageKey = 'training_rdl_p14_answers';
+var timerKey = 'training_rdl_p14_timer';
+
+/* ===== PROGRESS (TCK exit/resume) ===== */
+var TCK_TASK = 'rdl';
+var TCK_PRACTICE = 14;
+var MENU_URL = '../menu.html';
+function snapshotState(){ return { currentQ: currentQ, userAnswers: userAnswers, timeLeft: timeLeft, answersJson: sessionStorage.getItem(storageKey) || '{}' }; }
+function restoreState(saved){
+  try {
+    if(saved.answersJson) sessionStorage.setItem(storageKey, saved.answersJson);
+    if(typeof saved.timeLeft === 'number'){ timeLeft = saved.timeLeft; sessionStorage.setItem(timerKey, timeLeft); }
+    userAnswers = saved.userAnswers || {};
+    for(var q in userAnswers){
+      var opts = document.querySelectorAll('[data-q="'+q+'"][data-v="'+userAnswers[q]+'"]');
+      if(opts.length){ opts[0].classList.add('selected'); opts[0].querySelector('input').checked = true; }
+    }
+    var target = Math.min(Math.max(saved.currentQ || 1, 1), totalQ);
+    if(target !== 1){
+      document.getElementById('page1').classList.remove('active');
+      var oldPassage = 1, newPassage = getPassagePage(target);
+      if(oldPassage !== newPassage){
+        document.getElementById('passagePage1').style.display = 'none';
+        document.getElementById('passagePage2').style.display = 'flex';
+      }
+      currentQ = target;
+      document.getElementById('page'+currentQ).classList.add('active');
+      document.getElementById('qLabel').innerHTML = '<strong>'+currentQ+'</strong>';
+      document.getElementById('btnBack').disabled = (currentQ === 1);
+      document.getElementById('btnNext').textContent = (currentQ === totalQ ? 'Finish \u203A' : 'Next \u203A');
+      updateProgress();
+    }
+  } catch(e){}
+}
+window.addEventListener('DOMContentLoaded', function(){
+  if(window.TCKProgress){
+    TCKProgress.mountExitButton(TCK_TASK, TCK_PRACTICE, snapshotState, MENU_URL);
+    if(TCKProgress.hasSaved(TCK_TASK, TCK_PRACTICE)){
+      TCKProgress.promptResume(TCK_TASK, TCK_PRACTICE, { onResume: restoreState, onRestart: function(){} });
+    }
+  }
+});
+
+// Passage page mapping: questions 1-3 = passage 1 (menu), questions 4-6 = passage 2 (email)
+function getPassagePage(q){ return q <= 3 ? 1 : 2; }
+
+function selectOption(el){
+  var q = el.getAttribute('data-q');
+  var v = el.getAttribute('data-v');
+  userAnswers[q] = v;
+  el.parentElement.querySelectorAll('.option').forEach(function(o){
+    o.classList.remove('selected');
+  });
+  el.classList.add('selected');
+  el.querySelector('input').checked = true;
+  sessionStorage.setItem(storageKey, JSON.stringify(userAnswers));
+  if(window.TCKProgress) TCKProgress.save(TCK_TASK, TCK_PRACTICE, snapshotState());
+}
+
+function navigate(dir){
+  var next = currentQ + dir;
+  if(next < 1 || next > totalQ + 1) return;
+  if(next > totalQ){
+    var ca={'1':'B','2':'C','3':'A','4':'D','5':'B','6':'A'};
+    var ans=JSON.parse(sessionStorage.getItem(storageKey)||'{}');
+    var sc=0;for(var k in ca){if(ans[k]===ca[k])sc++;}
+    try{sessionStorage.setItem('training_answers_rdl_p14',JSON.stringify(ans));}catch(e){}
+    sessionStorage.setItem('training_score_rdl_p14',JSON.stringify({correct:sc,total:6,harderCorrect:0,harderTotal:0,updatedAt:new Date().toISOString()}));
+    if(window.TCKProgress) TCKProgress.clear(TCK_TASK, TCK_PRACTICE);
+    window.location.href = 'practice-14-answers.html';
+    return;
+  }
+  document.getElementById('page'+currentQ).classList.remove('active');
+  var oldPassage = getPassagePage(currentQ);
+  var newPassage = getPassagePage(next);
+  if(oldPassage !== newPassage){
+    document.getElementById('passagePage'+oldPassage).style.display = 'none';
+    document.getElementById('passagePage'+newPassage).style.display = 'flex';
+  }
+  currentQ = next;
+  document.getElementById('page'+currentQ).classList.add('active');
+  document.getElementById('qLabel').innerHTML = '<strong>'+currentQ+'</strong>';
+  document.getElementById('btnBack').disabled = (currentQ === 1);
+  if(currentQ === totalQ){
+    document.getElementById('btnNext').textContent = 'Finish \u203A';
+  } else {
+    document.getElementById('btnNext').textContent = 'Next \u203A';
+  }
+  updateProgress();
+  if(window.TCKProgress) TCKProgress.save(TCK_TASK, TCK_PRACTICE, snapshotState());
+}
+
+function updateProgress(){
+  var pct = ((currentQ - 1) / totalQ) * 100;
+  document.getElementById('progressFill').style.width = pct + '%';
+}
+
+function toggleTimer(){
+  timerVisible = !timerVisible;
+  document.getElementById('timerDisplay').style.visibility = timerVisible ? 'visible' : 'hidden';
+  document.querySelector('.timer-btn').textContent = timerVisible ? 'Hide Time' : 'Show Time';
+}
+
+function formatTime(s){
+  var m = Math.floor(s/60);
+  var sec = s%60;
+  return m + ':' + (sec<10?'0':'') + sec;
+}
+
+function startTimer(){
+  var saved = sessionStorage.getItem(timerKey);
+  if(saved) timeLeft = parseInt(saved);
+  document.getElementById('timerDisplay').textContent = formatTime(timeLeft);
+  timerInterval = setInterval(function(){
+    timeLeft--;
+    if(timeLeft <= 0){ clearInterval(timerInterval); timeLeft = 0; }
+    sessionStorage.setItem(timerKey, timeLeft);
+    document.getElementById('timerDisplay').textContent = formatTime(timeLeft);
+  }, 1000);
+}
+
+function openReview(){
+  var list = document.getElementById('reviewList');
+  list.innerHTML = '';
+  for(var i = 1; i <= totalQ; i++){
+    var answered = userAnswers[i] ? true : false;
+    var div = document.createElement('div');
+    div.className = 'review-item';
+    div.innerHTML = '<div class="review-dot '+(answered?'answered':'unanswered')+'"></div>' +
+      '<span>Question '+i+'</span>' +
+      (answered ? '<span style="color:#48bb78;font-size:.85em">Answered: '+userAnswers[i]+'</span>' : '<span style="color:#B85C3C;font-size:.85em">Not answered</span>');
+    list.appendChild(div);
+  }
+  document.getElementById('reviewOverlay').classList.add('active');
+}
+
+function closeReview(){
+  document.getElementById('reviewOverlay').classList.remove('active');
+}
+
+// Restore answers
+(function(){
+  var saved = sessionStorage.getItem(storageKey);
+  if(saved){
+    var parsed = JSON.parse(saved);
+    for(var q in parsed){
+      userAnswers[q] = parsed[q];
+      var opts = document.querySelectorAll('[data-q="'+q+'"][data-v="'+parsed[q]+'"]');
+      if(opts.length){
+        opts[0].classList.add('selected');
+        opts[0].querySelector('input').checked = true;
+      }
+    }
+  }
+})();
+
+function __tckOnStart(){ startTimer(); }
+
+updateProgress();
+
+// Auth guard
+if(typeof Auth !== 'undefined'){
+  Auth.require();
+  Auth.showBadge('userBadge');
+}
+</script>
+<script src="../../js/auth.js?v=20261231"></script>
+<script>function tckStartTask(){var ov=document.getElementById('tckInstructionOverlay');if(ov&&ov.parentNode){ov.parentNode.removeChild(ov);}if(typeof __tckOnStart==='function'){try{__tckOnStart();}catch(e){}}}</script>
+<script defer src="../../js/tm-footer.js?v=20261231"></script>
+</body>
+</html>

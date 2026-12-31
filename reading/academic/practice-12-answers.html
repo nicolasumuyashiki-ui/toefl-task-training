@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- Favicon -->
+<link rel="icon" type="image/png" sizes="32x32" href="../../assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="../../assets/favicon-16.png">
+<link rel="shortcut icon" href="../../assets/favicon.ico">
+<link rel="apple-touch-icon" sizes="180x180" href="../../assets/favicon-180.png">
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="TOEFL iBT® - Academic Passage: Practice 12 — Answers &amp; Explanations">
+<meta property="og:description" content="TCK Reps — task-by-task TOEFL iBT® practice.">
+<meta property="og:image" content="https://apps.tckworkshop.co.jp/toefl-task-training/assets/ogp-card.jpg">
+<meta property="og:site_name" content="TCK Workshop">
+
+<title>TOEFL iBT® - Academic Passage: Practice 12 — Answers &amp; Explanations</title>
+<link rel="stylesheet" href="../../css/common.css?v=20261231">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;background:#f3faf9;min-height:100vh;color:#1f2d2b;line-height:1.7}
+.answers-header{background:#0a3d3d;color:#fff;padding:20px 28px;text-align:center}
+.answers-header h1{font-size:1.2em;font-weight:600;margin-bottom:4px}
+.answers-header p{font-size:.9em;color:rgba(255,255,255,.7)}
+.score-banner{background:#d6ebe6;border-bottom:1px solid #d6ebe6;padding:20px 28px;text-align:center}
+.score-big{font-size:2.2em;font-weight:700;color:#00796b}
+.score-label{font-size:.9em;color:#4f6f69;margin-top:4px}
+.answers-body{max-width:780px;margin:0 auto;padding:28px 20px 100px}
+.passage-block{margin-bottom:36px}
+.passage-title-bar{font-size:1.05em;font-weight:700;color:#1f2d2b;padding:12px 0;border-bottom:2px solid #d6ebe6;margin-bottom:20px}
+.passage-type-badge{display:inline-block;background:#0a3d3d;color:#fff;font-size:.75em;font-weight:600;padding:3px 10px;border-radius:10px;margin-left:8px;vertical-align:middle}
+.q-card{background:#fff;border:1px solid #d6ebe6;border-radius:10px;padding:20px;margin-bottom:16px;box-shadow:0 1px 3px rgba(0,0,0,.04)}
+.q-card.correct{border-left:4px solid #48bb78}
+.q-card.incorrect{border-left:4px solid #B85C3C}
+.q-num{font-weight:700;color:#00796b;margin-bottom:8px;font-size:.95em}
+.q-text{font-weight:600;margin-bottom:14px;font-size:.93em;line-height:1.6}
+.answer-row{display:flex;gap:16px;margin-bottom:10px;font-size:.9em;flex-wrap:wrap}
+.answer-tag{padding:4px 12px;border-radius:6px;font-weight:600;font-size:.85em}
+.tag-correct{background:#9fbdb7;color:#276749}
+.tag-yours{background:#F3DDD4;color:#8A3E24}
+.tag-yours.match{background:#9fbdb7;color:#276749}
+.explanation{background:#f3faf9;border-radius:8px;padding:14px 16px;margin-top:12px;font-size:.88em;line-height:1.65;color:#4f6f69}
+.explanation strong{color:#1f2d2b}
+.option-review{font-size:.88em;padding:6px 0;color:#4f6f69;display:flex;gap:8px}
+.option-review .label{font-weight:600;min-width:22px;color:#4f6f69}
+.option-review.is-correct .label{color:#276749}
+.option-review.is-correct{color:#276749;font-weight:500}
+.option-review.is-wrong-pick{color:#B85C3C;text-decoration:line-through;opacity:.7}
+
+/* TIPS */
+.tips-section{margin-top:8px;margin-bottom:36px}
+.tips-title{font-size:1.1em;font-weight:700;color:#1f2d2b;padding:14px 0;border-bottom:2px solid #d6ebe6;margin-bottom:20px}
+.tip-card{background:#fff;border:1px solid #d6ebe6;border-radius:10px;padding:20px;margin-bottom:14px;box-shadow:0 1px 3px rgba(0,0,0,.04)}
+.tip-card-title{font-weight:700;font-size:.95em;margin-bottom:10px;display:flex;align-items:center;gap:8px}
+.tip-num{background:#0a3d3d;color:#fff;width:24px;height:24px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font-size:.75em;flex-shrink:0}
+.tip-card-body{font-size:.88em;line-height:1.65;color:#4f6f69}
+.tip-card-body strong{color:#1f2d2b}
+.tip-card-body code{background:#d6ebe6;padding:2px 6px;border-radius:3px;font-size:.9em;color:#00796b}
+.tip-example{background:#fffff0;border:1px solid #f3d98a;border-radius:6px;padding:10px 14px;margin-top:10px;font-size:.85em;color:#5c4400;line-height:1.5}
+.tip-warn{background:#FDF4F0;border:1px solid #feb2b2;border-radius:6px;padding:10px 14px;margin-top:10px;font-size:.85em;color:#8A3E24;line-height:1.5}
+.paraphrase-box{background:#f3faf9;border:1px solid #9ae6b4;border-radius:6px;padding:10px 14px;margin-top:10px;font-size:.85em;color:#276749;line-height:1.5}
+
+.nav-footer{position:fixed;bottom:0;left:0;right:0;background:#fff;border-top:1px solid #d6ebe6;padding:14px 24px;display:flex;justify-content:center;gap:12px;z-index:100}
+.btn-menu{display:inline-flex;align-items:center;gap:8px;padding:12px 32px;font-size:.95em;font-family:inherit;font-weight:600;border:none;border-radius:8px;cursor:pointer;color:#fff;background:#0a3d3d;transition:all .2s}
+.btn-menu:hover{background:#35433f}
+
+/* TCK top nav for answer pages (injected by rebrand script) */
+.top-nav{background:#f3faf9;border-bottom:1px solid #d6ebe6;padding:16px 28px;display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:50}
+.top-nav-left{display:flex;align-items:center;gap:14px}
+.logo-mark{display:inline-flex;align-items:center;gap:8px}
+.logo-dot{width:8px;height:8px;border-radius:50%;background:#00796b}
+.tn-logo{font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;font-size:.72em;font-weight:800;color:#00796b;letter-spacing:.14em;text-transform:uppercase}
+.tn-divider{width:1px;height:16px;background:#e3eceb}
+.tn-title{font-size:.88em;color:#4f6f69;font-weight:500}
+.top-nav-right{display:flex;align-items:center;gap:12px}
+.tck-lang-toggle{display:inline-flex;background:#fff;border:1px solid #d6ebe6;border-radius:999px;padding:3px;font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;font-size:.72em;font-weight:600}
+.tck-lang-toggle button{border:none;background:transparent;padding:5px 12px;border-radius:999px;cursor:pointer;color:#4f6f69;font-family:inherit;font-weight:inherit;letter-spacing:.04em}
+.tck-lang-toggle button.active{background:#00796b;color:#fff}
+.back-pill{display:inline-flex;align-items:center;gap:6px;padding:8px 16px;background:#fff;border:1.5px solid #00796b;border-radius:999px;font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;font-size:.8em;font-weight:600;color:#004d40;text-decoration:none;cursor:pointer;transition:all .15s}
+.back-pill:hover{background:#00796b;color:#fff}
+.page-head-answers{max-width:880px;margin:0 auto;padding:32px 28px 16px}
+.page-head-answers .kicker{font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;font-size:.72em;font-weight:700;color:#00796b;letter-spacing:.16em;text-transform:uppercase;margin-bottom:10px}
+.page-head-answers h1{font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;font-size:2.2em;font-weight:800;color:#0a3d3d;line-height:1.15;letter-spacing:-0.02em;margin-bottom:4px}
+.page-head-answers .sub{font-size:.95em;color:#4f6f69}
+.jp{font-family:Meiryo,Hiragino Sans,Yu Gothic,"Noto Sans JP",sans-serif}
+.en{font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;letter-spacing:-0.005em}
+body[data-lang="jp"] .en{display:none}
+body[data-lang="en"] .jp{display:none}
+
+</style>
+<!-- Start of HubSpot Embed Code --><script type="text/javascript" id="hs-script-loader" async defer src="//js-na2.hs-scripts.com/242729130.js"></script><!-- End of HubSpot Embed Code -->
+<link rel="stylesheet" href="../../css/reps-practice.css?v=20261231">
+</head>
+<body data-lang="jp">
+
+<div class="top-nav">
+  <div class="top-nav-left">
+    <img class="brand-logo" src="../../assets/tck-logo.png" alt="TCK Workshop" style="height:28px;width:auto;margin-right:12px"><div class="logo-mark"><span class="logo-dot"></span><span class="tn-logo">TCK Workshop</span></div>
+    <span class="tn-divider"></span>
+    <span class="tn-title jp">解答・解説</span><span class="tn-title en">Answers &amp; Explanations</span>
+  </div>
+  <div class="top-nav-right">
+    <div class="tck-lang-toggle">
+      <button type="button" data-lang-btn="jp" class="active">日本語</button>
+      <button type="button" data-lang-btn="en">EN</button>
+    </div>
+    <a class="back-pill" href="../menu.html"><span>←</span><span class="jp">メニュー</span><span class="en">Menu</span></a>
+  </div>
+</div>
+<div class="page-head-answers">
+  <div class="kicker">Read an Academic Passage · Practice 12</div>
+  <h1>Answers</h1>
+  <p class="sub"><span class="jp">正解と解説、戦略 Tips。</span><span class="en">Answer key, explanations, and strategy tips.</span></p>
+</div>
+
+<div class="score-banner">
+  <div class="score-big" id="scoreDisplay">&ndash;/10</div>
+  <div class="score-label"><span class="jp">あなたのスコア (Q1〜Q10)</span><span class="en">Your Score (Q1&ndash;Q10)</span></div>
+</div>
+
+<div class="answers-body">
+
+  <!-- TIPS -->
+  <div class="tips-section">
+    <div class="tips-title"><span class="jp">Academic Reading 攻略 Tips</span><span class="en">Academic Reading Strategy Tips</span></div>
+
+    <div class="tip-card">
+      <div class="tip-card-title"><span class="tip-num">1</span> <span class="jp">主題は「最初」と「最後」の違いから見つける</span><span class="en">Main idea: compare the beginning with the end</span></div>
+      <div class="tip-card-body">
+        <span class="jp">歴史の文章は、<strong>変化の前と後</strong>を見せることが多い。第1段落と最後の文を比べると、何が変わったのかがはっきりする。</span><span class="en">History passages often show life <strong>before and after a change</strong>. Compare paragraph 1 with the last sentence to see what changed.</span>
+        <div class="tip-example"><span class="jp"><strong>Q1:</strong> 「入ったら買うもの」だった買い物が、最後には「見るだけ」が流行の楽しみ方になった。</span><span class="en"><strong>Q1:</strong> At first, entering a shop meant buying. By the end, "browsing without buying" is "a fashionable pastime."</span></div>
+      </div>
+    </div>
+
+    <div class="tip-card">
+      <div class="tip-card-title"><span class="tip-num">2</span> <span class="jp">例の役割は「すぐ前の話題文」で決まる</span><span class="en">An example serves the sentence before it</span></div>
+      <div class="tip-card-body">
+        <span class="jp">なぜその例を出したのかと聞かれたら、<strong>段落の話題文</strong>に戻る。例そのものの説明だけの選択肢は選ばない。</span><span class="en">If a question asks why an example is there, go back to the <strong>topic sentence</strong>. Do not choose an option that only talks about the example itself.</span>
+        <div class="tip-example"><span class="jp"><strong>Q4:</strong> 「few public places were considered suitable for a woman on her own」が前置き。レストランは女性の居場所の例。</span><span class="en"><strong>Q4:</strong> The lead-in is "few public places were considered suitable for a woman on her own," so the restaurants show where women could go.</span></div>
+      </div>
+    </div>
+
+    <div class="tip-card">
+      <div class="tip-card-title"><span class="tip-num">3</span> <span class="jp">文挿入は「状態の名前」を前後で追いかける</span><span class="en">Insertion: follow the name of the state</span></div>
+      <div class="tip-card-body">
+        <span class="jp">科学の文章では、同じ現象が<strong>別の名詞に言い換えられて</strong>続く。挿入する文の最初の名詞と最後の語が、前後の文のどれと対応するかを見る。</span><span class="en">In science passages, one event is <strong>renamed from sentence to sentence</strong>. Match the first noun of the new sentence with the text before it, and its last word with the text after it.</span>
+        <div class="tip-example"><span class="jp"><strong>Q8:</strong> dry out → Such rapid dehydration … dormant → this suspended state の順につながる。</span><span class="en"><strong>Q8:</strong> The chain is "dry out" &rarr; "Such rapid dehydration ... dormant" &rarr; "this suspended state."</span></div>
+      </div>
+    </div>
+
+    <div class="tip-card">
+      <div class="tip-card-title"><span class="tip-num">4</span> <span class="jp">多義語は「身近な意味」を疑う</span><span class="en">Words with many meanings: doubt the familiar one</span></div>
+      <div class="tip-card-body">
+        <span class="jp">account ＝「口座」とすぐに決めない。<strong>後ろに続く of 〜 や同じ文の理由</strong>から意味を決める。</span><span class="en">Do not stop at "account = bank account." Use <strong>what follows the word</strong>, or the reason given in the same sentence, to fix the meaning.</span>
+        <div class="tip-warn"><span class="jp"><strong>Q6の罠:</strong> the conventional account of two cooperating species は「2種の協力という従来の説明」。cooperating に引かれて agreement を選ばない。</span><span class="en"><strong>Trap in Q6:</strong> "the conventional account of two cooperating species" is the usual description. Do not let "cooperating" lead you to "agreement."</span></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Passage 1 -->
+  <div class="passage-block">
+    <div class="passage-title"><span class="jp">パッセージ 1</span><span class="en">Passage 1</span>: The Rise of the Department Store</div>
+
+    <div class="q-card" id="card1">
+      <div class="q-num"><span class="jp">設問 1 — 主旨</span><span class="en">Question 1 — Main Idea</span></div>
+      <div class="q-text"><span class="jp">この文章は主に何について述べているか。</span><span class="en">What is the passage mainly about?</span></div>
+      <div class="answer-row">
+        <span class="answer-tag tag-correct"><span class="jp">正解: C</span><span class="en">Correct: C</span></span>
+        <span class="answer-tag" id="yours1"><span class="jp">あなたの回答: &mdash;</span><span class="en">Your answer: &mdash;</span></span>
+      </div>
+      <div style="margin:10px 0">
+        <div class="option-review" id="opt1A"><span class="label">A</span> <span class="jp">ヨーロッパの小さな店が大型店より良いサービスをした理由</span><span class="en">Why small shops in Europe offered better service than large stores</span></div>
+        <div class="option-review" id="opt1B"><span class="label">B</span> <span class="jp">ある商人がパリで最も成功した店主になった経緯</span><span class="en">How one merchant became the most successful shopkeeper in Paris</span></div>
+        <div class="option-review is-correct" id="opt1C"><span class="label">C</span> <span class="jp">新しい種類の店が買い物と都市の生活を変えた経緯 &#10003;</span><span class="en">How a new type of store changed shopping and city life &#10003;</span></div>
+        <div class="option-review" id="opt1D"><span class="label">D</span> <span class="jp">1800年代にヨーロッパの都市で物価が下がった理由</span><span class="en">Why prices in European cities fell during the 1800s</span></div>
+      </div>
+      <div class="explanation"><strong><span class="jp">解説:</span><span class="en">Explanation:</span></strong>
+        <span class="jp">第1段落は以前の買い物、第2段落は百貨店の新しい売り方、第3段落は「The effects reached well beyond commerce」として社会への影響を述べる。3つをまとめているのは C。<br><br>A の比較は書かれていない。B の Boucicaut は、新しい商人の例の1人。D は、1つの商品の利益を小さくした話はあるが、都市全体の物価の話ではない。</span><span class="en">Paragraph 1 shows shopping before the change, paragraph 2 the new methods, and paragraph 3 the social results: "The effects reached well beyond commerce." C covers all three.<br><br>A: the passage makes no such comparison. B: Boucicaut is only one example of the new merchants. D: the stores took a smaller profit on each item, but prices in whole cities are not discussed.</span>
+      </div>
+    </div>
+
+    <div class="q-card" id="card2">
+      <div class="q-num"><span class="jp">設問 2 — 事実問題（情報詳細）</span><span class="en">Question 2 — Factual Information</span></div>
+      <div class="q-text"><span class="jp">文章によれば、百貨店が商品1つあたりの利益を小さくできたのはなぜか。</span><span class="en">According to the passage, why could department stores earn less on each product?</span></div>
+      <div class="answer-row">
+        <span class="answer-tag tag-correct"><span class="jp">正解: D</span><span class="en">Correct: D</span></span>
+        <span class="answer-tag" id="yours2"><span class="jp">あなたの回答: &mdash;</span><span class="en">Your answer: &mdash;</span></span>
+      </div>
+      <div style="margin:10px 0">
+        <div class="option-review" id="opt2A"><span class="label">A</span> <span class="jp">小さな店より店員の給料が低かったから。</span><span class="en">They paid their clerks less than small shops did.</span></div>
+        <div class="option-review" id="opt2B"><span class="label">B</span> <span class="jp">客に返品を認めなかったから。</span><span class="en">They did not allow customers to return goods.</span></div>
+        <div class="option-review" id="opt2C"><span class="label">C</span> <span class="jp">売りやすい商品を専門に扱ったから。</span><span class="en">They specialized in products that were easy to sell.</span></div>
+        <div class="option-review is-correct" id="opt2D"><span class="label">D</span> <span class="jp">商品をとても大量に仕入れたから。 &#10003;</span><span class="en">They bought their stock in very large amounts. &#10003;</span></div>
+      </div>
+      <div class="explanation"><strong><span class="jp">解説:</span><span class="en">Explanation:</span></strong>
+        <span class="jp">第2段落に「Because these stores purchased goods in enormous quantities, they could accept a smaller profit on each item」とある。in enormous quantities を in very large amounts と言い換えた D が正解。<br><br>A の給料の比較はない。B は逆で、「accepted returns」とある。C の専門店は、第1段落の昔の店の特徴。</span><span class="en">Paragraph 2 says, "Because these stores purchased goods in enormous quantities, they could accept a smaller profit on each item." D restates "in enormous quantities."<br><br>A: wages are not compared. B is the opposite, since the stores "accepted returns." C describes the older shops in paragraph 1.</span>
+      </div>
+    </div>
+
+    <div class="q-card" id="card3">
+      <div class="q-num"><span class="jp">設問 3 — 語彙・表現</span><span class="en">Question 3 — Vocabulary in Context</span></div>
+      <div class="q-text"><span class="jp">第2段落の prosper に最も近い意味の語はどれか。</span><span class="en">The word "prosper" in paragraph 2 is closest in meaning to</span></div>
+      <div class="answer-row">
+        <span class="answer-tag tag-correct"><span class="jp">正解: A</span><span class="en">Correct: A</span></span>
+        <span class="answer-tag" id="yours3"><span class="jp">あなたの回答: &mdash;</span><span class="en">Your answer: &mdash;</span></span>
+      </div>
+      <div style="margin:10px 0">
+        <div class="option-review is-correct" id="opt3A"><span class="label">A</span> <span class="jp">成功する &#10003;</span><span class="en">succeed &#10003;</span></div>
+        <div class="option-review" id="opt3B"><span class="label">B</span> <span class="jp">競争する</span><span class="en">compete</span></div>
+        <div class="option-review" id="opt3C"><span class="label">C</span> <span class="jp">宣伝する</span><span class="en">advertise</span></div>
+        <div class="option-review" id="opt3D"><span class="label">D</span> <span class="jp">借りる</span><span class="en">borrow</span></div>
+      </div>
+      <div class="explanation"><strong><span class="jp">解説:</span><span class="en">Explanation:</span></strong>
+        <span class="jp">「利益を小さくしても、それでも（still）〜できた」という流れ。店がうまくいった、という意味なので succeed = A。<br><br>B の compete は「競い合う」で、うまくいったかどうかは分からない。C と D は、大量に仕入れたことの結果としてつながらない。</span><span class="en">The sentence says that the stores could take a smaller profit "and still prosper." "Still" shows that the business went well in spite of this, so the word means "succeed" = A.<br><br>B only means trying to win, not doing well. C and D do not follow from buying in large quantities.</span>
+      </div>
+    </div>
+
+    <div class="q-card" id="card4">
+      <div class="q-num"><span class="jp">設問 4 — 著者の意図</span><span class="en">Question 4 — Rhetorical Purpose</span></div>
+      <div class="q-text"><span class="jp">著者がレストランと読書室に触れているのはなぜか。</span><span class="en">Why does the author mention restaurants and reading rooms?</span></div>
+      <div class="answer-row">
+        <span class="answer-tag tag-correct"><span class="jp">正解: C</span><span class="en">Correct: C</span></span>
+        <span class="answer-tag" id="yours4"><span class="jp">あなたの回答: &mdash;</span><span class="en">Your answer: &mdash;</span></span>
+      </div>
+      <div style="margin:10px 0">
+        <div class="option-review" id="opt4A"><span class="label">A</span> <span class="jp">百貨店の建設に費用がかかった理由を説明するため</span><span class="en">To explain why department stores were costly to build</span></div>
+        <div class="option-review" id="opt4B"><span class="label">B</span> <span class="jp">別々の売り場で売られた商品の例を挙げるため</span><span class="en">To give an example of products sold in separate departments</span></div>
+        <div class="option-review is-correct" id="opt4C"><span class="label">C</span> <span class="jp">店が女性の交流の場でもあったことを示すため &#10003;</span><span class="en">To show that the stores were social spaces for women &#10003;</span></div>
+        <div class="option-review" id="opt4D"><span class="label">D</span> <span class="jp">店員が快適な休憩場所を与えられたことを示すため</span><span class="en">To suggest that clerks were given comfortable places to rest</span></div>
+      </div>
+      <div class="explanation"><strong><span class="jp">解説:</span><span class="en">Explanation:</span></strong>
+        <span class="jp">同じ文の前半に「few public places were considered suitable for a woman on her own」とあり、後半に「a respectable place to meet friends」が続く。女性が過ごせる場所だったことの例なので C。<br><br>A の費用の話はない。B の商品の例は、第2段落の clothing, furniture, and toys。D の店員については、「the hours were long and the rules strict」と、むしろ厳しい面が書かれている。</span><span class="en">The sentence begins with "few public places were considered suitable for a woman on her own" and ends with "a respectable place to meet friends." The rooms are examples of where women could spend time = C.<br><br>A: building costs are not mentioned. B refers to clothing, furniture, and toys in paragraph 2. D: for clerks, the passage mentions only that "the hours were long and the rules strict."</span>
+      </div>
+    </div>
+
+    <div class="q-card" id="card5">
+      <div class="q-num"><span class="jp">設問 5 — 推論</span><span class="en">Question 5 — Inference</span></div>
+      <div class="q-text"><span class="jp">1800年代初めの買い物客について、何が推測できるか。</span><span class="en">What can be inferred about shoppers in the early 1800s?</span></div>
+      <div class="answer-row">
+        <span class="answer-tag tag-correct"><span class="jp">正解: B</span><span class="en">Correct: B</span></span>
+        <span class="answer-tag" id="yours5"><span class="jp">あなたの回答: &mdash;</span><span class="en">Your answer: &mdash;</span></span>
+      </div>
+      <div style="margin:10px 0">
+        <div class="option-review" id="opt5A"><span class="label">A</span> <span class="jp">店の窓を見て、値段を比べられることが多かった。</span><span class="en">They could usually compare prices by looking in shop windows.</span></div>
+        <div class="option-review is-correct" id="opt5B"><span class="label">B</span> <span class="jp">見て回るだけのために店に入ることは少なかった。 &#10003;</span><span class="en">They were unlikely to enter a shop just to look around. &#10003;</span></div>
+        <div class="option-review" id="opt5C"><span class="label">C</span> <span class="jp">いろいろな種類の商品を売る店を好んだ。</span><span class="en">They preferred shops that sold many kinds of products.</span></div>
+        <div class="option-review" id="opt5D"><span class="label">D</span> <span class="jp">気に入らない商品をよく返品した。</span><span class="en">They often returned goods that they did not like.</span></div>
+      </div>
+      <div class="explanation"><strong><span class="jp">解説:</span><span class="en">Explanation:</span></strong>
+        <span class="jp">第1段落の「anyone who stepped inside was generally expected to buy something」と、最後の「Browsing without buying, once considered rude」を合わせる。買わないのに入るのは失礼だったので、見るだけの客は少なかったと考えられる = B。<br><br>A は「prices were rarely displayed」と矛盾。C は、当時の店は1種類の商品が中心だった。D の返品は、後の百貨店の話。</span><span class="en">Combine "anyone who stepped inside was generally expected to buy something" with "Browsing without buying, once considered rude." People would not usually go in just to look = B.<br><br>A contradicts "prices were rarely displayed." C: most shops then sold "a single type of merchandise." D: returns came later, with department stores.</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Passage 2 -->
+  <div class="passage-block">
+    <div class="passage-title"><span class="jp">パッセージ 2</span><span class="en">Passage 2</span>: How Lichens Survive</div>
+
+    <div class="q-card" id="card6">
+      <div class="q-num"><span class="jp">設問 6 — 語彙・表現</span><span class="en">Question 6 — Vocabulary in Context</span></div>
+      <div class="q-text"><span class="jp">第3段落の account に最も近い意味の語はどれか。</span><span class="en">The word "account" in paragraph 3 is closest in meaning to</span></div>
+      <div class="answer-row">
+        <span class="answer-tag tag-correct"><span class="jp">正解: D</span><span class="en">Correct: D</span></span>
+        <span class="answer-tag" id="yours6"><span class="jp">あなたの回答: &mdash;</span><span class="en">Your answer: &mdash;</span></span>
+      </div>
+      <div style="margin:10px 0">
+        <div class="option-review" id="opt6A"><span class="label">A</span> <span class="jp">合意</span><span class="en">agreement</span></div>
+        <div class="option-review" id="opt6B"><span class="label">B</span> <span class="jp">見積もり</span><span class="en">estimate</span></div>
+        <div class="option-review" id="opt6C"><span class="label">C</span> <span class="jp">利点</span><span class="en">advantage</span></div>
+        <div class="option-review is-correct" id="opt6D"><span class="label">D</span> <span class="jp">説明 &#10003;</span><span class="en">description &#10003;</span></div>
+      </div>
+      <div class="explanation"><strong><span class="jp">解説:</span><span class="en">Explanation:</span></strong>
+        <span class="jp">the conventional account of two cooperating species は「2つの種が協力しているという、従来の説明」。教科書がどう述べてきたか、という話なので description = D。<br><br>A の agreement は、cooperating（協力している）から連想しやすい罠。B は数や金額を予想する語。C は、共生の利点の話と混同したもの。</span><span class="en">"The conventional account of two cooperating species" is the usual way of explaining what a lichen is, as textbooks do. The word means "description" = D.<br><br>A is a trap based on "cooperating." B is used for a guess about an amount. C mixes the word up with the benefits of the partnership.</span>
+      </div>
+    </div>
+
+    <div class="q-card" id="card7">
+      <div class="q-num"><span class="jp">設問 7 — 事実問題（情報詳細）</span><span class="en">Question 7 — Factual Information</span></div>
+      <div class="q-text"><span class="jp">文章によれば、地衣類がすぐに水分を失うのはなぜか。</span><span class="en">According to the passage, why do lichens lose water so quickly?</span></div>
+      <div class="answer-row">
+        <span class="answer-tag tag-correct"><span class="jp">正解: A</span><span class="en">Correct: A</span></span>
+        <span class="answer-tag" id="yours7"><span class="jp">あなたの回答: &mdash;</span><span class="en">Your answer: &mdash;</span></span>
+      </div>
+      <div style="margin:10px 0">
+        <div class="option-review is-correct" id="opt7A"><span class="label">A</span> <span class="jp">水を中に保つための表面がないから。 &#10003;</span><span class="en">They lack a surface that would keep water inside. &#10003;</span></div>
+        <div class="option-review" id="opt7B"><span class="label">B</span> <span class="jp">糖を作るのに水のほとんどを使うから。</span><span class="en">They use up most of their water to produce sugars.</span></div>
+        <div class="option-review" id="opt7C"><span class="label">C</span> <span class="jp">霧がめったに出ない場所にしか生えないから。</span><span class="en">They grow only in places where fog is rare.</span></div>
+        <div class="option-review" id="opt7D"><span class="label">D</span> <span class="jp">根を通して水を土に渡すから。</span><span class="en">They pass their water to the soil through their roots.</span></div>
+      </div>
+      <div class="explanation"><strong><span class="jp">解説:</span><span class="en">Explanation:</span></strong>
+        <span class="jp">第2段落に「neither roots nor a waxy coating that retains moisture, so they can dry out within hours」とある。a waxy coating that retains moisture を a surface that would keep water inside と言い換えた A が正解。<br><br>B は書かれていない。C は、「When dew or fog eventually returns」とあり、霧の出る場所にも生える。D は、そもそも根がないので誤り。</span><span class="en">Paragraph 2 says that lichens have "neither roots nor a waxy coating that retains moisture, so they can dry out within hours." A restates the part about the coating.<br><br>B is not mentioned. C does not match "When dew or fog eventually returns." D is wrong because lichens have no roots.</span>
+      </div>
+    </div>
+
+    <div class="q-card" id="card8">
+      <div class="q-num"><span class="jp">設問 8 — 文挿入</span><span class="en">Question 8 — Sentence Insertion</span></div>
+      <div class="q-text"><span class="jp">次の文を入れるのに最も適した位置はどこか。</span><span class="en">Where would the following sentence best fit in the passage?</span><br><em>"Such rapid dehydration would be fatal to most organisms, but a lichen simply becomes dormant."</em></div>
+      <div class="answer-row">
+        <span class="answer-tag tag-correct"><span class="jp">正解: B</span><span class="en">Correct: B</span></span>
+        <span class="answer-tag" id="yours8"><span class="jp">あなたの回答: &mdash;</span><span class="en">Your answer: &mdash;</span></span>
+      </div>
+      <div style="margin:10px 0">
+        <div class="option-review" id="opt8A"><span class="label">A</span> <span class="jp">文1の後（乾燥に耐える力が際立っている）</span><span class="en">After sentence 1 (a striking tolerance of drought)</span></div>
+        <div class="option-review is-correct" id="opt8B"><span class="label">B</span> <span class="jp">文2の後（雨がやむと数時間で乾く） &#10003;</span><span class="en">After sentence 2 (lichens dry out within hours) &#10003;</span></div>
+        <div class="option-review" id="opt8C"><span class="label">C</span> <span class="jp">文3の後（代謝が止まり、何か月も活動しない）</span><span class="en">After sentence 3 (metabolism halts for months)</span></div>
+        <div class="option-review" id="opt8D"><span class="label">D</span> <span class="jp">文4の後（水分が戻ると光合成を再開する）</span><span class="en">After sentence 4 (photosynthesis resumes when moisture returns)</span></div>
+      </div>
+      <div class="explanation"><strong><span class="jp">解説:</span><span class="en">Explanation:</span></strong>
+        <span class="jp">手がかりは2つ。① Such rapid dehydration（このように急な脱水）は、文2の「dry out within hours」を受ける。② 文3の In this suspended state（この活動を止めた状態で）は、挿入文の最後の becomes dormant（休眠する）を受ける。両方がつながるのは B だけ。<br><br><strong>A：</strong>まだ「急に乾く」話が出ていない。<br><strong>C：</strong>文3で休眠中の様子を述べた後に「休眠する」と戻ることになり、順序が逆。<br><strong>D：</strong>文4は水分が戻る話なので、Such rapid dehydration とつながらない。</span><span class="en">There are two clues. (1) "Such rapid dehydration" refers to "dry out within hours" in sentence 2. (2) "In this suspended state" in sentence 3 refers to "becomes dormant" at the end of the new sentence. Only B connects both.<br><br><strong>A:</strong> nothing has been said yet about drying quickly. <strong>C:</strong> sentence 3 already describes the dormant period, so saying afterward that the lichen "becomes dormant" is the wrong order. <strong>D:</strong> sentence 4 is about water returning, not about losing it.</span>
+      </div>
+    </div>
+
+    <div class="q-card" id="card9">
+      <div class="q-num"><span class="jp">設問 9 — 著者の意図</span><span class="en">Question 9 — Rhetorical Purpose</span></div>
+      <div class="q-text"><span class="jp">著者が第3段落で農家（farmer）に触れているのはなぜか。</span><span class="en">Why does the author mention a farmer in paragraph 3?</span></div>
+      <div class="answer-row">
+        <span class="answer-tag tag-correct"><span class="jp">正解: C</span><span class="en">Correct: C</span></span>
+        <span class="answer-tag" id="yours9"><span class="jp">あなたの回答: &mdash;</span><span class="en">Your answer: &mdash;</span></span>
+      </div>
+      <div style="margin:10px 0">
+        <div class="option-review" id="opt9A"><span class="label">A</span> <span class="jp">地衣類を食料として育てられると示すため</span><span class="en">To suggest that lichens could be grown as a source of food</span></div>
+        <div class="option-review" id="opt9B"><span class="label">B</span> <span class="jp">藻類が菌類を害から守る仕組みを説明するため</span><span class="en">To explain how the algae protect the fungus from harm</span></div>
+        <div class="option-review is-correct" id="opt9C"><span class="label">C</span> <span class="jp">一方の相手がより得をしているという見方を紹介するため &#10003;</span><span class="en">To present the view that one partner may benefit more &#10003;</span></div>
+        <div class="option-review" id="opt9D"><span class="label">D</span> <span class="jp">地衣類が一部の地域で作物を傷めると示すため</span><span class="en">To show that lichens damage crops in some regions</span></div>
+      </div>
+      <div class="explanation"><strong><span class="jp">解説:</span><span class="en">Explanation:</span></strong>
+        <span class="jp">直前は、両方に利益があるという教科書の説明。however の後で「compare the fungus to a farmer cultivating a crop」と続き、理由は「the algae often grow more slowly inside the lichen」。菌類が得をし、藻類は損をしている面がある、という見方なので C が正解。<br><br>A と D は、farmer と crop を文字どおりに取ったもの。B は逆で、守る側は菌類（the fungus provides shelter）。</span><span class="en">The sentence before gives the textbook view that both sides gain. After "however," some researchers "compare the fungus to a farmer cultivating a crop," because "the algae often grow more slowly inside the lichen." In this view, the fungus gains more = C.<br><br>A and D take "farmer" and "crop" literally. B reverses the roles: "the fungus provides shelter."</span>
+      </div>
+    </div>
+
+    <div class="q-card" id="card10">
+      <div class="q-num"><span class="jp">設問 10 — 推論</span><span class="en">Question 10 — Inference</span></div>
+      <div class="q-text"><span class="jp">多くの種類の地衣類が工業都市に戻ってきたら、それは何を示す可能性が高いか。</span><span class="en">What would the return of many lichen species to an industrial city most likely indicate?</span></div>
+      <div class="answer-row">
+        <span class="answer-tag tag-correct"><span class="jp">正解: A</span><span class="en">Correct: A</span></span>
+        <span class="answer-tag" id="yours10"><span class="jp">あなたの回答: &mdash;</span><span class="en">Your answer: &mdash;</span></span>
+      </div>
+      <div style="margin:10px 0">
+        <div class="option-review is-correct" id="opt10A"><span class="label">A</span> <span class="jp">都市の空気がきれいになった。 &#10003;</span><span class="en">The air in the city has become cleaner. &#10003;</span></div>
+        <div class="option-review" id="opt10B"><span class="label">B</span> <span class="jp">都市で雨が少なくなり始めた。</span><span class="en">The city has begun to receive less rain.</span></div>
+        <div class="option-review" id="opt10C"><span class="label">C</span> <span class="jp">そこの菌類が新しい相手を見つけた。</span><span class="en">The fungi there have found new partners.</span></div>
+        <div class="option-review" id="opt10D"><span class="label">D</span> <span class="jp">そこの建物が手入れされなくなった。</span><span class="en">The buildings there are no longer maintained.</span></div>
+      </div>
+      <div class="explanation"><strong><span class="jp">解説:</span><span class="en">Explanation:</span></strong>
+        <span class="jp">第3段落によれば、地衣類は空気から直接養分を取るので汚染物質も吸収し、「many species vanished from heavily industrialized cities」。いなくなった原因が汚れた空気なら、戻ってきたのは空気がきれいになったしるし = A。最後の文の indicator（指標）も手がかり。<br><br>B は、乾燥に耐えられるというだけで、戻る理由にはならない。C と D は書かれていない。</span><span class="en">Paragraph 3 says that lichens absorb pollutants from the air and that "many species vanished from heavily industrialized cities." If dirty air made them disappear, their return suggests cleaner air = A. The word "indicator" in the last sentence is another clue.<br><br>B: lichens can survive dry periods, but less rain would not bring them back. C and D are not supported.</span>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<div class="nav-footer">
+  <button class="btn-menu" onclick="location.href='../menu.html'">&larr; Back to Menu</button>
+</div>
+
+<script>
+var correctAnswers = {'1':'C','2':'D','3':'A','4':'C','5':'B','6':'D','7':'A','8':'B','9':'C','10':'A'};
+(function(){
+  var saved = sessionStorage.getItem('training_academic_p12_answers');
+  var answers = saved ? JSON.parse(saved) : {};
+  var score = 0;
+  for(var q in correctAnswers){
+    var userAns = answers[q] || '\u2014';
+    var isCorrect = (userAns === correctAnswers[q]);
+    if(isCorrect) score++;
+    var yoursEl = document.getElementById('yours'+q);
+    if(yoursEl){
+      yoursEl.innerHTML = '<span class="jp">あなたの回答: '+userAns+'</span><span class="en">Your answer: '+userAns+'</span>';
+      yoursEl.className = 'answer-tag tag-yours' + (userAns !== '\u2014' && isCorrect ? ' match' : '');
+    }
+    var card = document.getElementById('card'+q);
+    if(card) card.className = 'q-card ' + (userAns === '\u2014' ? '' : (isCorrect ? 'correct' : 'incorrect'));
+    if(userAns !== '\u2014' && !isCorrect){
+      var w = document.getElementById('opt'+q+userAns);
+      if(w) w.className = 'option-review is-wrong-pick';
+    }
+  }
+  document.getElementById('scoreDisplay').textContent = score+'/10';
+})();
+</script>
+<script src="../../js/auth.js?v=20261231"></script>
+<script>
+(function(){
+  var stored=localStorage.getItem('tck_lang')||'jp';
+  setLang(stored);
+  document.querySelectorAll('[data-lang-btn]').forEach(function(b){b.addEventListener('click',function(){setLang(b.getAttribute('data-lang-btn'));});});
+  function setLang(l){document.body.setAttribute('data-lang',l);document.documentElement.setAttribute('lang',l==='jp'?'ja':'en');localStorage.setItem('tck_lang',l);document.querySelectorAll('[data-lang-btn]').forEach(function(b){b.classList.toggle('active',b.getAttribute('data-lang-btn')===l);});}
+})();
+</script>
+<script defer src="../../js/tm-footer.js?v=20261231"></script>
+</body>
+</html>

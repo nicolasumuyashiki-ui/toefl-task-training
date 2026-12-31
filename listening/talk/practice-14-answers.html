@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- Favicon -->
+<link rel="icon" type="image/png" sizes="32x32" href="../../assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="../../assets/favicon-16.png">
+<link rel="shortcut icon" href="../../assets/favicon.ico">
+<link rel="apple-touch-icon" sizes="180x180" href="../../assets/favicon-180.png">
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Academic Talk Practice 14 — 解答解説">
+<meta property="og:description" content="TCK Reps — task-by-task TOEFL iBT® practice.">
+<meta property="og:image" content="https://apps.tckworkshop.co.jp/toefl-task-training/assets/ogp-card.jpg">
+<meta property="og:site_name" content="TCK Workshop">
+
+<title>Academic Talk Practice 14 — 解答解説</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;background:#f3faf9;color:#1f2d2b;line-height:1.8}
+.header{background:linear-gradient(135deg,#1f2d2b,#35433f);color:#fff;padding:28px 24px;text-align:center}
+.header h1{font-size:1.5em;margin-bottom:4px}
+.header p{font-size:.85em;opacity:.8}
+.score-summary{max-width:880px;margin:24px auto;background:#fff;border-radius:12px;box-shadow:0 2px 12px rgba(0,0,0,.06);padding:24px;text-align:center}
+.score-big{font-size:2.8em;font-weight:700;color:#00796b;margin:8px 0}
+.score-sub{font-size:.85em;color:#4f6f69}
+.score-bar{height:8px;background:#d6ebe6;border-radius:4px;margin:16px auto;max-width:300px}
+.score-bar-fill{height:100%;background:#00796b;border-radius:4px;transition:width .5s}
+.tips-grid{max-width:880px;margin:20px auto;display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.tip-card{background:#fff;border-radius:10px;padding:18px;box-shadow:0 2px 8px rgba(0,0,0,.06);text-align:center}
+.tip-card .icon{font-size:1.6em;margin-bottom:8px}
+.tip-card h3{font-size:.85em;color:#00796b;margin-bottom:6px}
+.tip-card p{font-size:.78em;color:#4f6f69;line-height:1.6}
+.talk-section{max-width:880px;margin:20px auto}
+.talk-header{background:#fff;border-radius:10px 10px 0 0;padding:16px 20px;border-bottom:2px solid #00796b;box-shadow:0 2px 8px rgba(0,0,0,.06)}
+.talk-header h3{font-size:1em;color:#00796b}
+.talk-header p{font-size:.82em;color:#4f6f69;margin-top:4px}
+.script-box{background:#fff;padding:16px 20px;margin-bottom:2px;box-shadow:0 1px 4px rgba(0,0,0,.04)}
+.script-box details{cursor:pointer}
+.script-box summary{font-size:.88em;font-weight:600;color:#00796b;padding:8px 0}
+.script-text{font-size:.82em;color:#4f6f69;line-height:1.8;padding:8px 0}
+.script-text .highlight{background:#fefcbf;padding:1px 4px;border-radius:3px}
+.q-card{background:#fff;border-radius:10px;box-shadow:0 2px 8px rgba(0,0,0,.06);margin-bottom:16px;overflow:hidden}
+.q-header{display:flex;align-items:center;gap:12px;padding:16px 20px;border-bottom:1px solid #d6ebe6}
+.q-num{width:36px;height:36px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.85em;color:#fff;flex-shrink:0}
+.q-num.correct{background:#38a169}
+.q-num.wrong{background:#B85C3C}
+.q-num.skip{background:#a0aec0}
+.q-prompt{font-size:.92em;font-weight:600;flex:1}
+.q-badge{font-size:.72em;padding:3px 10px;border-radius:12px;font-weight:600}
+.q-badge.main-topic{background:#f3faf9;color:#00796b}
+.q-badge.detail{background:#f3faf9;color:#276749}
+.q-badge.purpose{background:#fed7e2;color:#97266d}
+.q-badge.inference{background:#e9d8fd;color:#553c9a}
+.q-badge.not-except{background:#fefcbf;color:#975a16}
+.q-body{padding:16px 20px}
+.q-user{font-size:.85em;margin-bottom:10px;padding:8px 12px;border-radius:6px}
+.q-user.is-correct{background:#f3faf9;color:#004d40}
+.q-user.is-wrong{background:#FDF4F0;color:#8A3E24}
+.q-user.is-skip{background:#f3faf9;color:#4f6f69}
+.options-list{margin:10px 0}
+.opt-row{display:flex;align-items:flex-start;gap:8px;padding:6px 10px;border-radius:6px;font-size:.85em;margin-bottom:4px}
+.opt-row.is-correct{background:#f3faf9;font-weight:600}
+.opt-row.is-wrong-selected{background:#FDF4F0;text-decoration:line-through;color:#B85C3C}
+.opt-label{font-weight:700;min-width:24px}
+.q-explain{background:#f3faf9;border-left:3px solid #00796b;padding:12px 16px;border-radius:0 6px 6px 0;margin-top:10px;font-size:.82em}
+.q-explain strong{color:#00796b}
+.q-hint{margin-top:6px;font-size:.8em;color:#4f6f69;font-style:italic}
+.nav-bottom{max-width:880px;margin:24px auto;text-align:center;padding-bottom:40px}
+.btn-back{display:inline-block;padding:12px 32px;background:#00796b;color:#fff;border:none;border-radius:8px;font-size:.95em;font-weight:600;cursor:pointer;text-decoration:none;margin:0 8px}
+.btn-back:hover{background:#00796b;}
+@media(max-width:640px){.tips-grid{grid-template-columns:1fr}}
+
+/* TCK top nav for answer pages (injected by rebrand script) */
+.top-nav{background:#f3faf9;border-bottom:1px solid #d6ebe6;padding:16px 28px;display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:50}
+.top-nav-left{display:flex;align-items:center;gap:14px}
+.logo-mark{display:inline-flex;align-items:center;gap:8px}
+.logo-dot{width:8px;height:8px;border-radius:50%;background:#00796b}
+.tn-logo{font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;font-size:.72em;font-weight:800;color:#00796b;letter-spacing:.14em;text-transform:uppercase}
+.tn-divider{width:1px;height:16px;background:#e3eceb}
+.tn-title{font-size:.88em;color:#4f6f69;font-weight:500}
+.top-nav-right{display:flex;align-items:center;gap:12px}
+.tck-lang-toggle{display:inline-flex;background:#fff;border:1px solid #d6ebe6;border-radius:999px;padding:3px;font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;font-size:.72em;font-weight:600}
+.tck-lang-toggle button{border:none;background:transparent;padding:5px 12px;border-radius:999px;cursor:pointer;color:#4f6f69;font-family:inherit;font-weight:inherit;letter-spacing:.04em}
+.tck-lang-toggle button.active{background:#00796b;color:#fff}
+.back-pill{display:inline-flex;align-items:center;gap:6px;padding:8px 16px;background:#fff;border:1.5px solid #00796b;border-radius:999px;font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;font-size:.8em;font-weight:600;color:#004d40;text-decoration:none;cursor:pointer;transition:all .15s}
+.back-pill:hover{background:#00796b;color:#fff}
+.page-head-answers{max-width:880px;margin:0 auto;padding:32px 28px 16px}
+.page-head-answers .kicker{font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;font-size:.72em;font-weight:700;color:#00796b;letter-spacing:.16em;text-transform:uppercase;margin-bottom:10px}
+.page-head-answers h1{font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;font-size:2.2em;font-weight:800;color:#0a3d3d;line-height:1.15;letter-spacing:-0.02em;margin-bottom:4px}
+.page-head-answers .sub{font-size:.95em;color:#4f6f69}
+.jp{font-family:Meiryo,Hiragino Sans,Yu Gothic,"Noto Sans JP",sans-serif}
+.en{font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;letter-spacing:-0.005em}
+body[data-lang="jp"] .en{display:none}
+body[data-lang="en"] .jp{display:none}
+
+</style>
+<!-- Start of HubSpot Embed Code --><script type="text/javascript" id="hs-script-loader" async defer src="//js-na2.hs-scripts.com/242729130.js"></script><!-- End of HubSpot Embed Code -->
+<link rel="stylesheet" href="../../css/reps-practice.css?v=20261231">
+</head>
+<body data-lang="jp">
+
+<div class="top-nav" style="background:#f3faf9;border-bottom:1px solid #d6ebe6;padding:10px 28px;display:flex;align-items:center;justify-content:flex-end;position:sticky;top:0;z-index:50"><img class="brand-logo" src="../../assets/tck-logo.png" alt="TCK Workshop" style="height:28px;width:auto;margin-right:auto">
+  <div class="tck-lang-toggle" style="display:inline-flex;background:#fff;border:1px solid #d6ebe6;border-radius:999px;padding:3px;font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;font-size:.72em;font-weight:600">
+    <button type="button" data-lang-btn="jp" class="active" style="border:none;background:#00796b;color:#fff;padding:5px 12px;border-radius:999px;cursor:pointer">日本語</button>
+    <button type="button" data-lang-btn="en" style="border:none;background:transparent;color:#4f6f69;padding:5px 12px;border-radius:999px;cursor:pointer">EN</button>
+  </div>
+</div>
+
+
+<div class="header">
+  <h1><span class="jp">Listen to an Academic Talk — Practice 14 解答解説</span><span class="en">Listen to an Academic Talk — Practice 14 Answers</span></h1>
+  <p>Task Training | Talk 1: The Secret Life of Icebergs | Talk 2: Built to Fail? The Light Bulb Agreement</p>
+</div>
+
+<div class="score-summary">
+  <p class="score-sub"><span class="jp">あなたのスコア</span><span class="en">Your score</span></p>
+  <div class="score-big" id="scoreBig">— / 8</div>
+  <div class="score-bar"><div class="score-bar-fill" id="scoreBar" style="width:0%"></div></div>
+  <p class="score-sub" id="scoreMsg"></p>
+</div>
+
+<div class="tips-grid">
+  <div class="tip-card">
+    <div class="icon">&#9733;</div>
+    <h3><span class="jp">シグナルワードに集中</span><span class="en">Focus on signal words</span></h3>
+    <p><span class="jp">「Today I want to talk about...」「A classic example is...」「However...」が聞こえたら、直後のキーワードだけメモ用紙に書き留めよう（リスニングでは試験官から配られるメモ用紙の使用が認められている）。</span><span class="en">When you hear 'Today I want to talk about...', 'A classic example is...', 'However...', catch it and jot only the keyword that follows on your scratch paper (note-taking on paper is permitted in Listening).</span></p>
+  </div>
+  <div class="tip-card">
+    <div class="icon">&#128221;</div>
+    <h3><span class="jp">ノートはキーワードだけ</span><span class="en">Notes are keywords only</span></h3>
+    <p><span class="jp">全文を書き取ろうとしない。トピック・キーポイント・例・結論を短い単語で記録する。聞くことが最優先。</span><span class="en">Don't try to transcribe everything. Record topic, key points, examples, and conclusion in short words. Listening comes first.</span></p>
+  </div>
+  <div class="tip-card">
+    <div class="icon">&#128269;</div>
+    <h3><span class="jp">NOT問題は消去法</span><span class="en">Solve NOT questions by elimination</span></h3>
+    <p><span class="jp">「NOT mentioned」「EXCEPT」の問題は、本文に言及のある3つを消し、残った1つが正解。メモにチェックを入れると確実。</span><span class="en">For 'NOT mentioned' / 'EXCEPT' questions, cross out the 3 mentioned items; the remaining one is the answer. Adding checkmarks in your notes makes it reliable.</span></p>
+  </div>
+</div>
+
+<!-- ===== Talk 1: The Secret Life of Icebergs ===== -->
+<div class="talk-section">
+  <div class="talk-header">
+    <h3>Talk 1 — The Secret Life of Icebergs (Physical Science)</h3>
+    <p><span class="jp">氷山の知られざる姿 ｜ 話者：教授 ｜ Standard</span><span class="en">Speaker: Professor | Standard</span></p>
+  </div>
+  <div class="script-box">
+    <details>
+      <summary><span class="jp">スクリプトを見る（シグナルワードをハイライト付き）</span><span class="en">View transcript (signal words highlighted)</span></summary>
+      <p style="font-size:.82em;color:#6b7280;margin-bottom:6px;font-style:italic;">Narrator: Listen to part of a talk in an earth science class.</p>
+      <div class="script-text">
+        <span class="highlight">Picture an iceberg.</span> You're probably imagining something silent and lifeless, just a block of ice drifting along. <span class="highlight">In fact,</span> icebergs are noisy, and a surprising number of living things depend on them.<br><br>
+        <span class="highlight">Let's start with</span> where they come from. An iceberg isn't frozen seawater. It's a fragment of a glacier, and a glacier is built from snow that has been compressed for thousands of years. When the front edge of the glacier reaches the ocean, huge chunks snap off. Scientists call this calving, the same word farmers use when a cow gives birth.<br><br>
+        <span class="highlight">Now, about the noise.</span> As the snow turns to ice, tiny bubbles of ancient air get trapped inside. When the ice melts, those bubbles burst, and the water fizzes like a glass of soda. Put a microphone under the surface, and you can hear it clearly.<br><br>
+        <span class="highlight">But what fascinates biologists</span> is what the ice carries. While a glacier slides over land, it scrapes up dust and rock, and that material contains iron. In some parts of the ocean, iron is scarce, and microscopic plants can't flourish without it. As an iceberg melts, it releases iron, almost like fertilizer. The plants multiply, tiny animals arrive to eat them, and fish and seabirds follow.<br><br>
+        <span class="highlight">So the next time</span> you see a photograph of an iceberg, think of a slowly drifting garden. <span class="highlight">On Wednesday,</span> we'll see how researchers follow these giants from space.
+      </div>
+    </details>
+  </div>
+
+  <div class="q-card">
+    <div class="q-header">
+      <div class="q-num correct" id="q1icon">1</div>
+      <div class="q-prompt">What is the talk mainly about?</div>
+      <span class="q-badge main-topic">Main Idea</span>
+    </div>
+    <div class="q-body">
+      <div class="q-user is-correct" id="q1user"></div>
+      <div class="options-list">
+        <div class="opt-row is-correct"><span class="opt-label">(A)</span> The hidden activity in and around icebergs</div>
+        <div class="opt-row"><span class="opt-label">(B)</span> The dangers that drifting icebergs create for ships</div>
+        <div class="opt-row"><span class="opt-label">(C)</span> The reasons why glaciers are becoming smaller</div>
+        <div class="opt-row"><span class="opt-label">(D)</span> The methods scientists use to measure ocean noise</div>
+      </div>
+      <div class="q-explain"><strong><span class="jp">解説：</span><span class="en">Explanation:</span></strong> <span class="jp">冒頭で、氷山は「silent and lifeless（静かで命がない）」と思われがちだが、実は音を出し、多くの生き物が頼っていると述べ、その後で音と生き物の話を順に説明している。両方をまとめた (A) が正解。(B) 船への危険、(C) 氷河が小さくなる理由は出ていない。(D) マイクは、音が聞こえることを示すために一度出るだけ。</span><span class="en">The speaker says that icebergs seem 'silent and lifeless,' but 'in fact' they are noisy and support living things. The talk then explains both points, so (A) is correct. Danger to ships (B) and shrinking glaciers (C) are not mentioned. The microphone (D) appears once, only to show that the sound can be heard.</span></div>
+      <div class="q-hint">🔑 <span class="jp">Main Idea：In fact の後に、話の2本の柱（音・生き物）が予告されている。</span><span class="en">Main Idea: the words after 'In fact' announce the two main points of the talk, noise and life.</span></div>
+    </div>
+  </div>
+
+  <div class="q-card">
+    <div class="q-header">
+      <div class="q-num correct" id="q2icon">2</div>
+      <div class="q-prompt">According to the speaker, what causes the fizzing sound?</div>
+      <span class="q-badge detail">Detail</span>
+    </div>
+    <div class="q-body">
+      <div class="q-user is-correct" id="q2user"></div>
+      <div class="options-list">
+        <div class="opt-row"><span class="opt-label">(A)</span> Large pieces of ice breaking away from a glacier</div>
+        <div class="opt-row"><span class="opt-label">(B)</span> Rocks scraping against the bottom of the ocean</div>
+        <div class="opt-row is-correct"><span class="opt-label">(C)</span> Old air escaping from the ice as it melts</div>
+        <div class="opt-row"><span class="opt-label">(D)</span> Groups of tiny animals feeding under the ice</div>
+      </div>
+      <div class="q-explain"><strong><span class="jp">解説：</span><span class="en">Explanation:</span></strong> <span class="jp">「tiny bubbles of ancient air get trapped inside. When the ice melts, those bubbles burst, and the water fizzes」とある。昔の空気が、氷がとけるときに外へ出る音なので (C) が正解。(A) は calving の説明で、音の原因としては出ていない。(B) 氷河が岩を削るのは陸の上の話。(D) 小さな動物は、植物を食べに集まってくるだけ。</span><span class="en">The speaker says that bubbles of 'ancient air' are trapped in the ice, and 'When the ice melts, those bubbles burst, and the water fizzes.' (C) restates this. (A) describes calving, which is not given as the cause of this sound. In (B), the scraping happens on land. The tiny animals (D) come to eat plants.</span></div>
+      <div class="q-hint">🔑 <span class="jp">Detail：Now, about the noise. が合図。ここから音の話だけになる。</span><span class="en">Detail: 'Now, about the noise' tells you that the explanation of the sound is starting.</span></div>
+    </div>
+  </div>
+
+  <div class="q-card">
+    <div class="q-header">
+      <div class="q-num correct" id="q3icon">3</div>
+      <div class="q-prompt">Why does the speaker mention fertilizer?</div>
+      <span class="q-badge purpose">Purpose</span>
+    </div>
+    <div class="q-body">
+      <div class="q-user is-correct" id="q3user"></div>
+      <div class="options-list">
+        <div class="opt-row"><span class="opt-label">(A)</span> To explain how farms pollute the ocean with iron</div>
+        <div class="opt-row"><span class="opt-label">(B)</span> To propose a way to grow more plants near glaciers</div>
+        <div class="opt-row"><span class="opt-label">(C)</span> To describe a product that is made from glacier dust</div>
+        <div class="opt-row is-correct"><span class="opt-label">(D)</span> To compare the effect of iron to something familiar</div>
+      </div>
+      <div class="q-explain"><strong><span class="jp">解説：</span><span class="en">Explanation:</span></strong> <span class="jp">「it releases iron, almost like fertilizer」とある。畑の肥料のように、鉄が海の植物を増やすという例え（たとえ）なので (D) が正解。(A) 農場による汚染、(B) 植物を育てる提案、(C) 製品の話は出ていない。</span><span class="en">The speaker says that the iceberg 'releases iron, almost like fertilizer.' The comparison with something used on farms makes the effect of iron easy to understand, so (D) is correct. Pollution from farms (A), a plan to grow plants (B), and a product (C) are not mentioned.</span></div>
+      <div class="q-hint">🔑 <span class="jp">Purpose：almost like 〜 は例えのサイン。直後の The plants multiply が、何が似ているのかを示している。</span><span class="en">Purpose: 'almost like ...' signals a comparison. The next words, 'The plants multiply,' show what the two things have in common.</span></div>
+    </div>
+  </div>
+
+  <div class="q-card">
+    <div class="q-header">
+      <div class="q-num correct" id="q4icon">4</div>
+      <div class="q-prompt">What will the class probably learn about on Wednesday?</div>
+      <span class="q-badge inference">Prediction</span>
+    </div>
+    <div class="q-body">
+      <div class="q-user is-correct" id="q4user"></div>
+      <div class="options-list">
+        <div class="opt-row"><span class="opt-label">(A)</span> How seabirds find food in cold regions</div>
+        <div class="opt-row is-correct"><span class="opt-label">(B)</span> How icebergs are tracked from far above</div>
+        <div class="opt-row"><span class="opt-label">(C)</span> What life was like in the ancient ocean</div>
+        <div class="opt-row"><span class="opt-label">(D)</span> Which plants contain the most iron</div>
+      </div>
+      <div class="q-explain"><strong><span class="jp">解説：</span><span class="en">Explanation:</span></strong> <span class="jp">最後に「On Wednesday, we'll see how researchers follow these giants from space」とある。these giants は氷山のこと。follow を tracked、from space を from far above と言い換えた (B) が正解。(A) 海鳥と (D) 植物は今日の話の一部で、次回の予告ではない。(C) 昔の海の生き物の話は出ていない。</span><span class="en">The speaker ends with 'On Wednesday, we'll see how researchers follow these giants from space.' 'These giants' are icebergs, so (B) is correct. Seabirds (A) and plants (D) were part of today's talk, not the next one. Ancient ocean life (C) is not mentioned.</span></div>
+      <div class="q-hint">🔑 <span class="jp">Prediction：話の最後の時の表現（On Wednesday）の後を聞く。these giants が何を指すかも確かめる。</span><span class="en">Prediction: listen for a time expression at the end ('On Wednesday') and make sure you know what 'these giants' refers to.</span></div>
+    </div>
+  </div>
+</div>
+
+<!-- ===== Talk 2: Built to Fail? The Light Bulb Agreement ===== -->
+<div class="talk-section">
+  <div class="talk-header">
+    <h3>Talk 2 — Built to Fail? The Light Bulb Agreement (Business and Economics)</h3>
+    <p><span class="jp">計画的陳腐化と電球メーカーの協定 ｜ 話者：教授 ｜ Harder</span><span class="en">Speaker: Professor | Harder</span></p>
+  </div>
+  <div class="script-box">
+    <details>
+      <summary><span class="jp">スクリプトを見る（シグナルワードをハイライト付き）</span><span class="en">View transcript (signal words highlighted)</span></summary>
+      <p style="font-size:.82em;color:#6b7280;margin-bottom:6px;font-style:italic;">Narrator: Listen to part of a talk in a business class.</p>
+      <div class="script-text">
+        <span class="highlight">Why would a company</span> deliberately make a product that wears out sooner? <span class="highlight">To answer that,</span> let's go back to 1924, when the leading manufacturers of light bulbs negotiated an agreement in Geneva, later known as the Phoebus cartel. A cartel is a group of firms that cooperate instead of competing, usually to keep prices artificially high.<br><br>
+        <span class="highlight">Among other things,</span> the members decided that an ordinary household bulb should last about a thousand hours, even though many bulbs at the time lasted considerably longer. <span class="highlight">And they were serious about it.</span> Factories had to submit samples for testing, and a company whose bulbs proved too durable had to pay a fine.<br><br>
+        <span class="highlight">This is often presented as</span> the classic case of planned obsolescence, which means designing products so that customers will have to replace them prematurely. <span class="highlight">Now, notice</span> that a single firm can't easily do this, because dissatisfied customers would simply switch to a competitor. That's precisely why the manufacturers had to act together.<br><br>
+        <span class="highlight">There's a complication, though.</span> In a traditional bulb, extra durability comes at a price: the light is dimmer, and more electricity is wasted. So the manufacturers could plausibly claim that a thousand hours was a sensible compromise. <span class="highlight">What's harder to defend</span> is the fines. If shorter life were genuinely better for consumers, why penalize anyone for offering an alternative? <span class="highlight">So when you hear</span> that a phone or a printer was built to fail, ask two questions. What did the customer gain in exchange? And was there any real competition?
+      </div>
+    </details>
+  </div>
+
+  <div class="q-card">
+    <div class="q-header">
+      <div class="q-num correct" id="q5icon">5</div>
+      <div class="q-prompt">What is the main point of the talk?</div>
+      <span class="q-badge main-topic">Main Idea</span>
+    </div>
+    <div class="q-body">
+      <div class="q-user is-correct" id="q5user"></div>
+      <div class="options-list">
+        <div class="opt-row"><span class="opt-label">(A)</span> Most electronic products today are designed to break quickly</div>
+        <div class="opt-row"><span class="opt-label">(B)</span> Cooperation between manufacturers usually leads to better products</div>
+        <div class="opt-row is-correct"><span class="opt-label">(C)</span> A famous case of planned obsolescence is less simple than it seems</div>
+        <div class="opt-row"><span class="opt-label">(D)</span> Customers in the past cared little about the life of a bulb</div>
+      </div>
+      <div class="q-explain"><strong><span class="jp">解説：</span><span class="en">Explanation:</span></strong> <span class="jp">電球の協定は計画的陳腐化の「classic case（代表例）」とされるが、「There's a complication, though」と続き、短い寿命にも利点があったこと、それでも罰金は説明しにくいことを述べている。単純には決められない、という (C) が正解。(A) 今の製品については、問いかけ方をすすめているだけ。(B) 協力の目的は、値段を高く保つことだと説明している。(D) 客は不満なら別の会社に移ると言っているので逆。</span><span class="en">The light bulb agreement is called 'the classic case,' but the speaker adds, 'There's a complication, though.' A short life had some advantages, yet the fines are hard to defend. So the case is not simple = (C). For today's products, the speaker only suggests questions to ask (A). The goal of a cartel is usually to keep prices high, not to improve products (B). Customers would switch if they were dissatisfied, so (D) does not fit.</span></div>
+      <div class="q-hint">🔑 <span class="jp">Main Idea：This is often presented as 〜（よくこう言われる）の後に、There's a complication, though. と来る。この切り返しの後が話し手の主張。</span><span class="en">Main Idea: 'This is often presented as ...' gives the common view, and 'There's a complication, though' introduces the speaker's own point.</span></div>
+    </div>
+  </div>
+
+  <div class="q-card">
+    <div class="q-header">
+      <div class="q-num correct" id="q6icon">6</div>
+      <div class="q-prompt">What happened to a company if its bulbs lasted too long?</div>
+      <span class="q-badge detail">Detail</span>
+    </div>
+    <div class="q-body">
+      <div class="q-user is-correct" id="q6user"></div>
+      <div class="options-list">
+        <div class="opt-row"><span class="opt-label">(A)</span> It was forced to leave the group.</div>
+        <div class="opt-row is-correct"><span class="opt-label">(B)</span> It was charged money as a penalty.</div>
+        <div class="opt-row"><span class="opt-label">(C)</span> It had to lower the price of its bulbs.</div>
+        <div class="opt-row"><span class="opt-label">(D)</span> It had to share its designs with others.</div>
+      </div>
+      <div class="q-explain"><strong><span class="jp">解説：</span><span class="en">Explanation:</span></strong> <span class="jp">「a company whose bulbs proved too durable had to pay a fine」とある。fine（罰金）を money as a penalty と言い換えた (B) が正解。(A) 協定から外される、(C) 値下げ、(D) 設計を教えるという話は出ていない。</span><span class="en">The speaker says that 'a company whose bulbs proved too durable had to pay a fine.' (B) restates 'fine' as 'money as a penalty.' Leaving the group (A), lower prices (C), and shared designs (D) are not mentioned.</span></div>
+      <div class="q-hint">🔑 <span class="jp">Detail：And they were serious about it. は、この後に厳しい規則の例が来るという合図。この fine は「元気な」ではなく「罰金」。</span><span class="en">Detail: 'And they were serious about it' signals that examples of strict rules are coming. Here 'fine' is a noun meaning a penalty.</span></div>
+    </div>
+  </div>
+
+  <div class="q-card">
+    <div class="q-header">
+      <div class="q-num correct" id="q7icon">7</div>
+      <div class="q-prompt">According to the speaker, why would it be difficult for one firm to shorten the life of its products?</div>
+      <span class="q-badge detail">Detail</span>
+    </div>
+    <div class="q-body">
+      <div class="q-user is-correct" id="q7user"></div>
+      <div class="options-list">
+        <div class="opt-row is-correct"><span class="opt-label">(A)</span> Its buyers would turn to other companies.</div>
+        <div class="opt-row"><span class="opt-label">(B)</span> Its engineers would refuse to do the work.</div>
+        <div class="opt-row"><span class="opt-label">(C)</span> Its factories would need costly new machines.</div>
+        <div class="opt-row"><span class="opt-label">(D)</span> Its samples would not pass the safety tests.</div>
+      </div>
+      <div class="q-explain"><strong><span class="jp">解説：</span><span class="en">Explanation:</span></strong> <span class="jp">「a single firm can't easily do this, because dissatisfied customers would simply switch to a competitor」とある。switch to a competitor を turn to other companies と言い換えた (A) が正解。(B) 技術者、(C) 新しい機械は出ていない。(D) の samples は、電球の寿命を調べるためのもので、安全の試験ではない。</span><span class="en">The speaker says, 'a single firm can't easily do this, because dissatisfied customers would simply switch to a competitor.' (A) restates this. Engineers (B) and new machines (C) are not mentioned. The samples (D) were tested for how long they lasted, not for safety.</span></div>
+      <div class="q-hint">🔑 <span class="jp">Detail：because の後が答え。続く That's precisely why 〜 は、だから全社で協力した、という結論。</span><span class="en">Detail: the answer follows 'because'. 'That's precisely why ...' then explains why all the firms acted together.</span></div>
+    </div>
+  </div>
+
+  <div class="q-card">
+    <div class="q-header">
+      <div class="q-num correct" id="q8icon">8</div>
+      <div class="q-prompt">What does the speaker imply about the fines?</div>
+      <span class="q-badge inference">Inference</span>
+    </div>
+    <div class="q-body">
+      <div class="q-user is-correct" id="q8user"></div>
+      <div class="options-list">
+        <div class="opt-row"><span class="opt-label">(A)</span> They were too small to change what the factories did</div>
+        <div class="opt-row"><span class="opt-label">(B)</span> They were necessary to keep the light bright enough</div>
+        <div class="opt-row"><span class="opt-label">(C)</span> They have been exaggerated by writers in recent years</div>
+        <div class="opt-row is-correct"><span class="opt-label">(D)</span> They suggest that helping customers was not the real goal</div>
+      </div>
+      <div class="q-explain"><strong><span class="jp">解説：</span><span class="en">Explanation:</span></strong> <span class="jp">「What's harder to defend is the fines」と言い、「If shorter life were genuinely better for consumers, why penalize anyone for offering an alternative?」と問いかけている。本当に客のためなら罰する必要はない、つまり目的は別にあった、という意味なので (D) が正解。(A) 罰金の額は述べられていない。(B) 明るさは寿命を短くする理由で、罰金の理由ではない。(C) 書き手の話は出ていない。</span><span class="en">The speaker says the fines are 'harder to defend' and asks, 'If shorter life were genuinely better for consumers, why penalize anyone for offering an alternative?' This implies that the firms were not really acting for their customers = (D). The size of the fines is not mentioned (A). Brightness could explain the shorter life, but not the fines (B). Writers are never discussed (C).</span></div>
+      <div class="q-hint">🔑 <span class="jp">Inference：この why 〜? は答えを求める質問ではなく、話し手の意見。「罰する理由はないはずだ」と読みかえる。</span><span class="en">Inference: this 'why ...?' is not a real question. It expresses the speaker's opinion that there was no good reason for the punishment.</span></div>
+    </div>
+  </div>
+</div>
+
+<div class="nav-bottom">
+  <a class="btn-back" href="practice-14.html"><span class="jp">← もう一度解く</span><span class="en">← Try again</span></a>
+  <a class="btn-back" href="../menu.html" style="background:#0a3d3d;color:#fff;border-color:#1f2d2b"><span class="jp">メニューに戻る</span><span class="en">Back to menu</span></a>
+</div>
+
+<script src="../../js/auth.js?v=20261231"></script>
+<script>if(typeof Auth!=='undefined'){Auth.require();}</script>
+<script>if(typeof __i18n==='undefined'){window.__i18n=function(jp,en){return (localStorage.getItem('tck_lang')||'jp')==='en'?en:jp;};}</script>
+<script>
+const labels = ['A','B','C','D'];
+const totalQ = 8;
+// Correct answers: Q1=B(1), Q2=A(0), Q3=D(3), Q4=C(2), Q5=B(1), Q6=A(0), Q7=C(2), Q8=D(3)
+const correctAnswers = [0, 2, 3, 1, 2, 1, 0, 3];
+
+function render(){
+  const stored = JSON.parse(sessionStorage.getItem('talkPractice14Answers')||'null');
+  let correct = 0, answered = 0;
+  if(stored && Array.isArray(stored)){
+    for(let i=0;i<totalQ;i++){
+      const userAns = stored[i];
+      const isCorrect = userAns === correctAnswers[i];
+      const isSkip = userAns === null || userAns === undefined;
+      if(!isSkip) answered++;
+      if(isCorrect) correct++;
+      const icon = document.getElementById('q'+(i+1)+'icon');
+      const user = document.getElementById('q'+(i+1)+'user');
+      if(isSkip){ icon.className='q-num skip'; user.className='q-user is-skip'; user.textContent=__i18n('⏱️ 未回答（タイムアウト）','⏱️ Not answered (timeout)'); }
+      else if(isCorrect){ icon.className='q-num correct'; user.className='q-user is-correct'; user.textContent=__i18n('✅ 正解！ あなたの回答: (','✅ Correct! Your answer: (')+labels[userAns]+')'; }
+      else { icon.className='q-num wrong'; user.className='q-user is-wrong'; user.textContent=__i18n('❌ あなたの回答: (','❌ Your answer: (')+labels[userAns]+__i18n(') → 正解: (',') → Correct: (')+labels[correctAnswers[i]]+')'; }
+    }
+    document.getElementById('scoreBig').textContent = correct + ' / ' + totalQ;
+    document.getElementById('scoreBar').style.width = (correct/totalQ*100)+'%';
+    const pct = Math.round(correct/totalQ*100);
+    var __lang=(localStorage.getItem('tck_lang')||'jp');
+    var msgJp = pct >= 75 ? '素晴らしい！🎉' : pct >= 50 ? 'いい調子！' : '復習して次に活かそう💪';
+    var msgEn = pct >= 75 ? 'Excellent! 🎉' : pct >= 50 ? 'Good pace!' : 'Review and use it next time 💪';
+    let msg = __lang==='en' ? msgEn : msgJp;
+    var __pctLabel = __lang==='en' ? '% correct — ' : '% 正答率 — ';
+    document.getElementById('scoreMsg').textContent = pct + __pctLabel + msg;
+  } else {
+    document.getElementById('scoreBig').textContent = '— / ' + totalQ;
+    document.getElementById('scoreMsg').innerHTML = '<span class="jp">問題を先に解いてからこのページを見ると、スコアが表示されます</span>'+'<span class="en">Complete the practice first to see your score.</span>';
+    for(let i=1;i<=totalQ;i++) document.getElementById('q'+i+'user').style.display='none';
+  }
+}
+render();
+</script>
+
+<script>
+(function(){
+  var stored=localStorage.getItem('tck_lang')||'jp';
+  setLang(stored);
+  document.querySelectorAll('[data-lang-btn]').forEach(function(b){b.addEventListener('click',function(){setLang(b.getAttribute('data-lang-btn'));});});
+  function setLang(l){document.body.setAttribute('data-lang',l);document.documentElement.setAttribute('lang',l==='jp'?'ja':'en');localStorage.setItem('tck_lang',l);document.querySelectorAll('[data-lang-btn]').forEach(function(b){b.classList.toggle('active',b.getAttribute('data-lang-btn')===l);});}
+})();
+</script>
+
+<script defer src="../../js/tm-footer.js?v=20261231"></script>
+</body>
+</html>

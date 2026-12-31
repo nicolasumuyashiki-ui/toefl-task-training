@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- Favicon -->
+<link rel="icon" type="image/png" sizes="32x32" href="../../assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="../../assets/favicon-16.png">
+<link rel="shortcut icon" href="../../assets/favicon.ico">
+<link rel="apple-touch-icon" sizes="180x180" href="../../assets/favicon-180.png">
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Academic Talk Practice 18 — 解答解説">
+<meta property="og:description" content="TCK Reps — task-by-task TOEFL iBT® practice.">
+<meta property="og:image" content="https://apps.tckworkshop.co.jp/toefl-task-training/assets/ogp-card.jpg">
+<meta property="og:site_name" content="TCK Workshop">
+
+<title>Academic Talk Practice 18 — 解答解説</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;background:#f3faf9;color:#1f2d2b;line-height:1.8}
+.header{background:linear-gradient(135deg,#1f2d2b,#35433f);color:#fff;padding:28px 24px;text-align:center}
+.header h1{font-size:1.5em;margin-bottom:4px}
+.header p{font-size:.85em;opacity:.8}
+.score-summary{max-width:880px;margin:24px auto;background:#fff;border-radius:12px;box-shadow:0 2px 12px rgba(0,0,0,.06);padding:24px;text-align:center}
+.score-big{font-size:2.8em;font-weight:700;color:#00796b;margin:8px 0}
+.score-sub{font-size:.85em;color:#4f6f69}
+.score-bar{height:8px;background:#d6ebe6;border-radius:4px;margin:16px auto;max-width:300px}
+.score-bar-fill{height:100%;background:#00796b;border-radius:4px;transition:width .5s}
+.tips-grid{max-width:880px;margin:20px auto;display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.tip-card{background:#fff;border-radius:10px;padding:18px;box-shadow:0 2px 8px rgba(0,0,0,.06);text-align:center}
+.tip-card .icon{font-size:1.6em;margin-bottom:8px}
+.tip-card h3{font-size:.85em;color:#00796b;margin-bottom:6px}
+.tip-card p{font-size:.78em;color:#4f6f69;line-height:1.6}
+.talk-section{max-width:880px;margin:20px auto}
+.talk-header{background:#fff;border-radius:10px 10px 0 0;padding:16px 20px;border-bottom:2px solid #00796b;box-shadow:0 2px 8px rgba(0,0,0,.06)}
+.talk-header h3{font-size:1em;color:#00796b}
+.talk-header p{font-size:.82em;color:#4f6f69;margin-top:4px}
+.script-box{background:#fff;padding:16px 20px;margin-bottom:2px;box-shadow:0 1px 4px rgba(0,0,0,.04)}
+.script-box details{cursor:pointer}
+.script-box summary{font-size:.88em;font-weight:600;color:#00796b;padding:8px 0}
+.script-text{font-size:.82em;color:#4f6f69;line-height:1.8;padding:8px 0}
+.script-text .highlight{background:#fefcbf;padding:1px 4px;border-radius:3px}
+.q-card{background:#fff;border-radius:10px;box-shadow:0 2px 8px rgba(0,0,0,.06);margin-bottom:16px;overflow:hidden}
+.q-header{display:flex;align-items:center;gap:12px;padding:16px 20px;border-bottom:1px solid #d6ebe6}
+.q-num{width:36px;height:36px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.85em;color:#fff;flex-shrink:0}
+.q-num.correct{background:#38a169}
+.q-num.wrong{background:#B85C3C}
+.q-num.skip{background:#a0aec0}
+.q-prompt{font-size:.92em;font-weight:600;flex:1}
+.q-badge{font-size:.72em;padding:3px 10px;border-radius:12px;font-weight:600}
+.q-badge.main-topic{background:#f3faf9;color:#00796b}
+.q-badge.detail{background:#f3faf9;color:#276749}
+.q-badge.purpose{background:#fed7e2;color:#97266d}
+.q-badge.inference{background:#e9d8fd;color:#553c9a}
+.q-badge.not-except{background:#fefcbf;color:#975a16}
+.q-body{padding:16px 20px}
+.q-user{font-size:.85em;margin-bottom:10px;padding:8px 12px;border-radius:6px}
+.q-user.is-correct{background:#f3faf9;color:#004d40}
+.q-user.is-wrong{background:#FDF4F0;color:#8A3E24}
+.q-user.is-skip{background:#f3faf9;color:#4f6f69}
+.options-list{margin:10px 0}
+.opt-row{display:flex;align-items:flex-start;gap:8px;padding:6px 10px;border-radius:6px;font-size:.85em;margin-bottom:4px}
+.opt-row.is-correct{background:#f3faf9;font-weight:600}
+.opt-row.is-wrong-selected{background:#FDF4F0;text-decoration:line-through;color:#B85C3C}
+.opt-label{font-weight:700;min-width:24px}
+.q-explain{background:#f3faf9;border-left:3px solid #00796b;padding:12px 16px;border-radius:0 6px 6px 0;margin-top:10px;font-size:.82em}
+.q-explain strong{color:#00796b}
+.q-hint{margin-top:6px;font-size:.8em;color:#4f6f69;font-style:italic}
+.nav-bottom{max-width:880px;margin:24px auto;text-align:center;padding-bottom:40px}
+.btn-back{display:inline-block;padding:12px 32px;background:#00796b;color:#fff;border:none;border-radius:8px;font-size:.95em;font-weight:600;cursor:pointer;text-decoration:none;margin:0 8px}
+.btn-back:hover{background:#00796b;}
+@media(max-width:640px){.tips-grid{grid-template-columns:1fr}}
+
+/* TCK top nav for answer pages (injected by rebrand script) */
+.top-nav{background:#f3faf9;border-bottom:1px solid #d6ebe6;padding:16px 28px;display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:50}
+.top-nav-left{display:flex;align-items:center;gap:14px}
+.logo-mark{display:inline-flex;align-items:center;gap:8px}
+.logo-dot{width:8px;height:8px;border-radius:50%;background:#00796b}
+.tn-logo{font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;font-size:.72em;font-weight:800;color:#00796b;letter-spacing:.14em;text-transform:uppercase}
+.tn-divider{width:1px;height:16px;background:#e3eceb}
+.tn-title{font-size:.88em;color:#4f6f69;font-weight:500}
+.top-nav-right{display:flex;align-items:center;gap:12px}
+.tck-lang-toggle{display:inline-flex;background:#fff;border:1px solid #d6ebe6;border-radius:999px;padding:3px;font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;font-size:.72em;font-weight:600}
+.tck-lang-toggle button{border:none;background:transparent;padding:5px 12px;border-radius:999px;cursor:pointer;color:#4f6f69;font-family:inherit;font-weight:inherit;letter-spacing:.04em}
+.tck-lang-toggle button.active{background:#00796b;color:#fff}
+.back-pill{display:inline-flex;align-items:center;gap:6px;padding:8px 16px;background:#fff;border:1.5px solid #00796b;border-radius:999px;font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;font-size:.8em;font-weight:600;color:#004d40;text-decoration:none;cursor:pointer;transition:all .15s}
+.back-pill:hover{background:#00796b;color:#fff}
+.page-head-answers{max-width:880px;margin:0 auto;padding:32px 28px 16px}
+.page-head-answers .kicker{font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;font-size:.72em;font-weight:700;color:#00796b;letter-spacing:.16em;text-transform:uppercase;margin-bottom:10px}
+.page-head-answers h1{font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;font-size:2.2em;font-weight:800;color:#0a3d3d;line-height:1.15;letter-spacing:-0.02em;margin-bottom:4px}
+.page-head-answers .sub{font-size:.95em;color:#4f6f69}
+.jp{font-family:Meiryo,Hiragino Sans,Yu Gothic,"Noto Sans JP",sans-serif}
+.en{font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;letter-spacing:-0.005em}
+body[data-lang="jp"] .en{display:none}
+body[data-lang="en"] .jp{display:none}
+
+</style>
+<!-- Start of HubSpot Embed Code --><script type="text/javascript" id="hs-script-loader" async defer src="//js-na2.hs-scripts.com/242729130.js"></script><!-- End of HubSpot Embed Code -->
+<link rel="stylesheet" href="../../css/reps-practice.css?v=20261231">
+</head>
+<body data-lang="jp">
+
+<div class="top-nav" style="background:#f3faf9;border-bottom:1px solid #d6ebe6;padding:10px 28px;display:flex;align-items:center;justify-content:flex-end;position:sticky;top:0;z-index:50"><img class="brand-logo" src="../../assets/tck-logo.png" alt="TCK Workshop" style="height:28px;width:auto;margin-right:auto">
+  <div class="tck-lang-toggle" style="display:inline-flex;background:#fff;border:1px solid #d6ebe6;border-radius:999px;padding:3px;font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;font-size:.72em;font-weight:600">
+    <button type="button" data-lang-btn="jp" class="active" style="border:none;background:#00796b;color:#fff;padding:5px 12px;border-radius:999px;cursor:pointer">日本語</button>
+    <button type="button" data-lang-btn="en" style="border:none;background:transparent;color:#4f6f69;padding:5px 12px;border-radius:999px;cursor:pointer">EN</button>
+  </div>
+</div>
+
+
+<div class="header">
+  <h1><span class="jp">Listen to an Academic Talk — Practice 18 解答解説</span><span class="en">Listen to an Academic Talk — Practice 18 Answers</span></h1>
+  <p>Task Training | Talk 1: Quilts as Family Records | Talk 2: Warning Colors and Clever Copies: Mimicry</p>
+</div>
+
+<div class="score-summary">
+  <p class="score-sub"><span class="jp">あなたのスコア</span><span class="en">Your score</span></p>
+  <div class="score-big" id="scoreBig">— / 8</div>
+  <div class="score-bar"><div class="score-bar-fill" id="scoreBar" style="width:0%"></div></div>
+  <p class="score-sub" id="scoreMsg"></p>
+</div>
+
+<div class="tips-grid">
+  <div class="tip-card">
+    <div class="icon">&#9733;</div>
+    <h3><span class="jp">シグナルワードに集中</span><span class="en">Focus on signal words</span></h3>
+    <p><span class="jp">「Today I want to talk about...」「A classic example is...」「However...」が聞こえたら、直後のキーワードだけメモ用紙に書き留めよう（リスニングでは試験官から配られるメモ用紙の使用が認められている）。</span><span class="en">When you hear 'Today I want to talk about...', 'A classic example is...', 'However...', catch it and jot only the keyword that follows on your scratch paper (note-taking on paper is permitted in Listening).</span></p>
+  </div>
+  <div class="tip-card">
+    <div class="icon">&#128221;</div>
+    <h3><span class="jp">ノートはキーワードだけ</span><span class="en">Notes are keywords only</span></h3>
+    <p><span class="jp">全文を書き取ろうとしない。トピック・キーポイント・例・結論を短い単語で記録する。聞くことが最優先。</span><span class="en">Don't try to transcribe everything. Record topic, key points, examples, and conclusion in short words. Listening comes first.</span></p>
+  </div>
+  <div class="tip-card">
+    <div class="icon">&#128269;</div>
+    <h3><span class="jp">NOT問題は消去法</span><span class="en">Solve NOT questions by elimination</span></h3>
+    <p><span class="jp">「NOT mentioned」「EXCEPT」の問題は、本文に言及のある3つを消し、残った1つが正解。メモにチェックを入れると確実。</span><span class="en">For 'NOT mentioned' / 'EXCEPT' questions, cross out the 3 mentioned items; the remaining one is the answer. Adding checkmarks in your notes makes it reliable.</span></p>
+  </div>
+</div>
+
+<!-- ===== Talk 1: Quilts as Family Records ===== -->
+<div class="talk-section">
+  <div class="talk-header">
+    <h3>Talk 1 — Quilts as Family Records (Art)</h3>
+    <p><span class="jp">キルト：布に残された家族の記録 ｜ 話者：教授 ｜ Standard</span><span class="en">Speaker: Professor | Standard</span></p>
+  </div>
+  <div class="script-box">
+    <details>
+      <summary><span class="jp">スクリプトを見る（シグナルワードをハイライト付き）</span><span class="en">View transcript (signal words highlighted)</span></summary>
+      <p style="font-size:.82em;color:#6b7280;margin-bottom:6px;font-style:italic;">Narrator: Listen to part of a talk in an art history class.</p>
+      <div class="script-text">
+        <span class="highlight">What would you take</span> if you were leaving home for good and had room for only one trunk? For many American women in the eighteen forties, the answer included a quilt. <span class="highlight">And not simply because</span> it was warm.<br><br>
+        <span class="highlight">A quilt, remember,</span> is like a sandwich made of fabric. There's a decorated top, a soft filling, and a plain backing, all stitched together. The top was often assembled from scraps, and those scraps came from somewhere. A blue square might be a father's worn-out shirt. A bit of lace might come from a wedding dress. So the cloth itself preserved pieces of family life.<br><br>
+        <span class="highlight">Some quilts went further</span> and recorded names. In a friendship quilt, each person sewed one block and signed it, in ink or in thread. It was often a farewell gift for someone moving far away.<br><br>
+        <span class="highlight">My favorite example</span> is the work of Harriet Powers, who was born into slavery in Georgia. In the late eighteen hundreds, she stitched Bible stories, and even a famous meteor shower, into her picture quilts. When she sold one of them, she explained every panel to the buyer, who wrote down what she said. <span class="highlight">Without those notes,</span> we'd be guessing at much of its meaning today.<br><br>
+        <span class="highlight">So historians now treat</span> quilts as documents, not merely decoration. <span class="highlight">For Thursday,</span> bring in a photo of an object that your own family has kept, and be ready to tell us what it records.
+      </div>
+    </details>
+  </div>
+
+  <div class="q-card">
+    <div class="q-header">
+      <div class="q-num correct" id="q1icon">1</div>
+      <div class="q-prompt">What is the talk mainly about?</div>
+      <span class="q-badge main-topic">Main Idea</span>
+    </div>
+    <div class="q-body">
+      <div class="q-user is-correct" id="q1user"></div>
+      <div class="options-list">
+        <div class="opt-row"><span class="opt-label">(A)</span> Why sewing became a popular hobby in America</div>
+        <div class="opt-row is-correct"><span class="opt-label">(B)</span> How quilts preserve information about people's lives</div>
+        <div class="opt-row"><span class="opt-label">(C)</span> How quilts were made warmer over the years</div>
+        <div class="opt-row"><span class="opt-label">(D)</span> What travelers packed for long journeys</div>
+      </div>
+      <div class="q-explain"><strong><span class="jp">解説：</span><span class="en">Explanation:</span></strong> <span class="jp">服の切れ端、署名、絵で表した物語という3つの例を通して、キルトが人の生活を記録していることを述べ、最後に「historians now treat quilts as documents, not merely decoration」とまとめている。(B) が正解。(A) 趣味としての広まりは話していない。(C) 暖かさは「not simply because it was warm」と、主題ではないことが示されている。(D) 荷物の話は導入だけ。</span><span class="en">Through scraps of clothing, signatures, and picture stories, the speaker shows that quilts hold records, and concludes that 'historians now treat quilts as documents, not merely decoration.' (B) is correct. Sewing as a hobby (A) is not discussed. 'Not simply because it was warm' tells you that warmth (C) is not the point. Packing a trunk (D) only opens the talk.</span></div>
+      <div class="q-hint">🔑 <span class="jp">Main Idea：最後の段落の So の後がまとめの文。documents（記録）と decoration（飾り）の対比をつかむ。</span><span class="en">Main Idea: the conclusion follows 'So' in the last paragraph. Notice the contrast between 'documents' and 'decoration'.</span></div>
+    </div>
+  </div>
+
+  <div class="q-card">
+    <div class="q-header">
+      <div class="q-num correct" id="q2icon">2</div>
+      <div class="q-prompt">What was special about a friendship quilt?</div>
+      <span class="q-badge detail">Detail</span>
+    </div>
+    <div class="q-body">
+      <div class="q-user is-correct" id="q2user"></div>
+      <div class="options-list">
+        <div class="opt-row"><span class="opt-label">(A)</span> It was sewn from the clothes of a single person.</div>
+        <div class="opt-row"><span class="opt-label">(B)</span> It showed scenes from the history of a town.</div>
+        <div class="opt-row is-correct"><span class="opt-label">(C)</span> It carried the names of the people who made it.</div>
+        <div class="opt-row"><span class="opt-label">(D)</span> It was given to couples on their wedding day.</div>
+      </div>
+      <div class="q-explain"><strong><span class="jp">解説：</span><span class="en">Explanation:</span></strong> <span class="jp">「each person sewed one block and signed it」とある。signed（署名した）を carried the names と言い換えた (C) が正解。(A) 服の切れ端は、キルト全般の説明に出てくる話。(B) 場面を絵にしたのは Harriet Powers のキルト。(D) 贈る相手は「someone moving far away（遠くへ引っ越す人）」で、結婚する人ではない。</span><span class="en">The speaker says that 'each person sewed one block and signed it.' (C) restates 'signed' as 'carried the names'. Pieces of old clothes (A) belong to the general description of quilts. Scenes (B) belong to the quilts of Harriet Powers. The gift was for 'someone moving far away', not for a wedding (D).</span></div>
+      <div class="q-hint">🔑 <span class="jp">Detail：In a friendship quilt, の直後が説明。前後の種類のキルトの特徴と混ぜないこと。</span><span class="en">Detail: the description follows 'In a friendship quilt'. Do not mix it with the other kinds of quilts in the talk.</span></div>
+    </div>
+  </div>
+
+  <div class="q-card">
+    <div class="q-header">
+      <div class="q-num correct" id="q3icon">3</div>
+      <div class="q-prompt">Why does the speaker mention the buyer's notes?</div>
+      <span class="q-badge purpose">Purpose</span>
+    </div>
+    <div class="q-body">
+      <div class="q-user is-correct" id="q3user"></div>
+      <div class="options-list">
+        <div class="opt-row is-correct"><span class="opt-label">(A)</span> To explain how the quilt's meaning is known today</div>
+        <div class="opt-row"><span class="opt-label">(B)</span> To show that the quilt was sold at a high price</div>
+        <div class="opt-row"><span class="opt-label">(C)</span> To suggest that the buyer changed the design</div>
+        <div class="opt-row"><span class="opt-label">(D)</span> To describe how other people learned to make quilts</div>
+      </div>
+      <div class="q-explain"><strong><span class="jp">解説：</span><span class="en">Explanation:</span></strong> <span class="jp">買った人が Powers の説明を書き留めたと述べた後、「Without those notes, we'd be guessing at much of its meaning today（あの記録がなければ、意味の多くは推測するしかない）」と続く。記録があるから意味が分かる、ということなので (A) が正解。(B) 値段は述べていない。(C) デザインは Powers のもの。(D) 作り方を教えた話はない。</span><span class="en">After saying that the buyer wrote down the explanation, the speaker adds, 'Without those notes, we'd be guessing at much of its meaning today.' The notes are the reason we understand it, so (A) is correct. The price (B) is not given. The design was Powers's own (C). Teaching others (D) is not mentioned.</span></div>
+      <div class="q-hint">🔑 <span class="jp">Purpose：Without 〜, we'd … は「〜がなければ…だろう」という仮定。実際には記録があるので、意味が分かっている。</span><span class="en">Purpose: 'Without those notes, we'd be ...' imagines the opposite situation. In reality the notes exist, so the meaning is known.</span></div>
+    </div>
+  </div>
+
+  <div class="q-card">
+    <div class="q-header">
+      <div class="q-num correct" id="q4icon">4</div>
+      <div class="q-prompt">What will the students probably do on Thursday?</div>
+      <span class="q-badge inference">Prediction</span>
+    </div>
+    <div class="q-body">
+      <div class="q-user is-correct" id="q4user"></div>
+      <div class="options-list">
+        <div class="opt-row"><span class="opt-label">(A)</span> Visit a museum that displays old quilts</div>
+        <div class="opt-row"><span class="opt-label">(B)</span> Sew one block for a quilt made by the class</div>
+        <div class="opt-row"><span class="opt-label">(C)</span> Write about an event from the eighteen forties</div>
+        <div class="opt-row is-correct"><span class="opt-label">(D)</span> Talk about something kept by their relatives</div>
+      </div>
+      <div class="q-explain"><strong><span class="jp">解説：</span><span class="en">Explanation:</span></strong> <span class="jp">最後に「bring in a photo of an object that your own family has kept, and be ready to tell us what it records」とある。家族が取っておいた物の写真を見せて話すので、(D) が正解。family を relatives、tell us を talk about と言い換えている。(A) 見学、(B) 縫う作業、(C) 文章を書く課題は出ていない。</span><span class="en">The speaker ends with 'bring in a photo of an object that your own family has kept, and be ready to tell us what it records.' (D) restates 'family' as 'relatives' and 'tell us' as 'talk about'. A visit (A), sewing (B), and a writing task (C) are not mentioned.</span></div>
+      <div class="q-hint">🔑 <span class="jp">Prediction：For Thursday, の後に続く動詞（bring in / be ready to tell）を聞き取る。</span><span class="en">Prediction: listen for the verbs after 'For Thursday': 'bring in' and 'be ready to tell'.</span></div>
+    </div>
+  </div>
+</div>
+
+<!-- ===== Talk 2: Warning Colors and Clever Copies: Mimicry ===== -->
+<div class="talk-section">
+  <div class="talk-header">
+    <h3>Talk 2 — Warning Colors and Clever Copies: Mimicry (Life Science)</h3>
+    <p><span class="jp">警告色と擬態：まねをする生き物 ｜ 話者：教授 ｜ Harder</span><span class="en">Speaker: Professor | Harder</span></p>
+  </div>
+  <div class="script-box">
+    <details>
+      <summary><span class="jp">スクリプトを見る（シグナルワードをハイライト付き）</span><span class="en">View transcript (signal words highlighted)</span></summary>
+      <p style="font-size:.82em;color:#6b7280;margin-bottom:6px;font-style:italic;">Narrator: Listen to part of a talk in an ecology class.</p>
+      <div class="script-text">
+        <span class="highlight">Here's a puzzle.</span> Most insects survive by being difficult to see. So why would a butterfly advertise itself in brilliant orange and black? <span class="highlight">It looks like</span> an invitation to be eaten.<br><br>
+        <span class="highlight">In fact, it's the opposite.</span> Many brightly colored insects contain bitter or poisonous chemicals. A young bird that swallows one feels sick, associates the pattern with that experience, and avoids it afterward. Biologists call this warning coloration, and it benefits both sides: the bird is spared another unpleasant meal, and the insect is left in peace.<br><br>
+        <span class="highlight">But any signal can be</span> copied. In the eighteen sixties, the naturalist Henry Walter Bates, who had spent years in the Amazon, reported that certain harmless butterflies closely resembled distasteful ones. These imitators enjoy the protection without producing any poison themselves. <span class="highlight">There's a catch, though.</span> If the imitators become too numerous, birds discover that the pattern frequently means a tasty snack, and the warning loses its value.<br><br>
+        <span class="highlight">Then came a further twist.</span> Fritz Müller realized that two species that are both poisonous may also evolve the same appearance. Why bother? Because predators then have only one pattern to learn, so each species loses fewer individuals while the lesson is being taught. <span class="highlight">Consider</span> the viceroy butterfly. For decades, textbooks presented it as a harmless copy of the monarch. Then experiments published in the early nineteen nineties indicated that birds find the viceroy unpleasant as well. <span class="highlight">So the classic example</span> of deception may actually be closer to cooperation.
+      </div>
+    </details>
+  </div>
+
+  <div class="q-card">
+    <div class="q-header">
+      <div class="q-num correct" id="q5icon">5</div>
+      <div class="q-prompt">What is the talk mainly about?</div>
+      <span class="q-badge main-topic">Main Idea</span>
+    </div>
+    <div class="q-body">
+      <div class="q-user is-correct" id="q5user"></div>
+      <div class="options-list">
+        <div class="opt-row"><span class="opt-label">(A)</span> Why most insects are difficult for birds to see</div>
+        <div class="opt-row"><span class="opt-label">(B)</span> How butterflies in the Amazon developed new poisons</div>
+        <div class="opt-row"><span class="opt-label">(C)</span> Why young birds learn faster than adult birds</div>
+        <div class="opt-row is-correct"><span class="opt-label">(D)</span> How shared color patterns help insects avoid being eaten</div>
+      </div>
+      <div class="q-explain"><strong><span class="jp">解説：</span><span class="en">Explanation:</span></strong> <span class="jp">派手な色が「まずい」という合図になること、無害な種がその合図をまねること、毒のある種どうしが同じ模様を持つことを順に述べている。どれも、同じ模様が身を守るのに役立つという話なので (D) が正解。(A) 見つかりにくい虫は、話のきっかけとして出るだけ。(B) 毒がどうできたかは述べていない。(C) 大人の鳥との比較はない。</span><span class="en">The speaker explains bright colors as a warning, then harmless species that copy the warning, and finally poisonous species that share one pattern. In every case, a shared pattern protects insects, so (D) is correct. Insects that are hard to see (A) are only the starting point. How poisons developed (B) and a comparison with adult birds (C) are not discussed.</span></div>
+      <div class="q-hint">🔑 <span class="jp">Main Idea：But any signal can be copied. と Then came a further twist. で話が2回広がる。3つの部分に共通することを選ぶ。</span><span class="en">Main Idea: the talk grows twice, at 'But any signal can be copied' and 'Then came a further twist.' Choose what all three parts have in common.</span></div>
+    </div>
+  </div>
+
+  <div class="q-card">
+    <div class="q-header">
+      <div class="q-num correct" id="q6icon">6</div>
+      <div class="q-prompt">According to the speaker, what happens when harmless imitators become too common?</div>
+      <span class="q-badge detail">Detail</span>
+    </div>
+    <div class="q-body">
+      <div class="q-user is-correct" id="q6user"></div>
+      <div class="options-list">
+        <div class="opt-row"><span class="opt-label">(A)</span> The poisonous species begins to change its colors.</div>
+        <div class="opt-row is-correct"><span class="opt-label">(B)</span> The pattern no longer keeps birds away effectively.</div>
+        <div class="opt-row"><span class="opt-label">(C)</span> The birds move to areas with more insects.</div>
+        <div class="opt-row"><span class="opt-label">(D)</span> The imitators start to produce their own poison.</div>
+      </div>
+      <div class="q-explain"><strong><span class="jp">解説：</span><span class="en">Explanation:</span></strong> <span class="jp">「If the imitators become too numerous, birds discover that the pattern frequently means a tasty snack, and the warning loses its value」とある。警告の価値がなくなることを、no longer keeps birds away effectively と言い換えた (B) が正解。(A) 色の変化と (C) 鳥の移動は述べていない。(D) まねをする種は「without producing any poison themselves」とあり、後で毒を作るとも言っていない。</span><span class="en">The speaker says, 'If the imitators become too numerous, birds discover that the pattern frequently means a tasty snack, and the warning loses its value.' (B) restates this. Changing colors (A) and birds moving away (C) are not mentioned. The imitators live 'without producing any poison themselves', and nothing suggests that this changes (D).</span></div>
+      <div class="q-hint">🔑 <span class="jp">Detail：There's a catch, though.（ただし、落とし穴がある）が、弱点の説明が始まるサイン。設問の common は numerous の言い換え。</span><span class="en">Detail: 'There's a catch, though' introduces the weak point. 'Common' in the question restates 'numerous'.</span></div>
+    </div>
+  </div>
+
+  <div class="q-card">
+    <div class="q-header">
+      <div class="q-num correct" id="q7icon">7</div>
+      <div class="q-prompt">What can be inferred about two poisonous species that look alike?</div>
+      <span class="q-badge inference">Inference</span>
+    </div>
+    <div class="q-body">
+      <div class="q-user is-correct" id="q7user"></div>
+      <div class="options-list">
+        <div class="opt-row is-correct"><span class="opt-label">(A)</span> An attack on one of them can help protect the other.</div>
+        <div class="opt-row"><span class="opt-label">(B)</span> One of them must have lost its poison over time.</div>
+        <div class="opt-row"><span class="opt-label">(C)</span> They usually compete for the same type of food.</div>
+        <div class="opt-row"><span class="opt-label">(D)</span> They are more visible to predators than other pairs.</div>
+      </div>
+      <div class="q-explain"><strong><span class="jp">解説：</span><span class="en">Explanation:</span></strong> <span class="jp">「predators then have only one pattern to learn, so each species loses fewer individuals while the lesson is being taught」とある。鳥が一方を食べて模様を覚えれば、同じ模様のもう一方も避けられる、ということなので (A) が正解。(B) 毒を失ったという話はなく、both poisonous とある。(C) 食べ物の競争と (D) 見つかりやすさの比較は述べていない。</span><span class="en">The speaker says that 'predators then have only one pattern to learn, so each species loses fewer individuals while the lesson is being taught.' A bird that tries one species will avoid the other too, so (A) is correct. Both species are poisonous, which rules out (B). Competition for food (C) and being easier to see than other pairs (D) are not mentioned.</span></div>
+      <div class="q-hint">🔑 <span class="jp">Inference：Why bother?（なぜわざわざ？）と自分で問いかけ、Because の後で答えている。only one pattern to learn から、だれが得をするのかを考える。</span><span class="en">Inference: the speaker asks 'Why bother?' and answers with 'Because'. Think about who gains when there is 'only one pattern to learn'.</span></div>
+    </div>
+  </div>
+
+  <div class="q-card">
+    <div class="q-header">
+      <div class="q-num correct" id="q8icon">8</div>
+      <div class="q-prompt">Why does the speaker discuss the viceroy butterfly?</div>
+      <span class="q-badge purpose">Purpose</span>
+    </div>
+    <div class="q-body">
+      <div class="q-user is-correct" id="q8user"></div>
+      <div class="options-list">
+        <div class="opt-row"><span class="opt-label">(A)</span> To give an example of an insect that hides well</div>
+        <div class="opt-row"><span class="opt-label">(B)</span> To prove that Bates misunderstood butterflies in the Amazon</div>
+        <div class="opt-row is-correct"><span class="opt-label">(C)</span> To show how new evidence changed the view of a known case</div>
+        <div class="opt-row"><span class="opt-label">(D)</span> To explain why monarchs are becoming less common</div>
+      </div>
+      <div class="q-explain"><strong><span class="jp">解説：</span><span class="en">Explanation:</span></strong> <span class="jp">「For decades, textbooks presented it as a harmless copy of the monarch」の後、実験で viceroy も鳥にとってまずいと分かったと続く。新しい証拠で、有名な例の見方が変わったことを示しているので (C) が正解。(A) viceroy は目立つ色の例。(B) Bates がアマゾンで調べた話が否定されたわけではない。(D) 数の減少は述べていない。</span><span class="en">'For decades, textbooks presented it as a harmless copy of the monarch,' but later experiments indicated that birds dislike the viceroy as well. The example shows a well-known case being seen in a new way, so (C) is correct. The viceroy is brightly colored, not hidden (A). Bates's work in the Amazon is not rejected (B). A fall in monarch numbers (D) is not mentioned.</span></div>
+      <div class="q-hint">🔑 <span class="jp">Purpose：For decades（長い間）→ Then experiments 〜 indicated（その後、実験が示した）という、昔の考えと新しい考えの対比をつかむ。</span><span class="en">Purpose: follow the contrast between the old view ('For decades') and the new one ('Then experiments ... indicated').</span></div>
+    </div>
+  </div>
+</div>
+
+<div class="nav-bottom">
+  <a class="btn-back" href="practice-18.html"><span class="jp">← もう一度解く</span><span class="en">← Try again</span></a>
+  <a class="btn-back" href="../menu.html" style="background:#0a3d3d;color:#fff;border-color:#1f2d2b"><span class="jp">メニューに戻る</span><span class="en">Back to menu</span></a>
+</div>
+
+<script src="../../js/auth.js?v=20261231"></script>
+<script>if(typeof Auth!=='undefined'){Auth.require();}</script>
+<script>if(typeof __i18n==='undefined'){window.__i18n=function(jp,en){return (localStorage.getItem('tck_lang')||'jp')==='en'?en:jp;};}</script>
+<script>
+const labels = ['A','B','C','D'];
+const totalQ = 8;
+// Correct answers: Q1=B(1), Q2=A(0), Q3=D(3), Q4=C(2), Q5=B(1), Q6=A(0), Q7=C(2), Q8=D(3)
+const correctAnswers = [1, 2, 0, 3, 3, 1, 0, 2];
+
+function render(){
+  const stored = JSON.parse(sessionStorage.getItem('talkPractice18Answers')||'null');
+  let correct = 0, answered = 0;
+  if(stored && Array.isArray(stored)){
+    for(let i=0;i<totalQ;i++){
+      const userAns = stored[i];
+      const isCorrect = userAns === correctAnswers[i];
+      const isSkip = userAns === null || userAns === undefined;
+      if(!isSkip) answered++;
+      if(isCorrect) correct++;
+      const icon = document.getElementById('q'+(i+1)+'icon');
+      const user = document.getElementById('q'+(i+1)+'user');
+      if(isSkip){ icon.className='q-num skip'; user.className='q-user is-skip'; user.textContent=__i18n('⏱️ 未回答（タイムアウト）','⏱️ Not answered (timeout)'); }
+      else if(isCorrect){ icon.className='q-num correct'; user.className='q-user is-correct'; user.textContent=__i18n('✅ 正解！ あなたの回答: (','✅ Correct! Your answer: (')+labels[userAns]+')'; }
+      else { icon.className='q-num wrong'; user.className='q-user is-wrong'; user.textContent=__i18n('❌ あなたの回答: (','❌ Your answer: (')+labels[userAns]+__i18n(') → 正解: (',') → Correct: (')+labels[correctAnswers[i]]+')'; }
+    }
+    document.getElementById('scoreBig').textContent = correct + ' / ' + totalQ;
+    document.getElementById('scoreBar').style.width = (correct/totalQ*100)+'%';
+    const pct = Math.round(correct/totalQ*100);
+    var __lang=(localStorage.getItem('tck_lang')||'jp');
+    var msgJp = pct >= 75 ? '素晴らしい！🎉' : pct >= 50 ? 'いい調子！' : '復習して次に活かそう💪';
+    var msgEn = pct >= 75 ? 'Excellent! 🎉' : pct >= 50 ? 'Good pace!' : 'Review and use it next time 💪';
+    let msg = __lang==='en' ? msgEn : msgJp;
+    var __pctLabel = __lang==='en' ? '% correct — ' : '% 正答率 — ';
+    document.getElementById('scoreMsg').textContent = pct + __pctLabel + msg;
+  } else {
+    document.getElementById('scoreBig').textContent = '— / ' + totalQ;
+    document.getElementById('scoreMsg').innerHTML = '<span class="jp">問題を先に解いてからこのページを見ると、スコアが表示されます</span>'+'<span class="en">Complete the practice first to see your score.</span>';
+    for(let i=1;i<=totalQ;i++) document.getElementById('q'+i+'user').style.display='none';
+  }
+}
+render();
+</script>
+
+<script>
+(function(){
+  var stored=localStorage.getItem('tck_lang')||'jp';
+  setLang(stored);
+  document.querySelectorAll('[data-lang-btn]').forEach(function(b){b.addEventListener('click',function(){setLang(b.getAttribute('data-lang-btn'));});});
+  function setLang(l){document.body.setAttribute('data-lang',l);document.documentElement.setAttribute('lang',l==='jp'?'ja':'en');localStorage.setItem('tck_lang',l);document.querySelectorAll('[data-lang-btn]').forEach(function(b){b.classList.toggle('active',b.getAttribute('data-lang-btn')===l);});}
+})();
+</script>
+
+<script defer src="../../js/tm-footer.js?v=20261231"></script>
+</body>
+</html>

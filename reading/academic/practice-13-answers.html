@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- Favicon -->
+<link rel="icon" type="image/png" sizes="32x32" href="../../assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="../../assets/favicon-16.png">
+<link rel="shortcut icon" href="../../assets/favicon.ico">
+<link rel="apple-touch-icon" sizes="180x180" href="../../assets/favicon-180.png">
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="TOEFL iBT® - Academic Passage: Practice 13 — Answers &amp; Explanations">
+<meta property="og:description" content="TCK Reps — task-by-task TOEFL iBT® practice.">
+<meta property="og:image" content="https://apps.tckworkshop.co.jp/toefl-task-training/assets/ogp-card.jpg">
+<meta property="og:site_name" content="TCK Workshop">
+
+<title>TOEFL iBT® - Academic Passage: Practice 13 — Answers &amp; Explanations</title>
+<link rel="stylesheet" href="../../css/common.css?v=20261231">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;background:#f3faf9;min-height:100vh;color:#1f2d2b;line-height:1.7}
+.answers-header{background:#0a3d3d;color:#fff;padding:20px 28px;text-align:center}
+.answers-header h1{font-size:1.2em;font-weight:600;margin-bottom:4px}
+.answers-header p{font-size:.9em;color:rgba(255,255,255,.7)}
+.score-banner{background:#d6ebe6;border-bottom:1px solid #d6ebe6;padding:20px 28px;text-align:center}
+.score-big{font-size:2.2em;font-weight:700;color:#00796b}
+.score-label{font-size:.9em;color:#4f6f69;margin-top:4px}
+.answers-body{max-width:780px;margin:0 auto;padding:28px 20px 100px}
+.passage-block{margin-bottom:36px}
+.passage-title-bar{font-size:1.05em;font-weight:700;color:#1f2d2b;padding:12px 0;border-bottom:2px solid #d6ebe6;margin-bottom:20px}
+.passage-type-badge{display:inline-block;background:#0a3d3d;color:#fff;font-size:.75em;font-weight:600;padding:3px 10px;border-radius:10px;margin-left:8px;vertical-align:middle}
+.q-card{background:#fff;border:1px solid #d6ebe6;border-radius:10px;padding:20px;margin-bottom:16px;box-shadow:0 1px 3px rgba(0,0,0,.04)}
+.q-card.correct{border-left:4px solid #48bb78}
+.q-card.incorrect{border-left:4px solid #B85C3C}
+.q-num{font-weight:700;color:#00796b;margin-bottom:8px;font-size:.95em}
+.q-text{font-weight:600;margin-bottom:14px;font-size:.93em;line-height:1.6}
+.answer-row{display:flex;gap:16px;margin-bottom:10px;font-size:.9em;flex-wrap:wrap}
+.answer-tag{padding:4px 12px;border-radius:6px;font-weight:600;font-size:.85em}
+.tag-correct{background:#9fbdb7;color:#276749}
+.tag-yours{background:#F3DDD4;color:#8A3E24}
+.tag-yours.match{background:#9fbdb7;color:#276749}
+.explanation{background:#f3faf9;border-radius:8px;padding:14px 16px;margin-top:12px;font-size:.88em;line-height:1.65;color:#4f6f69}
+.explanation strong{color:#1f2d2b}
+.option-review{font-size:.88em;padding:6px 0;color:#4f6f69;display:flex;gap:8px}
+.option-review .label{font-weight:600;min-width:22px;color:#4f6f69}
+.option-review.is-correct .label{color:#276749}
+.option-review.is-correct{color:#276749;font-weight:500}
+.option-review.is-wrong-pick{color:#B85C3C;text-decoration:line-through;opacity:.7}
+
+/* TIPS */
+.tips-section{margin-top:8px;margin-bottom:36px}
+.tips-title{font-size:1.1em;font-weight:700;color:#1f2d2b;padding:14px 0;border-bottom:2px solid #d6ebe6;margin-bottom:20px}
+.tip-card{background:#fff;border:1px solid #d6ebe6;border-radius:10px;padding:20px;margin-bottom:14px;box-shadow:0 1px 3px rgba(0,0,0,.04)}
+.tip-card-title{font-weight:700;font-size:.95em;margin-bottom:10px;display:flex;align-items:center;gap:8px}
+.tip-num{background:#0a3d3d;color:#fff;width:24px;height:24px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font-size:.75em;flex-shrink:0}
+.tip-card-body{font-size:.88em;line-height:1.65;color:#4f6f69}
+.tip-card-body strong{color:#1f2d2b}
+.tip-card-body code{background:#d6ebe6;padding:2px 6px;border-radius:3px;font-size:.9em;color:#00796b}
+.tip-example{background:#fffff0;border:1px solid #f3d98a;border-radius:6px;padding:10px 14px;margin-top:10px;font-size:.85em;color:#5c4400;line-height:1.5}
+.tip-warn{background:#FDF4F0;border:1px solid #feb2b2;border-radius:6px;padding:10px 14px;margin-top:10px;font-size:.85em;color:#8A3E24;line-height:1.5}
+.paraphrase-box{background:#f3faf9;border:1px solid #9ae6b4;border-radius:6px;padding:10px 14px;margin-top:10px;font-size:.85em;color:#276749;line-height:1.5}
+
+.nav-footer{position:fixed;bottom:0;left:0;right:0;background:#fff;border-top:1px solid #d6ebe6;padding:14px 24px;display:flex;justify-content:center;gap:12px;z-index:100}
+.btn-menu{display:inline-flex;align-items:center;gap:8px;padding:12px 32px;font-size:.95em;font-family:inherit;font-weight:600;border:none;border-radius:8px;cursor:pointer;color:#fff;background:#0a3d3d;transition:all .2s}
+.btn-menu:hover{background:#35433f}
+
+/* TCK top nav for answer pages (injected by rebrand script) */
+.top-nav{background:#f3faf9;border-bottom:1px solid #d6ebe6;padding:16px 28px;display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:50}
+.top-nav-left{display:flex;align-items:center;gap:14px}
+.logo-mark{display:inline-flex;align-items:center;gap:8px}
+.logo-dot{width:8px;height:8px;border-radius:50%;background:#00796b}
+.tn-logo{font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;font-size:.72em;font-weight:800;color:#00796b;letter-spacing:.14em;text-transform:uppercase}
+.tn-divider{width:1px;height:16px;background:#e3eceb}
+.tn-title{font-size:.88em;color:#4f6f69;font-weight:500}
+.top-nav-right{display:flex;align-items:center;gap:12px}
+.tck-lang-toggle{display:inline-flex;background:#fff;border:1px solid #d6ebe6;border-radius:999px;padding:3px;font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;font-size:.72em;font-weight:600}
+.tck-lang-toggle button{border:none;background:transparent;padding:5px 12px;border-radius:999px;cursor:pointer;color:#4f6f69;font-family:inherit;font-weight:inherit;letter-spacing:.04em}
+.tck-lang-toggle button.active{background:#00796b;color:#fff}
+.back-pill{display:inline-flex;align-items:center;gap:6px;padding:8px 16px;background:#fff;border:1.5px solid #00796b;border-radius:999px;font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;font-size:.8em;font-weight:600;color:#004d40;text-decoration:none;cursor:pointer;transition:all .15s}
+.back-pill:hover{background:#00796b;color:#fff}
+.page-head-answers{max-width:880px;margin:0 auto;padding:32px 28px 16px}
+.page-head-answers .kicker{font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;font-size:.72em;font-weight:700;color:#00796b;letter-spacing:.16em;text-transform:uppercase;margin-bottom:10px}
+.page-head-answers h1{font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;font-size:2.2em;font-weight:800;color:#0a3d3d;line-height:1.15;letter-spacing:-0.02em;margin-bottom:4px}
+.page-head-answers .sub{font-size:.95em;color:#4f6f69}
+.jp{font-family:Meiryo,Hiragino Sans,Yu Gothic,"Noto Sans JP",sans-serif}
+.en{font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;letter-spacing:-0.005em}
+body[data-lang="jp"] .en{display:none}
+body[data-lang="en"] .jp{display:none}
+
+</style>
+<!-- Start of HubSpot Embed Code --><script type="text/javascript" id="hs-script-loader" async defer src="//js-na2.hs-scripts.com/242729130.js"></script><!-- End of HubSpot Embed Code -->
+<link rel="stylesheet" href="../../css/reps-practice.css?v=20261231">
+</head>
+<body data-lang="jp">
+
+<div class="top-nav">
+  <div class="top-nav-left">
+    <img class="brand-logo" src="../../assets/tck-logo.png" alt="TCK Workshop" style="height:28px;width:auto;margin-right:12px"><div class="logo-mark"><span class="logo-dot"></span><span class="tn-logo">TCK Workshop</span></div>
+    <span class="tn-divider"></span>
+    <span class="tn-title jp">解答・解説</span><span class="tn-title en">Answers &amp; Explanations</span>
+  </div>
+  <div class="top-nav-right">
+    <div class="tck-lang-toggle">
+      <button type="button" data-lang-btn="jp" class="active">日本語</button>
+      <button type="button" data-lang-btn="en">EN</button>
+    </div>
+    <a class="back-pill" href="../menu.html"><span>←</span><span class="jp">メニュー</span><span class="en">Menu</span></a>
+  </div>
+</div>
+<div class="page-head-answers">
+  <div class="kicker">Read an Academic Passage · Practice 13</div>
+  <h1>Answers</h1>
+  <p class="sub"><span class="jp">正解と解説、戦略 Tips。</span><span class="en">Answer key, explanations, and strategy tips.</span></p>
+</div>
+
+<div class="score-banner">
+  <div class="score-big" id="scoreDisplay">&ndash;/10</div>
+  <div class="score-label"><span class="jp">あなたのスコア (Q1〜Q10)</span><span class="en">Your Score (Q1&ndash;Q10)</span></div>
+</div>
+
+<div class="answers-body">
+
+  <!-- TIPS -->
+  <div class="tips-section">
+    <div class="tips-title"><span class="jp">Academic Reading 攻略 Tips</span><span class="en">Academic Reading Strategy Tips</span></div>
+
+    <div class="tip-card">
+      <div class="tip-card-title"><span class="tip-num">1</span> <span class="jp">しくみの説明は「順番」で整理する</span><span class="en">Processes: put the steps in order</span></div>
+      <div class="tip-card-body">
+        <span class="jp">自然現象の文章では、<strong>始まり → 途中 → 結果</strong>を短くメモすると、原因を聞く設問に答えやすい。</span><span class="en">For a natural process, note <strong>the start, the middle, and the result</strong>. This makes "why" questions easier.</span>
+        <div class="tip-example"><span class="jp"><strong>Q2:</strong> 風で砂がたまる → 斜面が急になりすぎる → 反対側へすべり落ちる。すべる直接の原因は「急な斜面」。</span><span class="en"><strong>Q2:</strong> Sand piles up &rarr; the slope gets too steep &rarr; sand slides down. The direct cause is the steep slope.</span></div>
+      </div>
+    </div>
+
+    <div class="tip-card">
+      <div class="tip-card-title"><span class="tip-num">2</span> <span class="jp">even though の後ろは「対比」を作るためにある</span><span class="en">"Even though" sets up a contrast</span></div>
+      <div class="tip-card-body">
+        <span class="jp">even though がある文では、<strong>2つの内容のずれ</strong>が著者の言いたいこと。片方だけを読んで選ばないようにする。</span><span class="en">In a sentence with "even though," the point is <strong>the gap between the two parts</strong>. Do not choose an answer from one half only.</span>
+        <div class="tip-example"><span class="jp"><strong>Q4:</strong> 「砂丘全体は前に進む」⇔「1粒は少ししか動かない」。小さな動きの積み重ねだと分かる。</span><span class="en"><strong>Q4:</strong> The whole dune moves forward, but each grain goes only a little way: many small steps.</span></div>
+      </div>
+    </div>
+
+    <div class="tip-card">
+      <div class="tip-card-title"><span class="tip-num">3</span> <span class="jp">文挿入は「first」と「then」をペアで考える</span><span class="en">Sentence insertion: pair "first" with "then"</span></div>
+      <div class="tip-card-body">
+        <span class="jp">順番を表す語は、<strong>前後の文と組になる</strong>。さらに、次の文が「すでに起きたこと」として扱っている内容がないかを見る。</span><span class="en">Order words <strong>work in pairs across sentences</strong>. Also ask what the next sentence treats as something that has already happened.</span>
+        <div class="tip-example"><span class="jp"><strong>Q8:</strong> 次の文の「then」と「those who had improved」は、先にだれかが良くなっていないと成り立たない。</span><span class="en"><strong>Q8:</strong> "then" and "those who had improved" in the next sentence need an earlier step in which someone got better.</span></div>
+      </div>
+    </div>
+
+    <div class="tip-card">
+      <div class="tip-card-title"><span class="tip-num">4</span> <span class="jp">推論の設問では「言い切り」に注意する</span><span class="en">Inference: be careful with absolute wording</span></div>
+      <div class="tip-card-body">
+        <span class="jp"><strong>only / entirely / anywhere</strong> などの強い語がある選択肢は、本文に例外が書かれていないかを確認する。</span><span class="en">If an option uses <strong>only, entirely, or anywhere</strong>, look for an exception in the passage.</span>
+        <div class="tip-warn"><span class="jp"><strong>Q10の罠:</strong> 「本物だと信じたときだけ効く」は、中身を知らされていても効果があったという研究と合わない。</span><span class="en"><strong>Trap in Q10:</strong> "only by believing the pill was real" conflicts with the studies in which people knew what they were taking.</span></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Passage 1 -->
+  <div class="passage-block">
+    <div class="passage-title"><span class="jp">パッセージ 1</span><span class="en">Passage 1</span>: Why Sand Dunes Move</div>
+
+    <div class="q-card" id="card1">
+      <div class="q-num"><span class="jp">設問 1 — 主旨</span><span class="en">Question 1 — Main Idea</span></div>
+      <div class="q-text"><span class="jp">この文章は主に何について述べているか。</span><span class="en">What is the passage mainly about?</span></div>
+      <div class="answer-row">
+        <span class="answer-tag tag-correct"><span class="jp">正解: B</span><span class="en">Correct: B</span></span>
+        <span class="answer-tag" id="yours1"><span class="jp">あなたの回答: &mdash;</span><span class="en">Your answer: &mdash;</span></span>
+      </div>
+      <div style="margin:10px 0">
+        <div class="option-review" id="opt1A"><span class="label">A</span> <span class="jp">砂漠によって砂丘の大きさが違う理由</span><span class="en">Why some deserts have larger dunes than others</span></div>
+        <div class="option-review is-correct" id="opt1B"><span class="label">B</span> <span class="jp">風によって砂丘全体の位置が変わるしくみ &#10003;</span><span class="en">How wind causes entire dunes to change position &#10003;</span></div>
+        <div class="option-review" id="opt1C"><span class="label">C</span> <span class="jp">乾燥地帯の人々による砂の利用法</span><span class="en">How people in dry regions make use of sand</span></div>
+        <div class="option-review" id="opt1D"><span class="label">D</span> <span class="jp">風で最も運ばれやすい砂の種類</span><span class="en">What kinds of sand are most easily lifted by wind</span></div>
+      </div>
+      <div class="explanation"><strong><span class="jp">解説:</span><span class="en">Explanation:</span></strong>
+        <span class="jp">第1段落で「many dunes are constantly on the move」と述べ、第2段落で風が砂丘を動かすしくみ、第3段落でその影響と対策を説明している。全体に合うのは B。<br><br>A の大きさの違いの理由は書かれていない。C は、人々は砂を利用するのではなく防いでいる。D の砂の種類の比較は出てこない。</span><span class="en">Paragraph 1 says that "many dunes are constantly on the move," paragraph 2 explains how wind does this, and paragraph 3 covers the effects and what people do about them. B fits the whole passage.<br><br>A: the passage does not explain why dune sizes differ between deserts. C: people try to keep sand away, not use it. D: types of sand are not compared.</span>
+      </div>
+    </div>
+
+    <div class="q-card" id="card2">
+      <div class="q-num"><span class="jp">設問 2 — 事実問題（情報詳細）</span><span class="en">Question 2 — Factual Information</span></div>
+      <div class="q-text"><span class="jp">文章によれば、砂が砂丘の風の当たらない側をすべり落ちるのはなぜか。</span><span class="en">According to the passage, why does sand slide down the sheltered side of a dune?</span></div>
+      <div class="answer-row">
+        <span class="answer-tag tag-correct"><span class="jp">正解: D</span><span class="en">Correct: D</span></span>
+        <span class="answer-tag" id="yours2"><span class="jp">あなたの回答: &mdash;</span><span class="en">Your answer: &mdash;</span></span>
+      </div>
+      <div style="margin:10px 0">
+        <div class="option-review" id="opt2A"><span class="label">A</span> <span class="jp">風向きが変わり、反対側から砂を押すから。</span><span class="en">The wind changes direction and pushes it from the other side.</span></div>
+        <div class="option-review" id="opt2B"><span class="label">B</span> <span class="jp">はねた砂粒がいくつも同時に落ちるから。</span><span class="en">Several bouncing grains land there at the same moment.</span></div>
+        <div class="option-review" id="opt2C"><span class="label">C</span> <span class="jp">小さな砂丘が大きな砂丘に後ろからぶつかるから。</span><span class="en">A smaller dune strikes the larger one from behind.</span></div>
+        <div class="option-review is-correct" id="opt2D"><span class="label">D</span> <span class="jp">斜面が、乾いた砂では支えられないほど急になるから。 &#10003;</span><span class="en">The slope becomes steeper than dry sand can support. &#10003;</span></div>
+      </div>
+      <div class="explanation"><strong><span class="jp">解説:</span><span class="en">Explanation:</span></strong>
+        <span class="jp">第2段落に「Because dry sand cannot hold a very steep slope, the excess suddenly slides down the sheltered side」とある。乾いた砂は急な斜面を保てない、という理由を言い換えた D が正解。<br><br>A の風向きの変化と C の砂丘どうしの衝突は書かれていない。B の砂粒がはねる動きは、風が当たる側で起こる。</span><span class="en">Paragraph 2 says, "Because dry sand cannot hold a very steep slope, the excess suddenly slides down the sheltered side." D restates this reason.<br><br>A change of wind (A) and dunes hitting each other (C) are not mentioned. In B, the bouncing happens on the slope that faces the wind.</span>
+      </div>
+    </div>
+
+    <div class="q-card" id="card3">
+      <div class="q-num"><span class="jp">設問 3 — 語彙・表現</span><span class="en">Question 3 — Vocabulary in Context</span></div>
+      <div class="q-text"><span class="jp">第2段落の deposited に最も近い意味の語はどれか。</span><span class="en">The word "deposited" in paragraph 2 is closest in meaning to</span></div>
+      <div class="answer-row">
+        <span class="answer-tag tag-correct"><span class="jp">正解: C</span><span class="en">Correct: C</span></span>
+        <span class="answer-tag" id="yours3"><span class="jp">あなたの回答: &mdash;</span><span class="en">Your answer: &mdash;</span></span>
+      </div>
+      <div style="margin:10px 0">
+        <div class="option-review" id="opt3A"><span class="label">A</span> <span class="jp">支払われた</span><span class="en">paid</span></div>
+        <div class="option-review" id="opt3B"><span class="label">B</span> <span class="jp">隠された</span><span class="en">hidden</span></div>
+        <div class="option-review is-correct" id="opt3C"><span class="label">C</span> <span class="jp">置かれた &#10003;</span><span class="en">placed &#10003;</span></div>
+        <div class="option-review" id="opt3D"><span class="label">D</span> <span class="jp">重さを量られた</span><span class="en">weighed</span></div>
+      </div>
+      <div class="explanation"><strong><span class="jp">解説:</span><span class="en">Explanation:</span></strong>
+        <span class="jp">「removed from the back of the dune and deposited at the front」では、removed（取り去られる）と deposited が対になっている。後ろから取られた砂が前に「置かれる」ので placed = C。<br><br>A は、銀行や契約での deposit（預ける・前金を払う）からの連想で、砂には合わない。B と D は、砂が後ろから前へ移るという流れに合わない。</span><span class="en">In "removed from the back of the dune and deposited at the front," the two verbs are opposites: sand is taken from one place and put in another = "placed" (C).<br><br>A comes from the use of "deposit" with money. B and D do not fit the movement of sand from back to front.</span>
+      </div>
+    </div>
+
+    <div class="q-card" id="card4">
+      <div class="q-num"><span class="jp">設問 4 — 著者の意図</span><span class="en">Question 4 — Rhetorical Purpose</span></div>
+      <div class="q-text"><span class="jp">著者が、1粒の砂は一度に短い距離しか動かないと述べているのはなぜか。</span><span class="en">Why does the author point out that each grain travels only a short distance at a time?</span></div>
+      <div class="answer-row">
+        <span class="answer-tag tag-correct"><span class="jp">正解: D</span><span class="en">Correct: D</span></span>
+        <span class="answer-tag" id="yours4"><span class="jp">あなたの回答: &mdash;</span><span class="en">Your answer: &mdash;</span></span>
+      </div>
+      <div style="margin:10px 0">
+        <div class="option-review" id="opt4A"><span class="label">A</span> <span class="jp">地面の近くの風はたいてい弱いと示すため</span><span class="en">To suggest that the wind near the ground is usually weak</span></div>
+        <div class="option-review" id="opt4B"><span class="label">B</span> <span class="jp">小さな砂丘が大きな砂丘より遅い理由を説明するため</span><span class="en">To explain why small dunes are slower than large ones</span></div>
+        <div class="option-review" id="opt4C"><span class="label">C</span> <span class="jp">砂丘が本当に砂漠を移動するのかを疑うため</span><span class="en">To question whether dunes really cross the desert</span></div>
+        <div class="option-review is-correct" id="opt4D"><span class="label">D</span> <span class="jp">砂丘は多くの小さな動きの積み重ねで進むと強調するため &#10003;</span><span class="en">To stress that a dune moves through many small steps &#10003;</span></div>
+      </div>
+      <div class="explanation"><strong><span class="jp">解説:</span><span class="en">Explanation:</span></strong>
+        <span class="jp">「The entire dune creeps forward, even though each grain travels only a short distance at a time」という文で、砂丘全体の動きと1粒の小さな動きを対比している。小さな動きが集まって砂丘が進む、と強調しているので D が正解。第1段落の「never blown across the desert in one piece」ともつながる。<br><br>A の風の弱さは述べていない。B は逆で、小さな砂丘の方が長く動く。C は、砂丘が進むことを著者が認めているので誤り。</span><span class="en">"The entire dune creeps forward, even though each grain travels only a short distance at a time" contrasts the whole dune with a single grain. Many small movements add up = D. This also explains "never blown across the desert in one piece" in paragraph 1.<br><br>A: weak wind is not the point. B reverses the facts, since small dunes cover more distance. C is wrong because the author clearly says that dunes move.</span>
+      </div>
+    </div>
+
+    <div class="q-card" id="card5">
+      <div class="q-num"><span class="jp">設問 5 — 推論</span><span class="en">Question 5 — Inference</span></div>
+      <div class="q-text"><span class="jp">第3段落の草や柵について、何が推測できるか。</span><span class="en">What can be inferred about the grasses and fences described in paragraph 3?</span></div>
+      <div class="answer-row">
+        <span class="answer-tag tag-correct"><span class="jp">正解: A</span><span class="en">Correct: A</span></span>
+        <span class="answer-tag" id="yours5"><span class="jp">あなたの回答: &mdash;</span><span class="en">Your answer: &mdash;</span></span>
+      </div>
+      <div style="margin:10px 0">
+        <div class="option-review is-correct" id="opt5A"><span class="label">A</span> <span class="jp">風と、守りたい場所の間に置く必要がある。 &#10003;</span><span class="en">They need to stand between the wind and the protected area. &#10003;</span></div>
+        <div class="option-review" id="opt5B"><span class="label">B</span> <span class="jp">風を完全に止めたときに最も役に立つ。</span><span class="en">They are most useful when they block the wind entirely.</span></div>
+        <div class="option-review" id="opt5C"><span class="label">C</span> <span class="jp">砂漠のどこにも新しい砂丘ができないようにする。</span><span class="en">They prevent new dunes from forming anywhere in a desert.</span></div>
+        <div class="option-review" id="opt5D"><span class="label">D</span> <span class="jp">大きな砂丘より小さな砂丘に効果がある。</span><span class="en">They work better against small dunes than against large ones.</span></div>
+      </div>
+      <div class="explanation"><strong><span class="jp">解説:</span><span class="en">Explanation:</span></strong>
+        <span class="jp">柵や草で風が遅くなると、砂は「drop to the ground there instead of continuing toward the area that people want to protect」とある。守りたい場所に届く前に砂を落とすには、風が来る側に置かなければならない = A。<br><br>B は「rarely stop the wind completely」とあり、風を遅くするだけで役に立つ。C は言い過ぎ。D の砂丘の大きさによる効果の違いは書かれていない。</span><span class="en">When the wind slows, the grains "drop to the ground there instead of continuing toward the area that people want to protect." For this to happen before the sand arrives, the barriers must be on the side the wind comes from = A.<br><br>B: they "rarely stop the wind completely" and are still useful. C goes too far. D: the passage does not compare their effect on large and small dunes.</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Passage 2 -->
+  <div class="passage-block">
+    <div class="passage-title"><span class="jp">パッセージ 2</span><span class="en">Passage 2</span>: The Placebo Effect</div>
+
+    <div class="q-card" id="card6">
+      <div class="q-num"><span class="jp">設問 6 — 事実問題（情報詳細）</span><span class="en">Question 6 — Factual Information</span></div>
+      <div class="q-text"><span class="jp">文章によれば、多くの医学研究者は以前、プラセボへの反応をどう見ていたか。</span><span class="en">According to the passage, how did many medical researchers once view placebo responses?</span></div>
+      <div class="answer-row">
+        <span class="answer-tag tag-correct"><span class="jp">正解: A</span><span class="en">Correct: A</span></span>
+        <span class="answer-tag" id="yours6"><span class="jp">あなたの回答: &mdash;</span><span class="en">Your answer: &mdash;</span></span>
+      </div>
+      <div style="margin:10px 0">
+        <div class="option-review is-correct" id="opt6A"><span class="label">A</span> <span class="jp">新しい治療の良し悪しを判断しにくくするもの &#10003;</span><span class="en">As something that made it harder to judge new treatments &#10003;</span></div>
+        <div class="option-review" id="opt6B"><span class="label">B</span> <span class="jp">ほとんどの患者に薬は必要ないという証拠</span><span class="en">As proof that most patients did not need medicine</span></div>
+        <div class="option-review" id="opt6C"><span class="label">C</span> <span class="jp">新しい薬がきちんと効いているしるし</span><span class="en">As a sign that a new drug was working properly</span></div>
+        <div class="option-review" id="opt6D"><span class="label">D</span> <span class="jp">脳の研究で最も期待できるテーマ</span><span class="en">As the most promising subject in the study of the brain</span></div>
+      </div>
+      <div class="explanation"><strong><span class="jp">解説:</span><span class="en">Explanation:</span></strong>
+        <span class="jp">第1段落に「regarded such responses primarily as a nuisance that complicated the evaluation of new treatments」とある。complicated the evaluation を made it harder to judge と言い換えた A が正解。<br><br>B と C は書かれていない。D は、「More recently」以降の新しい関心に近い内容で、以前の見方ではない。</span><span class="en">Paragraph 1 says they "regarded such responses primarily as a nuisance that complicated the evaluation of new treatments." A restates "complicated the evaluation" as "made it harder to judge."<br><br>B and C are not stated. D is closer to the newer interest introduced by "More recently," not the earlier view.</span>
+      </div>
+    </div>
+
+    <div class="q-card" id="card7">
+      <div class="q-num"><span class="jp">設問 7 — 著者の意図</span><span class="en">Question 7 — Rhetorical Purpose</span></div>
+      <div class="q-text"><span class="jp">著者が歯科の患者の実験を説明しているのはなぜか。</span><span class="en">Why does the author describe the experiment with dental patients?</span></div>
+      <div class="answer-row">
+        <span class="answer-tag tag-correct"><span class="jp">正解: C</span><span class="en">Correct: C</span></span>
+        <span class="answer-tag" id="yours7"><span class="jp">あなたの回答: &mdash;</span><span class="en">Your answer: &mdash;</span></span>
+      </div>
+      <div style="margin:10px 0">
+        <div class="option-review" id="opt7A"><span class="label">A</span> <span class="jp">歯の痛みは他の痛みとは違うと示すため</span><span class="en">To show that dental pain is unlike other kinds of pain</span></div>
+        <div class="option-review" id="opt7B"><span class="label">B</span> <span class="jp">患者の報告が信用できない理由を説明するため</span><span class="en">To explain why reports from patients cannot be trusted</span></div>
+        <div class="option-review is-correct" id="opt7C"><span class="label">C</span> <span class="jp">プラセボで痛みが和らぐことに、体の働きの裏づけがあると示すため &#10003;</span><span class="en">To provide evidence that placebo relief has a physical basis &#10003;</span></div>
+        <div class="option-review" id="opt7D"><span class="label">D</span> <span class="jp">手術の後にエンドルフィンを与えるべきだと主張するため</span><span class="en">To argue that endorphins should be given after surgery</span></div>
+      </div>
+      <div class="explanation"><strong><span class="jp">解説:</span><span class="en">Explanation:</span></strong>
+        <span class="jp">第2段落の最後に「The earlier relief was therefore not merely imagined; it apparently depended on a measurable chemical process」とある。痛みが和らいだのは気のせいではなく、体の中の化学的な働きによる、という証拠として実験を挙げているので C が正解。<br><br>A の痛みの種類の比較はない。B は逆で、報告された変化には実際の裏づけがあった。D は、エンドルフィンは脳が出すもので、与える話ではない。</span><span class="en">The paragraph concludes, "The earlier relief was therefore not merely imagined; it apparently depended on a measurable chemical process." The experiment is evidence that something physical happens = C.<br><br>A: kinds of pain are not compared. B is the opposite, since the reported relief had a real cause. D: endorphins are released by the brain; giving them to patients is not discussed.</span>
+      </div>
+    </div>
+
+    <div class="q-card" id="card8">
+      <div class="q-num"><span class="jp">設問 8 — 文挿入</span><span class="en">Question 8 — Sentence Insertion</span></div>
+      <div class="q-text"><span class="jp">次の文を入れるのに最も適した位置はどこか。</span><span class="en">Where would the following sentence best fit in the passage?</span><br><em>"They first gave these patients a placebo, and some of them reported that their discomfort had eased."</em></div>
+      <div class="answer-row">
+        <span class="answer-tag tag-correct"><span class="jp">正解: B</span><span class="en">Correct: B</span></span>
+        <span class="answer-tag" id="yours8"><span class="jp">あなたの回答: &mdash;</span><span class="en">Your answer: &mdash;</span></span>
+      </div>
+      <div style="margin:10px 0">
+        <div class="option-review" id="opt8A"><span class="label">A</span> <span class="jp">文1の後（期待すると脳が痛み止めを出す）</span><span class="en">After sentence 1 (expectation may release natural painkillers)</span></div>
+        <div class="option-review is-correct" id="opt8B"><span class="label">B</span> <span class="jp">文2の後（歯の手術を受けた患者で調べた） &#10003;</span><span class="en">After sentence 2 (researchers studied dental patients) &#10003;</span></div>
+        <div class="option-review" id="opt8C"><span class="label">C</span> <span class="jp">文3の後（エンドルフィンを妨げる薬を与えた）</span><span class="en">After sentence 3 (a drug that blocks endorphins was given)</span></div>
+        <div class="option-review" id="opt8D"><span class="label">D</span> <span class="jp">文4の後（気のせいではなく化学的な働きだった）</span><span class="en">After sentence 4 (the relief depended on a chemical process)</span></div>
+      </div>
+      <div class="explanation"><strong><span class="jp">解説:</span><span class="en">Explanation:</span></strong>
+        <span class="jp">手がかりは2つ。① 「They first gave these patients a placebo」の They は研究者、these patients は手術を受けた患者を指す。どちらも文2で初めて出てくる。② 文3の「then」と「those who had improved（良くなっていた人たち）」は、先にプラセボで痛みが和らいだ人がいることを前提にしている。両方を満たすのは B だけ。<br><br><strong>A：</strong>研究者がまだ出ていないので、They が指すものがない。<br><strong>C・D：</strong>first（最初に）なのに、次の薬を与えた後や結論の後に置くことになり、順番が逆になる。</span><span class="en">There are two clues. (1) In "They first gave these patients a placebo," "they" means the researchers and "these patients" means the people who had surgery. Both appear for the first time in sentence 2. (2) "Then" and "those who had improved" in sentence 3 assume that some patients had already felt better. Only B satisfies both.<br><br><strong>A:</strong> no researchers have been mentioned yet. <strong>C and D:</strong> "first" would come after the second drug or after the conclusion, so the order would be wrong.</span>
+      </div>
+    </div>
+
+    <div class="q-card" id="card9">
+      <div class="q-num"><span class="jp">設問 9 — 語彙・表現</span><span class="en">Question 9 — Vocabulary in Context</span></div>
+      <div class="q-text"><span class="jp">第3段落の inert に最も近い意味の語はどれか。</span><span class="en">The word "inert" in paragraph 3 is closest in meaning to</span></div>
+      <div class="answer-row">
+        <span class="answer-tag tag-correct"><span class="jp">正解: A</span><span class="en">Correct: A</span></span>
+        <span class="answer-tag" id="yours9"><span class="jp">あなたの回答: &mdash;</span><span class="en">Your answer: &mdash;</span></span>
+      </div>
+      <div style="margin:10px 0">
+        <div class="option-review is-correct" id="opt9A"><span class="label">A</span> <span class="jp">働きのない &#10003;</span><span class="en">inactive &#10003;</span></div>
+        <div class="option-review" id="opt9B"><span class="label">B</span> <span class="jp">害のある</span><span class="en">harmful</span></div>
+        <div class="option-review" id="opt9C"><span class="label">C</span> <span class="jp">値段の安い</span><span class="en">inexpensive</span></div>
+        <div class="option-review" id="opt9D"><span class="label">D</span> <span class="jp">なじみのない</span><span class="en">unfamiliar</span></div>
+      </div>
+      <div class="explanation"><strong><span class="jp">解説:</span><span class="en">Explanation:</span></strong>
+        <span class="jp">プラセボは、第1段落で「a pill containing no active ingredient（有効成分のない錠剤）」と説明されている。「told explicitly that their pills were inert」は、薬の働きがないとはっきり伝えられた、という意味なので inactive = A。<br><br>B の害、C の値段の話は文章にない。D は、直後の the familiar ritual（慣れた手順）につられやすいが、なじみがあるのは治療を受ける流れで、錠剤の説明ではない。</span><span class="en">Paragraph 1 describes a placebo as "a pill containing no active ingredient." Being "told explicitly that their pills were inert" means being told that the pills had no medical effect = "inactive" (A).<br><br>B and C: harm and price are never discussed. D may be suggested by "the familiar ritual," but that phrase describes the experience of being treated, not the pills.</span>
+      </div>
+    </div>
+
+    <div class="q-card" id="card10">
+      <div class="q-num"><span class="jp">設問 10 — 推論</span><span class="en">Question 10 — Inference</span></div>
+      <div class="q-text"><span class="jp">足の骨を折った人がプラセボを飲んだ場合、どうなると文章から考えられるか。</span><span class="en">What does the passage suggest would happen if a person with a broken leg took a placebo?</span></div>
+      <div class="answer-row">
+        <span class="answer-tag tag-correct"><span class="jp">正解: D</span><span class="en">Correct: D</span></span>
+        <span class="answer-tag" id="yours10"><span class="jp">あなたの回答: &mdash;</span><span class="en">Your answer: &mdash;</span></span>
+      </div>
+      <div style="margin:10px 0">
+        <div class="option-review" id="opt10A"><span class="label">A</span> <span class="jp">治ると期待すれば、骨が早く治る。</span><span class="en">The bone would heal sooner if the person expected it to.</span></div>
+        <div class="option-review" id="opt10B"><span class="label">B</span> <span class="jp">錠剤の中身を知ると、具合が悪くなる。</span><span class="en">The person would feel worse after learning what the pill was.</span></div>
+        <div class="option-review" id="opt10C"><span class="label">C</span> <span class="jp">本物の薬だと信じた場合にだけ効果がある。</span><span class="en">The person would benefit only by believing the pill was real.</span></div>
+        <div class="option-review is-correct" id="opt10D"><span class="label">D</span> <span class="jp">痛みは減るかもしれないが、骨が治る速さは変わらない。 &#10003;</span><span class="en">The person might hurt less, but the bone would heal no faster. &#10003;</span></div>
+      </div>
+      <div class="explanation"><strong><span class="jp">解説:</span><span class="en">Explanation:</span></strong>
+        <span class="jp">第3段落の2つの情報を合わせる。プラセボは「symptoms that patients perceive and report, such as pain」に影響するが、「mend a fractured bone（折れた骨を治す）」という証拠はない。つまり、痛みは和らぐかもしれないが、骨の治り方は変わらない = D。<br><br>A は骨を治す証拠がないので誤り。B は書かれていない。C は、中身を「told explicitly（はっきり知らされた）」人にも効果があった研究と合わない。</span><span class="en">Combine two points in paragraph 3. Placebos influence "symptoms that patients perceive and report, such as pain," but there is no evidence that they can "mend a fractured bone." So the pain might ease while the bone heals at its normal speed = D.<br><br>A contradicts the point about bones. B is not mentioned. C conflicts with the studies in which people were "told explicitly" what the pills were and still benefited.</span>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<div class="nav-footer">
+  <button class="btn-menu" onclick="location.href='../menu.html'">&larr; Back to Menu</button>
+</div>
+
+<script>
+var correctAnswers = {'1':'B','2':'D','3':'C','4':'D','5':'A','6':'A','7':'C','8':'B','9':'A','10':'D'};
+(function(){
+  var saved = sessionStorage.getItem('training_academic_p13_answers');
+  var answers = saved ? JSON.parse(saved) : {};
+  var score = 0;
+  for(var q in correctAnswers){
+    var userAns = answers[q] || '\u2014';
+    var isCorrect = (userAns === correctAnswers[q]);
+    if(isCorrect) score++;
+    var yoursEl = document.getElementById('yours'+q);
+    if(yoursEl){
+      yoursEl.innerHTML = '<span class="jp">あなたの回答: '+userAns+'</span><span class="en">Your answer: '+userAns+'</span>';
+      yoursEl.className = 'answer-tag tag-yours' + (userAns !== '\u2014' && isCorrect ? ' match' : '');
+    }
+    var card = document.getElementById('card'+q);
+    if(card) card.className = 'q-card ' + (userAns === '\u2014' ? '' : (isCorrect ? 'correct' : 'incorrect'));
+    if(userAns !== '\u2014' && !isCorrect){
+      var w = document.getElementById('opt'+q+userAns);
+      if(w) w.className = 'option-review is-wrong-pick';
+    }
+  }
+  document.getElementById('scoreDisplay').textContent = score+'/10';
+})();
+</script>
+<script src="../../js/auth.js?v=20261231"></script>
+<script>
+(function(){
+  var stored=localStorage.getItem('tck_lang')||'jp';
+  setLang(stored);
+  document.querySelectorAll('[data-lang-btn]').forEach(function(b){b.addEventListener('click',function(){setLang(b.getAttribute('data-lang-btn'));});});
+  function setLang(l){document.body.setAttribute('data-lang',l);document.documentElement.setAttribute('lang',l==='jp'?'ja':'en');localStorage.setItem('tck_lang',l);document.querySelectorAll('[data-lang-btn]').forEach(function(b){b.classList.toggle('active',b.getAttribute('data-lang-btn')===l);});}
+})();
+</script>
+<script defer src="../../js/tm-footer.js?v=20261231"></script>
+</body>
+</html>

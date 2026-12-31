@@ -14,14 +14,14 @@ You are training to be a volunteer at a community garden. Listen to the garden m
 ========================================
 Sentence 1 (audio_1.mp3)
 ========================================
-Words: 5
+Words: 6
 Time Limit: 8s
 
 Script:
-Welcome to our community garden.
+Our garden gate opens at seven.
 
 Chunks:
-  [Welcome] [to our community garden.]
+  [Our garden gate] [opens at seven.]
 
 ========================================
 Sentence 2 (audio_2.mp3)
@@ -90,8 +90,8 @@ Words: 20
 Time Limit: 12s
 
 Script:
-On Saturdays, we share the vegetables with our neighbors, so everyone is welcome to take home whatever is left over.
+On Saturdays, we share the vegetables with our neighbors, so everyone is free to take home whatever is left over.
 
 Chunks:
-  [On Saturdays,] [we share the vegetables] [with our neighbors,] [so everyone is welcome] [to take home] [whatever is left over.]
+  [On Saturdays,] [we share the vegetables] [with our neighbors,] [so everyone is free] [to take home] [whatever is left over.]
 

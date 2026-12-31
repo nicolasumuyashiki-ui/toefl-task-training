@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- Favicon -->
+<link rel="icon" type="image/png" sizes="32x32" href="../../assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="../../assets/favicon-16.png">
+<link rel="shortcut icon" href="../../assets/favicon.ico">
+<link rel="apple-touch-icon" sizes="180x180" href="../../assets/favicon-180.png">
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="TOEFL iBT® - Academic Passage: Practice 15 — Answers &amp; Explanations">
+<meta property="og:description" content="TCK Reps — task-by-task TOEFL iBT® practice.">
+<meta property="og:image" content="https://apps.tckworkshop.co.jp/toefl-task-training/assets/ogp-card.jpg">
+<meta property="og:site_name" content="TCK Workshop">
+
+<title>TOEFL iBT® - Academic Passage: Practice 15 — Answers &amp; Explanations</title>
+<link rel="stylesheet" href="../../css/common.css?v=20261231">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;background:#f3faf9;min-height:100vh;color:#1f2d2b;line-height:1.7}
+.answers-header{background:#0a3d3d;color:#fff;padding:20px 28px;text-align:center}
+.answers-header h1{font-size:1.2em;font-weight:600;margin-bottom:4px}
+.answers-header p{font-size:.9em;color:rgba(255,255,255,.7)}
+.score-banner{background:#d6ebe6;border-bottom:1px solid #d6ebe6;padding:20px 28px;text-align:center}
+.score-big{font-size:2.2em;font-weight:700;color:#00796b}
+.score-label{font-size:.9em;color:#4f6f69;margin-top:4px}
+.answers-body{max-width:780px;margin:0 auto;padding:28px 20px 100px}
+.passage-block{margin-bottom:36px}
+.passage-title-bar{font-size:1.05em;font-weight:700;color:#1f2d2b;padding:12px 0;border-bottom:2px solid #d6ebe6;margin-bottom:20px}
+.passage-type-badge{display:inline-block;background:#0a3d3d;color:#fff;font-size:.75em;font-weight:600;padding:3px 10px;border-radius:10px;margin-left:8px;vertical-align:middle}
+.q-card{background:#fff;border:1px solid #d6ebe6;border-radius:10px;padding:20px;margin-bottom:16px;box-shadow:0 1px 3px rgba(0,0,0,.04)}
+.q-card.correct{border-left:4px solid #48bb78}
+.q-card.incorrect{border-left:4px solid #B85C3C}
+.q-num{font-weight:700;color:#00796b;margin-bottom:8px;font-size:.95em}
+.q-text{font-weight:600;margin-bottom:14px;font-size:.93em;line-height:1.6}
+.answer-row{display:flex;gap:16px;margin-bottom:10px;font-size:.9em;flex-wrap:wrap}
+.answer-tag{padding:4px 12px;border-radius:6px;font-weight:600;font-size:.85em}
+.tag-correct{background:#9fbdb7;color:#276749}
+.tag-yours{background:#F3DDD4;color:#8A3E24}
+.tag-yours.match{background:#9fbdb7;color:#276749}
+.explanation{background:#f3faf9;border-radius:8px;padding:14px 16px;margin-top:12px;font-size:.88em;line-height:1.65;color:#4f6f69}
+.explanation strong{color:#1f2d2b}
+.option-review{font-size:.88em;padding:6px 0;color:#4f6f69;display:flex;gap:8px}
+.option-review .label{font-weight:600;min-width:22px;color:#4f6f69}
+.option-review.is-correct .label{color:#276749}
+.option-review.is-correct{color:#276749;font-weight:500}
+.option-review.is-wrong-pick{color:#B85C3C;text-decoration:line-through;opacity:.7}
+
+/* TIPS */
+.tips-section{margin-top:8px;margin-bottom:36px}
+.tips-title{font-size:1.1em;font-weight:700;color:#1f2d2b;padding:14px 0;border-bottom:2px solid #d6ebe6;margin-bottom:20px}
+.tip-card{background:#fff;border:1px solid #d6ebe6;border-radius:10px;padding:20px;margin-bottom:14px;box-shadow:0 1px 3px rgba(0,0,0,.04)}
+.tip-card-title{font-weight:700;font-size:.95em;margin-bottom:10px;display:flex;align-items:center;gap:8px}
+.tip-num{background:#0a3d3d;color:#fff;width:24px;height:24px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font-size:.75em;flex-shrink:0}
+.tip-card-body{font-size:.88em;line-height:1.65;color:#4f6f69}
+.tip-card-body strong{color:#1f2d2b}
+.tip-card-body code{background:#d6ebe6;padding:2px 6px;border-radius:3px;font-size:.9em;color:#00796b}
+.tip-example{background:#fffff0;border:1px solid #f3d98a;border-radius:6px;padding:10px 14px;margin-top:10px;font-size:.85em;color:#5c4400;line-height:1.5}
+.tip-warn{background:#FDF4F0;border:1px solid #feb2b2;border-radius:6px;padding:10px 14px;margin-top:10px;font-size:.85em;color:#8A3E24;line-height:1.5}
+.paraphrase-box{background:#f3faf9;border:1px solid #9ae6b4;border-radius:6px;padding:10px 14px;margin-top:10px;font-size:.85em;color:#276749;line-height:1.5}
+
+.nav-footer{position:fixed;bottom:0;left:0;right:0;background:#fff;border-top:1px solid #d6ebe6;padding:14px 24px;display:flex;justify-content:center;gap:12px;z-index:100}
+.btn-menu{display:inline-flex;align-items:center;gap:8px;padding:12px 32px;font-size:.95em;font-family:inherit;font-weight:600;border:none;border-radius:8px;cursor:pointer;color:#fff;background:#0a3d3d;transition:all .2s}
+.btn-menu:hover{background:#35433f}
+
+/* TCK top nav for answer pages (injected by rebrand script) */
+.top-nav{background:#f3faf9;border-bottom:1px solid #d6ebe6;padding:16px 28px;display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:50}
+.top-nav-left{display:flex;align-items:center;gap:14px}
+.logo-mark{display:inline-flex;align-items:center;gap:8px}
+.logo-dot{width:8px;height:8px;border-radius:50%;background:#00796b}
+.tn-logo{font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;font-size:.72em;font-weight:800;color:#00796b;letter-spacing:.14em;text-transform:uppercase}
+.tn-divider{width:1px;height:16px;background:#e3eceb}
+.tn-title{font-size:.88em;color:#4f6f69;font-weight:500}
+.top-nav-right{display:flex;align-items:center;gap:12px}
+.tck-lang-toggle{display:inline-flex;background:#fff;border:1px solid #d6ebe6;border-radius:999px;padding:3px;font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;font-size:.72em;font-weight:600}
+.tck-lang-toggle button{border:none;background:transparent;padding:5px 12px;border-radius:999px;cursor:pointer;color:#4f6f69;font-family:inherit;font-weight:inherit;letter-spacing:.04em}
+.tck-lang-toggle button.active{background:#00796b;color:#fff}
+.back-pill{display:inline-flex;align-items:center;gap:6px;padding:8px 16px;background:#fff;border:1.5px solid #00796b;border-radius:999px;font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;font-size:.8em;font-weight:600;color:#004d40;text-decoration:none;cursor:pointer;transition:all .15s}
+.back-pill:hover{background:#00796b;color:#fff}
+.page-head-answers{max-width:880px;margin:0 auto;padding:32px 28px 16px}
+.page-head-answers .kicker{font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;font-size:.72em;font-weight:700;color:#00796b;letter-spacing:.16em;text-transform:uppercase;margin-bottom:10px}
+.page-head-answers h1{font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;font-size:2.2em;font-weight:800;color:#0a3d3d;line-height:1.15;letter-spacing:-0.02em;margin-bottom:4px}
+.page-head-answers .sub{font-size:.95em;color:#4f6f69}
+.jp{font-family:Meiryo,Hiragino Sans,Yu Gothic,"Noto Sans JP",sans-serif}
+.en{font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;letter-spacing:-0.005em}
+body[data-lang="jp"] .en{display:none}
+body[data-lang="en"] .jp{display:none}
+
+</style>
+<!-- Start of HubSpot Embed Code --><script type="text/javascript" id="hs-script-loader" async defer src="//js-na2.hs-scripts.com/242729130.js"></script><!-- End of HubSpot Embed Code -->
+<link rel="stylesheet" href="../../css/reps-practice.css?v=20261231">
+</head>
+<body data-lang="jp">
+
+<div class="top-nav">
+  <div class="top-nav-left">
+    <img class="brand-logo" src="../../assets/tck-logo.png" alt="TCK Workshop" style="height:28px;width:auto;margin-right:12px"><div class="logo-mark"><span class="logo-dot"></span><span class="tn-logo">TCK Workshop</span></div>
+    <span class="tn-divider"></span>
+    <span class="tn-title jp">解答・解説</span><span class="tn-title en">Answers &amp; Explanations</span>
+  </div>
+  <div class="top-nav-right">
+    <div class="tck-lang-toggle">
+      <button type="button" data-lang-btn="jp" class="active">日本語</button>
+      <button type="button" data-lang-btn="en">EN</button>
+    </div>
+    <a class="back-pill" href="../menu.html"><span>←</span><span class="jp">メニュー</span><span class="en">Menu</span></a>
+  </div>
+</div>
+<div class="page-head-answers">
+  <div class="kicker">Read an Academic Passage · Practice 15</div>
+  <h1>Answers</h1>
+  <p class="sub"><span class="jp">正解と解説、戦略 Tips。</span><span class="en">Answer key, explanations, and strategy tips.</span></p>
+</div>
+
+<div class="score-banner">
+  <div class="score-big" id="scoreDisplay">&ndash;/10</div>
+  <div class="score-label"><span class="jp">あなたのスコア (Q1〜Q10)</span><span class="en">Your Score (Q1&ndash;Q10)</span></div>
+</div>
+
+<div class="answers-body">
+
+  <!-- TIPS -->
+  <div class="tips-section">
+    <div class="tips-title"><span class="jp">Academic Reading 攻略 Tips</span><span class="en">Academic Reading Strategy Tips</span></div>
+
+    <div class="tip-card">
+      <div class="tip-card-title"><span class="tip-num">1</span> <span class="jp">主旨の問題は「最後の段落」まで入れて考える</span><span class="en">Main idea: include the final paragraph</span></div>
+      <div class="tip-card-body">
+        <span class="jp">前半だけに合う選択肢は不正解。<strong>最後の段落で話がどこへ進んだか</strong>まで含む選択肢を選ぶ。</span><span class="en">An option that fits only the first half is wrong. Choose one that also covers <strong>where the last paragraph goes</strong>.</span>
+        <div class="tip-example"><span class="jp"><strong>Q1:</strong> 第3段落の「The conventions they had developed, however, survived」が、正解の its lasting effect に当たる。</span><span class="en"><strong>Q1:</strong> "The conventions they had developed, however, survived" in paragraph 3 matches "its lasting effect" in the answer.</span></div>
+      </div>
+    </div>
+
+    <div class="tip-card">
+      <div class="tip-card-title"><span class="tip-num">2</span> <span class="jp">Even so の後ろに推論のヒントがある</span><span class="en">Look after "Even so" for inference clues</span></div>
+      <div class="tip-card-body">
+        <span class="jp">前の文から予想されることと違う事実が続く合図。<strong>「助けはあったが、それでも…」</strong>という関係から、書かれていないことが分かる。</span><span class="en">This phrase introduces a fact you would not expect from the sentence before. <strong>"There was help, but still ..."</strong> tells you something the author does not state.</span>
+        <div class="tip-example"><span class="jp"><strong>Q3:</strong> cue sheets があっても「many pianists simply improvised」→ 従う義務はなかった。</span><span class="en"><strong>Q3:</strong> Cue sheets existed, but "many pianists simply improvised" &rarr; no one had to follow them.</span></div>
+      </div>
+    </div>
+
+    <div class="tip-card">
+      <div class="tip-card-title"><span class="tip-num">3</span> <span class="jp">文挿入は「場所の切り替わり」を探す</span><span class="en">Sentence insertion: find where the setting changes</span></div>
+      <div class="tip-card-body">
+        <span class="jp">話の舞台が変わるところに、つなぐ文が入ることが多い。<strong>前の文の場所と、後ろの文の場所</strong>を書き出して比べる。</span><span class="en">A linking sentence often belongs where the setting changes. Compare <strong>the place in the sentence before with the place in the sentence after</strong>.</span>
+        <div class="tip-example"><span class="jp"><strong>Q8:</strong> 文2は大陸（continental habitats）、文3は島（Island birds）。その間に「島には捕食者が来なかった」が必要。</span><span class="en"><strong>Q8:</strong> Sentence 2 is about continents and sentence 3 about islands. The missing link is that the predators never reached the islands.</span></div>
+      </div>
+    </div>
+
+    <div class="tip-card">
+      <div class="tip-card-title"><span class="tip-num">4</span> <span class="jp">「逆のことを言う選択肢」に注意する</span><span class="en">Beware of options that reverse the point</span></div>
+      <div class="tip-card-body">
+        <span class="jp">例の役割を問う問題では、<strong>著者の主張と反対の選択肢</strong>がよく混ざっている。例の直前の文が、主張を支えるのか、否定するのかを確認する。</span><span class="en">When a question asks why an example is given, one option often <strong>argues against the author</strong>. Check whether the sentence before the example supports a claim or rejects one.</span>
+        <div class="tip-warn"><span class="jp"><strong>Q9の罠:</strong> A は correct the claim だが、直前は「support this account」。例は主張を支えている。</span><span class="en"><strong>Trap in Q9:</strong> Option A says "correct the claim," but the sentence before the example says the comparisons "support this account."</span></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Passage 1 -->
+  <div class="passage-block">
+    <div class="passage-title"><span class="jp">パッセージ 1</span><span class="en">Passage 1</span>: Music in the Age of Silent Films</div>
+
+    <div class="q-card" id="card1">
+      <div class="q-num"><span class="jp">設問 1 — 主旨</span><span class="en">Question 1 — Main Idea</span></div>
+      <div class="q-text"><span class="jp">この文章は主に何について述べているか。</span><span class="en">What is the passage mainly about?</span></div>
+      <div class="answer-row">
+        <span class="answer-tag tag-correct"><span class="jp">正解: B</span><span class="en">Correct: B</span></span>
+        <span class="answer-tag" id="yours1"><span class="jp">あなたの回答: &mdash;</span><span class="en">Your answer: &mdash;</span></span>
+      </div>
+      <div style="margin:10px 0">
+        <div class="option-review" id="opt1A"><span class="label">A</span> <span class="jp">初期の劇場がオーケストラよりピアニストを好んだ理由</span><span class="en">The reasons that early theaters preferred pianists to orchestras</span></div>
+        <div class="option-review is-correct" id="opt1B"><span class="label">B</span> <span class="jp">初期の映画で生演奏が果たした役割と、その後に残った影響 &#10003;</span><span class="en">The part that live music played in early cinema and its lasting effect &#10003;</span></div>
+        <div class="option-review" id="opt1C"><span class="label">C</span> <span class="jp">音の付いた映画の登場を遅らせた技術的な問題</span><span class="en">The technical problems that delayed the arrival of films with sound</span></div>
+        <div class="option-review" id="opt1D"><span class="label">D</span> <span class="jp">無声映画の曲を書いたある音楽家の経歴</span><span class="en">The career of a musician who wrote songs for silent films</span></div>
+      </div>
+      <div class="explanation"><strong><span class="jp">解説:</span><span class="en">Explanation:</span></strong>
+        <span class="jp">第1段落は音楽の役割、第2段落は曲選びと演奏の実際、第3段落は仕事がなくなった後も表現の決まりごとが残ったことを述べている。全体をまとめているのは B。<br><br>A は、劇場の規模で編成が違ったと書かれているだけで、好みの話ではない。C の技術的な問題は出てこない。D の特定の音楽家も登場しない。</span><span class="en">Paragraph 1 gives the purpose of the music, paragraph 2 how it was chosen and performed, and paragraph 3 what survived after live music ended. B covers all three.<br><br>A: the passage says only that modest and grand theaters used different numbers of musicians. C: technical problems are not discussed. D: no individual musician is named.</span>
+      </div>
+    </div>
+
+    <div class="q-card" id="card2">
+      <div class="q-num"><span class="jp">設問 2 — 事実問題（情報詳細）</span><span class="en">Question 2 — Factual Information</span></div>
+      <div class="q-text"><span class="jp">文章によれば、演奏者が新しい映画の準備をするのが難しかったのはなぜか。</span><span class="en">According to the passage, why was it hard for performers to prepare for a new film?</span></div>
+      <div class="answer-row">
+        <span class="answer-tag tag-correct"><span class="jp">正解: D</span><span class="en">Correct: D</span></span>
+        <span class="answer-tag" id="yours2"><span class="jp">あなたの回答: &mdash;</span><span class="en">Your answer: &mdash;</span></span>
+      </div>
+      <div style="margin:10px 0">
+        <div class="option-review" id="opt2A"><span class="label">A</span> <span class="jp">映写機の音が大きく、劇場で練習できなかったから。</span><span class="en">The projector was too loud for them to practice in the theater.</span></div>
+        <div class="option-review" id="opt2B"><span class="label">B</span> <span class="jp">出版社が売る曲集が高すぎたから。</span><span class="en">The collections of music sold by publishers were too expensive.</span></div>
+        <div class="option-review" id="opt2C"><span class="label">C</span> <span class="jp">cue sheets に各場面の内容が書かれていなかったから。</span><span class="en">The cue sheets did not explain what happened in each scene.</span></div>
+        <div class="option-review is-correct" id="opt2D"><span class="label">D</span> <span class="jp">観客に公開される直前に映画が届くこともあったから。 &#10003;</span><span class="en">They might receive the film shortly before the public saw it. &#10003;</span></div>
+      </div>
+      <div class="explanation"><strong><span class="jp">解説:</span><span class="en">Explanation:</span></strong>
+        <span class="jp">第2段落に「A new film sometimes arrived only hours before it was shown, so performers had little opportunity to rehearse」とある。only hours before it was shown を shortly before the public saw it と言い換えた D が正解。<br><br>A の映写機の音は、第1段落で音楽の役割の1つとして出てくるだけ。B の値段は書かれていない。C は、cue sheets は各場面に合う曲を示して助けるものだったので合わない。</span><span class="en">Paragraph 2 says, "A new film sometimes arrived only hours before it was shown, so performers had little opportunity to rehearse." D restates this.<br><br>A: the projector noise is mentioned only as something the music covered. B: prices are not mentioned. C does not fit, because cue sheets were meant to help with each scene.</span>
+      </div>
+    </div>
+
+    <div class="q-card" id="card3">
+      <div class="q-num"><span class="jp">設問 3 — 推論</span><span class="en">Question 3 — Inference</span></div>
+      <div class="q-text"><span class="jp">cue sheets について、文章からどのようなことが分かるか。</span><span class="en">What does the passage suggest about cue sheets?</span></div>
+      <div class="answer-row">
+        <span class="answer-tag tag-correct"><span class="jp">正解: A</span><span class="en">Correct: A</span></span>
+        <span class="answer-tag" id="yours3"><span class="jp">あなたの回答: &mdash;</span><span class="en">Your answer: &mdash;</span></span>
+      </div>
+      <div style="margin:10px 0">
+        <div class="option-review is-correct" id="opt3A"><span class="label">A</span> <span class="jp">演奏者は必ず従う必要はなかった。 &#10003;</span><span class="en">Performers were not obliged to follow them. &#10003;</span></div>
+        <div class="option-review" id="opt3B"><span class="label">B</span> <span class="jp">ある特定の映画のために書かれた音楽が載っていた。</span><span class="en">They contained music written for one particular film.</span></div>
+        <div class="option-review" id="opt3C"><span class="label">C</span> <span class="jp">観客が物語を理解するために使っていた。</span><span class="en">Audiences used them to understand the story.</span></div>
+        <div class="option-review" id="opt3D"><span class="label">D</span> <span class="jp">大編成のオーケストラにしか役に立たなかった。</span><span class="en">They were useful only to full orchestras.</span></div>
+      </div>
+      <div class="explanation"><strong><span class="jp">解説:</span><span class="en">Explanation:</span></strong>
+        <span class="jp">cue sheets は「suggested suitable pieces for each scene」、つまり曲を提案するものだった。その後に「Even so, many pianists simply improvised」とある。提案があっても即興で弾く人が多かったので、従う義務はなかったと分かる = A。<br><br>B は、載っていたのは合いそうな曲の提案で、新しく書かれた曲とは述べられていない。C は、使うのは観客ではなく演奏者。D は、ピアニストの話とともに出てくるので合わない。</span><span class="en">Cue sheets "suggested suitable pieces for each scene," and yet, "Even so, many pianists simply improvised." If many players ignored the suggestions, they were not required to follow them = A.<br><br>B: the sheets recommended pieces; nothing says the music was written for the film. C: they guided performers, not audiences. D does not fit, since the paragraph goes on to discuss pianists.</span>
+      </div>
+    </div>
+
+    <div class="q-card" id="card4">
+      <div class="q-num"><span class="jp">設問 4 — 語彙・表現</span><span class="en">Question 4 — Vocabulary in Context</span></div>
+      <div class="q-text"><span class="jp">第3段落の steady に最も近い意味の語はどれか。</span><span class="en">The word "steady" in paragraph 3 is closest in meaning to</span></div>
+      <div class="answer-row">
+        <span class="answer-tag tag-correct"><span class="jp">正解: C</span><span class="en">Correct: C</span></span>
+        <span class="answer-tag" id="yours4"><span class="jp">あなたの回答: &mdash;</span><span class="en">Your answer: &mdash;</span></span>
+      </div>
+      <div style="margin:10px 0">
+        <div class="option-review" id="opt4A"><span class="label">A</span> <span class="jp">気前のよい</span><span class="en">generous</span></div>
+        <div class="option-review" id="opt4B"><span class="label">B</span> <span class="jp">落ち着いた</span><span class="en">calm</span></div>
+        <div class="option-review is-correct" id="opt4C"><span class="label">C</span> <span class="jp">定期的な・安定した &#10003;</span><span class="en">regular &#10003;</span></div>
+        <div class="option-review" id="opt4D"><span class="label">D</span> <span class="jp">追加の</span><span class="en">additional</span></div>
+      </div>
+      <div class="explanation"><strong><span class="jp">解説:</span><span class="en">Explanation:</span></strong>
+        <span class="jp">a steady source of income は「安定した収入源」。途切れずに入ってくるという意味なので regular = C。<br><br>B の calm は「落ち着いた声（a steady voice）」のときの意味に近いが、収入には使わない。A の generous は金額が多いこと、D の additional は「追加の」で、どちらも続けて入るという意味がない。</span><span class="en">"A steady source of income" is money that keeps coming in without stopping = "regular" (C).<br><br>B is close to the meaning in "a steady voice," but it does not describe income. A is about a large amount and D about something extra; neither means continuing over time.</span>
+      </div>
+    </div>
+
+    <div class="q-card" id="card5">
+      <div class="q-num"><span class="jp">設問 5 — 著者の意図</span><span class="en">Question 5 — Rhetorical Purpose</span></div>
+      <div class="q-text"><span class="jp">著者が、音の付いた映画の作曲家に触れているのはなぜか。</span><span class="en">Why does the author mention composers for sound films?</span></div>
+      <div class="answer-row">
+        <span class="answer-tag tag-correct"><span class="jp">正解: D</span><span class="en">Correct: D</span></span>
+        <span class="answer-tag" id="yours5"><span class="jp">あなたの回答: &mdash;</span><span class="en">Your answer: &mdash;</span></span>
+      </div>
+      <div style="margin:10px 0">
+        <div class="option-review" id="opt5A"><span class="label">A</span> <span class="jp">劇場が生演奏の音楽家を雇わなくなった理由を説明するため</span><span class="en">To explain why theaters stopped hiring live musicians</span></div>
+        <div class="option-review" id="opt5B"><span class="label">B</span> <span class="jp">2つの芸術家のグループの収入を比べるため</span><span class="en">To compare the incomes of two groups of artists</span></div>
+        <div class="option-review" id="opt5C"><span class="label">C</span> <span class="jp">録音された音楽が映画の質を高めたと主張するため</span><span class="en">To argue that recorded music improved the quality of films</span></div>
+        <div class="option-review is-correct" id="opt5D"><span class="label">D</span> <span class="jp">無声映画の時代のやり方が続いたことを示すため &#10003;</span><span class="en">To show that practices from the silent era continued &#10003;</span></div>
+      </div>
+      <div class="explanation"><strong><span class="jp">解説:</span><span class="en">Explanation:</span></strong>
+        <span class="jp">直前に「The conventions they had developed, however, survived」とあり、その具体例として、作曲家が低く緊張した音で危険を知らせ続けたことを挙げている。continued to signal がそのまま手がかりで、D が正解。<br><br>A の理由は、段落の最初の「films with recorded sound spread rapidly」。B の収入の比較はない。C の質が上がったという評価も書かれていない。</span><span class="en">The sentence before says, "The conventions they had developed, however, survived." The composers, who "continued to signal approaching danger with low, tense notes," are the example = D.<br><br>A is explained earlier in the paragraph by the spread of recorded sound. B: incomes are not compared. C: the author does not judge which films were better.</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Passage 2 -->
+  <div class="passage-block">
+    <div class="passage-title"><span class="jp">パッセージ 2</span><span class="en">Passage 2</span>: Why Some Island Birds Stopped Flying</div>
+
+    <div class="q-card" id="card6">
+      <div class="q-num"><span class="jp">設問 6 — 語彙・表現</span><span class="en">Question 6 — Vocabulary in Context</span></div>
+      <div class="q-text"><span class="jp">第1段落の dispensable に最も近い意味の語はどれか。</span><span class="en">The word "dispensable" in paragraph 1 is closest in meaning to</span></div>
+      <div class="answer-row">
+        <span class="answer-tag tag-correct"><span class="jp">正解: A</span><span class="en">Correct: A</span></span>
+        <span class="answer-tag" id="yours6"><span class="jp">あなたの回答: &mdash;</span><span class="en">Your answer: &mdash;</span></span>
+      </div>
+      <div style="margin:10px 0">
+        <div class="option-review is-correct" id="opt6A"><span class="label">A</span> <span class="jp">必要でない &#10003;</span><span class="en">unnecessary &#10003;</span></div>
+        <div class="option-review" id="opt6B"><span class="label">B</span> <span class="jp">危険な</span><span class="en">hazardous</span></div>
+        <div class="option-review" id="opt6C"><span class="label">C</span> <span class="jp">不可能な</span><span class="en">impossible</span></div>
+        <div class="option-review" id="opt6D"><span class="label">D</span> <span class="jp">本能的な</span><span class="en">instinctive</span></div>
+      </div>
+      <div class="explanation"><strong><span class="jp">解説:</span><span class="en">Explanation:</span></strong>
+        <span class="jp">敵から逃げたり食べ物を探したりするのに役立つ飛行を、多くの島の鳥が捨てている。だから「孤立した環境では、飛ぶことが dispensable になりうる」。なくても困らないという意味なので unnecessary = A。<br><br>B の「危険だから」やめたという話は出てこない。C は「できない」という意味で、必要かどうかとは別。D は話の流れと関係がない。</span><span class="en">Flight is useful, yet many island birds "have abandoned it," so isolation must make it something they can do without = "unnecessary" (A).<br><br>B: nothing says that flying became dangerous. C would mean that they were unable to fly, which is different from not needing to. D does not fit the argument.</span>
+      </div>
+    </div>
+
+    <div class="q-card" id="card7">
+      <div class="q-num"><span class="jp">設問 7 — 事実問題（情報詳細）</span><span class="en">Question 7 — Factual Information</span></div>
+      <div class="q-text"><span class="jp">第2段落によれば、大陸では飛行の高いコストがふつう見合うのはなぜか。</span><span class="en">According to paragraph 2, why is the high cost of flight usually worthwhile on continents?</span></div>
+      <div class="answer-row">
+        <span class="answer-tag tag-correct"><span class="jp">正解: C</span><span class="en">Correct: C</span></span>
+        <span class="answer-tag" id="yours7"><span class="jp">あなたの回答: &mdash;</span><span class="en">Your answer: &mdash;</span></span>
+      </div>
+      <div style="margin:10px 0">
+        <div class="option-review" id="opt7A"><span class="label">A</span> <span class="jp">より豊かな食べ物を見つけられるから。</span><span class="en">It enables birds to find richer sources of food.</span></div>
+        <div class="option-review" id="opt7B"><span class="label">B</span> <span class="jp">毎年より多くのひなを育てられるから。</span><span class="en">It allows birds to raise more young each year.</span></div>
+        <div class="option-review is-correct" id="opt7C"><span class="label">C</span> <span class="jp">地上で狩りをする動物から身を守れるから。 &#10003;</span><span class="en">It protects birds from animals that hunt on land. &#10003;</span></div>
+        <div class="option-review" id="opt7D"><span class="label">D</span> <span class="jp">胸の筋肉が弱くなるのを防げるから。</span><span class="en">It keeps the chest muscles of birds from weakening.</span></div>
+      </div>
+      <div class="explanation"><strong><span class="jp">解説:</span><span class="en">Explanation:</span></strong>
+        <span class="jp">文2に「this expense is generally justified, because foxes, cats, and other mammals hunt birds on the ground」とある。地上の敵から逃げられるので見合う、という意味で C が正解。<br><br>A の食べ物は第1段落の内容で、コストが見合う理由としては述べられていない。B のひなを育てる話は、余ったエネルギーの使い道。D は書かれていない。</span><span class="en">Sentence 2 says the expense "is generally justified, because foxes, cats, and other mammals hunt birds on the ground." C restates this.<br><br>A comes from paragraph 1 and is not the reason given in paragraph 2. B describes what island birds did with the energy they no longer needed for flight. D is not mentioned.</span>
+      </div>
+    </div>
+
+    <div class="q-card" id="card8">
+      <div class="q-num"><span class="jp">設問 8 — 文挿入</span><span class="en">Question 8 — Sentence Insertion</span></div>
+      <div class="q-text"><span class="jp">次の文を入れるのに最も適した位置はどこか。</span><span class="en">Where would the following sentence best fit in the passage?</span><br><em>"Many remote islands, however, were never reached by these predators."</em></div>
+      <div class="answer-row">
+        <span class="answer-tag tag-correct"><span class="jp">正解: B</span><span class="en">Correct: B</span></span>
+        <span class="answer-tag" id="yours8"><span class="jp">あなたの回答: &mdash;</span><span class="en">Your answer: &mdash;</span></span>
+      </div>
+      <div style="margin:10px 0">
+        <div class="option-review" id="opt8A"><span class="label">A</span> <span class="jp">文1の後（飛行には多くのエネルギーがかかる）</span><span class="en">After sentence 1 (flight uses a great deal of energy)</span></div>
+        <div class="option-review is-correct" id="opt8B"><span class="label">B</span> <span class="jp">文2の後（大陸では哺乳類が地上で鳥を狩る） &#10003;</span><span class="en">After sentence 2 (on continents, mammals hunt birds on the ground) &#10003;</span></div>
+        <div class="option-review" id="opt8C"><span class="label">C</span> <span class="jp">文3の後（島の鳥は安全をほとんど失わなかった）</span><span class="en">After sentence 3 (island birds lost little safety)</span></div>
+        <div class="option-review" id="opt8D"><span class="label">D</span> <span class="jp">文4の後（翼がしだいに小さくなった）</span><span class="en">After sentence 4 (their wings gradually shrank)</span></div>
+      </div>
+      <div class="explanation"><strong><span class="jp">解説:</span><span class="en">Explanation:</span></strong>
+        <span class="jp">手がかりは2つ。① these predators は、文2の「foxes, cats, and other mammals」を指す。② 文3の therefore（したがって）には理由が必要。「島には捕食者が来なかった」→「したがって、飛ぶ筋肉が小さくても安全はほとんど失われなかった」とつながる。両方を満たすのは B だけ。<br><br><strong>A：</strong>まだ捕食者が出ていないので、these が指すものがない。<br><strong>C・D：</strong>文3と文4はすでに島の鳥の話。その後で「しかし、島には捕食者が来なかった」と言うと、理由が結論の後に来てしまい、however も逆接にならない。</span><span class="en">There are two clues. (1) "These predators" refers to the "foxes, cats, and other mammals" in sentence 2. (2) "Therefore" in sentence 3 needs a reason: no predators reached the islands, therefore smaller flight muscles cost little safety. Only B satisfies both.<br><br><strong>A:</strong> no predators have been mentioned yet. <strong>C and D:</strong> sentences 3 and 4 are already about island birds, so the reason would come after its result, and "however" would not mark a contrast.</span>
+      </div>
+    </div>
+
+    <div class="q-card" id="card9">
+      <div class="q-num"><span class="jp">設問 9 — 著者の意図</span><span class="en">Question 9 — Rhetorical Purpose</span></div>
+      <div class="q-text"><span class="jp">著者が、今も飛べる島の鳥に触れているのはなぜか。</span><span class="en">Why does the author mention island birds that can still fly?</span></div>
+      <div class="answer-row">
+        <span class="answer-tag tag-correct"><span class="jp">正解: D</span><span class="en">Correct: D</span></span>
+        <span class="answer-tag" id="yours9"><span class="jp">あなたの回答: &mdash;</span><span class="en">Your answer: &mdash;</span></span>
+      </div>
+      <div style="margin:10px 0">
+        <div class="option-review" id="opt9A"><span class="label">A</span> <span class="jp">孤立が鳥の進化に影響するという主張を正すため</span><span class="en">To correct the claim that isolation affects how birds evolve</span></div>
+        <div class="option-review" id="opt9B"><span class="label">B</span> <span class="jp">鳥が最初に遠い島へたどり着いた方法を説明するため</span><span class="en">To explain how birds first arrived on remote islands</span></div>
+        <div class="option-review" id="opt9C"><span class="label">C</span> <span class="jp">脚が長いと飛びにくくなることを示すため</span><span class="en">To show that longer legs make flying more difficult</span></div>
+        <div class="option-review is-correct" id="opt9D"><span class="label">D</span> <span class="jp">飛べなくなる変化は少しずつ進むと示すため &#10003;</span><span class="en">To suggest that the loss of flight is a gradual process &#10003;</span></div>
+      </div>
+      <div class="explanation"><strong><span class="jp">解説:</span><span class="en">Explanation:</span></strong>
+        <span class="jp">飛べる島の鳥も、大陸の仲間より飛ぶ筋肉が小さく、脚が長い。それを「as though they had taken the first steps along the same path（同じ道の最初の一歩を踏み出したかのように）」と表している。変化が段階的に進むことを示す例なので D。<br><br>A は逆で、直前に「support this account」とあり、主張を支える例。B のたどり着いた方法は書かれていない。C の脚の長さは特徴の1つで、飛びにくさの原因とは述べていない。</span><span class="en">These birds have smaller flight muscles and longer legs, "as though they had taken the first steps along the same path." They show an early stage of the change, so it happens little by little = D.<br><br>A reverses the point: the comparisons "support this account." B: how birds reached the islands is not discussed. C: longer legs are one of the features, not a cause of poor flying.</span>
+      </div>
+    </div>
+
+    <div class="q-card" id="card10">
+      <div class="q-num"><span class="jp">設問 10 — 推論</span><span class="en">Question 10 — Inference</span></div>
+      <div class="q-text"><span class="jp">船乗りが来た後に姿を消した鳥について、何が推測できるか。</span><span class="en">What can be inferred about the birds that disappeared after sailors arrived?</span></div>
+      <div class="answer-row">
+        <span class="answer-tag tag-correct"><span class="jp">正解: B</span><span class="en">Correct: B</span></span>
+        <span class="answer-tag" id="yours10"><span class="jp">あなたの回答: &mdash;</span><span class="en">Your answer: &mdash;</span></span>
+      </div>
+      <div style="margin:10px 0">
+        <div class="option-review" id="opt10A"><span class="label">A</span> <span class="jp">飛ぶ能力を取り戻し始めていた。</span><span class="en">They had begun to recover the ability to fly.</span></div>
+        <div class="option-review is-correct" id="opt10B"><span class="label">B</span> <span class="jp">かつて役に立った特徴が弱点になった。 &#10003;</span><span class="en">Features that once benefited them became a weakness. &#10003;</span></div>
+        <div class="option-review" id="opt10C"><span class="label">C</span> <span class="jp">新しく来た動物と同じ食べ物を取り合った。</span><span class="en">They competed with the new animals for the same food.</span></div>
+        <div class="option-review" id="opt10D"><span class="label">D</span> <span class="jp">別の理由ですでに数が減っていた。</span><span class="en">Their numbers were already falling for other reasons.</span></div>
+      </div>
+      <div class="explanation"><strong><span class="jp">解説:</span><span class="en">Explanation:</span></strong>
+        <span class="jp">第2段落では、飛ぶ筋肉が小さいことはエネルギーの節約になり、有利だった。ところが第3段落では、「birds that could neither fly away nor recognize the danger disappeared rapidly」とある。以前の長所が、ネズミや猫が来た後は弱点になったので B。最後の「an environment that no longer existed」も同じ内容。<br><br>A と D は書かれていない。C は、食べ物の取り合いではなく、逃げられず危険にも気づけなかったことが原因とされている。</span><span class="en">In paragraph 2, weak flight muscles were an advantage because they saved energy. In paragraph 3, "birds that could neither fly away nor recognize the danger disappeared rapidly." The same feature had become a weakness = B. The last sentence, about "an environment that no longer existed," makes the same point.<br><br>A and D are not mentioned. C: the problem was failing to escape or notice the danger, not competition for food.</span>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<div class="nav-footer">
+  <button class="btn-menu" onclick="location.href='../menu.html'">&larr; Back to Menu</button>
+</div>
+
+<script>
+var correctAnswers = {'1':'B','2':'D','3':'A','4':'C','5':'D','6':'A','7':'C','8':'B','9':'D','10':'B'};
+(function(){
+  var saved = sessionStorage.getItem('training_academic_p15_answers');
+  var answers = saved ? JSON.parse(saved) : {};
+  var score = 0;
+  for(var q in correctAnswers){
+    var userAns = answers[q] || '\u2014';
+    var isCorrect = (userAns === correctAnswers[q]);
+    if(isCorrect) score++;
+    var yoursEl = document.getElementById('yours'+q);
+    if(yoursEl){
+      yoursEl.innerHTML = '<span class="jp">あなたの回答: '+userAns+'</span><span class="en">Your answer: '+userAns+'</span>';
+      yoursEl.className = 'answer-tag tag-yours' + (userAns !== '\u2014' && isCorrect ? ' match' : '');
+    }
+    var card = document.getElementById('card'+q);
+    if(card) card.className = 'q-card ' + (userAns === '\u2014' ? '' : (isCorrect ? 'correct' : 'incorrect'));
+    if(userAns !== '\u2014' && !isCorrect){
+      var w = document.getElementById('opt'+q+userAns);
+      if(w) w.className = 'option-review is-wrong-pick';
+    }
+  }
+  document.getElementById('scoreDisplay').textContent = score+'/10';
+})();
+</script>
+<script src="../../js/auth.js?v=20261231"></script>
+<script>
+(function(){
+  var stored=localStorage.getItem('tck_lang')||'jp';
+  setLang(stored);
+  document.querySelectorAll('[data-lang-btn]').forEach(function(b){b.addEventListener('click',function(){setLang(b.getAttribute('data-lang-btn'));});});
+  function setLang(l){document.body.setAttribute('data-lang',l);document.documentElement.setAttribute('lang',l==='jp'?'ja':'en');localStorage.setItem('tck_lang',l);document.querySelectorAll('[data-lang-btn]').forEach(function(b){b.classList.toggle('active',b.getAttribute('data-lang-btn')===l);});}
+})();
+</script>
+<script defer src="../../js/tm-footer.js?v=20261231"></script>
+</body>
+</html>

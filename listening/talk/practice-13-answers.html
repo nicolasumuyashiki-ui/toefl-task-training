@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- Favicon -->
+<link rel="icon" type="image/png" sizes="32x32" href="../../assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="../../assets/favicon-16.png">
+<link rel="shortcut icon" href="../../assets/favicon.ico">
+<link rel="apple-touch-icon" sizes="180x180" href="../../assets/favicon-180.png">
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Academic Talk Practice 13 — 解答解説">
+<meta property="og:description" content="TCK Reps — task-by-task TOEFL iBT® practice.">
+<meta property="og:image" content="https://apps.tckworkshop.co.jp/toefl-task-training/assets/ogp-card.jpg">
+<meta property="og:site_name" content="TCK Workshop">
+
+<title>Academic Talk Practice 13 — 解答解説</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;background:#f3faf9;color:#1f2d2b;line-height:1.8}
+.header{background:linear-gradient(135deg,#1f2d2b,#35433f);color:#fff;padding:28px 24px;text-align:center}
+.header h1{font-size:1.5em;margin-bottom:4px}
+.header p{font-size:.85em;opacity:.8}
+.score-summary{max-width:880px;margin:24px auto;background:#fff;border-radius:12px;box-shadow:0 2px 12px rgba(0,0,0,.06);padding:24px;text-align:center}
+.score-big{font-size:2.8em;font-weight:700;color:#00796b;margin:8px 0}
+.score-sub{font-size:.85em;color:#4f6f69}
+.score-bar{height:8px;background:#d6ebe6;border-radius:4px;margin:16px auto;max-width:300px}
+.score-bar-fill{height:100%;background:#00796b;border-radius:4px;transition:width .5s}
+.tips-grid{max-width:880px;margin:20px auto;display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.tip-card{background:#fff;border-radius:10px;padding:18px;box-shadow:0 2px 8px rgba(0,0,0,.06);text-align:center}
+.tip-card .icon{font-size:1.6em;margin-bottom:8px}
+.tip-card h3{font-size:.85em;color:#00796b;margin-bottom:6px}
+.tip-card p{font-size:.78em;color:#4f6f69;line-height:1.6}
+.talk-section{max-width:880px;margin:20px auto}
+.talk-header{background:#fff;border-radius:10px 10px 0 0;padding:16px 20px;border-bottom:2px solid #00796b;box-shadow:0 2px 8px rgba(0,0,0,.06)}
+.talk-header h3{font-size:1em;color:#00796b}
+.talk-header p{font-size:.82em;color:#4f6f69;margin-top:4px}
+.script-box{background:#fff;padding:16px 20px;margin-bottom:2px;box-shadow:0 1px 4px rgba(0,0,0,.04)}
+.script-box details{cursor:pointer}
+.script-box summary{font-size:.88em;font-weight:600;color:#00796b;padding:8px 0}
+.script-text{font-size:.82em;color:#4f6f69;line-height:1.8;padding:8px 0}
+.script-text .highlight{background:#fefcbf;padding:1px 4px;border-radius:3px}
+.q-card{background:#fff;border-radius:10px;box-shadow:0 2px 8px rgba(0,0,0,.06);margin-bottom:16px;overflow:hidden}
+.q-header{display:flex;align-items:center;gap:12px;padding:16px 20px;border-bottom:1px solid #d6ebe6}
+.q-num{width:36px;height:36px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.85em;color:#fff;flex-shrink:0}
+.q-num.correct{background:#38a169}
+.q-num.wrong{background:#B85C3C}
+.q-num.skip{background:#a0aec0}
+.q-prompt{font-size:.92em;font-weight:600;flex:1}
+.q-badge{font-size:.72em;padding:3px 10px;border-radius:12px;font-weight:600}
+.q-badge.main-topic{background:#f3faf9;color:#00796b}
+.q-badge.detail{background:#f3faf9;color:#276749}
+.q-badge.purpose{background:#fed7e2;color:#97266d}
+.q-badge.inference{background:#e9d8fd;color:#553c9a}
+.q-badge.not-except{background:#fefcbf;color:#975a16}
+.q-body{padding:16px 20px}
+.q-user{font-size:.85em;margin-bottom:10px;padding:8px 12px;border-radius:6px}
+.q-user.is-correct{background:#f3faf9;color:#004d40}
+.q-user.is-wrong{background:#FDF4F0;color:#8A3E24}
+.q-user.is-skip{background:#f3faf9;color:#4f6f69}
+.options-list{margin:10px 0}
+.opt-row{display:flex;align-items:flex-start;gap:8px;padding:6px 10px;border-radius:6px;font-size:.85em;margin-bottom:4px}
+.opt-row.is-correct{background:#f3faf9;font-weight:600}
+.opt-row.is-wrong-selected{background:#FDF4F0;text-decoration:line-through;color:#B85C3C}
+.opt-label{font-weight:700;min-width:24px}
+.q-explain{background:#f3faf9;border-left:3px solid #00796b;padding:12px 16px;border-radius:0 6px 6px 0;margin-top:10px;font-size:.82em}
+.q-explain strong{color:#00796b}
+.q-hint{margin-top:6px;font-size:.8em;color:#4f6f69;font-style:italic}
+.nav-bottom{max-width:880px;margin:24px auto;text-align:center;padding-bottom:40px}
+.btn-back{display:inline-block;padding:12px 32px;background:#00796b;color:#fff;border:none;border-radius:8px;font-size:.95em;font-weight:600;cursor:pointer;text-decoration:none;margin:0 8px}
+.btn-back:hover{background:#00796b;}
+@media(max-width:640px){.tips-grid{grid-template-columns:1fr}}
+
+/* TCK top nav for answer pages (injected by rebrand script) */
+.top-nav{background:#f3faf9;border-bottom:1px solid #d6ebe6;padding:16px 28px;display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:50}
+.top-nav-left{display:flex;align-items:center;gap:14px}
+.logo-mark{display:inline-flex;align-items:center;gap:8px}
+.logo-dot{width:8px;height:8px;border-radius:50%;background:#00796b}
+.tn-logo{font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;font-size:.72em;font-weight:800;color:#00796b;letter-spacing:.14em;text-transform:uppercase}
+.tn-divider{width:1px;height:16px;background:#e3eceb}
+.tn-title{font-size:.88em;color:#4f6f69;font-weight:500}
+.top-nav-right{display:flex;align-items:center;gap:12px}
+.tck-lang-toggle{display:inline-flex;background:#fff;border:1px solid #d6ebe6;border-radius:999px;padding:3px;font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;font-size:.72em;font-weight:600}
+.tck-lang-toggle button{border:none;background:transparent;padding:5px 12px;border-radius:999px;cursor:pointer;color:#4f6f69;font-family:inherit;font-weight:inherit;letter-spacing:.04em}
+.tck-lang-toggle button.active{background:#00796b;color:#fff}
+.back-pill{display:inline-flex;align-items:center;gap:6px;padding:8px 16px;background:#fff;border:1.5px solid #00796b;border-radius:999px;font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;font-size:.8em;font-weight:600;color:#004d40;text-decoration:none;cursor:pointer;transition:all .15s}
+.back-pill:hover{background:#00796b;color:#fff}
+.page-head-answers{max-width:880px;margin:0 auto;padding:32px 28px 16px}
+.page-head-answers .kicker{font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;font-size:.72em;font-weight:700;color:#00796b;letter-spacing:.16em;text-transform:uppercase;margin-bottom:10px}
+.page-head-answers h1{font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;font-size:2.2em;font-weight:800;color:#0a3d3d;line-height:1.15;letter-spacing:-0.02em;margin-bottom:4px}
+.page-head-answers .sub{font-size:.95em;color:#4f6f69}
+.jp{font-family:Meiryo,Hiragino Sans,Yu Gothic,"Noto Sans JP",sans-serif}
+.en{font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;letter-spacing:-0.005em}
+body[data-lang="jp"] .en{display:none}
+body[data-lang="en"] .jp{display:none}
+
+</style>
+<!-- Start of HubSpot Embed Code --><script type="text/javascript" id="hs-script-loader" async defer src="//js-na2.hs-scripts.com/242729130.js"></script><!-- End of HubSpot Embed Code -->
+<link rel="stylesheet" href="../../css/reps-practice.css?v=20261231">
+</head>
+<body data-lang="jp">
+
+<div class="top-nav" style="background:#f3faf9;border-bottom:1px solid #d6ebe6;padding:10px 28px;display:flex;align-items:center;justify-content:flex-end;position:sticky;top:0;z-index:50"><img class="brand-logo" src="../../assets/tck-logo.png" alt="TCK Workshop" style="height:28px;width:auto;margin-right:auto">
+  <div class="tck-lang-toggle" style="display:inline-flex;background:#fff;border:1px solid #d6ebe6;border-radius:999px;padding:3px;font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;font-size:.72em;font-weight:600">
+    <button type="button" data-lang-btn="jp" class="active" style="border:none;background:#00796b;color:#fff;padding:5px 12px;border-radius:999px;cursor:pointer">日本語</button>
+    <button type="button" data-lang-btn="en" style="border:none;background:transparent;color:#4f6f69;padding:5px 12px;border-radius:999px;cursor:pointer">EN</button>
+  </div>
+</div>
+
+
+<div class="header">
+  <h1><span class="jp">Listen to an Academic Talk — Practice 13 解答解説</span><span class="en">Listen to an Academic Talk — Practice 13 Answers</span></h1>
+  <p>Task Training | Talk 1: Old Violins and a Blind Test | Talk 2: Healthy Reefs Are Noisy</p>
+</div>
+
+<div class="score-summary">
+  <p class="score-sub"><span class="jp">あなたのスコア</span><span class="en">Your score</span></p>
+  <div class="score-big" id="scoreBig">— / 8</div>
+  <div class="score-bar"><div class="score-bar-fill" id="scoreBar" style="width:0%"></div></div>
+  <p class="score-sub" id="scoreMsg"></p>
+</div>
+
+<div class="tips-grid">
+  <div class="tip-card">
+    <div class="icon">&#9733;</div>
+    <h3><span class="jp">シグナルワードに集中</span><span class="en">Focus on signal words</span></h3>
+    <p><span class="jp">「Today I want to talk about...」「A classic example is...」「However...」が聞こえたら、直後のキーワードだけメモ用紙に書き留めよう（リスニングでは試験官から配られるメモ用紙の使用が認められている）。</span><span class="en">When you hear 'Today I want to talk about...', 'A classic example is...', 'However...', catch it and jot only the keyword that follows on your scratch paper (note-taking on paper is permitted in Listening).</span></p>
+  </div>
+  <div class="tip-card">
+    <div class="icon">&#128221;</div>
+    <h3><span class="jp">ノートはキーワードだけ</span><span class="en">Notes are keywords only</span></h3>
+    <p><span class="jp">全文を書き取ろうとしない。トピック・キーポイント・例・結論を短い単語で記録する。聞くことが最優先。</span><span class="en">Don't try to transcribe everything. Record topic, key points, examples, and conclusion in short words. Listening comes first.</span></p>
+  </div>
+  <div class="tip-card">
+    <div class="icon">&#128269;</div>
+    <h3><span class="jp">NOT問題は消去法</span><span class="en">Solve NOT questions by elimination</span></h3>
+    <p><span class="jp">「NOT mentioned」「EXCEPT」の問題は、本文に言及のある3つを消し、残った1つが正解。メモにチェックを入れると確実。</span><span class="en">For 'NOT mentioned' / 'EXCEPT' questions, cross out the 3 mentioned items; the remaining one is the answer. Adding checkmarks in your notes makes it reliable.</span></p>
+  </div>
+</div>
+
+<!-- ===== Talk 1: Old Violins and a Blind Test ===== -->
+<div class="talk-section">
+  <div class="talk-header">
+    <h3>Talk 1 — Old Violins and a Blind Test (Art and Music)</h3>
+    <p><span class="jp">古いバイオリンの音は本当に良いのか ｜ 話者：教授 ｜ Standard</span><span class="en">Speaker: Professor | Standard</span></p>
+  </div>
+  <div class="script-box">
+    <details>
+      <summary><span class="jp">スクリプトを見る（シグナルワードをハイライト付き）</span><span class="en">View transcript (signal words highlighted)</span></summary>
+      <p style="font-size:.82em;color:#6b7280;margin-bottom:6px;font-style:italic;">Narrator: Listen to part of a talk in a music class.</p>
+      <div class="script-text">
+        <span class="highlight">Picture a violin</span> made three hundred years ago by Antonio Stradivari. It might sell for millions of dollars, and plenty of musicians will tell you that no modern instrument can match its tone. <span class="highlight">But is that really</span> what our ears tell us, or is it simply what we expect to hear?<br><br>
+        People have proposed all kinds of explanations for that famous sound: unusually dense wood, a secret varnish, the slow effect of age. <span class="highlight">The trouble is,</span> every one of those theories assumes that the difference is genuine.<br><br>
+        In 2010, a group of researchers put that assumption to the test. They invited twenty-one experienced violinists to a hotel room and asked them to compare six violins, three old and three new. <span class="highlight">And here's the clever part:</span> the lights were dim, and the players wore dark goggles, so they couldn't identify the instrument in their hands. <span class="highlight">We call this</span> a blind test, because it removes the influence of price and reputation.<br><br>
+        <span class="highlight">The result was</span> awkward for traditionalists. Most of the players picked a new violin as the one they'd like to take home, and the least popular instrument was a Stradivarius.<br><br>
+        <span class="highlight">Now, that doesn't mean</span> the old ones are bad. They're superb. But it does suggest that knowing an object's history can distort what we think we hear. <span class="highlight">On Thursday,</span> a violinist will play two instruments for us from behind a curtain, and you'll vote for the one you'd rather hear again.
+      </div>
+    </details>
+  </div>
+
+  <div class="q-card">
+    <div class="q-header">
+      <div class="q-num correct" id="q1icon">1</div>
+      <div class="q-prompt">What is the talk mainly about?</div>
+      <span class="q-badge main-topic">Main Idea</span>
+    </div>
+    <div class="q-body">
+      <div class="q-user is-correct" id="q1user"></div>
+      <div class="options-list">
+        <div class="opt-row"><span class="opt-label">(A)</span> How modern makers learned to copy famous violins</div>
+        <div class="opt-row is-correct"><span class="opt-label">(B)</span> Whether old violins truly deserve their reputation for sound</div>
+        <div class="opt-row"><span class="opt-label">(C)</span> Why certain kinds of wood give violins a better tone</div>
+        <div class="opt-row"><span class="opt-label">(D)</span> What musicians should check before buying a violin</div>
+      </div>
+      <div class="q-explain"><strong><span class="jp">解説：</span><span class="en">Explanation:</span></strong> <span class="jp">冒頭で「But is that really what our ears tell us, or is it simply what we expect to hear?」と問いかけ、目隠しのテストで確かめた結果を紹介している。古いバイオリンの評判が正しいのかがテーマなので (B) が正解。(A) 模造、(D) 購入の助言の話はない。(C) 木の話は、昔からの説明の1つとして出るだけ。</span><span class="en">The speaker asks, 'But is that really what our ears tell us, or is it simply what we expect to hear?' and then describes a test of this question. The talk examines whether the reputation is deserved, so (B) is correct. Copying violins (A) and buying advice (D) are not discussed. Wood (C) is only one of several older explanations.</span></div>
+      <div class="q-hint">🔑 <span class="jp">Main Idea：最初の段落の最後にある問いかけが、話全体のテーマになっている。</span><span class="en">Main Idea: the question at the end of the first part sets the topic for the whole talk.</span></div>
+    </div>
+  </div>
+
+  <div class="q-card">
+    <div class="q-header">
+      <div class="q-num correct" id="q2icon">2</div>
+      <div class="q-prompt">Why did the violinists wear dark goggles?</div>
+      <span class="q-badge detail">Detail</span>
+    </div>
+    <div class="q-body">
+      <div class="q-user is-correct" id="q2user"></div>
+      <div class="options-list">
+        <div class="opt-row is-correct"><span class="opt-label">(A)</span> So that they could not tell which violin they had</div>
+        <div class="opt-row"><span class="opt-label">(B)</span> So that the bright lights would not disturb them</div>
+        <div class="opt-row"><span class="opt-label">(C)</span> So that they would concentrate on reading the music</div>
+        <div class="opt-row"><span class="opt-label">(D)</span> So that the other players could not recognize them</div>
+      </div>
+      <div class="q-explain"><strong><span class="jp">解説：</span><span class="en">Explanation:</span></strong> <span class="jp">「the players wore dark goggles, so they couldn't identify the instrument in their hands」とある。identify を tell which と言い換えた (A) が正解。(B) は逆で、明かりは暗くしてあった（the lights were dim）。(C) 楽譜や、(D) 他の演奏者の話は出ていない。</span><span class="en">The speaker says, 'the players wore dark goggles, so they couldn't identify the instrument in their hands.' (A) restates 'identify' as 'tell which'. (B) is wrong because 'the lights were dim.' Reading music (C) and being recognized by other players (D) are not mentioned.</span></div>
+      <div class="q-hint">🔑 <span class="jp">Detail：And here's the clever part: は、大事な工夫が続くサイン。その後の so が目的を示す。</span><span class="en">Detail: 'And here's the clever part' signals an important point, and 'so' introduces the purpose.</span></div>
+    </div>
+  </div>
+
+  <div class="q-card">
+    <div class="q-header">
+      <div class="q-num correct" id="q3icon">3</div>
+      <div class="q-prompt">Why does the speaker mention dense wood and a secret varnish?</div>
+      <span class="q-badge purpose">Purpose</span>
+    </div>
+    <div class="q-body">
+      <div class="q-user is-correct" id="q3user"></div>
+      <div class="options-list">
+        <div class="opt-row"><span class="opt-label">(A)</span> To compare the materials of old and new instruments</div>
+        <div class="opt-row"><span class="opt-label">(B)</span> To explain why the players rejected a Stradivarius</div>
+        <div class="opt-row"><span class="opt-label">(C)</span> To describe how the violins in the test were repaired</div>
+        <div class="opt-row is-correct"><span class="opt-label">(D)</span> To introduce ideas that take the difference for granted</div>
+      </div>
+      <div class="q-explain"><strong><span class="jp">解説：</span><span class="en">Explanation:</span></strong> <span class="jp">これらの説明を挙げた直後に「every one of those theories assumes that the difference is genuine（どの説も、違いが本当にあると決めてかかっている）」と問題点を指摘している。(D) が正解。(A) 新しい楽器の材料との比較はない。(B) 選ばれなかった理由は述べていない。(C) 修理の話もない。</span><span class="en">Right after listing them, the speaker says, 'every one of those theories assumes that the difference is genuine.' They are examples of ideas that skip the first question, so (D) is correct. New instruments' materials are not compared (A). No reason is given for the players' choices (B). Repairs are not mentioned (C).</span></div>
+      <div class="q-hint">🔑 <span class="jp">Purpose：例を並べた後の The trouble is, が、話し手の本当に言いたいことの始まり。</span><span class="en">Purpose: after a list of examples, 'The trouble is' introduces the speaker's real point.</span></div>
+    </div>
+  </div>
+
+  <div class="q-card">
+    <div class="q-header">
+      <div class="q-num correct" id="q4icon">4</div>
+      <div class="q-prompt">What will the students do on Thursday?</div>
+      <span class="q-badge inference">Prediction</span>
+    </div>
+    <div class="q-body">
+      <div class="q-user is-correct" id="q4user"></div>
+      <div class="options-list">
+        <div class="opt-row"><span class="opt-label">(A)</span> Take part in a violin lesson with a guest teacher</div>
+        <div class="opt-row"><span class="opt-label">(B)</span> Discuss the prices of instruments with a dealer</div>
+        <div class="opt-row is-correct"><span class="opt-label">(C)</span> Judge violins without being able to see them</div>
+        <div class="opt-row"><span class="opt-label">(D)</span> Visit a hotel where a famous test took place</div>
+      </div>
+      <div class="q-explain"><strong><span class="jp">解説：</span><span class="en">Explanation:</span></strong> <span class="jp">最後に「a violinist will play two instruments for us from behind a curtain, and you'll vote for the one you'd rather hear again」とある。幕の後ろなので楽器は見えず、音だけで選ぶ。(C) が正解。(A) 演奏者は来るが、レッスンではない。(B) 値段と (D) ホテルは話に出た語を使った罠。</span><span class="en">The speaker ends with 'a violinist will play two instruments for us from behind a curtain, and you'll vote for the one you'd rather hear again.' The students will choose by sound alone, so (C) is correct. The guest will play, not teach (A). (B) and (D) reuse 'price' and 'hotel' from the talk.</span></div>
+      <div class="q-hint">🔑 <span class="jp">Prediction：On Thursday の後を聞く。behind a curtain は、話に出た blind test と同じ方法。</span><span class="en">Prediction: listen for what follows 'On Thursday'. Playing 'behind a curtain' is another blind test.</span></div>
+    </div>
+  </div>
+</div>
+
+<!-- ===== Talk 2: Healthy Reefs Are Noisy ===== -->
+<div class="talk-section">
+  <div class="talk-header">
+    <h3>Talk 2 — Healthy Reefs Are Noisy (Life Science)</h3>
+    <p><span class="jp">健康なサンゴ礁は騒がしい：音の生態学 ｜ 話者：教授 ｜ Harder</span><span class="en">Speaker: Professor | Harder</span></p>
+  </div>
+  <div class="script-box">
+    <details>
+      <summary><span class="jp">スクリプトを見る（シグナルワードをハイライト付き）</span><span class="en">View transcript (signal words highlighted)</span></summary>
+      <p style="font-size:.82em;color:#6b7280;margin-bottom:6px;font-style:italic;">Narrator: Listen to part of a talk in a marine biology class.</p>
+      <div class="script-text">
+        <span class="highlight">If you've ever gone</span> snorkeling near a coral reef, you may have noticed a constant crackling, like something frying in a pan. Most of it comes from snapping shrimp, tiny animals that close one claw so rapidly that a bubble forms and collapses with a loud pop. Add the grunts and chirps of hundreds of fish, and a thriving reef turns out to be a remarkably noisy neighborhood.<br><br>
+        <span class="highlight">Acoustic ecology is</span> the field that investigates environmental sounds, and its basic insight is that sound carries information. Consider young reef fish, many of which spend their first weeks drifting in the open ocean. When they're ready to settle, they have to locate a suitable home, often in darkness, and experiments indicate that they swim toward the noise of a healthy reef.<br><br>
+        <span class="highlight">Unfortunately, the reverse</span> is also true. When corals die, the animals that shelter among them disappear, and the reef falls silent. A silent reef attracts fewer young fish, and without fish to graze on it, algae can spread and smother the surviving corals. The decline reinforces itself.<br><br>
+        <span class="highlight">So researchers tried</span> an experiment. On the Great Barrier Reef, they placed loudspeakers beside patches of dead coral and broadcast recordings of a healthy reef. Within about six weeks, roughly twice as many fish had gathered there as on comparable patches without sound.<br><br>
+        <span class="highlight">That's encouraging, but</span> let's keep it in perspective. Fish can assist a recovering reef, but a loudspeaker can't cool an overheated ocean. I'd call sound a supplement, not a cure.
+      </div>
+    </details>
+  </div>
+
+  <div class="q-card">
+    <div class="q-header">
+      <div class="q-num correct" id="q5icon">5</div>
+      <div class="q-prompt">What is the main point of the talk?</div>
+      <span class="q-badge main-topic">Main Idea</span>
+    </div>
+    <div class="q-body">
+      <div class="q-user is-correct" id="q5user"></div>
+      <div class="options-list">
+        <div class="opt-row"><span class="opt-label">(A)</span> Loudspeakers are the most effective way to save coral reefs</div>
+        <div class="opt-row"><span class="opt-label">(B)</span> Shrimp and fish compete for space by making loud noises</div>
+        <div class="opt-row"><span class="opt-label">(C)</span> Noise from human activity drives young fish away from reefs</div>
+        <div class="opt-row is-correct"><span class="opt-label">(D)</span> Sound both reflects and influences the condition of a reef</div>
+      </div>
+      <div class="q-explain"><strong><span class="jp">解説：</span><span class="en">Explanation:</span></strong> <span class="jp">健康なサンゴ礁は騒がしく、死んだサンゴ礁は静かになる（音は状態を表す）。さらに、その音が若い魚を引き寄せるかどうかで、サンゴ礁の将来も変わる（音は状態に影響する）。両方を含む (D) が正解。(A) は最後の「a supplement, not a cure（補助であって治療ではない）」と合わない。(B) 場所の争いや、(C) 人間の出す騒音の話はない。</span><span class="en">A healthy reef is noisy and a dying one goes silent, so sound reflects its condition. The sound also draws in young fish, which affects the reef's future. (D) covers both. (A) conflicts with 'a supplement, not a cure.' Competition for space (B) and human noise (C) are not discussed.</span></div>
+      <div class="q-hint">🔑 <span class="jp">Main Idea：its basic insight is that 〜（基本となる考えは〜）が、話の中心になる文。</span><span class="en">Main Idea: the central idea follows 'its basic insight is that ...'.</span></div>
+    </div>
+  </div>
+
+  <div class="q-card">
+    <div class="q-header">
+      <div class="q-num correct" id="q6icon">6</div>
+      <div class="q-prompt">According to the speaker, how do many young fish find a place to settle?</div>
+      <span class="q-badge detail">Detail</span>
+    </div>
+    <div class="q-body">
+      <div class="q-user is-correct" id="q6user"></div>
+      <div class="options-list">
+        <div class="opt-row is-correct"><span class="opt-label">(A)</span> They move in the direction of the sounds of a reef.</div>
+        <div class="opt-row"><span class="opt-label">(B)</span> They follow adult fish back from the open ocean.</div>
+        <div class="opt-row"><span class="opt-label">(C)</span> They wait for daylight and look for bright corals.</div>
+        <div class="opt-row"><span class="opt-label">(D)</span> They drift until a current carries them to shore.</div>
+      </div>
+      <div class="q-explain"><strong><span class="jp">解説：</span><span class="en">Explanation:</span></strong> <span class="jp">「they swim toward the noise of a healthy reef」とある。swim toward を move in the direction of、noise を sounds と言い換えた (A) が正解。(B) 大人の魚の話はない。(C) は逆で、「often in darkness（暗い中でのことが多い）」とある。(D) 海を漂うのは最初の数週間で、場所を選ぶときは自分で泳ぐ。</span><span class="en">The speaker says that 'they swim toward the noise of a healthy reef.' (A) restates this. Adult fish (B) are not mentioned. (C) is the opposite, because they often do this 'in darkness.' Drifting (D) describes their first weeks; when they settle, they swim.</span></div>
+      <div class="q-hint">🔑 <span class="jp">Detail：When they're ready to settle が、設問の settle と対応する。その後に方法が出てくる。</span><span class="en">Detail: 'When they're ready to settle' matches the word 'settle' in the question. The method comes next.</span></div>
+    </div>
+  </div>
+
+  <div class="q-card">
+    <div class="q-header">
+      <div class="q-num correct" id="q7icon">7</div>
+      <div class="q-prompt">Why does the speaker describe what happens after corals die?</div>
+      <span class="q-badge purpose">Purpose</span>
+    </div>
+    <div class="q-body">
+      <div class="q-user is-correct" id="q7user"></div>
+      <div class="options-list">
+        <div class="opt-row"><span class="opt-label">(A)</span> To explain how scientists choose patches to study</div>
+        <div class="opt-row"><span class="opt-label">(B)</span> To question whether fish really respond to sound</div>
+        <div class="opt-row is-correct"><span class="opt-label">(C)</span> To describe a process in which one loss causes another</div>
+        <div class="opt-row"><span class="opt-label">(D)</span> To show that algae are the main source of reef noise</div>
+      </div>
+      <div class="q-explain"><strong><span class="jp">解説：</span><span class="en">Explanation:</span></strong> <span class="jp">サンゴが死ぬ → 動物が消えて静かになる → 若い魚が来ない → 藻が広がり、残ったサンゴも弱る、という流れを述べ、「The decline reinforces itself（衰えが衰えを強める）」とまとめている。損失が次の損失を呼ぶ過程なので (C) が正解。(A) 調査場所の選び方の話ではない。(B) は逆で、魚が音に反応することを前提にしている。(D) 藻は音を出すのではなく、サンゴを覆うもの。</span><span class="en">The speaker lists a chain: corals die, animals disappear, the reef falls silent, fewer fish come, and algae cover the remaining corals. The summary is 'The decline reinforces itself,' so (C) is correct. Choosing study sites (A) is not the topic. (B) is wrong because the chain depends on fish responding to sound. Algae smother corals; they are not described as noisy (D).</span></div>
+      <div class="q-hint">🔑 <span class="jp">Purpose：段落の最後の短い文「The decline reinforces itself」が、説明の目的をまとめている。</span><span class="en">Purpose: the short sentence at the end, 'The decline reinforces itself', sums up why the chain is described.</span></div>
+    </div>
+  </div>
+
+  <div class="q-card">
+    <div class="q-header">
+      <div class="q-num correct" id="q8icon">8</div>
+      <div class="q-prompt">What does the speaker imply about using loudspeakers on damaged reefs?</div>
+      <span class="q-badge inference">Inference</span>
+    </div>
+    <div class="q-body">
+      <div class="q-user is-correct" id="q8user"></div>
+      <div class="options-list">
+        <div class="opt-row"><span class="opt-label">(A)</span> It is too expensive to be used on large reefs.</div>
+        <div class="opt-row is-correct"><span class="opt-label">(B)</span> It cannot succeed alone while the sea is too warm.</div>
+        <div class="opt-row"><span class="opt-label">(C)</span> It attracts fish that are harmful to living corals.</div>
+        <div class="opt-row"><span class="opt-label">(D)</span> It works only if the recordings are changed often.</div>
+      </div>
+      <div class="q-explain"><strong><span class="jp">解説：</span><span class="en">Explanation:</span></strong> <span class="jp">「a loudspeaker can't cool an overheated ocean」「a supplement, not a cure」とある。魚が増えても、海水温が高いという原因は残るので、音だけでは解決しない。(B) が正解。(A) 費用、(C) 害のある魚、(D) 録音の入れ替えの話は出ていない。</span><span class="en">The speaker says that 'a loudspeaker can't cool an overheated ocean' and calls sound 'a supplement, not a cure.' More fish may come, but the cause of the damage remains, so (B) is correct. Cost (A), harmful fish (C), and changing the recordings (D) are not mentioned.</span></div>
+      <div class="q-hint">🔑 <span class="jp">Inference：That's encouraging, but 〜 の but の後に、話し手の評価が出る。</span><span class="en">Inference: the speaker's judgment comes after 'That's encouraging, but ...'.</span></div>
+    </div>
+  </div>
+</div>
+
+<div class="nav-bottom">
+  <a class="btn-back" href="practice-13.html"><span class="jp">← もう一度解く</span><span class="en">← Try again</span></a>
+  <a class="btn-back" href="../menu.html" style="background:#0a3d3d;color:#fff;border-color:#1f2d2b"><span class="jp">メニューに戻る</span><span class="en">Back to menu</span></a>
+</div>
+
+<script src="../../js/auth.js?v=20261231"></script>
+<script>if(typeof Auth!=='undefined'){Auth.require();}</script>
+<script>if(typeof __i18n==='undefined'){window.__i18n=function(jp,en){return (localStorage.getItem('tck_lang')||'jp')==='en'?en:jp;};}</script>
+<script>
+const labels = ['A','B','C','D'];
+const totalQ = 8;
+// Correct answers: Q1=B(1), Q2=A(0), Q3=D(3), Q4=C(2), Q5=B(1), Q6=A(0), Q7=C(2), Q8=D(3)
+const correctAnswers = [1, 0, 3, 2, 3, 0, 2, 1];
+
+function render(){
+  const stored = JSON.parse(sessionStorage.getItem('talkPractice13Answers')||'null');
+  let correct = 0, answered = 0;
+  if(stored && Array.isArray(stored)){
+    for(let i=0;i<totalQ;i++){
+      const userAns = stored[i];
+      const isCorrect = userAns === correctAnswers[i];
+      const isSkip = userAns === null || userAns === undefined;
+      if(!isSkip) answered++;
+      if(isCorrect) correct++;
+      const icon = document.getElementById('q'+(i+1)+'icon');
+      const user = document.getElementById('q'+(i+1)+'user');
+      if(isSkip){ icon.className='q-num skip'; user.className='q-user is-skip'; user.textContent=__i18n('⏱️ 未回答（タイムアウト）','⏱️ Not answered (timeout)'); }
+      else if(isCorrect){ icon.className='q-num correct'; user.className='q-user is-correct'; user.textContent=__i18n('✅ 正解！ あなたの回答: (','✅ Correct! Your answer: (')+labels[userAns]+')'; }
+      else { icon.className='q-num wrong'; user.className='q-user is-wrong'; user.textContent=__i18n('❌ あなたの回答: (','❌ Your answer: (')+labels[userAns]+__i18n(') → 正解: (',') → Correct: (')+labels[correctAnswers[i]]+')'; }
+    }
+    document.getElementById('scoreBig').textContent = correct + ' / ' + totalQ;
+    document.getElementById('scoreBar').style.width = (correct/totalQ*100)+'%';
+    const pct = Math.round(correct/totalQ*100);
+    var __lang=(localStorage.getItem('tck_lang')||'jp');
+    var msgJp = pct >= 75 ? '素晴らしい！🎉' : pct >= 50 ? 'いい調子！' : '復習して次に活かそう💪';
+    var msgEn = pct >= 75 ? 'Excellent! 🎉' : pct >= 50 ? 'Good pace!' : 'Review and use it next time 💪';
+    let msg = __lang==='en' ? msgEn : msgJp;
+    var __pctLabel = __lang==='en' ? '% correct — ' : '% 正答率 — ';
+    document.getElementById('scoreMsg').textContent = pct + __pctLabel + msg;
+  } else {
+    document.getElementById('scoreBig').textContent = '— / ' + totalQ;
+    document.getElementById('scoreMsg').innerHTML = '<span class="jp">問題を先に解いてからこのページを見ると、スコアが表示されます</span>'+'<span class="en">Complete the practice first to see your score.</span>';
+    for(let i=1;i<=totalQ;i++) document.getElementById('q'+i+'user').style.display='none';
+  }
+}
+render();
+</script>
+
+<script>
+(function(){
+  var stored=localStorage.getItem('tck_lang')||'jp';
+  setLang(stored);
+  document.querySelectorAll('[data-lang-btn]').forEach(function(b){b.addEventListener('click',function(){setLang(b.getAttribute('data-lang-btn'));});});
+  function setLang(l){document.body.setAttribute('data-lang',l);document.documentElement.setAttribute('lang',l==='jp'?'ja':'en');localStorage.setItem('tck_lang',l);document.querySelectorAll('[data-lang-btn]').forEach(function(b){b.classList.toggle('active',b.getAttribute('data-lang-btn')===l);});}
+})();
+</script>
+
+<script defer src="../../js/tm-footer.js?v=20261231"></script>
+</body>
+</html>

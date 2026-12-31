@@ -431,7 +431,7 @@ function pickCurrent(a) {
 function collectAttempts() {
   const out = [];
   Object.keys(TASK_META).forEach(task => {
-    for (let p = 1; p <= 10; p++) {
+    for (let p = 1; p <= 20; p++) {
       // latest: this-session score wins; otherwise the server-hydrated
       // latest in localStorage (history-sync) — so a retake done after a
       // history loss is restored as the newest result, on any device.

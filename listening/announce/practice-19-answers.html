@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- Favicon -->
+<link rel="icon" type="image/png" sizes="32x32" href="../../assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="../../assets/favicon-16.png">
+<link rel="shortcut icon" href="../../assets/favicon.ico">
+<link rel="apple-touch-icon" sizes="180x180" href="../../assets/favicon-180.png">
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Announcement Practice 19 — 解答解説">
+<meta property="og:description" content="TCK Reps — task-by-task TOEFL iBT® practice.">
+<meta property="og:image" content="https://apps.tckworkshop.co.jp/toefl-task-training/assets/ogp-card.jpg">
+<meta property="og:site_name" content="TCK Workshop">
+
+<title>Announcement Practice 19 — 解答解説</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;background:#f3faf9;color:#1f2d2b;line-height:1.8}
+.header{background:linear-gradient(135deg,#1f2d2b,#35433f);color:#fff;padding:28px 24px;text-align:center}
+.header h1{font-size:1.5em;margin-bottom:4px}
+.header p{font-size:.85em;opacity:.8}
+.score-summary{max-width:880px;margin:24px auto;background:#fff;border-radius:12px;box-shadow:0 2px 12px rgba(0,0,0,.06);padding:24px;text-align:center}
+.score-big{font-size:2.8em;font-weight:700;color:#00796b;margin:8px 0}
+.score-sub{font-size:.85em;color:#4f6f69}
+.score-bar{height:8px;background:#d6ebe6;border-radius:4px;margin:16px auto;max-width:300px}
+.score-bar-fill{height:100%;background:#00796b;border-radius:4px;transition:width .5s}
+.tips-banner{background:#fff;border-left:4px solid #00796b;margin:20px auto;max-width:880px;padding:20px 24px;border-radius:0 8px 8px 0;box-shadow:0 2px 8px rgba(0,0,0,.06)}
+.tips-banner h2{font-size:1em;color:#00796b;margin-bottom:14px}
+.tips-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+@media(max-width:700px){.tips-grid{grid-template-columns:1fr}}
+.tip-card{background:#d6ebe6;border-radius:8px;padding:14px;text-align:center}
+.tip-icon{font-size:1.5em;margin-bottom:6px}
+.tip-card h3{font-size:.85em;margin-bottom:4px}
+.tip-card p{font-size:.75em;color:#4f6f69}
+.ann-section{max-width:880px;margin:20px auto}
+.ann-header{background:#fff;border-radius:10px 10px 0 0;padding:16px 20px;border-bottom:2px solid #00796b;box-shadow:0 2px 8px rgba(0,0,0,.06)}
+.ann-header h3{font-size:1em;color:#00796b}
+.ann-header p{font-size:.82em;color:#4f6f69;margin-top:4px}
+.script-box{background:#fff;padding:16px 20px;margin-bottom:2px;box-shadow:0 1px 4px rgba(0,0,0,.04)}
+.script-box details{cursor:pointer}
+.script-box summary{font-size:.88em;font-weight:600;color:#00796b;padding:8px 0}
+.script-line{font-size:.82em;color:#4f6f69;margin:4px 0;padding-left:12px}
+.script-line strong{color:#1f2d2b}
+.q-card{background:#fff;border-radius:10px;box-shadow:0 2px 8px rgba(0,0,0,.06);margin-bottom:16px;overflow:hidden}
+.q-header{display:flex;align-items:center;gap:12px;padding:16px 20px;border-bottom:1px solid #d6ebe6}
+.q-num{width:36px;height:36px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.85em;color:#fff;flex-shrink:0}
+.q-num.correct{background:#38a169}
+.q-num.wrong{background:#B85C3C}
+.q-num.skip{background:#a0aec0}
+.q-prompt{font-size:.92em;font-weight:600;flex:1}
+.q-badge{font-size:.72em;padding:3px 10px;border-radius:12px;font-weight:600}
+.q-badge.detail{background:#f3faf9;color:#00796b}
+.q-badge.main-idea{background:#f3faf9;color:#276749}
+.q-badge.inference{background:#fefcbf;color:#975a16}
+.q-badge.purpose{background:#faf5ff;color:#6b21a8}
+.q-body{padding:16px 20px}
+.q-user{font-size:.85em;margin-bottom:10px;padding:8px 12px;border-radius:6px}
+.q-user.is-correct{background:#f3faf9;color:#004d40}
+.q-user.is-wrong{background:#FDF4F0;color:#8A3E24}
+.q-user.is-skip{background:#f3faf9;color:#4f6f69}
+.options-list{margin:10px 0}
+.opt-row{display:flex;align-items:flex-start;gap:8px;padding:6px 10px;border-radius:6px;font-size:.85em;margin-bottom:4px}
+.opt-row.is-correct{background:#f3faf9;font-weight:600}
+.opt-row.is-wrong-selected{background:#FDF4F0;text-decoration:line-through;color:#B85C3C}
+.opt-label{font-weight:700;min-width:24px}
+.q-explain{background:#f3faf9;border-left:3px solid #00796b;padding:12px 16px;border-radius:0 6px 6px 0;margin-top:10px;font-size:.82em}
+.q-explain strong{color:#00796b}
+.q-hint{margin-top:6px;font-size:.8em;color:#4f6f69;font-style:italic}
+.nav-bottom{max-width:880px;margin:24px auto;text-align:center;padding-bottom:40px}
+.btn-back{display:inline-block;padding:12px 32px;background:#00796b;color:#fff;border:none;border-radius:8px;font-size:.95em;font-weight:600;cursor:pointer;text-decoration:none;margin:0 8px}
+.btn-back:hover{background:#00796b;}
+
+/* TCK top nav for answer pages (injected by rebrand script) */
+.top-nav{background:#f3faf9;border-bottom:1px solid #d6ebe6;padding:16px 28px;display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:50}
+.top-nav-left{display:flex;align-items:center;gap:14px}
+.logo-mark{display:inline-flex;align-items:center;gap:8px}
+.logo-dot{width:8px;height:8px;border-radius:50%;background:#00796b}
+.tn-logo{font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;font-size:.72em;font-weight:800;color:#00796b;letter-spacing:.14em;text-transform:uppercase}
+.tn-divider{width:1px;height:16px;background:#e3eceb}
+.tn-title{font-size:.88em;color:#4f6f69;font-weight:500}
+.top-nav-right{display:flex;align-items:center;gap:12px}
+.tck-lang-toggle{display:inline-flex;background:#fff;border:1px solid #d6ebe6;border-radius:999px;padding:3px;font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;font-size:.72em;font-weight:600}
+.tck-lang-toggle button{border:none;background:transparent;padding:5px 12px;border-radius:999px;cursor:pointer;color:#4f6f69;font-family:inherit;font-weight:inherit;letter-spacing:.04em}
+.tck-lang-toggle button.active{background:#00796b;color:#fff}
+.back-pill{display:inline-flex;align-items:center;gap:6px;padding:8px 16px;background:#fff;border:1.5px solid #00796b;border-radius:999px;font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;font-size:.8em;font-weight:600;color:#004d40;text-decoration:none;cursor:pointer;transition:all .15s}
+.back-pill:hover{background:#00796b;color:#fff}
+.page-head-answers{max-width:880px;margin:0 auto;padding:32px 28px 16px}
+.page-head-answers .kicker{font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;font-size:.72em;font-weight:700;color:#00796b;letter-spacing:.16em;text-transform:uppercase;margin-bottom:10px}
+.page-head-answers h1{font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;font-size:2.2em;font-weight:800;color:#0a3d3d;line-height:1.15;letter-spacing:-0.02em;margin-bottom:4px}
+.page-head-answers .sub{font-size:.95em;color:#4f6f69}
+.jp{font-family:Meiryo,Hiragino Sans,Yu Gothic,"Noto Sans JP",sans-serif}
+.en{font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;letter-spacing:-0.005em}
+body[data-lang="jp"] .en{display:none}
+body[data-lang="en"] .jp{display:none}
+
+</style>
+<!-- Start of HubSpot Embed Code --><script type="text/javascript" id="hs-script-loader" async defer src="//js-na2.hs-scripts.com/242729130.js"></script><!-- End of HubSpot Embed Code -->
+<link rel="stylesheet" href="../../css/reps-practice.css?v=20261231">
+</head>
+<body data-lang="jp">
+
+<div class="top-nav" style="background:#f3faf9;border-bottom:1px solid #d6ebe6;padding:10px 28px;display:flex;align-items:center;justify-content:flex-end;position:sticky;top:0;z-index:50"><img class="brand-logo" src="../../assets/tck-logo.png" alt="TCK Workshop" style="height:28px;width:auto;margin-right:auto">
+  <div class="tck-lang-toggle" style="display:inline-flex;background:#fff;border:1px solid #d6ebe6;border-radius:999px;padding:3px;font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;font-size:.72em;font-weight:600">
+    <button type="button" data-lang-btn="jp" class="active" style="border:none;background:#00796b;color:#fff;padding:5px 12px;border-radius:999px;cursor:pointer">日本語</button>
+    <button type="button" data-lang-btn="en" style="border:none;background:transparent;color:#4f6f69;padding:5px 12px;border-radius:999px;cursor:pointer">EN</button>
+  </div>
+</div>
+
+
+<div class="header">
+  <h1><span class="jp">📢 Listen to an Announcement — Practice 19 解答解説</span><span class="en">📢 Listen to an Announcement — Practice 19 Answers</span></h1>
+  <p><span class="jp">タスク別トレーニング</span><span class="en">Task-based training</span></p>
+</div>
+
+<div class="score-summary">
+  <p class="score-sub"><span class="jp">あなたのスコア</span><span class="en">Your score</span></p>
+  <div class="score-big" id="scoreBig">— / 4</div>
+  <div class="score-bar"><div class="score-bar-fill" id="scoreBar" style="width:0%"></div></div>
+  <p class="score-sub" id="scoreMsg"></p>
+</div>
+
+<div class="tips-banner">
+  <h2><span class="jp">💡 Announcement 攻略のコツ</span><span class="en">💡 Announcement strategy tips</span></h2>
+  <div class="tips-grid">
+    <div class="tip-card">
+      <div class="tip-icon">🎯</div>
+      <h3><span class="jp">4つの焦点で聞く</span><span class="en">Listen for the four W's</span></h3>
+      <p><span class="jp">WHO（誰が）・WHAT（何を）・WHEN（いつ）・WHERE（どこで）を聞き逃さない</span><span class="en">Don't miss WHO, WHAT, WHEN, WHERE.</span></p>
+    </div>
+    <div class="tip-card">
+      <div class="tip-icon">📍</div>
+      <h3><span class="jp">目的問題は冒頭に答え</span><span class="en">Purpose answers come at the start</span></h3>
+      <p><span class="jp">「What is the announcement about?」の答えは最初の1〜2文にある。冒頭に全集中！</span><span class="en">The answer to 'What is the announcement about?' is in the first one or two sentences. Focus on the opening!</span></p>
+    </div>
+    <div class="tip-card">
+      <div class="tip-icon">🔚</div>
+      <h3><span class="jp">推奨・次のアクションは末尾</span><span class="en">Recommendations come at the end</span></h3>
+      <p><span class="jp">「What does the speaker recommend?」の答えは最後の文に隠れていることが多い</span><span class="en">The answer to 'What does the speaker recommend?' is often hidden in the last line.</span></p>
+    </div>
+  </div>
+</div>
+
+<!-- Announcement 1 -->
+<div class="ann-section">
+  <div class="ann-header">
+    <h3><span class="jp">📢 Announcement 1 — 自由参加の復習会の進め方</span><span class="en">📢 Announcement 1 — How the optional review session will work</span></h3>
+    <p><span class="jp">場面：大教室 ｜ 話者：授業の先生</span><span class="en">Setting: A lecture hall | Speaker: Course instructor</span></p>
+  </div>
+  <div class="script-box">
+    <details>
+      <summary><span class="jp">📜 スクリプトを見る（クリックで展開）</span><span class="en">📜 View transcript (click to expand)</span></summary>
+      <div class="script-line"><strong>[NARRATOR]</strong> Listen to an announcement in a lecture hall.</div>
+      <div class="script-line"><strong>[SPEAKER]</strong> A quick word about Friday's review session. It's optional, and I won't be giving a lecture. Instead, send me your questions by noon on Thursday, using the form on the course website, and I'll spend the hour on the ones that come up most often. If nobody asks about a chapter, we'll simply skip it. For those of you who can't make it, I'll post a written summary on Saturday, so you'll still have several days before the test on Wednesday.</div>
+    </details>
+  </div>
+
+  <div class="q-card">
+    <div class="q-header">
+      <div class="q-num correct" id="q1icon">1</div>
+      <div class="q-prompt">How will the topics for the review session be chosen?</div>
+      <span class="q-badge detail">Detail</span>
+    </div>
+    <div class="q-body">
+      <div class="q-user is-correct" id="q1user"></div>
+      <div class="options-list">
+        <div class="opt-row"><span class="opt-label">(A)</span> By going through the chapters in order.</div>
+        <div class="opt-row"><span class="opt-label">(B)</span> By checking the results of an earlier test.</div>
+        <div class="opt-row is-correct"><span class="opt-label">(C)</span> By looking at what many students ask about.</div>
+        <div class="opt-row"><span class="opt-label">(D)</span> By holding a vote at the start of the hour.</div>
+      </div>
+      <div class="q-explain"><strong><span class="jp">解説：</span><span class="en">Explanation:</span></strong> <span class="jp">「I'll spend the hour on the ones that come up most often」とある。the ones は学生が送る質問のこと。質問の多い内容を取り上げるので (C) が正解。(A) 質問のない章は飛ばすので、順番に進めるのではない。(B) 前のテストの結果や、(D) 当日の投票の話は出ていない。</span><span class="en">The instructor says, 'I'll spend the hour on the ones that come up most often.' 'The ones' are the students' questions, so the most common questions decide the topics (C). Chapters that nobody asks about will be skipped, so she will not go in order (A). An earlier test (B) and a vote (D) are not mentioned.</span></div>
+      <div class="q-hint">🔑 <span class="jp">Instead の後が、講義の代わりにすること。the ones ＝ questions、come up ＝「（話題に）出る」と置き換えて聞く。</span><span class="en">The plan follows 'Instead'. Note that 'the ones' = questions and 'come up' = appear.</span></div>
+    </div>
+  </div>
+
+  <div class="q-card">
+    <div class="q-header">
+      <div class="q-num correct" id="q2icon">2</div>
+      <div class="q-prompt">What does the speaker imply about students who miss the session?</div>
+      <span class="q-badge inference">Inference</span>
+    </div>
+    <div class="q-body">
+      <div class="q-user is-correct" id="q2user"></div>
+      <div class="options-list">
+        <div class="opt-row is-correct"><span class="opt-label">(A)</span> They can still find out what was discussed.</div>
+        <div class="opt-row"><span class="opt-label">(B)</span> They will lose a few points on the test.</div>
+        <div class="opt-row"><span class="opt-label">(C)</span> They must contact her before Thursday.</div>
+        <div class="opt-row"><span class="opt-label">(D)</span> They will have to attend another session.</div>
+      </div>
+      <div class="q-explain"><strong><span class="jp">解説：</span><span class="en">Explanation:</span></strong> <span class="jp">「For those of you who can't make it, I'll post a written summary on Saturday」とある。まとめを読めば、復習会で話した内容が分かるので (A) が正解。(B) 参加は自由で、点数には関係しない。(C) 木曜の正午は、質問を送る締め切り。(D) 2回目の復習会の話はない。</span><span class="en">The speaker says, 'For those of you who can't make it, I'll post a written summary on Saturday.' The summary will tell them what was covered, so (A) is correct. The session is optional, so no points are lost (B). Noon on Thursday is the deadline for questions (C). No second session is mentioned (D).</span></div>
+      <div class="q-hint">🔑 <span class="jp">推論問題：can't make it は「都合がつかない」。その後の written summary（文章のまとめ）で何が分かるかを考える。</span><span class="en">Inference: 'can't make it' means 'are unable to come'. Think about what a 'written summary' would give those students.</span></div>
+    </div>
+  </div>
+</div>
+
+<!-- Announcement 2 -->
+<div class="ann-section">
+  <div class="ann-header">
+    <h3><span class="jp">📢 Announcement 2 — 学生オーケストラの団員募集</span><span class="en">📢 Announcement 2 — The student orchestra is looking for members</span></h3>
+    <p><span class="jp">場面：学内ラジオ ｜ 話者：学生アナウンサー</span><span class="en">Setting: Campus radio station | Speaker: Student announcer</span></p>
+  </div>
+  <div class="script-box">
+    <details>
+      <summary><span class="jp">📜 スクリプトを見る（クリックで展開）</span><span class="en">📜 View transcript (click to expand)</span></summary>
+      <div class="script-line"><strong>[NARRATOR]</strong> Listen to an announcement on a campus radio station.</div>
+      <div class="script-line"><strong>[SPEAKER]</strong> Is there a violin gathering dust under your bed? The Student Orchestra would love to hear from you. The group is adding members this term, especially string players. You don't have to be a music major, and most sections don't hold auditions. The one exception is brass: only two places are left there, so trumpet and trombone players will be asked to perform a short piece. Rehearsals are on Tuesday evenings in Marlowe Hall. Come and sit in on one. No instrument? Just ask to borrow one.</div>
+    </details>
+  </div>
+
+  <div class="q-card">
+    <div class="q-header">
+      <div class="q-num correct" id="q3icon">3</div>
+      <div class="q-prompt">What is the purpose of the announcement?</div>
+      <span class="q-badge purpose">Purpose</span>
+    </div>
+    <div class="q-body">
+      <div class="q-user is-correct" id="q3user"></div>
+      <div class="options-list">
+        <div class="opt-row"><span class="opt-label">(A)</span> To advertise a concert by music majors.</div>
+        <div class="opt-row is-correct"><span class="opt-label">(B)</span> To invite students to join a musical group.</div>
+        <div class="opt-row"><span class="opt-label">(C)</span> To offer free violin lessons to beginners.</div>
+        <div class="opt-row"><span class="opt-label">(D)</span> To sell used instruments to students.</div>
+      </div>
+      <div class="q-explain"><strong><span class="jp">解説：</span><span class="en">Explanation:</span></strong> <span class="jp">「The group is adding members this term」とあり、参加の条件や練習の曜日を説明している。団員を集めるのが目的なので (B) が正解。(A) 演奏会の日時は出ていない。(C) バイオリンは最初の呼びかけに使われただけで、レッスンの話はない。(D) 楽器は貸してもらえるもので、売り物ではない。</span><span class="en">The announcer says, 'The group is adding members this term,' and then explains who can join and when they practice, so (B) is correct. No concert is advertised (A). The violin only catches the listeners' attention; there are no lessons (C). Instruments can be borrowed, not bought (D).</span></div>
+      <div class="q-hint">🔑 <span class="jp">目的問題：最初の質問は注意を引くためのもの。その次の「would love to hear from you」「adding members」が本題。</span><span class="en">Purpose: the opening question is there to get attention. The real message follows: 'would love to hear from you' and 'adding members'.</span></div>
+    </div>
+  </div>
+
+  <div class="q-card">
+    <div class="q-header">
+      <div class="q-num correct" id="q4icon">4</div>
+      <div class="q-prompt">Who will have to play for the orchestra before joining?</div>
+      <span class="q-badge detail">Detail</span>
+    </div>
+    <div class="q-body">
+      <div class="q-user is-correct" id="q4user"></div>
+      <div class="options-list">
+        <div class="opt-row"><span class="opt-label">(A)</span> A violin player from the history department.</div>
+        <div class="opt-row"><span class="opt-label">(B)</span> A cello player who has never been to a rehearsal.</div>
+        <div class="opt-row"><span class="opt-label">(C)</span> A student who needs to borrow a flute.</div>
+        <div class="opt-row is-correct"><span class="opt-label">(D)</span> A trumpet player who studies music.</div>
+      </div>
+      <div class="q-explain"><strong><span class="jp">解説：</span><span class="en">Explanation:</span></strong> <span class="jp">ほとんどのパートはオーディションがないが、「The one exception is brass」とあり、「trumpet and trombone players will be asked to perform a short piece」と続く。トランペットの人は、専攻に関係なく演奏する必要があるので (D) が正解。(A)(B) は弦楽器、(C) のフルートも金管楽器ではないので、演奏は求められない。</span><span class="en">Most sections have no auditions, but 'The one exception is brass,' and 'trumpet and trombone players will be asked to perform a short piece.' This is true whatever they study, so (D) is correct. (A) and (B) are string players, and the flute in (C) is not in the brass section either.</span></div>
+      <div class="q-hint">🔑 <span class="jp">例外を聞き取る問題：most（ほとんど）の後には例外が来やすい。The one exception is の後をメモする。</span><span class="en">Listen for exceptions: after 'most', one often follows. Take notes after 'The one exception is'.</span></div>
+    </div>
+  </div>
+</div>
+
+
+<div class="nav-bottom">
+  <a class="btn-back" href="practice-19.html"><span class="jp">← もう一度解く</span><span class="en">← Try again</span></a>
+  <a class="btn-back" href="../menu.html" style="background:#0a3d3d;color:#fff;border-color:#1f2d2b"><span class="jp">📋 メニューに戻る</span><span class="en">📋 Back to Menu</span></a>
+</div>
+
+<script src="../../js/auth.js?v=20261231"></script>
+<script>if(typeof Auth!=='undefined'){Auth.require();}</script>
+<script>
+const labels = ['A','B','C','D'];
+const correctAnswers = [2, 0, 1, 3];
+
+function render(){
+  const stored = JSON.parse(sessionStorage.getItem('announceAnswers')||'null');
+  let correct = 0, answered = 0;
+
+  if(stored && Array.isArray(stored)){
+    for(let i=0;i<4;i++){
+      const userAns = stored[i];
+      const isCorrect = userAns === correctAnswers[i];
+      const isSkip = userAns === null || userAns === undefined;
+      if(!isSkip) answered++;
+      if(isCorrect) correct++;
+
+      const icon = document.getElementById('q'+(i+1)+'icon');
+      const user = document.getElementById('q'+(i+1)+'user');
+
+      if(isSkip){
+        icon.className = 'q-num skip';
+        user.className = 'q-user is-skip';
+        user.innerHTML = '<span class="jp">⏱️ 未回答（タイムアウト）</span>'+'<span class="en">⏱️ Not answered (timeout)</span>';
+      } else if(isCorrect){
+        icon.className = 'q-num correct';
+        user.className = 'q-user is-correct';
+        user.innerHTML = '<span class="jp">✅ 正解！ あなたの回答: ('+labels[userAns]+')</span>'+'<span class="en">✅ Correct! Your answer: ('+labels[userAns]+')</span>';
+      } else {
+        icon.className = 'q-num wrong';
+        user.className = 'q-user is-wrong';
+        user.innerHTML = '<span class="jp">❌ あなたの回答: ('+labels[userAns]+') → 正解: ('+labels[correctAnswers[i]]+')</span>'+'<span class="en">❌ Your answer: ('+labels[userAns]+') → Correct: ('+labels[correctAnswers[i]]+')</span>';
+      }
+    }
+    document.getElementById('scoreBig').textContent = correct + ' / 4';
+    document.getElementById('scoreBar').style.width = (correct/4*100)+'%';
+    const pct = Math.round(correct/4*100);
+    var __lang=(localStorage.getItem('tck_lang')||'jp');
+    var msgJp = pct >= 75 ? '素晴らしい！🎉' : pct >= 50 ? 'いい調子！' : '復習して次に活かそう💪';
+    var msgEn = pct >= 75 ? 'Excellent! 🎉' : pct >= 50 ? 'Good pace!' : 'Review and use it next time 💪';
+    let msg = __lang==='en' ? msgEn : msgJp;
+    var __pctLabel = __lang==='en' ? '% correct — ' : '% 正答率 — ';
+    document.getElementById('scoreMsg').textContent = pct + __pctLabel + msg;
+  } else {
+    document.getElementById('scoreBig').textContent = '— / 4';
+    document.getElementById('scoreMsg').innerHTML = '<span class="jp">問題を先に解いてからこのページを見ると、スコアが表示されます</span>'+'<span class="en">Complete the practice first to see your score.</span>';
+    for(let i=1;i<=4;i++) document.getElementById('q'+i+'user').style.display='none';
+  }
+}
+render();
+</script>
+
+<script>
+(function(){
+  var stored=localStorage.getItem('tck_lang')||'jp';
+  setLang(stored);
+  document.querySelectorAll('[data-lang-btn]').forEach(function(b){b.addEventListener('click',function(){setLang(b.getAttribute('data-lang-btn'));});});
+  function setLang(l){document.body.setAttribute('data-lang',l);document.documentElement.setAttribute('lang',l==='jp'?'ja':'en');localStorage.setItem('tck_lang',l);document.querySelectorAll('[data-lang-btn]').forEach(function(b){b.classList.toggle('active',b.getAttribute('data-lang-btn')===l);});}
+})();
+</script>
+
+<script>if(typeof __i18n==='undefined'){window.__i18n=function(jp,en){return (localStorage.getItem('tck_lang')||'jp')==='en'?en:jp;};}</script>
+<script defer src="../../js/tm-footer.js?v=20261231"></script>
+</body>
+</html>

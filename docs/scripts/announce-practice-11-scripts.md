@@ -18,7 +18,7 @@ Speaker: MAN — Malachi (American)
 
 [NARRATOR] Listen to an announcement in a classroom.
 
-[MAN] Before we start, there's a change for next Tuesday. Instead of meeting here, we'll meet in the computer lab in Dawson Hall. You'll be learning the mapping software that you need for your final projects. Now, the lab has twenty computers, and there are twenty-six of you, so if you own a laptop, please bring it. Install the software before you come, because the download takes almost an hour. The link is on the course page. On Thursday, we'll be back in this room as usual.
+[MAN] Before we start, there's a change for next Tuesday. Instead of meeting here, we'll meet in the computer lab in Dawson Hall. You'll familiarize yourselves with the mapping software required for your final projects. Now, the lab has twenty computers, and there are twenty-six of you, so if you own a laptop, please bring it. Install the software beforehand using the link on the course page, because the download takes almost an hour. On Thursday, we'll be back in this room as usual.
 
 Q1. What is the main purpose of the announcement? [Purpose]
   A) To explain how the final projects will be graded
@@ -43,7 +43,7 @@ Speaker: WOMAN — Marlene (British)
 
 [NARRATOR] Listen to an announcement on a campus radio station.
 
-[WOMAN] If you paint, draw, or take photographs, the Student Art Show needs your work. This year's theme is "Home," and any student can enter up to three pieces, whatever your major. Just drop them off at the Weaver Gallery between Monday and Wednesday next week. Please note that nothing wider than one meter can be accepted, because the gallery is sharing its space with the design department this spring. The show opens on the twentieth, and visitors will vote for their favorite.
+[WOMAN] If you paint, draw, or take photographs, the Student Art Show needs your work. This year's theme is "Home," and any student can enter up to three pieces, whatever your major. Just drop off your submissions at the Weaver Gallery between Monday and Wednesday next week. Please note that nothing wider than one meter can be accepted, because the gallery is sharing its space with the design department this spring. The show opens on the twentieth, and visitors will vote for their favorite.
 
 Q3. Which of the following could NOT be entered in the show? [Detail]
   A) A drawing by a chemistry major

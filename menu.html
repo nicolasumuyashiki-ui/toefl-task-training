@@ -117,7 +117,7 @@ body[data-lang="en"] .jp{display:none}
       <div class="r-ring" id="totalRing" role="img" aria-label="Practices completed">
         <div class="r-ring-in">
           <div class="r-ring-num" id="totalDone">0</div>
-          <div class="r-ring-cap">/ <span id="totalAll">120</span> Practice</div>
+          <div class="r-ring-cap">/ <span id="totalAll">240</span> Practice</div>
         </div>
       </div>
       <span class="r-sticker" id="totalNext"></span>
@@ -296,11 +296,11 @@ if(u.userName){
   document.getElementById('helloNameEn').textContent=u.userName;
 }
 
-/* 技能ごとの進み具合をスタンプで見せる。各タスク Practice 1〜10。採点済み（training_score_*）か
+/* 技能ごとの進み具合をスタンプで見せる。各タスク Practice 1〜20。採点済み（training_score_*）か
    提出済み（tck_done_*）を「終えた」と数える。表示だけで、履歴には触れない。 */
 (function(){
   if (!window.TCKHistory) return;
-  var PER_TASK = 10, GOALS = [10, 30, 60, 90, 120];
+  var PER_TASK = 20, GOALS = [10, 30, 60, 90, 120, 150, 180, 210, 240];
   var NAMES = {ctw:'Complete the Words', rdl:'Read in Daily Life', academic:'Academic Passage',
     lcr:'Choose a Response', conv:'Conversation', announce:'Announcement', talk:'Academic Talk',
     sentence:'Build a Sentence', email:'Write an Email', discussion:'Academic Discussion',

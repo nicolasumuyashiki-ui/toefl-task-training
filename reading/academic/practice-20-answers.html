@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- Favicon -->
+<link rel="icon" type="image/png" sizes="32x32" href="../../assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="../../assets/favicon-16.png">
+<link rel="shortcut icon" href="../../assets/favicon.ico">
+<link rel="apple-touch-icon" sizes="180x180" href="../../assets/favicon-180.png">
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="TOEFL iBT® - Academic Passage: Practice 20 — Answers &amp; Explanations">
+<meta property="og:description" content="TCK Reps — task-by-task TOEFL iBT® practice.">
+<meta property="og:image" content="https://apps.tckworkshop.co.jp/toefl-task-training/assets/ogp-card.jpg">
+<meta property="og:site_name" content="TCK Workshop">
+
+<title>TOEFL iBT® - Academic Passage: Practice 20 — Answers &amp; Explanations</title>
+<link rel="stylesheet" href="../../css/common.css?v=20261231">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;background:#f3faf9;min-height:100vh;color:#1f2d2b;line-height:1.7}
+.answers-header{background:#0a3d3d;color:#fff;padding:20px 28px;text-align:center}
+.answers-header h1{font-size:1.2em;font-weight:600;margin-bottom:4px}
+.answers-header p{font-size:.9em;color:rgba(255,255,255,.7)}
+.score-banner{background:#d6ebe6;border-bottom:1px solid #d6ebe6;padding:20px 28px;text-align:center}
+.score-big{font-size:2.2em;font-weight:700;color:#00796b}
+.score-label{font-size:.9em;color:#4f6f69;margin-top:4px}
+.answers-body{max-width:780px;margin:0 auto;padding:28px 20px 100px}
+.passage-block{margin-bottom:36px}
+.passage-title-bar{font-size:1.05em;font-weight:700;color:#1f2d2b;padding:12px 0;border-bottom:2px solid #d6ebe6;margin-bottom:20px}
+.passage-type-badge{display:inline-block;background:#0a3d3d;color:#fff;font-size:.75em;font-weight:600;padding:3px 10px;border-radius:10px;margin-left:8px;vertical-align:middle}
+.q-card{background:#fff;border:1px solid #d6ebe6;border-radius:10px;padding:20px;margin-bottom:16px;box-shadow:0 1px 3px rgba(0,0,0,.04)}
+.q-card.correct{border-left:4px solid #48bb78}
+.q-card.incorrect{border-left:4px solid #B85C3C}
+.q-num{font-weight:700;color:#00796b;margin-bottom:8px;font-size:.95em}
+.q-text{font-weight:600;margin-bottom:14px;font-size:.93em;line-height:1.6}
+.answer-row{display:flex;gap:16px;margin-bottom:10px;font-size:.9em;flex-wrap:wrap}
+.answer-tag{padding:4px 12px;border-radius:6px;font-weight:600;font-size:.85em}
+.tag-correct{background:#9fbdb7;color:#276749}
+.tag-yours{background:#F3DDD4;color:#8A3E24}
+.tag-yours.match{background:#9fbdb7;color:#276749}
+.explanation{background:#f3faf9;border-radius:8px;padding:14px 16px;margin-top:12px;font-size:.88em;line-height:1.65;color:#4f6f69}
+.explanation strong{color:#1f2d2b}
+.option-review{font-size:.88em;padding:6px 0;color:#4f6f69;display:flex;gap:8px}
+.option-review .label{font-weight:600;min-width:22px;color:#4f6f69}
+.option-review.is-correct .label{color:#276749}
+.option-review.is-correct{color:#276749;font-weight:500}
+.option-review.is-wrong-pick{color:#B85C3C;text-decoration:line-through;opacity:.7}
+
+/* TIPS */
+.tips-section{margin-top:8px;margin-bottom:36px}
+.tips-title{font-size:1.1em;font-weight:700;color:#1f2d2b;padding:14px 0;border-bottom:2px solid #d6ebe6;margin-bottom:20px}
+.tip-card{background:#fff;border:1px solid #d6ebe6;border-radius:10px;padding:20px;margin-bottom:14px;box-shadow:0 1px 3px rgba(0,0,0,.04)}
+.tip-card-title{font-weight:700;font-size:.95em;margin-bottom:10px;display:flex;align-items:center;gap:8px}
+.tip-num{background:#0a3d3d;color:#fff;width:24px;height:24px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font-size:.75em;flex-shrink:0}
+.tip-card-body{font-size:.88em;line-height:1.65;color:#4f6f69}
+.tip-card-body strong{color:#1f2d2b}
+.tip-card-body code{background:#d6ebe6;padding:2px 6px;border-radius:3px;font-size:.9em;color:#00796b}
+.tip-example{background:#fffff0;border:1px solid #f3d98a;border-radius:6px;padding:10px 14px;margin-top:10px;font-size:.85em;color:#5c4400;line-height:1.5}
+.tip-warn{background:#FDF4F0;border:1px solid #feb2b2;border-radius:6px;padding:10px 14px;margin-top:10px;font-size:.85em;color:#8A3E24;line-height:1.5}
+.paraphrase-box{background:#f3faf9;border:1px solid #9ae6b4;border-radius:6px;padding:10px 14px;margin-top:10px;font-size:.85em;color:#276749;line-height:1.5}
+
+.nav-footer{position:fixed;bottom:0;left:0;right:0;background:#fff;border-top:1px solid #d6ebe6;padding:14px 24px;display:flex;justify-content:center;gap:12px;z-index:100}
+.btn-menu{display:inline-flex;align-items:center;gap:8px;padding:12px 32px;font-size:.95em;font-family:inherit;font-weight:600;border:none;border-radius:8px;cursor:pointer;color:#fff;background:#0a3d3d;transition:all .2s}
+.btn-menu:hover{background:#35433f}
+
+/* TCK top nav for answer pages (injected by rebrand script) */
+.top-nav{background:#f3faf9;border-bottom:1px solid #d6ebe6;padding:16px 28px;display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:50}
+.top-nav-left{display:flex;align-items:center;gap:14px}
+.logo-mark{display:inline-flex;align-items:center;gap:8px}
+.logo-dot{width:8px;height:8px;border-radius:50%;background:#00796b}
+.tn-logo{font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;font-size:.72em;font-weight:800;color:#00796b;letter-spacing:.14em;text-transform:uppercase}
+.tn-divider{width:1px;height:16px;background:#e3eceb}
+.tn-title{font-size:.88em;color:#4f6f69;font-weight:500}
+.top-nav-right{display:flex;align-items:center;gap:12px}
+.tck-lang-toggle{display:inline-flex;background:#fff;border:1px solid #d6ebe6;border-radius:999px;padding:3px;font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;font-size:.72em;font-weight:600}
+.tck-lang-toggle button{border:none;background:transparent;padding:5px 12px;border-radius:999px;cursor:pointer;color:#4f6f69;font-family:inherit;font-weight:inherit;letter-spacing:.04em}
+.tck-lang-toggle button.active{background:#00796b;color:#fff}
+.back-pill{display:inline-flex;align-items:center;gap:6px;padding:8px 16px;background:#fff;border:1.5px solid #00796b;border-radius:999px;font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;font-size:.8em;font-weight:600;color:#004d40;text-decoration:none;cursor:pointer;transition:all .15s}
+.back-pill:hover{background:#00796b;color:#fff}
+.page-head-answers{max-width:880px;margin:0 auto;padding:32px 28px 16px}
+.page-head-answers .kicker{font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;font-size:.72em;font-weight:700;color:#00796b;letter-spacing:.16em;text-transform:uppercase;margin-bottom:10px}
+.page-head-answers h1{font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;font-size:2.2em;font-weight:800;color:#0a3d3d;line-height:1.15;letter-spacing:-0.02em;margin-bottom:4px}
+.page-head-answers .sub{font-size:.95em;color:#4f6f69}
+.jp{font-family:Meiryo,Hiragino Sans,Yu Gothic,"Noto Sans JP",sans-serif}
+.en{font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;letter-spacing:-0.005em}
+body[data-lang="jp"] .en{display:none}
+body[data-lang="en"] .jp{display:none}
+
+</style>
+<!-- Start of HubSpot Embed Code --><script type="text/javascript" id="hs-script-loader" async defer src="//js-na2.hs-scripts.com/242729130.js"></script><!-- End of HubSpot Embed Code -->
+<link rel="stylesheet" href="../../css/reps-practice.css?v=20261231">
+</head>
+<body data-lang="jp">
+
+<div class="top-nav">
+  <div class="top-nav-left">
+    <img class="brand-logo" src="../../assets/tck-logo.png" alt="TCK Workshop" style="height:28px;width:auto;margin-right:12px"><div class="logo-mark"><span class="logo-dot"></span><span class="tn-logo">TCK Workshop</span></div>
+    <span class="tn-divider"></span>
+    <span class="tn-title jp">解答・解説</span><span class="tn-title en">Answers &amp; Explanations</span>
+  </div>
+  <div class="top-nav-right">
+    <div class="tck-lang-toggle">
+      <button type="button" data-lang-btn="jp" class="active">日本語</button>
+      <button type="button" data-lang-btn="en">EN</button>
+    </div>
+    <a class="back-pill" href="../menu.html"><span>←</span><span class="jp">メニュー</span><span class="en">Menu</span></a>
+  </div>
+</div>
+<div class="page-head-answers">
+  <div class="kicker">Read an Academic Passage · Practice 20</div>
+  <h1>Answers</h1>
+  <p class="sub"><span class="jp">正解と解説、戦略 Tips。</span><span class="en">Answer key, explanations, and strategy tips.</span></p>
+</div>
+
+<div class="score-banner">
+  <div class="score-big" id="scoreDisplay">&ndash;/10</div>
+  <div class="score-label"><span class="jp">あなたのスコア (Q1〜Q10)</span><span class="en">Your Score (Q1&ndash;Q10)</span></div>
+</div>
+
+<div class="answers-body">
+
+  <!-- TIPS -->
+  <div class="tips-section">
+    <div class="tips-title"><span class="jp">Academic Reading 攻略 Tips</span><span class="en">Academic Reading Strategy Tips</span></div>
+
+    <div class="tip-card">
+      <div class="tip-card-title"><span class="tip-num">1</span> <span class="jp">Main Idea は全段落に当てはまるかを試す</span><span class="en">Main idea: test it against every paragraph</span></div>
+      <div class="tip-card-body">
+        <span class="jp">1つの段落だけに合う選択肢は、主題としては<strong>狭すぎる</strong>。各段落の要点を一言でまとめ、全部をカバーするものを選ぶ。</span><span class="en">An option that fits only one paragraph is <strong>too narrow</strong>. Sum up each paragraph in a few words and choose the option that covers all of them.</span>
+        <div class="tip-example"><span class="jp"><strong>Q1:</strong> 「共通の手話がない → 子どもが作る → 年下の子が発展させる」。全体に合うのは「共通の言語を発展させた」。</span><span class="en"><strong>Q1:</strong> No common language &rarr; children build one &rarr; younger children develop it. Only "developed a shared language" fits all three.</span></div>
+      </div>
+    </div>
+
+    <div class="tip-card">
+      <div class="tip-card-title"><span class="tip-num">2</span> <span class="jp">比較の実験は「どちらのグループか」を確認する</span><span class="en">Comparisons: check which group is described</span></div>
+      <div class="tip-card-body">
+        <span class="jp">older と younger のように2つのグループが出たら、特徴を左右に分けて整理しよう。罠の選択肢は<strong>特徴を入れ替えて</strong>くる。</span><span class="en">When a passage compares two groups, list their features in two columns. Trap options <strong>swap the features</strong>.</span>
+        <div class="tip-warn"><span class="jp"><strong>Q5の罠:</strong> 聞こえる人の身ぶりに近いのは older signers の方。</span><span class="en"><strong>Trap in Q5:</strong> It is the older signers whose gestures resemble those of hearing people.</span></div>
+      </div>
+    </div>
+
+    <div class="tip-card">
+      <div class="tip-card-title"><span class="tip-num">3</span> <span class="jp">文挿入は、次の文が何を前提にしているかを見る</span><span class="en">Insertion: ask what the next sentence takes for granted</span></div>
+      <div class="tip-card-body">
+        <span class="jp">挿入文の中の語だけでなく、<strong>次の文が「もう分かっていること」として扱っている情報</strong>も手がかりになる。</span><span class="en">Besides the words in the inserted sentence, look at <strong>what the next sentence treats as already known</strong>.</span>
+        <div class="tip-example"><span class="jp"><strong>Q8:</strong> 文3の「so durable a dye（これほど長持ちする染料）」は、色が落ちないと分かった後でないと言えない。</span><span class="en"><strong>Q8:</strong> "So durable a dye" in sentence 3 makes sense only after we learn that the color does not fade.</span></div>
+      </div>
+    </div>
+
+    <div class="tip-card">
+      <div class="tip-card-title"><span class="tip-num">4</span> <span class="jp">段落の途中で評価の向きが変わる文に注目</span><span class="en">Notice where the evaluation changes</span></div>
+      <div class="tip-card-body">
+        <span class="jp">良い点が続いた後の<strong>短い文</strong>は、話の向きを変えることが多い。その後の具体例の目的は、向きが変わった側にある。</span><span class="en">After several positive points, a <strong>short sentence</strong> often changes direction. The examples after it support the new direction.</span>
+        <div class="tip-example"><span class="jp"><strong>Q10:</strong> 「These benefits were not evenly distributed」の後なので、農業地域の話は不利益の例。</span><span class="en"><strong>Q10:</strong> The farming regions come after "These benefits were not evenly distributed," so they illustrate a loss.</span></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Passage 1 -->
+  <div class="passage-block">
+    <div class="passage-title"><span class="jp">パッセージ 1</span><span class="en">Passage 1</span>: A New Sign Language in Nicaragua</div>
+
+    <div class="q-card" id="card1">
+      <div class="q-num"><span class="jp">設問 1 — 主旨</span><span class="en">Question 1 — Main Idea</span></div>
+      <div class="q-text"><span class="jp">この文章は主に何について述べているか。</span><span class="en">What is the passage mainly about?</span></div>
+      <div class="answer-row">
+        <span class="answer-tag tag-correct"><span class="jp">正解: B</span><span class="en">Correct: B</span></span>
+        <span class="answer-tag" id="yours1"><span class="jp">あなたの回答: &mdash;</span><span class="en">Your answer: &mdash;</span></span>
+      </div>
+      <div style="margin:10px 0">
+        <div class="option-review" id="opt1A"><span class="label">A</span> <span class="jp">ニカラグアの学校が読唇術を教えなくなった理由</span><span class="en">Why schools in Nicaragua stopped teaching lip reading</span></div>
+        <div class="option-review is-correct" id="opt1B"><span class="label">B</span> <span class="jp">ニカラグアの耳の聞こえない子どもたちが共通の言語を発展させた経緯 &#10003;</span><span class="en">How deaf children in Nicaragua developed a shared language &#10003;</span></div>
+        <div class="option-review" id="opt1C"><span class="label">C</span> <span class="jp">ニカラグアの家庭の身ぶりとスペイン語の話し言葉の違い</span><span class="en">How family gestures in Nicaragua differ from spoken Spanish</span></div>
+        <div class="option-review" id="opt1D"><span class="label">D</span> <span class="jp">大人が手話を学ぶのが難しい理由</span><span class="en">Why adults find it difficult to learn a sign language</span></div>
+      </div>
+      <div class="explanation"><strong><span class="jp">解説:</span><span class="en">Explanation:</span></strong>
+        <span class="jp">第1段落は共通の手話がなかったこと、第2段落は学校で生徒たちが共通の仕組みを作ったこと、第3段落は年下の子どもがそれを発展させた証拠を述べている。全体をまとめているのは B。<br><br>A の読唇術は出てくるが、やめたとは書かれていない。C のような比較はしていない。D の、大人が学ぶ難しさの話もない。</span><span class="en">Paragraph 1 says there was no common sign language, paragraph 2 describes students building a shared system, and paragraph 3 gives evidence that younger children developed it further. B covers all three.<br><br>A: lip reading is mentioned, but the passage does not say it was stopped. C: no such comparison is made. D: adults' difficulty in learning is not discussed.</span>
+      </div>
+    </div>
+
+    <div class="q-card" id="card2">
+      <div class="q-num"><span class="jp">設問 2 — 事実問題（情報詳細）</span><span class="en">Question 2 — Factual Information</span></div>
+      <div class="q-text"><span class="jp">文章によれば、学校ができる前、耳の聞こえない人は家でどのように意思を伝えていたか。</span><span class="en">According to the passage, how did deaf people communicate at home before the schools opened?</span></div>
+      <div class="answer-row">
+        <span class="answer-tag tag-correct"><span class="jp">正解: D</span><span class="en">Correct: D</span></span>
+        <span class="answer-tag" id="yours2"><span class="jp">あなたの回答: &mdash;</span><span class="en">Your answer: &mdash;</span></span>
+      </div>
+      <div style="margin:10px 0">
+        <div class="option-review" id="opt2A"><span class="label">A</span> <span class="jp">他の耳の聞こえない人から習った手話で</span><span class="en">With signs they had learned from other deaf people</span></div>
+        <div class="option-review" id="opt2B"><span class="label">B</span> <span class="jp">簡単なスペイン語で書いたメモで</span><span class="en">With written messages in simple Spanish</span></div>
+        <div class="option-review" id="opt2C"><span class="label">C</span> <span class="jp">公式の仕組みに基づいた身ぶりで</span><span class="en">With gestures based on an official system</span></div>
+        <div class="option-review is-correct" id="opt2D"><span class="label">D</span> <span class="jp">家庭ごとに違う動作で &#10003;</span><span class="en">With movements that varied from one household to another &#10003;</span></div>
+      </div>
+      <div class="explanation"><strong><span class="jp">解説:</span><span class="en">Explanation:</span></strong>
+        <span class="jp">第1段落の「simple gestures that each family had invented for itself」が根拠。家族ごとに作った身ぶり＝家庭によって違う動作なので D。<br><br>A は「little contact with one another」と矛盾。B の筆談は書かれていない。C は、国に共通の手話がなかったので誤り。</span><span class="en">Paragraph 1 says they used "simple gestures that each family had invented for itself." If each family made its own, the movements varied from home to home = D.<br><br>A contradicts "little contact with one another." B: written messages are not mentioned. C is wrong because there was no common system.</span>
+      </div>
+    </div>
+
+    <div class="q-card" id="card3">
+      <div class="q-num"><span class="jp">設問 3 — 著者の意図</span><span class="en">Question 3 — Rhetorical Purpose</span></div>
+      <div class="q-text"><span class="jp">著者が校庭とスクールバスに触れているのはなぜか。</span><span class="en">Why does the author mention playgrounds and school buses?</span></div>
+      <div class="answer-row">
+        <span class="answer-tag tag-correct"><span class="jp">正解: A</span><span class="en">Correct: A</span></span>
+        <span class="answer-tag" id="yours3"><span class="jp">あなたの回答: &mdash;</span><span class="en">Your answer: &mdash;</span></span>
+      </div>
+      <div style="margin:10px 0">
+        <div class="option-review is-correct" id="opt3A"><span class="label">A</span> <span class="jp">その言語が正式な授業の外で育ったことを強調するため &#10003;</span><span class="en">To emphasize that the language grew outside of formal lessons &#10003;</span></div>
+        <div class="option-review" id="opt3B"><span class="label">B</span> <span class="jp">生徒が先生の話をあまり聞かなかった理由を説明するため</span><span class="en">To explain why the students paid little attention to their teachers</span></div>
+        <div class="option-review" id="opt3C"><span class="label">C</span> <span class="jp">新しい学校が生徒の家から遠かったことを示すため</span><span class="en">To show that the new schools were far from the students' homes</span></div>
+        <div class="option-review" id="opt3D"><span class="label">D</span> <span class="jp">身ぶりが主に遊びのために使われたと示すため</span><span class="en">To suggest that the gestures were used mainly for games</span></div>
+      </div>
+      <div class="explanation"><strong><span class="jp">解説:</span><span class="en">Explanation:</span></strong>
+        <span class="jp">直前に「Teachers concentrated on spoken Spanish and lip reading, with limited success」とあり、Meanwhile（その一方で）で校庭とバスの話が続く。授業ではなく、授業の外で言語が生まれたという対比なので A。<br><br>B の授業態度、C の距離の話はない。D は言い過ぎで、遊びだけに使ったとは書かれていない。</span><span class="en">The sentence before says that "Teachers concentrated on spoken Spanish and lip reading, with limited success." "Meanwhile" then contrasts the classroom with places where no lessons took place = A.<br><br>Students' behavior in class (B) and distance (C) are not discussed. D goes too far: the passage does not say the gestures were mainly for games.</span>
+      </div>
+    </div>
+
+    <div class="q-card" id="card4">
+      <div class="q-num"><span class="jp">設問 4 — 語彙・表現</span><span class="en">Question 4 — Vocabulary in Context</span></div>
+      <div class="q-text"><span class="jp">第2段落の elaborate に最も近い意味の語はどれか。</span><span class="en">The word "elaborate" in paragraph 2 is closest in meaning to</span></div>
+      <div class="answer-row">
+        <span class="answer-tag tag-correct"><span class="jp">正解: C</span><span class="en">Correct: C</span></span>
+        <span class="answer-tag" id="yours4"><span class="jp">あなたの回答: &mdash;</span><span class="en">Your answer: &mdash;</span></span>
+      </div>
+      <div style="margin:10px 0">
+        <div class="option-review" id="opt4A"><span class="label">A</span> <span class="jp">なじみのある</span><span class="en">familiar</span></div>
+        <div class="option-review" id="opt4B"><span class="label">B</span> <span class="jp">公式の</span><span class="en">official</span></div>
+        <div class="option-review is-correct" id="opt4C"><span class="label">C</span> <span class="jp">複雑な &#10003;</span><span class="en">complex &#10003;</span></div>
+        <div class="option-review" id="opt4D"><span class="label">D</span> <span class="jp">人気のある</span><span class="en">popular</span></div>
+      </div>
+      <div class="explanation"><strong><span class="jp">解説:</span><span class="en">Explanation:</span></strong>
+        <span class="jp">最初の形は「useful but fairly basic（役に立つが、かなり基本的）」だった。年下の子どもがそれを変えて more elaborate にしたので、basic の反対の「複雑で発達した」= C。<br><br>A の familiar、B の official、D の popular は、どれも basic と対にならない。</span><span class="en">The first version was "useful but fairly basic," and younger children made it "more elaborate." The word contrasts with "basic," so it means "complex" = C.<br><br>"Familiar," "official," and "popular" do not contrast with "basic."</span>
+      </div>
+    </div>
+
+    <div class="q-card" id="card5">
+      <div class="q-num"><span class="jp">設問 5 — 推論</span><span class="en">Question 5 — Inference</span></div>
+      <div class="q-text"><span class="jp">この実験は、年下の人たちが使う手話について何を示しているか。</span><span class="en">What does the experiment suggest about the signs used by younger signers?</span></div>
+      <div class="answer-row">
+        <span class="answer-tag tag-correct"><span class="jp">正解: D</span><span class="en">Correct: D</span></span>
+        <span class="answer-tag" id="yours5"><span class="jp">あなたの回答: &mdash;</span><span class="en">Your answer: &mdash;</span></span>
+      </div>
+      <div style="margin:10px 0">
+        <div class="option-review" id="opt5A"><span class="label">A</span> <span class="jp">聞こえる人の身ぶりにより近かった。</span><span class="en">They were closer to the gestures of hearing people.</span></div>
+        <div class="option-review" id="opt5B"><span class="label">B</span> <span class="jp">年上の人から子どもたちに教えられたものだった。</span><span class="en">They had been taught to the children by older signers.</span></div>
+        <div class="option-review" id="opt5C"><span class="label">C</span> <span class="jp">動きの方向だけを表すことができた。</span><span class="en">They could describe only the direction of a movement.</span></div>
+        <div class="option-review is-correct" id="opt5D"><span class="label">D</span> <span class="jp">1つにまとめた身ぶりより応用がきいた。 &#10003;</span><span class="en">They were more flexible than a single combined gesture. &#10003;</span></div>
+      </div>
+      <div class="explanation"><strong><span class="jp">解説:</span><span class="en">Explanation:</span></strong>
+        <span class="jp">年下の人たちは「roll」と「down」を別々の手話で表し、「signs of this kind can be rearranged to express new ideas」とある。組み合わせを変えて使えるので、1つの身ぶりより応用がきく = D。<br><br>A は年上の人たちの特徴（much as hearing people do）。B は「did not simply copy it」と合わない。C は、roll の手話もあるので誤り。</span><span class="en">Younger signers used separate signs for "roll" and "down," and "signs of this kind can be rearranged to express new ideas." That makes them more flexible than one combined gesture = D.<br><br>A describes the older signers ("much as hearing people do"). B does not fit "did not simply copy it." C is wrong because they also had a sign for "roll."</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Passage 2 -->
+  <div class="passage-block">
+    <div class="passage-title"><span class="jp">パッセージ 2</span><span class="en">Passage 2</span>: Synthetic Dyes and the Birth of an Industry</div>
+
+    <div class="q-card" id="card6">
+      <div class="q-num"><span class="jp">設問 6 — 語彙・表現</span><span class="en">Question 6 — Vocabulary in Context</span></div>
+      <div class="q-text"><span class="jp">第3段落の pursue に最も近い意味の語はどれか。</span><span class="en">The word "pursue" in paragraph 3 is closest in meaning to</span></div>
+      <div class="answer-row">
+        <span class="answer-tag tag-correct"><span class="jp">正解: A</span><span class="en">Correct: A</span></span>
+        <span class="answer-tag" id="yours6"><span class="jp">あなたの回答: &mdash;</span><span class="en">Your answer: &mdash;</span></span>
+      </div>
+      <div style="margin:10px 0">
+        <div class="option-review is-correct" id="opt6A"><span class="label">A</span> <span class="jp">探し求める &#10003;</span><span class="en">seek &#10003;</span></div>
+        <div class="option-review" id="opt6B"><span class="label">B</span> <span class="jp">売る</span><span class="en">sell</span></div>
+        <div class="option-review" id="opt6C"><span class="label">C</span> <span class="jp">従う</span><span class="en">obey</span></div>
+        <div class="option-review" id="opt6D"><span class="label">D</span> <span class="jp">逃れる</span><span class="en">escape</span></div>
+      </div>
+      <div class="explanation"><strong><span class="jp">解説:</span><span class="en">Explanation:</span></strong>
+        <span class="jp">「employ university-trained scientists in permanent laboratories to pursue new compounds systematically」は、科学者を雇って新しい化合物を計画的に探させた、という意味。seek = A。<br><br>B の sell は科学者が研究室ですることではない。C の obey（従う）と D の escape（逃れる）は、compounds を目的語にとると意味が通らない。</span><span class="en">Firms hired scientists in laboratories "to pursue new compounds systematically," that is, to look for them in an organized way = "seek" (A).<br><br>"Sell" is not what scientists do in a laboratory. "Obey" and "escape" make no sense with "compounds" as the object.</span>
+      </div>
+    </div>
+
+    <div class="q-card" id="card7">
+      <div class="q-num"><span class="jp">設問 7 — 事実問題（情報詳細）</span><span class="en">Question 7 — Factual Information</span></div>
+      <div class="q-text"><span class="jp">文章によれば、紫色の染料を見つけたとき、Perkin は何を作ろうとしていたか。</span><span class="en">According to the passage, what was Perkin trying to produce when he found the purple dye?</span></div>
+      <div class="answer-row">
+        <span class="answer-tag tag-correct"><span class="jp">正解: C</span><span class="en">Correct: C</span></span>
+        <span class="answer-tag" id="yours7"><span class="jp">あなたの回答: &mdash;</span><span class="en">Your answer: &mdash;</span></span>
+      </div>
+      <div style="margin:10px 0">
+        <div class="option-review" id="opt7A"><span class="label">A</span> <span class="jp">実験器具を洗うための液体</span><span class="en">A liquid for cleaning laboratory equipment</span></div>
+        <div class="option-review" id="opt7B"><span class="label">B</span> <span class="jp">石炭の代わりになる安い燃料</span><span class="en">A cheaper fuel that could replace coal</span></div>
+        <div class="option-review is-correct" id="opt7C"><span class="label">C</span> <span class="jp">研究室で作る形の薬 &#10003;</span><span class="en">A laboratory-made form of a medicine &#10003;</span></div>
+        <div class="option-review" id="opt7D"><span class="label">D</span> <span class="jp">植物の染料をより強くしたもの</span><span class="en">A stronger version of a plant-based dye</span></div>
+      </div>
+      <div class="explanation"><strong><span class="jp">解説:</span><span class="en">Explanation:</span></strong>
+        <span class="jp">第2段落に「attempting to make artificial quinine, a treatment for malaria」とある。artificial を laboratory-made、treatment を medicine と言い換えた C が正解。<br><br>A のアルコールは、器具を洗うのに使っただけ。B の石炭は、材料が coal tar から取れるという話。D の植物染料は、第1段落の背景説明。</span><span class="en">Paragraph 2 says he was "attempting to make artificial quinine, a treatment for malaria." C restates "artificial" as "laboratory-made" and "treatment" as "medicine."<br><br>A: alcohol was only used to clean the equipment. B: coal tar was the source of his material; fuel is not discussed. D: plant dyes belong to the background in paragraph 1.</span>
+      </div>
+    </div>
+
+    <div class="q-card" id="card8">
+      <div class="q-num"><span class="jp">設問 8 — 文挿入</span><span class="en">Question 8 — Sentence Insertion</span></div>
+      <div class="q-text"><span class="jp">次の文を入れるのに最も適した位置はどこか。</span><span class="en">Where would the following sentence best fit in the passage?</span><br><em>"When tested on silk, this accidental color neither washed out easily nor faded in sunlight."</em></div>
+      <div class="answer-row">
+        <span class="answer-tag tag-correct"><span class="jp">正解: B</span><span class="en">Correct: B</span></span>
+        <span class="answer-tag" id="yours8"><span class="jp">あなたの回答: &mdash;</span><span class="en">Your answer: &mdash;</span></span>
+      </div>
+      <div style="margin:10px 0">
+        <div class="option-review" id="opt8A"><span class="label">A</span> <span class="jp">文1の後（人工のキニーネを作ろうとした）</span><span class="en">After sentence 1 (trying to make artificial quinine)</span></div>
+        <div class="option-review is-correct" id="opt8B"><span class="label">B</span> <span class="jp">文2の後（残りかすが鮮やかな紫になった） &#10003;</span><span class="en">After sentence 2 (the residue turned a brilliant purple) &#10003;</span></div>
+        <div class="option-review" id="opt8C"><span class="label">C</span> <span class="jp">文3の後（大学を辞めて工場を開いた）</span><span class="en">After sentence 3 (he left college and opened a factory)</span></div>
+        <div class="option-review" id="opt8D"><span class="label">D</span> <span class="jp">文4の後（パリとロンドンで流行した）</span><span class="en">After sentence 4 (the shade became fashionable)</span></div>
+      </div>
+      <div class="explanation"><strong><span class="jp">解説:</span><span class="en">Explanation:</span></strong>
+        <span class="jp">手がかりは2つ。① this accidental color（この偶然の色）は、直前に偶然できた色を指す。色が初めて出るのは文2の「a brilliant purple」。② 文3の「so durable a dye（これほど長持ちする染料）」は、洗っても日光でも色が落ちないと分かった後でないと言えない。両方を満たすのは B だけ。<br><br><strong>A：</strong>まだ色が出ていない。<br><strong>C・D：</strong>特許を取って工場を開き、流行した後に、最初の布の試験へ戻ることになり、順序が合わない。</span><span class="en">There are two clues. (1) "This accidental color" needs a color that has just appeared by accident, and it first appears in sentence 2 ("a brilliant purple"). (2) "So durable a dye" in sentence 3 makes sense only after we learn that the color does not wash out or fade. Only B satisfies both.<br><br><strong>A:</strong> no color has been mentioned yet. <strong>C and D:</strong> testing the dye on silk would come after the factory and the fashion, which reverses the order of events.</span>
+      </div>
+    </div>
+
+    <div class="q-card" id="card9">
+      <div class="q-num"><span class="jp">設問 9 — 推論</span><span class="en">Question 9 — Inference</span></div>
+      <div class="q-text"><span class="jp">ドイツの化学会社のその後の成功について、文章から何が言えるか。</span><span class="en">What does the passage suggest about the later success of German chemical firms?</span></div>
+      <div class="answer-row">
+        <span class="answer-tag tag-correct"><span class="jp">正解: C</span><span class="en">Correct: C</span></span>
+        <span class="answer-tag" id="yours9"><span class="jp">あなたの回答: &mdash;</span><span class="en">Your answer: &mdash;</span></span>
+      </div>
+      <div style="margin:10px 0">
+        <div class="option-review" id="opt9A"><span class="label">A</span> <span class="jp">主に最初の紫色の染料の売り上げによるものだった。</span><span class="en">It depended mainly on sales of the original purple dye.</span></div>
+        <div class="option-review" id="opt9B"><span class="label">B</span> <span class="jp">農業地域との密接な協力が必要だった。</span><span class="en">It required close cooperation with farming regions.</span></div>
+        <div class="option-review is-correct" id="opt9C"><span class="label">C</span> <span class="jp">運よりも、組織的な研究に支えられていた。 &#10003;</span><span class="en">It relied more on organized research than on luck. &#10003;</span></div>
+        <div class="option-review" id="opt9D"><span class="label">D</span> <span class="jp">Perkin が工場を開く前に始まっていた。</span><span class="en">It began before Perkin had opened his factory.</span></div>
+      </div>
+      <div class="explanation"><strong><span class="jp">解説:</span><span class="en">Explanation:</span></strong>
+        <span class="jp">第2段落の Perkin の発見は偶然だった。これに対して第3段落の会社は、「university-trained scientists in permanent laboratories」を雇い、「systematically（計画的に）」新しい化合物を探した。偶然ではなく組織的な研究に支えられていたと分かる = C。<br><br>A は、会社が新しい化合物を探していたことと合わない。B は逆で、農業地域は収入を失った。D は時間の順序が逆。</span><span class="en">Perkin's discovery was an accident. The firms in paragraph 3, in contrast, employed "university-trained scientists in permanent laboratories" and worked "systematically." Their success rested on organized research = C.<br><br>A does not fit firms that were looking for new compounds. B: farming regions lost income; they were not partners. D reverses the order of events.</span>
+      </div>
+    </div>
+
+    <div class="q-card" id="card10">
+      <div class="q-num"><span class="jp">設問 10 — 著者の意図</span><span class="en">Question 10 — Rhetorical Purpose</span></div>
+      <div class="q-text"><span class="jp">著者が第3段落で農業地域について述べているのはなぜか。</span><span class="en">Why does the author discuss farming regions in paragraph 3?</span></div>
+      <div class="answer-row">
+        <span class="answer-tag tag-correct"><span class="jp">正解: A</span><span class="en">Correct: A</span></span>
+        <span class="answer-tag" id="yours10"><span class="jp">あなたの回答: &mdash;</span><span class="en">Your answer: &mdash;</span></span>
+      </div>
+      <div style="margin:10px 0">
+        <div class="option-review is-correct" id="opt10A"><span class="label">A</span> <span class="jp">化学の進歩で損をした人々もいたと指摘するため &#10003;</span><span class="en">To point out that progress in chemistry harmed some groups &#10003;</span></div>
+        <div class="option-review" id="opt10B"><span class="label">B</span> <span class="jp">天然染料の質にばらつきがあった理由を説明するため</span><span class="en">To explain why natural dyes were often uneven in quality</span></div>
+        <div class="option-review" id="opt10C"><span class="label">C</span> <span class="jp">染料用の作物をもう一度育てるべきだと主張するため</span><span class="en">To argue that dye crops should be grown once again</span></div>
+        <div class="option-review" id="opt10D"><span class="label">D</span> <span class="jp">化学会社が原料をどこから得たかを示すため</span><span class="en">To show where chemical firms obtained their raw materials</span></div>
+      </div>
+      <div class="explanation"><strong><span class="jp">解説:</span><span class="en">Explanation:</span></strong>
+        <span class="jp">直前に「These benefits were not evenly distributed（こうした利益は平等に行き渡らなかった）」とあり、その例として「lost a major source of income」が続く。進歩で損をした人々もいた、という指摘なので A。<br><br>B の質のばらつきは第1段落の話。C のような提案はしていない。D は、会社は作物の代わりになるものを作ったので誤り。</span><span class="en">The sentence before says "These benefits were not evenly distributed," and the farming regions, which "lost a major source of income," are the example = A.<br><br>B belongs to paragraph 1. C: the author makes no such proposal. D is wrong because the firms made products that replaced the crops.</span>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<div class="nav-footer">
+  <button class="btn-menu" onclick="location.href='../menu.html'">&larr; Back to Menu</button>
+</div>
+
+<script>
+var correctAnswers = {'1':'B','2':'D','3':'A','4':'C','5':'D','6':'A','7':'C','8':'B','9':'C','10':'A'};
+(function(){
+  var saved = sessionStorage.getItem('training_academic_p20_answers');
+  var answers = saved ? JSON.parse(saved) : {};
+  var score = 0;
+  for(var q in correctAnswers){
+    var userAns = answers[q] || '\u2014';
+    var isCorrect = (userAns === correctAnswers[q]);
+    if(isCorrect) score++;
+    var yoursEl = document.getElementById('yours'+q);
+    if(yoursEl){
+      yoursEl.innerHTML = '<span class="jp">あなたの回答: '+userAns+'</span><span class="en">Your answer: '+userAns+'</span>';
+      yoursEl.className = 'answer-tag tag-yours' + (userAns !== '\u2014' && isCorrect ? ' match' : '');
+    }
+    var card = document.getElementById('card'+q);
+    if(card) card.className = 'q-card ' + (userAns === '\u2014' ? '' : (isCorrect ? 'correct' : 'incorrect'));
+    if(userAns !== '\u2014' && !isCorrect){
+      var w = document.getElementById('opt'+q+userAns);
+      if(w) w.className = 'option-review is-wrong-pick';
+    }
+  }
+  document.getElementById('scoreDisplay').textContent = score+'/10';
+})();
+</script>
+<script src="../../js/auth.js?v=20261231"></script>
+<script>
+(function(){
+  var stored=localStorage.getItem('tck_lang')||'jp';
+  setLang(stored);
+  document.querySelectorAll('[data-lang-btn]').forEach(function(b){b.addEventListener('click',function(){setLang(b.getAttribute('data-lang-btn'));});});
+  function setLang(l){document.body.setAttribute('data-lang',l);document.documentElement.setAttribute('lang',l==='jp'?'ja':'en');localStorage.setItem('tck_lang',l);document.querySelectorAll('[data-lang-btn]').forEach(function(b){b.classList.toggle('active',b.getAttribute('data-lang-btn')===l);});}
+})();
+</script>
+<script defer src="../../js/tm-footer.js?v=20261231"></script>
+</body>
+</html>

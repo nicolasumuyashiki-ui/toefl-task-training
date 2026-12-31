@@ -7,7 +7,7 @@ Audio: Runway (voice names below are Runway preset voices)
 ========================================
 TALK 1 (talkAudio0.mp3) — Foley: Making Sound for Films (Art and Music) / Standard
 ========================================
-Word count: 221
+Word count: 225
 Narrator: Leslie (American)
 Professor: MAN — Elias (American)
 
@@ -15,13 +15,13 @@ Professor: MAN — Elias (American)
 
 [MAN] Think about the last movie you saw. When a character walked through the snow, you probably heard every step. But here's the surprising part: that sound almost certainly wasn't recorded when the scene was filmed. It was added later, by someone called a Foley artist.
 
-Foley is the art of performing everyday sounds in time with the picture. It's named after Jack Foley, who helped develop the technique at a Hollywood studio in the late 1920s, when silent films were giving way to films with sound.
+Foley is the art of performing everyday sounds in time with the picture. It's named after Jack Foley, who helped pioneer the technique at a Hollywood studio in the late 1920s, when silent films were giving way to films with sound.
 
-So why not just use the real sounds? Well, on a film set, the microphones are pointed at the actors' mouths. The goal is clear dialogue, so softer sounds, like footsteps or a coat being taken off, are usually lost.
+So why not just use the real sounds? Well, on a film set, the microphones are pointed at the actors' mouths. The goal is clear dialogue, so softer sounds, like footsteps or the rustle of a coat, are usually lost.
 
-And, you know, real sounds aren't always convincing. Take snow. If you record someone walking on real snow, it can sound surprisingly dull. So Foley artists often squeeze a leather bag filled with cornstarch instead. It makes the crisp, crunching noise that audiences expect. And for horses, the classic trick is to knock two halves of a coconut shell together.
+And, you know, real sounds aren't always convincing. Take snow. If you record someone walking on real snow, it can sound surprisingly dull and muffled. So Foley artists often squeeze a leather bag filled with cornstarch instead. It makes the crisp, crunching noise that audiences expect. And for horses, the classic trick is to knock two halves of a coconut shell together.
 
-So a good Foley track is one that you never notice. Next, I'll play you the same scene twice, once with Foley and once without it, and I'd like you to write down what changes.
+So a good Foley track is so seamless that you never notice it. Next, I'll play you the same scene twice, once with Foley and once without it, and I'd like you to write down what changes.
 
 Q1. What is the talk mainly about? [Main Idea]
   A) Why silent films lost their popularity
@@ -54,19 +54,19 @@ Q4. What will the students probably do next? [Prediction]
 ========================================
 TALK 2 (talkAudio1.mp3) — Sharing Resources: Ostrom and the Commons (Social Science) / Harder
 ========================================
-Word count: 235
+Word count: 245
 Narrator: Leslie (American)
 Professor: WOMAN — Serene (American)
 
 [NARRATOR] Listen to part of a talk in a political science class.
 
-[WOMAN] Last time, we looked at what Garrett Hardin called the tragedy of the commons. Let me recap. Imagine a pasture that's open to a whole village. Each herder gains the full profit from adding one more cow, but the damage to the grass is shared by all. So everyone keeps adding cows, until the pasture is ruined. Hardin concluded that there were really only two ways out: private ownership or government control.
+[WOMAN] Last time, we looked at what Garrett Hardin called the tragedy of the commons. Let me recap. Imagine a pasture that's open to a whole village, where each herder gains the full profit from adding one more cow, but the damage to the grass is shared by all. So everyone keeps adding cows, until the pasture is depleted. Hardin concluded that there were really only two remedies: private ownership or government control.
 
-It's an elegant argument. But does it describe what people actually do? The political scientist Elinor Ostrom wasn't convinced, so she studied communities that had been sharing resources for centuries.
+It's an elegant argument. But does it describe what people actually do? The political scientist Elinor Ostrom was skeptical, so she studied communities that had been sharing forests, meadows, and irrigation canals for centuries.
 
-One of her cases is Törbel, a village in the Swiss Alps. In 1517, the villagers wrote down a rule: no one could send more cows to the summer pasture than they could feed through the winter. Now, notice how clever that is. Nobody has to argue about what's fair, because your own supply of hay sets your limit. And since neighbors can easily count cows, cheating is hard to hide.
+One of her cases is Törbel, a village in the Swiss Alps, where, in 1517, the villagers wrote down a rule: no one could send more cows to the summer pasture than they could feed through the winter. Now, notice how clever that is. Nobody has to quarrel about what's fair, because your own supply of hay sets your limit, and since neighbors can easily count cows, cheating is hard to hide.
 
-Ostrom didn't claim that communities always succeed. Some that she studied failed badly. Her point was that success depends on certain conditions, such as rules made by the users themselves, and penalties that start small. In 2009, that work earned her a Nobel Prize in economics. So what Hardin treated as unavoidable is, I think, better seen as one outcome among several.
+Ostrom didn't claim that communities always succeed, and in fact, some that she studied failed badly. Her point was that success depends on certain conditions, such as rules devised by the users themselves, and penalties that are lenient at first. In 2009, that work earned her a Nobel Prize in economics. So what Hardin treated as unavoidable is, I think, better seen as one outcome among several.
 
 Q5. What is the main point of the talk? [Main Idea]
   A) Government control is the safest way to protect shared land

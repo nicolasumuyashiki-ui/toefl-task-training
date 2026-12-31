@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- Favicon -->
+<link rel="icon" type="image/png" sizes="32x32" href="../../assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="../../assets/favicon-16.png">
+<link rel="shortcut icon" href="../../assets/favicon.ico">
+<link rel="apple-touch-icon" sizes="180x180" href="../../assets/favicon-180.png">
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Academic Talk Practice 16 — 解答解説">
+<meta property="og:description" content="TCK Reps — task-by-task TOEFL iBT® practice.">
+<meta property="og:image" content="https://apps.tckworkshop.co.jp/toefl-task-training/assets/ogp-card.jpg">
+<meta property="og:site_name" content="TCK Workshop">
+
+<title>Academic Talk Practice 16 — 解答解説</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;background:#f3faf9;color:#1f2d2b;line-height:1.8}
+.header{background:linear-gradient(135deg,#1f2d2b,#35433f);color:#fff;padding:28px 24px;text-align:center}
+.header h1{font-size:1.5em;margin-bottom:4px}
+.header p{font-size:.85em;opacity:.8}
+.score-summary{max-width:880px;margin:24px auto;background:#fff;border-radius:12px;box-shadow:0 2px 12px rgba(0,0,0,.06);padding:24px;text-align:center}
+.score-big{font-size:2.8em;font-weight:700;color:#00796b;margin:8px 0}
+.score-sub{font-size:.85em;color:#4f6f69}
+.score-bar{height:8px;background:#d6ebe6;border-radius:4px;margin:16px auto;max-width:300px}
+.score-bar-fill{height:100%;background:#00796b;border-radius:4px;transition:width .5s}
+.tips-grid{max-width:880px;margin:20px auto;display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.tip-card{background:#fff;border-radius:10px;padding:18px;box-shadow:0 2px 8px rgba(0,0,0,.06);text-align:center}
+.tip-card .icon{font-size:1.6em;margin-bottom:8px}
+.tip-card h3{font-size:.85em;color:#00796b;margin-bottom:6px}
+.tip-card p{font-size:.78em;color:#4f6f69;line-height:1.6}
+.talk-section{max-width:880px;margin:20px auto}
+.talk-header{background:#fff;border-radius:10px 10px 0 0;padding:16px 20px;border-bottom:2px solid #00796b;box-shadow:0 2px 8px rgba(0,0,0,.06)}
+.talk-header h3{font-size:1em;color:#00796b}
+.talk-header p{font-size:.82em;color:#4f6f69;margin-top:4px}
+.script-box{background:#fff;padding:16px 20px;margin-bottom:2px;box-shadow:0 1px 4px rgba(0,0,0,.04)}
+.script-box details{cursor:pointer}
+.script-box summary{font-size:.88em;font-weight:600;color:#00796b;padding:8px 0}
+.script-text{font-size:.82em;color:#4f6f69;line-height:1.8;padding:8px 0}
+.script-text .highlight{background:#fefcbf;padding:1px 4px;border-radius:3px}
+.q-card{background:#fff;border-radius:10px;box-shadow:0 2px 8px rgba(0,0,0,.06);margin-bottom:16px;overflow:hidden}
+.q-header{display:flex;align-items:center;gap:12px;padding:16px 20px;border-bottom:1px solid #d6ebe6}
+.q-num{width:36px;height:36px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.85em;color:#fff;flex-shrink:0}
+.q-num.correct{background:#38a169}
+.q-num.wrong{background:#B85C3C}
+.q-num.skip{background:#a0aec0}
+.q-prompt{font-size:.92em;font-weight:600;flex:1}
+.q-badge{font-size:.72em;padding:3px 10px;border-radius:12px;font-weight:600}
+.q-badge.main-topic{background:#f3faf9;color:#00796b}
+.q-badge.detail{background:#f3faf9;color:#276749}
+.q-badge.purpose{background:#fed7e2;color:#97266d}
+.q-badge.inference{background:#e9d8fd;color:#553c9a}
+.q-badge.not-except{background:#fefcbf;color:#975a16}
+.q-body{padding:16px 20px}
+.q-user{font-size:.85em;margin-bottom:10px;padding:8px 12px;border-radius:6px}
+.q-user.is-correct{background:#f3faf9;color:#004d40}
+.q-user.is-wrong{background:#FDF4F0;color:#8A3E24}
+.q-user.is-skip{background:#f3faf9;color:#4f6f69}
+.options-list{margin:10px 0}
+.opt-row{display:flex;align-items:flex-start;gap:8px;padding:6px 10px;border-radius:6px;font-size:.85em;margin-bottom:4px}
+.opt-row.is-correct{background:#f3faf9;font-weight:600}
+.opt-row.is-wrong-selected{background:#FDF4F0;text-decoration:line-through;color:#B85C3C}
+.opt-label{font-weight:700;min-width:24px}
+.q-explain{background:#f3faf9;border-left:3px solid #00796b;padding:12px 16px;border-radius:0 6px 6px 0;margin-top:10px;font-size:.82em}
+.q-explain strong{color:#00796b}
+.q-hint{margin-top:6px;font-size:.8em;color:#4f6f69;font-style:italic}
+.nav-bottom{max-width:880px;margin:24px auto;text-align:center;padding-bottom:40px}
+.btn-back{display:inline-block;padding:12px 32px;background:#00796b;color:#fff;border:none;border-radius:8px;font-size:.95em;font-weight:600;cursor:pointer;text-decoration:none;margin:0 8px}
+.btn-back:hover{background:#00796b;}
+@media(max-width:640px){.tips-grid{grid-template-columns:1fr}}
+
+/* TCK top nav for answer pages (injected by rebrand script) */
+.top-nav{background:#f3faf9;border-bottom:1px solid #d6ebe6;padding:16px 28px;display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:50}
+.top-nav-left{display:flex;align-items:center;gap:14px}
+.logo-mark{display:inline-flex;align-items:center;gap:8px}
+.logo-dot{width:8px;height:8px;border-radius:50%;background:#00796b}
+.tn-logo{font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;font-size:.72em;font-weight:800;color:#00796b;letter-spacing:.14em;text-transform:uppercase}
+.tn-divider{width:1px;height:16px;background:#e3eceb}
+.tn-title{font-size:.88em;color:#4f6f69;font-weight:500}
+.top-nav-right{display:flex;align-items:center;gap:12px}
+.tck-lang-toggle{display:inline-flex;background:#fff;border:1px solid #d6ebe6;border-radius:999px;padding:3px;font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;font-size:.72em;font-weight:600}
+.tck-lang-toggle button{border:none;background:transparent;padding:5px 12px;border-radius:999px;cursor:pointer;color:#4f6f69;font-family:inherit;font-weight:inherit;letter-spacing:.04em}
+.tck-lang-toggle button.active{background:#00796b;color:#fff}
+.back-pill{display:inline-flex;align-items:center;gap:6px;padding:8px 16px;background:#fff;border:1.5px solid #00796b;border-radius:999px;font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;font-size:.8em;font-weight:600;color:#004d40;text-decoration:none;cursor:pointer;transition:all .15s}
+.back-pill:hover{background:#00796b;color:#fff}
+.page-head-answers{max-width:880px;margin:0 auto;padding:32px 28px 16px}
+.page-head-answers .kicker{font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;font-size:.72em;font-weight:700;color:#00796b;letter-spacing:.16em;text-transform:uppercase;margin-bottom:10px}
+.page-head-answers h1{font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;font-size:2.2em;font-weight:800;color:#0a3d3d;line-height:1.15;letter-spacing:-0.02em;margin-bottom:4px}
+.page-head-answers .sub{font-size:.95em;color:#4f6f69}
+.jp{font-family:Meiryo,Hiragino Sans,Yu Gothic,"Noto Sans JP",sans-serif}
+.en{font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;letter-spacing:-0.005em}
+body[data-lang="jp"] .en{display:none}
+body[data-lang="en"] .jp{display:none}
+
+</style>
+<!-- Start of HubSpot Embed Code --><script type="text/javascript" id="hs-script-loader" async defer src="//js-na2.hs-scripts.com/242729130.js"></script><!-- End of HubSpot Embed Code -->
+<link rel="stylesheet" href="../../css/reps-practice.css?v=20261231">
+</head>
+<body data-lang="jp">
+
+<div class="top-nav" style="background:#f3faf9;border-bottom:1px solid #d6ebe6;padding:10px 28px;display:flex;align-items:center;justify-content:flex-end;position:sticky;top:0;z-index:50"><img class="brand-logo" src="../../assets/tck-logo.png" alt="TCK Workshop" style="height:28px;width:auto;margin-right:auto">
+  <div class="tck-lang-toggle" style="display:inline-flex;background:#fff;border:1px solid #d6ebe6;border-radius:999px;padding:3px;font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;font-size:.72em;font-weight:600">
+    <button type="button" data-lang-btn="jp" class="active" style="border:none;background:#00796b;color:#fff;padding:5px 12px;border-radius:999px;cursor:pointer">日本語</button>
+    <button type="button" data-lang-btn="en" style="border:none;background:transparent;color:#4f6f69;padding:5px 12px;border-radius:999px;cursor:pointer">EN</button>
+  </div>
+</div>
+
+
+<div class="header">
+  <h1><span class="jp">Listen to an Academic Talk — Practice 16 解答解説</span><span class="en">Listen to an Academic Talk — Practice 16 Answers</span></h1>
+  <p>Task Training | Talk 1: The Moon Illusion | Talk 2: Spacing and Forgetting: Why Cramming Fails</p>
+</div>
+
+<div class="score-summary">
+  <p class="score-sub"><span class="jp">あなたのスコア</span><span class="en">Your score</span></p>
+  <div class="score-big" id="scoreBig">— / 8</div>
+  <div class="score-bar"><div class="score-bar-fill" id="scoreBar" style="width:0%"></div></div>
+  <p class="score-sub" id="scoreMsg"></p>
+</div>
+
+<div class="tips-grid">
+  <div class="tip-card">
+    <div class="icon">&#9733;</div>
+    <h3><span class="jp">シグナルワードに集中</span><span class="en">Focus on signal words</span></h3>
+    <p><span class="jp">「Today I want to talk about...」「A classic example is...」「However...」が聞こえたら、直後のキーワードだけメモ用紙に書き留めよう（リスニングでは試験官から配られるメモ用紙の使用が認められている）。</span><span class="en">When you hear 'Today I want to talk about...', 'A classic example is...', 'However...', catch it and jot only the keyword that follows on your scratch paper (note-taking on paper is permitted in Listening).</span></p>
+  </div>
+  <div class="tip-card">
+    <div class="icon">&#128221;</div>
+    <h3><span class="jp">ノートはキーワードだけ</span><span class="en">Notes are keywords only</span></h3>
+    <p><span class="jp">全文を書き取ろうとしない。トピック・キーポイント・例・結論を短い単語で記録する。聞くことが最優先。</span><span class="en">Don't try to transcribe everything. Record topic, key points, examples, and conclusion in short words. Listening comes first.</span></p>
+  </div>
+  <div class="tip-card">
+    <div class="icon">&#128269;</div>
+    <h3><span class="jp">NOT問題は消去法</span><span class="en">Solve NOT questions by elimination</span></h3>
+    <p><span class="jp">「NOT mentioned」「EXCEPT」の問題は、本文に言及のある3つを消し、残った1つが正解。メモにチェックを入れると確実。</span><span class="en">For 'NOT mentioned' / 'EXCEPT' questions, cross out the 3 mentioned items; the remaining one is the answer. Adding checkmarks in your notes makes it reliable.</span></p>
+  </div>
+</div>
+
+<!-- ===== Talk 1: The Moon Illusion ===== -->
+<div class="talk-section">
+  <div class="talk-header">
+    <h3>Talk 1 — The Moon Illusion (Psychology)</h3>
+    <p><span class="jp">月の錯視：低い月はなぜ大きく見えるのか ｜ 話者：教授 ｜ Standard</span><span class="en">Speaker: Professor | Standard</span></p>
+  </div>
+  <div class="script-box">
+    <details>
+      <summary><span class="jp">スクリプトを見る（シグナルワードをハイライト付き）</span><span class="en">View transcript (signal words highlighted)</span></summary>
+      <p style="font-size:.82em;color:#6b7280;margin-bottom:6px;font-style:italic;">Narrator: Listen to part of a talk in a psychology class.</p>
+      <div class="script-text">
+        <span class="highlight">Picture this.</span> You step outside on a summer evening, and an enormous full moon is hanging just above the treetops. You grab your phone and take a photo, but instead of a glowing giant, the picture shows a tiny white dot. <span class="highlight">So what went wrong?</span><br><br>
+        Actually, your camera is telling the truth. <span class="highlight">The moon illusion is</span> our tendency to perceive the moon as larger when it's near the horizon than when it's high overhead. Its real size in the sky hardly changes overnight. <span class="highlight">You can test this.</span> Hold a pencil at arm's length and compare its eraser with the rising moon. Repeat the comparison a few hours later, and you'll get the same result.<br><br>
+        So the change happens in your brain, not in the sky. <span class="highlight">One popular explanation</span> involves distance. Near the horizon, we see trees and rooftops stretching away from us, so the brain assumes that the moon must be extremely distant. And if a distant object still looks that wide, the brain concludes that it must be gigantic.<br><br>
+        It's a sensible theory, <span class="highlight">but there's a problem.</span> When researchers ask about the low moon, most people say that it looks closer, not farther away. So psychologists still disagree about the complete explanation.<br><br>
+        <span class="highlight">Before our next class,</span> try looking at a low moon through a cardboard tube, so that you can't see the landscape. Many people say that it shrinks instantly. Write down what you notice, and we'll compare our results.
+      </div>
+    </details>
+  </div>
+
+  <div class="q-card">
+    <div class="q-header">
+      <div class="q-num correct" id="q1icon">1</div>
+      <div class="q-prompt">What is the talk mainly about?</div>
+      <span class="q-badge main-topic">Main Idea</span>
+    </div>
+    <div class="q-body">
+      <div class="q-user is-correct" id="q1user"></div>
+      <div class="options-list">
+        <div class="opt-row"><span class="opt-label">(A)</span> How to take better photographs of the night sky</div>
+        <div class="opt-row"><span class="opt-label">(B)</span> How the moon affects people's sleep and mood</div>
+        <div class="opt-row"><span class="opt-label">(C)</span> Why the moon moves closer to the Earth</div>
+        <div class="opt-row is-correct"><span class="opt-label">(D)</span> Why the moon seems to change in size</div>
+      </div>
+      <div class="q-explain"><strong><span class="jp">解説：</span><span class="en">Explanation:</span></strong> <span class="jp">「The moon illusion is our tendency to perceive the moon as larger when it's near the horizon」と定義し、その理由を説明している。(D) が正解。(A) 写真は導入の例。(B) 眠りや気分の話はない。(C) 月の大きさは夜の間ほとんど変わらず、変化は「in your brain, not in the sky」とある。</span><span class="en">The speaker defines the topic, 'The moon illusion is our tendency to perceive the moon as larger when it's near the horizon,' and then looks for the reason, so (D) is correct. The photo (A) only opens the talk. Sleep and mood (B) are not mentioned. The change is 'in your brain, not in the sky' (C).</span></div>
+      <div class="q-hint">🔑 <span class="jp">Main Idea：So what went wrong? という問いかけと、その後の定義の文「The moon illusion is 〜」が主題を示す。</span><span class="en">Main Idea: the question 'So what went wrong?' and the definition 'The moon illusion is ...' show the topic.</span></div>
+    </div>
+  </div>
+
+  <div class="q-card">
+    <div class="q-header">
+      <div class="q-num correct" id="q2icon">2</div>
+      <div class="q-prompt">What does the test with the pencil show?</div>
+      <span class="q-badge detail">Detail</span>
+    </div>
+    <div class="q-body">
+      <div class="q-user is-correct" id="q2user"></div>
+      <div class="options-list">
+        <div class="opt-row is-correct"><span class="opt-label">(A)</span> The moon's size in the sky stays about the same</div>
+        <div class="opt-row"><span class="opt-label">(B)</span> The moon is smaller than most people believe</div>
+        <div class="opt-row"><span class="opt-label">(C)</span> The moon looks brighter against a dark background</div>
+        <div class="opt-row"><span class="opt-label">(D)</span> The human eye cannot judge very long distances</div>
+      </div>
+      <div class="q-explain"><strong><span class="jp">解説：</span><span class="en">Explanation:</span></strong> <span class="jp">「Its real size in the sky hardly changes overnight」の直後に「You can test this」と続く。数時間後も「you'll get the same result」なので、大きさは変わらないことが分かる = (A)。(B) 人が思うより小さいという話ではない。(C) 明るさの話はない。(D) 距離の話は、この後の理論の説明に出てくる。</span><span class="en">The speaker says, 'Its real size in the sky hardly changes overnight,' and adds, 'You can test this.' A few hours later 'you'll get the same result,' so (A) is correct. The test does not compare the moon with people's beliefs (B) or measure brightness (C). Distance (D) comes up later, in the explanation.</span></div>
+      <div class="q-hint">🔑 <span class="jp">Detail：You can test this. の this が何を指すかを考える。直前の文が、実験で確かめる内容。</span><span class="en">Detail: ask what 'this' means in 'You can test this.' The sentence before it is the idea being tested.</span></div>
+    </div>
+  </div>
+
+  <div class="q-card">
+    <div class="q-header">
+      <div class="q-num correct" id="q3icon">3</div>
+      <div class="q-prompt">Why does the speaker mention that the low moon looks closer to most people?</div>
+      <span class="q-badge purpose">Purpose</span>
+    </div>
+    <div class="q-body">
+      <div class="q-user is-correct" id="q3user"></div>
+      <div class="options-list">
+        <div class="opt-row"><span class="opt-label">(A)</span> To correct a mistake that he made earlier</div>
+        <div class="opt-row is-correct"><span class="opt-label">(B)</span> To point out a weakness in one explanation</div>
+        <div class="opt-row"><span class="opt-label">(C)</span> To show that people rarely look at the sky</div>
+        <div class="opt-row"><span class="opt-label">(D)</span> To introduce a new way to measure distance</div>
+      </div>
+      <div class="q-explain"><strong><span class="jp">解説：</span><span class="en">Explanation:</span></strong> <span class="jp">脳が「月はとても遠い」と考えるから大きく見える、という理論を紹介した後、「but there's a problem」と続けている。実際には、多くの人が近く見えると答えるので、理論と合わない。(B) が正解。(A) 自分のまちがいを直しているのではない。(C) と (D) は出ていない。</span><span class="en">The theory says that the brain takes the low moon to be very far away. The speaker then says, 'but there's a problem': most people say it looks closer. This does not fit the theory, so (B) is correct. He is not correcting himself (A), and (C) and (D) are not mentioned.</span></div>
+      <div class="q-hint">🔑 <span class="jp">Purpose：It's a sensible theory, but 〜 の but の後は、理論に合わない事実。</span><span class="en">Purpose: after 'It's a sensible theory, but ...', expect a fact that does not fit the theory.</span></div>
+    </div>
+  </div>
+
+  <div class="q-card">
+    <div class="q-header">
+      <div class="q-num correct" id="q4icon">4</div>
+      <div class="q-prompt">What will the students probably do before the next class?</div>
+      <span class="q-badge inference">Prediction</span>
+    </div>
+    <div class="q-body">
+      <div class="q-user is-correct" id="q4user"></div>
+      <div class="options-list">
+        <div class="opt-row"><span class="opt-label">(A)</span> Read about several theories of vision</div>
+        <div class="opt-row"><span class="opt-label">(B)</span> Interview people about the size of the moon</div>
+        <div class="opt-row is-correct"><span class="opt-label">(C)</span> Look at the moon with the scenery hidden</div>
+        <div class="opt-row"><span class="opt-label">(D)</span> Take photos of the moon at different hours</div>
+      </div>
+      <div class="q-explain"><strong><span class="jp">解説：</span><span class="en">Explanation:</span></strong> <span class="jp">最後に「try looking at a low moon through a cardboard tube, so that you can't see the landscape」とある。景色が見えないようにして月を見るので (C) が正解。(D) 写真は導入の話。(A) 読む課題と (B) 聞き取り調査は出ていない。</span><span class="en">The speaker ends with 'try looking at a low moon through a cardboard tube, so that you can't see the landscape.' The students will watch the moon without the view around it, so (C) is correct. The photo (D) belongs to the opening. Reading (A) and interviews (B) are not mentioned.</span></div>
+      <div class="q-hint">🔑 <span class="jp">Prediction：Before our next class の後の命令文（try 〜 / Write down 〜）が、宿題の内容。</span><span class="en">Prediction: the instructions after 'Before our next class' ('try ...', 'Write down ...') are the homework.</span></div>
+    </div>
+  </div>
+</div>
+
+<!-- ===== Talk 2: Spacing and Forgetting: Why Cramming Fails ===== -->
+<div class="talk-section">
+  <div class="talk-header">
+    <h3>Talk 2 — Spacing and Forgetting: Why Cramming Fails (Social Science)</h3>
+    <p><span class="jp">間隔をあけた学習：一夜漬けはなぜ残らないのか ｜ 話者：教授 ｜ Harder</span><span class="en">Speaker: Professor | Harder</span></p>
+  </div>
+  <div class="script-box">
+    <details>
+      <summary><span class="jp">スクリプトを見る（シグナルワードをハイライト付き）</span><span class="en">View transcript (signal words highlighted)</span></summary>
+      <p style="font-size:.82em;color:#6b7280;margin-bottom:6px;font-style:italic;">Narrator: Listen to part of a talk in an education class.</p>
+      <div class="script-text">
+        <span class="highlight">Here's an uncomfortable fact</span> about studying: the method that feels most productive is often the one that fails you a month later. I'm referring to cramming, squeezing all of your practice into a single session.<br><br>
+        <span class="highlight">The evidence goes back</span> to the 1880s, when the German psychologist Hermann Ebbinghaus memorized lists of meaningless syllables and tested himself at various intervals. <span class="highlight">He documented two patterns.</span> First, forgetting is steepest immediately after learning, and then it gradually levels off. Second, the same amount of repetition produces more durable memories when it's distributed over several days. Psychologists call this second pattern the spacing effect.<br><br>
+        <span class="highlight">Why would a delay help?</span> One influential explanation is that recalling something you've partially forgotten requires effort, and the effort itself strengthens the memory. If you reread a chapter three times in one evening, everything is still fresh, so there's hardly anything to retrieve.<br><br>
+        <span class="highlight">Unfortunately,</span> our intuitions mislead us. In one experiment, participants studied paintings by unfamiliar artists. Some artists' works were shown consecutively, while others were scattered throughout the session. Most participants were better at recognizing the styles they'd encountered at intervals, and yet most insisted that seeing an artist's works together had been just as effective or better. <span class="highlight">In other words,</span> they confused ease with learning.<br><br>
+        <span class="highlight">Now, to be fair,</span> cramming may well get you through tomorrow's quiz. But think of it as a loan: you get what you need tonight, and you pay it back surprisingly quickly.
+      </div>
+    </details>
+  </div>
+
+  <div class="q-card">
+    <div class="q-header">
+      <div class="q-num correct" id="q5icon">5</div>
+      <div class="q-prompt">What is the main point of the talk?</div>
+      <span class="q-badge main-topic">Main Idea</span>
+    </div>
+    <div class="q-body">
+      <div class="q-user is-correct" id="q5user"></div>
+      <div class="options-list">
+        <div class="opt-row"><span class="opt-label">(A)</span> Students should avoid testing themselves too soon after a lesson</div>
+        <div class="opt-row"><span class="opt-label">(B)</span> Memory gradually becomes weaker as people grow older</div>
+        <div class="opt-row is-correct"><span class="opt-label">(C)</span> Learning lasts longer when practice is spread over time</div>
+        <div class="opt-row"><span class="opt-label">(D)</span> People learn best from materials that they find enjoyable</div>
+      </div>
+      <div class="q-explain"><strong><span class="jp">解説：</span><span class="en">Explanation:</span></strong> <span class="jp">一夜漬けは「fails you a month later」のに対し、数日に分けた反復は「more durable memories」を生む、と述べている。(C) が正解で、durable を lasts longer と言い換えている。(A) 自分をテストすることを止めてはいない。(B) 年齢の話はない。(D) 楽しさの話はなく、むしろ思い出す努力が大切だと述べている。</span><span class="en">Cramming 'fails you a month later,' while practice spread over several days 'produces more durable memories.' (C) restates this. The speaker does not warn against self-testing (A). Age (B) and enjoyment (D) are not discussed; in fact, she says that effort helps.</span></div>
+      <div class="q-hint">🔑 <span class="jp">Main Idea：最初の文で一夜漬けの弱点を示し、第2段落の the spacing effect でその反対のやり方を紹介している。この2つを合わせる。</span><span class="en">Main Idea: put two points together, the weakness of cramming in the opening and 'the spacing effect' in the second part.</span></div>
+    </div>
+  </div>
+
+  <div class="q-card">
+    <div class="q-header">
+      <div class="q-num correct" id="q6icon">6</div>
+      <div class="q-prompt">According to the speaker, what did Ebbinghaus observe about forgetting?</div>
+      <span class="q-badge detail">Detail</span>
+    </div>
+    <div class="q-body">
+      <div class="q-user is-correct" id="q6user"></div>
+      <div class="options-list">
+        <div class="opt-row"><span class="opt-label">(A)</span> It occurs at a steady rate over several days</div>
+        <div class="opt-row is-correct"><span class="opt-label">(B)</span> It happens fastest soon after something is learned</div>
+        <div class="opt-row"><span class="opt-label">(C)</span> It mostly affects words that have no meaning</div>
+        <div class="opt-row"><span class="opt-label">(D)</span> It can be stopped completely by enough repetition</div>
+      </div>
+      <div class="q-explain"><strong><span class="jp">解説：</span><span class="en">Explanation:</span></strong> <span class="jp">「forgetting is steepest immediately after learning, and then it gradually levels off」とある。steepest を happens fastest、immediately after を soon after と言い換えた (B) が正解。(A) は「だんだんゆるやかになる」と合わない。(C) 意味のない音節は実験の材料で、他の語と比べてはいない。(D) 完全に止められるとは言っていない。</span><span class="en">The speaker says, 'forgetting is steepest immediately after learning, and then it gradually levels off.' (B) restates this. A steady rate (A) does not fit 'levels off'. The syllables were only the material he used; they are not compared with real words (C). Nothing suggests that forgetting can be stopped completely (D).</span></div>
+      <div class="q-hint">🔑 <span class="jp">Detail：He documented two patterns. の後の First が忘却、Second が反復の話。設問は First の方。</span><span class="en">Detail: 'He documented two patterns' is followed by 'First' (forgetting) and 'Second' (repetition). This question is about the first.</span></div>
+    </div>
+  </div>
+
+  <div class="q-card">
+    <div class="q-header">
+      <div class="q-num correct" id="q7icon">7</div>
+      <div class="q-prompt">Why does the speaker describe the experiment with paintings?</div>
+      <span class="q-badge purpose">Purpose</span>
+    </div>
+    <div class="q-body">
+      <div class="q-user is-correct" id="q7user"></div>
+      <div class="options-list">
+        <div class="opt-row"><span class="opt-label">(A)</span> To explain how art students train their memories</div>
+        <div class="opt-row"><span class="opt-label">(B)</span> To show that images are easier to remember than words</div>
+        <div class="opt-row"><span class="opt-label">(C)</span> To question the results of the earlier research</div>
+        <div class="opt-row is-correct"><span class="opt-label">(D)</span> To show that people misjudge which method works better</div>
+      </div>
+      <div class="q-explain"><strong><span class="jp">解説：</span><span class="en">Explanation:</span></strong> <span class="jp">「our intuitions mislead us（直感は私たちをだます）」という主張の例。間をあけて見た方が成績は良かったのに、ほとんどの人は、続けて見る方法も同じくらいか、それ以上に効果的だったと言い張った。どちらが良い方法かの判断を誤るので (D) が正解。(A) 参加者が美術の学生だとは言っていない。(B) 絵と言葉は比べていない。(C) 結果は以前の研究と合っている。</span><span class="en">The example supports the claim that 'our intuitions mislead us.' People did better with spaced paintings, 'and yet most insisted' that seeing them together was just as good or better, so (D) is correct. The participants are not described as art students (A). Images and words are not compared (B). The result agrees with the earlier research (C).</span></div>
+      <div class="q-hint">🔑 <span class="jp">Purpose：例の前の主張（our intuitions mislead us）と、例の後のまとめ（In other words, 〜）が同じことを言っている。</span><span class="en">Purpose: the claim before the example ('our intuitions mislead us') and the summary after it ('In other words, ...') say the same thing.</span></div>
+    </div>
+  </div>
+
+  <div class="q-card">
+    <div class="q-header">
+      <div class="q-num correct" id="q8icon">8</div>
+      <div class="q-prompt">What does the speaker imply when she compares cramming to a loan?</div>
+      <span class="q-badge inference">Inference</span>
+    </div>
+    <div class="q-body">
+      <div class="q-user is-correct" id="q8user"></div>
+      <div class="options-list">
+        <div class="opt-row is-correct"><span class="opt-label">(A)</span> Its benefits are real but disappear before long</div>
+        <div class="opt-row"><span class="opt-label">(B)</span> It costs students more time than other methods</div>
+        <div class="opt-row"><span class="opt-label">(C)</span> It should be used only by experienced learners</div>
+        <div class="opt-row"><span class="opt-label">(D)</span> Its effects become stronger after a test</div>
+      </div>
+      <div class="q-explain"><strong><span class="jp">解説：</span><span class="en">Explanation:</span></strong> <span class="jp">「cramming may well get you through tomorrow's quiz」と、短期の効果は認めている。続けて「you pay it back surprisingly quickly」と、得たものをすぐに失うことを借金の返済にたとえている。(A) が正解。(B) かかる時間は比べていない。(C) 経験者だけという話はない。(D) 効果が強くなるのではなく、逆に消えていく。</span><span class="en">The speaker admits that cramming 'may well get you through tomorrow's quiz,' but adds that 'you pay it back surprisingly quickly.' In other words, what you gain is soon lost, so (A) is correct. She does not compare the time needed (B) or mention experienced learners (C). (D) is the opposite: the effect fades.</span></div>
+      <div class="q-hint">🔑 <span class="jp">Inference：to be fair（公平に言えば）で良い点を認め、But の後で本音を言う。両方を含む選択肢を選ぶ。</span><span class="en">Inference: 'to be fair' introduces a good point, and 'But' introduces the real message. The answer should include both.</span></div>
+    </div>
+  </div>
+</div>
+
+<div class="nav-bottom">
+  <a class="btn-back" href="practice-16.html"><span class="jp">← もう一度解く</span><span class="en">← Try again</span></a>
+  <a class="btn-back" href="../menu.html" style="background:#0a3d3d;color:#fff;border-color:#1f2d2b"><span class="jp">メニューに戻る</span><span class="en">Back to menu</span></a>
+</div>
+
+<script src="../../js/auth.js?v=20261231"></script>
+<script>if(typeof Auth!=='undefined'){Auth.require();}</script>
+<script>if(typeof __i18n==='undefined'){window.__i18n=function(jp,en){return (localStorage.getItem('tck_lang')||'jp')==='en'?en:jp;};}</script>
+<script>
+const labels = ['A','B','C','D'];
+const totalQ = 8;
+// Correct answers: Q1=B(1), Q2=A(0), Q3=D(3), Q4=C(2), Q5=B(1), Q6=A(0), Q7=C(2), Q8=D(3)
+const correctAnswers = [3, 0, 1, 2, 2, 1, 3, 0];
+
+function render(){
+  const stored = JSON.parse(sessionStorage.getItem('talkPractice16Answers')||'null');
+  let correct = 0, answered = 0;
+  if(stored && Array.isArray(stored)){
+    for(let i=0;i<totalQ;i++){
+      const userAns = stored[i];
+      const isCorrect = userAns === correctAnswers[i];
+      const isSkip = userAns === null || userAns === undefined;
+      if(!isSkip) answered++;
+      if(isCorrect) correct++;
+      const icon = document.getElementById('q'+(i+1)+'icon');
+      const user = document.getElementById('q'+(i+1)+'user');
+      if(isSkip){ icon.className='q-num skip'; user.className='q-user is-skip'; user.textContent=__i18n('⏱️ 未回答（タイムアウト）','⏱️ Not answered (timeout)'); }
+      else if(isCorrect){ icon.className='q-num correct'; user.className='q-user is-correct'; user.textContent=__i18n('✅ 正解！ あなたの回答: (','✅ Correct! Your answer: (')+labels[userAns]+')'; }
+      else { icon.className='q-num wrong'; user.className='q-user is-wrong'; user.textContent=__i18n('❌ あなたの回答: (','❌ Your answer: (')+labels[userAns]+__i18n(') → 正解: (',') → Correct: (')+labels[correctAnswers[i]]+')'; }
+    }
+    document.getElementById('scoreBig').textContent = correct + ' / ' + totalQ;
+    document.getElementById('scoreBar').style.width = (correct/totalQ*100)+'%';
+    const pct = Math.round(correct/totalQ*100);
+    var __lang=(localStorage.getItem('tck_lang')||'jp');
+    var msgJp = pct >= 75 ? '素晴らしい！🎉' : pct >= 50 ? 'いい調子！' : '復習して次に活かそう💪';
+    var msgEn = pct >= 75 ? 'Excellent! 🎉' : pct >= 50 ? 'Good pace!' : 'Review and use it next time 💪';
+    let msg = __lang==='en' ? msgEn : msgJp;
+    var __pctLabel = __lang==='en' ? '% correct — ' : '% 正答率 — ';
+    document.getElementById('scoreMsg').textContent = pct + __pctLabel + msg;
+  } else {
+    document.getElementById('scoreBig').textContent = '— / ' + totalQ;
+    document.getElementById('scoreMsg').innerHTML = '<span class="jp">問題を先に解いてからこのページを見ると、スコアが表示されます</span>'+'<span class="en">Complete the practice first to see your score.</span>';
+    for(let i=1;i<=totalQ;i++) document.getElementById('q'+i+'user').style.display='none';
+  }
+}
+render();
+</script>
+
+<script>
+(function(){
+  var stored=localStorage.getItem('tck_lang')||'jp';
+  setLang(stored);
+  document.querySelectorAll('[data-lang-btn]').forEach(function(b){b.addEventListener('click',function(){setLang(b.getAttribute('data-lang-btn'));});});
+  function setLang(l){document.body.setAttribute('data-lang',l);document.documentElement.setAttribute('lang',l==='jp'?'ja':'en');localStorage.setItem('tck_lang',l);document.querySelectorAll('[data-lang-btn]').forEach(function(b){b.classList.toggle('active',b.getAttribute('data-lang-btn')===l);});}
+})();
+</script>
+
+<script defer src="../../js/tm-footer.js?v=20261231"></script>
+</body>
+</html>
