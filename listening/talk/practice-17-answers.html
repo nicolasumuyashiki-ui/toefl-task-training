@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- Favicon -->
+<link rel="icon" type="image/png" sizes="32x32" href="../../assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="../../assets/favicon-16.png">
+<link rel="shortcut icon" href="../../assets/favicon.ico">
+<link rel="apple-touch-icon" sizes="180x180" href="../../assets/favicon-180.png">
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Academic Talk Practice 17 — 解答解説">
+<meta property="og:description" content="TCK Reps — task-by-task TOEFL iBT® practice.">
+<meta property="og:image" content="https://apps.tckworkshop.co.jp/toefl-task-training/assets/ogp-card.jpg">
+<meta property="og:site_name" content="TCK Workshop">
+
+<title>Academic Talk Practice 17 — 解答解説</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;background:#f3faf9;color:#1f2d2b;line-height:1.8}
+.header{background:linear-gradient(135deg,#1f2d2b,#35433f);color:#fff;padding:28px 24px;text-align:center}
+.header h1{font-size:1.5em;margin-bottom:4px}
+.header p{font-size:.85em;opacity:.8}
+.score-summary{max-width:880px;margin:24px auto;background:#fff;border-radius:12px;box-shadow:0 2px 12px rgba(0,0,0,.06);padding:24px;text-align:center}
+.score-big{font-size:2.8em;font-weight:700;color:#00796b;margin:8px 0}
+.score-sub{font-size:.85em;color:#4f6f69}
+.score-bar{height:8px;background:#d6ebe6;border-radius:4px;margin:16px auto;max-width:300px}
+.score-bar-fill{height:100%;background:#00796b;border-radius:4px;transition:width .5s}
+.tips-grid{max-width:880px;margin:20px auto;display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.tip-card{background:#fff;border-radius:10px;padding:18px;box-shadow:0 2px 8px rgba(0,0,0,.06);text-align:center}
+.tip-card .icon{font-size:1.6em;margin-bottom:8px}
+.tip-card h3{font-size:.85em;color:#00796b;margin-bottom:6px}
+.tip-card p{font-size:.78em;color:#4f6f69;line-height:1.6}
+.talk-section{max-width:880px;margin:20px auto}
+.talk-header{background:#fff;border-radius:10px 10px 0 0;padding:16px 20px;border-bottom:2px solid #00796b;box-shadow:0 2px 8px rgba(0,0,0,.06)}
+.talk-header h3{font-size:1em;color:#00796b}
+.talk-header p{font-size:.82em;color:#4f6f69;margin-top:4px}
+.script-box{background:#fff;padding:16px 20px;margin-bottom:2px;box-shadow:0 1px 4px rgba(0,0,0,.04)}
+.script-box details{cursor:pointer}
+.script-box summary{font-size:.88em;font-weight:600;color:#00796b;padding:8px 0}
+.script-text{font-size:.82em;color:#4f6f69;line-height:1.8;padding:8px 0}
+.script-text .highlight{background:#fefcbf;padding:1px 4px;border-radius:3px}
+.q-card{background:#fff;border-radius:10px;box-shadow:0 2px 8px rgba(0,0,0,.06);margin-bottom:16px;overflow:hidden}
+.q-header{display:flex;align-items:center;gap:12px;padding:16px 20px;border-bottom:1px solid #d6ebe6}
+.q-num{width:36px;height:36px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.85em;color:#fff;flex-shrink:0}
+.q-num.correct{background:#38a169}
+.q-num.wrong{background:#B85C3C}
+.q-num.skip{background:#a0aec0}
+.q-prompt{font-size:.92em;font-weight:600;flex:1}
+.q-badge{font-size:.72em;padding:3px 10px;border-radius:12px;font-weight:600}
+.q-badge.main-topic{background:#f3faf9;color:#00796b}
+.q-badge.detail{background:#f3faf9;color:#276749}
+.q-badge.purpose{background:#fed7e2;color:#97266d}
+.q-badge.inference{background:#e9d8fd;color:#553c9a}
+.q-badge.not-except{background:#fefcbf;color:#975a16}
+.q-body{padding:16px 20px}
+.q-user{font-size:.85em;margin-bottom:10px;padding:8px 12px;border-radius:6px}
+.q-user.is-correct{background:#f3faf9;color:#004d40}
+.q-user.is-wrong{background:#FDF4F0;color:#8A3E24}
+.q-user.is-skip{background:#f3faf9;color:#4f6f69}
+.options-list{margin:10px 0}
+.opt-row{display:flex;align-items:flex-start;gap:8px;padding:6px 10px;border-radius:6px;font-size:.85em;margin-bottom:4px}
+.opt-row.is-correct{background:#f3faf9;font-weight:600}
+.opt-row.is-wrong-selected{background:#FDF4F0;text-decoration:line-through;color:#B85C3C}
+.opt-label{font-weight:700;min-width:24px}
+.q-explain{background:#f3faf9;border-left:3px solid #00796b;padding:12px 16px;border-radius:0 6px 6px 0;margin-top:10px;font-size:.82em}
+.q-explain strong{color:#00796b}
+.q-hint{margin-top:6px;font-size:.8em;color:#4f6f69;font-style:italic}
+.nav-bottom{max-width:880px;margin:24px auto;text-align:center;padding-bottom:40px}
+.btn-back{display:inline-block;padding:12px 32px;background:#00796b;color:#fff;border:none;border-radius:8px;font-size:.95em;font-weight:600;cursor:pointer;text-decoration:none;margin:0 8px}
+.btn-back:hover{background:#00796b;}
+@media(max-width:640px){.tips-grid{grid-template-columns:1fr}}
+
+/* TCK top nav for answer pages (injected by rebrand script) */
+.top-nav{background:#f3faf9;border-bottom:1px solid #d6ebe6;padding:16px 28px;display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:50}
+.top-nav-left{display:flex;align-items:center;gap:14px}
+.logo-mark{display:inline-flex;align-items:center;gap:8px}
+.logo-dot{width:8px;height:8px;border-radius:50%;background:#00796b}
+.tn-logo{font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;font-size:.72em;font-weight:800;color:#00796b;letter-spacing:.14em;text-transform:uppercase}
+.tn-divider{width:1px;height:16px;background:#e3eceb}
+.tn-title{font-size:.88em;color:#4f6f69;font-weight:500}
+.top-nav-right{display:flex;align-items:center;gap:12px}
+.tck-lang-toggle{display:inline-flex;background:#fff;border:1px solid #d6ebe6;border-radius:999px;padding:3px;font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;font-size:.72em;font-weight:600}
+.tck-lang-toggle button{border:none;background:transparent;padding:5px 12px;border-radius:999px;cursor:pointer;color:#4f6f69;font-family:inherit;font-weight:inherit;letter-spacing:.04em}
+.tck-lang-toggle button.active{background:#00796b;color:#fff}
+.back-pill{display:inline-flex;align-items:center;gap:6px;padding:8px 16px;background:#fff;border:1.5px solid #00796b;border-radius:999px;font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;font-size:.8em;font-weight:600;color:#004d40;text-decoration:none;cursor:pointer;transition:all .15s}
+.back-pill:hover{background:#00796b;color:#fff}
+.page-head-answers{max-width:880px;margin:0 auto;padding:32px 28px 16px}
+.page-head-answers .kicker{font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;font-size:.72em;font-weight:700;color:#00796b;letter-spacing:.16em;text-transform:uppercase;margin-bottom:10px}
+.page-head-answers h1{font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;font-size:2.2em;font-weight:800;color:#0a3d3d;line-height:1.15;letter-spacing:-0.02em;margin-bottom:4px}
+.page-head-answers .sub{font-size:.95em;color:#4f6f69}
+.jp{font-family:Meiryo,Hiragino Sans,Yu Gothic,"Noto Sans JP",sans-serif}
+.en{font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;letter-spacing:-0.005em}
+body[data-lang="jp"] .en{display:none}
+body[data-lang="en"] .jp{display:none}
+
+</style>
+<!-- Start of HubSpot Embed Code --><script type="text/javascript" id="hs-script-loader" async defer src="//js-na2.hs-scripts.com/242729130.js"></script><!-- End of HubSpot Embed Code -->
+<link rel="stylesheet" href="../../css/reps-practice.css?v=20261231">
+</head>
+<body data-lang="jp">
+
+<div class="top-nav" style="background:#f3faf9;border-bottom:1px solid #d6ebe6;padding:10px 28px;display:flex;align-items:center;justify-content:flex-end;position:sticky;top:0;z-index:50"><img class="brand-logo" src="../../assets/tck-logo.png" alt="TCK Workshop" style="height:28px;width:auto;margin-right:auto">
+  <div class="tck-lang-toggle" style="display:inline-flex;background:#fff;border:1px solid #d6ebe6;border-radius:999px;padding:3px;font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;font-size:.72em;font-weight:600">
+    <button type="button" data-lang-btn="jp" class="active" style="border:none;background:#00796b;color:#fff;padding:5px 12px;border-radius:999px;cursor:pointer">日本語</button>
+    <button type="button" data-lang-btn="en" style="border:none;background:transparent;color:#4f6f69;padding:5px 12px;border-radius:999px;cursor:pointer">EN</button>
+  </div>
+</div>
+
+
+<div class="header">
+  <h1><span class="jp">Listen to an Academic Talk — Practice 17 解答解説</span><span class="en">Listen to an Academic Talk — Practice 17 Answers</span></h1>
+  <p>Task Training | Talk 1: A Short History of Salt | Talk 2: Network Effects: Why Everyone Uses the Same App</p>
+</div>
+
+<div class="score-summary">
+  <p class="score-sub"><span class="jp">あなたのスコア</span><span class="en">Your score</span></p>
+  <div class="score-big" id="scoreBig">— / 8</div>
+  <div class="score-bar"><div class="score-bar-fill" id="scoreBar" style="width:0%"></div></div>
+  <p class="score-sub" id="scoreMsg"></p>
+</div>
+
+<div class="tips-grid">
+  <div class="tip-card">
+    <div class="icon">&#9733;</div>
+    <h3><span class="jp">シグナルワードに集中</span><span class="en">Focus on signal words</span></h3>
+    <p><span class="jp">「Today I want to talk about...」「A classic example is...」「However...」が聞こえたら、直後のキーワードだけメモ用紙に書き留めよう（リスニングでは試験官から配られるメモ用紙の使用が認められている）。</span><span class="en">When you hear 'Today I want to talk about...', 'A classic example is...', 'However...', catch it and jot only the keyword that follows on your scratch paper (note-taking on paper is permitted in Listening).</span></p>
+  </div>
+  <div class="tip-card">
+    <div class="icon">&#128221;</div>
+    <h3><span class="jp">ノートはキーワードだけ</span><span class="en">Notes are keywords only</span></h3>
+    <p><span class="jp">全文を書き取ろうとしない。トピック・キーポイント・例・結論を短い単語で記録する。聞くことが最優先。</span><span class="en">Don't try to transcribe everything. Record topic, key points, examples, and conclusion in short words. Listening comes first.</span></p>
+  </div>
+  <div class="tip-card">
+    <div class="icon">&#128269;</div>
+    <h3><span class="jp">NOT問題は消去法</span><span class="en">Solve NOT questions by elimination</span></h3>
+    <p><span class="jp">「NOT mentioned」「EXCEPT」の問題は、本文に言及のある3つを消し、残った1つが正解。メモにチェックを入れると確実。</span><span class="en">For 'NOT mentioned' / 'EXCEPT' questions, cross out the 3 mentioned items; the remaining one is the answer. Adding checkmarks in your notes makes it reliable.</span></p>
+  </div>
+</div>
+
+<!-- ===== Talk 1: A Short History of Salt ===== -->
+<div class="talk-section">
+  <div class="talk-header">
+    <h3>Talk 1 — A Short History of Salt (History)</h3>
+    <p><span class="jp">塩の短い歴史 ｜ 話者：教授 ｜ Standard</span><span class="en">Speaker: Professor | Standard</span></p>
+  </div>
+  <div class="script-box">
+    <details>
+      <summary><span class="jp">スクリプトを見る（シグナルワードをハイライト付き）</span><span class="en">View transcript (signal words highlighted)</span></summary>
+      <p style="font-size:.82em;color:#6b7280;margin-bottom:6px;font-style:italic;">Narrator: Listen to part of a talk in a world history class.</p>
+      <div class="script-text">
+        <span class="highlight">How much</span> did you pay for salt last time? Probably so little that you can't remember. Yet for centuries, people taxed it, smuggled it, and even marched for it. <span class="highlight">So why</span> would something so ordinary provoke such passion?<br><br>
+        <span class="highlight">The obvious explanation</span> is taste, but taste alone rarely shakes governments. <span class="highlight">A more convincing explanation</span> is preservation. Salt draws moisture out of meat and fish, and without moisture, the bacteria responsible for decay can't multiply. Before refrigeration, then, salt determined whether a town endured the winter and how far a ship could sail.<br><br>
+        <span class="highlight">Now, a substance</span> that nobody can do without is irresistible to governments. In ancient China, the state seized control of salt production and used the profits to finance its army. In France, the salt tax, known as the gabelle, varied enormously from one province to the next, so smugglers prospered. <span class="highlight">I should be careful here</span>: the tax didn't cause the French Revolution by itself, but it was so detested that the revolutionaries soon abolished it.<br><br>
+        <span class="highlight">The most famous example</span> comes from India, where British law prohibited Indians from producing their own salt. In 1930, Mahatma Gandhi walked almost four hundred kilometers to the coast, picked up a lump of salt, and deliberately broke that law. Some of his own colleagues had considered salt a trivial target. <span class="highlight">But that was precisely its strength</span>: a complicated constitutional demand might have inspired lawyers, whereas the salt law touched every kitchen, rich or poor.<br><br>
+        <span class="highlight">So the next time</span> you season your soup, remember that this humble powder once financed armies and embarrassed an empire.
+      </div>
+    </details>
+  </div>
+
+  <div class="q-card">
+    <div class="q-header">
+      <div class="q-num correct" id="q1icon">1</div>
+      <div class="q-prompt">What is the talk mainly about?</div>
+      <span class="q-badge main-topic">Main Idea</span>
+    </div>
+    <div class="q-body">
+      <div class="q-user is-correct" id="q1user"></div>
+      <div class="options-list">
+        <div class="opt-row"><span class="opt-label">(A)</span> How people preserved food before refrigeration became available</div>
+        <div class="opt-row"><span class="opt-label">(B)</span> How salt changed from a luxury into an everyday product</div>
+        <div class="opt-row"><span class="opt-label">(C)</span> Why governments failed in their attempts to control salt</div>
+        <div class="opt-row is-correct"><span class="opt-label">(D)</span> Why control of an ordinary product became a political matter</div>
+      </div>
+      <div class="q-explain"><strong><span class="jp">解説：</span><span class="en">Explanation:</span></strong> <span class="jp">冒頭の「So why would something so ordinary provoke such passion?」という問いに、保存に欠かせなかったこと、国が利用したこと、抗議の的になったことで答えている。(D) が正解。(A) 保存は、塩が大切だった理由の1つで、講義全体の話ではない。(B) は罠。昔と今のちがいは出てくるが、塩は昔から「nobody can do without」という必需品で、ぜいたく品だったとは言っていない。(C) 中国では「the state seized control of salt production」とあり、国の管理は成功している。</span><span class="en">The speaker asks, 'So why would something so ordinary provoke such passion?' and answers with food preservation, government control, and a famous protest, so (D) is correct. Preserving food (A) is only one reason why salt mattered. (B) is a trap: past and present are compared, but salt was always something 'nobody can do without,' not a luxury. In China, 'the state seized control of salt production' and used the profits, so the attempt did not fail (C).</span></div>
+      <div class="q-hint">🔑 <span class="jp">Main Idea：冒頭の So why 〜? という問いが、そのまま講義の主題。something so ordinary = an ordinary product。1段落にしか当てはまらない選択肢は外す。</span><span class="en">Main Idea: the question 'So why ...?' at the start sets the topic. Reject an option that fits only one paragraph.</span></div>
+    </div>
+  </div>
+
+  <div class="q-card">
+    <div class="q-header">
+      <div class="q-num correct" id="q2icon">2</div>
+      <div class="q-prompt">Why does the speaker mention ships?</div>
+      <span class="q-badge purpose">Purpose</span>
+    </div>
+    <div class="q-body">
+      <div class="q-user is-correct" id="q2user"></div>
+      <div class="options-list">
+        <div class="opt-row"><span class="opt-label">(A)</span> To describe how salt was smuggled into some provinces</div>
+        <div class="opt-row"><span class="opt-label">(B)</span> To show how the Chinese army received its supplies</div>
+        <div class="opt-row is-correct"><span class="opt-label">(C)</span> To illustrate the value of preserving food</div>
+        <div class="opt-row"><span class="opt-label">(D)</span> To explain why salt was cheaper near the coast</div>
+      </div>
+      <div class="q-explain"><strong><span class="jp">解説：</span><span class="en">Explanation:</span></strong> <span class="jp">「Before refrigeration, then, salt determined whether a town endured the winter and how far a ship could sail」とある。then（つまり）は、塩で肉や魚がくさらなくなるという前の説明を受けている。保存した食べ物があったから、船は遠くまで行けた。(C) が正解。(A) 密輸はフランスの話、(B) 軍は中国の話で、どちらも船とは結びつけていない。(D) coast はガンディーの行進に出てくるだけで、値段の話ではない。</span><span class="en">The speaker says, 'Before refrigeration, then, salt determined whether a town endured the winter and how far a ship could sail.' 'Then' points back to the explanation that salt keeps meat and fish from decaying. Ships could travel far because they carried preserved food, so (C) is correct. Smuggling (A) belongs to the part about France, and the army (B) to the part about China; neither is connected with ships. The coast (D) appears only in the story of Gandhi's walk, not in connection with prices.</span></div>
+      <div class="q-hint">🔑 <span class="jp">Purpose：例の役割は、その前の説明を見れば分かる。「水分をぬく → 細菌がふえない → くさらない → 船が遠くへ行ける」という流れをつかもう。</span><span class="en">Purpose: look at the explanation before the example. Salt removes moisture, bacteria cannot multiply, food does not decay, and so ships can go farther.</span></div>
+    </div>
+  </div>
+
+  <div class="q-card">
+    <div class="q-header">
+      <div class="q-num correct" id="q3icon">3</div>
+      <div class="q-prompt">What can be inferred about salt smugglers in France?</div>
+      <span class="q-badge inference">Inference</span>
+    </div>
+    <div class="q-body">
+      <div class="q-user is-correct" id="q3user"></div>
+      <div class="options-list">
+        <div class="opt-row is-correct"><span class="opt-label">(A)</span> They relied on local differences in the tax.</div>
+        <div class="opt-row"><span class="opt-label">(B)</span> They were supported by officials who opposed the tax.</div>
+        <div class="opt-row"><span class="opt-label">(C)</span> They brought salt from abroad when supplies ran short.</div>
+        <div class="opt-row"><span class="opt-label">(D)</span> They went out of business before the Revolution began.</div>
+      </div>
+      <div class="q-explain"><strong><span class="jp">解説：</span><span class="en">Explanation:</span></strong> <span class="jp">「the salt tax 〜 varied enormously from one province to the next, so smugglers prospered」とある。so が手がかり。税の安い地方から高い地方へ塩を運べばもうかった、と考えられるので (A) が正解。(B) 税がきらわれていたとは言っているが、役人が密輸を助けたという話はない。(C) 塩が足りなくなった話も、外国の話もない。(D) は「the revolutionaries soon abolished it」と合わない。税がなくなったのは革命が始まった後なので、それまでは密輸でもうけることができた。</span><span class="en">The salt tax 'varied enormously from one province to the next, so smugglers prospered.' The word 'so' is the clue: they could carry salt from a province with a low tax to one with a high tax, so (A) is correct. The tax was hated, but nobody says that officials helped the smugglers (B). Neither shortages nor foreign salt is mentioned (C). (D) does not fit 'the revolutionaries soon abolished it': the tax ended after the Revolution had begun, so smuggling was still profitable until then.</span></div>
+      <div class="q-hint">🔑 <span class="jp">Inference：so の前後をつなぐ。密輸でもうかるのは、場所によって税や値段が違うとき。</span><span class="en">Inference: connect the two sides of 'so'. Smuggling pays when the tax or the price differs from place to place.</span></div>
+    </div>
+  </div>
+
+  <div class="q-card">
+    <div class="q-header">
+      <div class="q-num correct" id="q4icon">4</div>
+      <div class="q-prompt">Why does the speaker mention lawyers?</div>
+      <span class="q-badge purpose">Purpose</span>
+    </div>
+    <div class="q-body">
+      <div class="q-user is-correct" id="q4user"></div>
+      <div class="options-list">
+        <div class="opt-row"><span class="opt-label">(A)</span> To describe how Gandhi prepared to defend his actions</div>
+        <div class="opt-row is-correct"><span class="opt-label">(B)</span> To contrast a narrow appeal with a much wider one</div>
+        <div class="opt-row"><span class="opt-label">(C)</span> To identify the colleagues who had doubted Gandhi's plan</div>
+        <div class="opt-row"><span class="opt-label">(D)</span> To show that the salt law was hard to interpret</div>
+      </div>
+      <div class="q-explain"><strong><span class="jp">解説：</span><span class="en">Explanation:</span></strong> <span class="jp">「a complicated constitutional demand might have inspired lawyers, whereas the salt law touched every kitchen, rich or poor」とある。憲法についての要求なら法律家の心しか動かせないが、塩の法律はすべての家庭に関係があった、という対比なので (B) が正解。(A) 裁判の準備の話はない。(C) は罠。計画を疑った仲間は「Some of his own colleagues」と出てくるが、法律家だったとは言っていない。(D) complicated なのは憲法の要求の方で、塩の法律ではない。</span><span class="en">The speaker says that 'a complicated constitutional demand might have inspired lawyers, whereas the salt law touched every kitchen, rich or poor.' One issue would have reached only a small group; the other concerned everyone, so (B) is correct. Preparing for a trial is not mentioned (A). (C) is a trap: 'Some of his own colleagues' had doubts, but they are not said to be lawyers. It is the constitutional demand, not the salt law, that is called complicated (D).</span></div>
+      <div class="q-hint">🔑 <span class="jp">Purpose：whereas（一方で）の前後を比べる。「法律家だけ」と「すべての台所」の広さのちがいが、話し手の言いたいこと。</span><span class="en">Purpose: compare the two sides of 'whereas'. A few lawyers on one side and every kitchen on the other show the difference in reach.</span></div>
+    </div>
+  </div>
+</div>
+
+<!-- ===== Talk 2: Network Effects: Why Everyone Uses the Same App ===== -->
+<div class="talk-section">
+  <div class="talk-header">
+    <h3>Talk 2 — Network Effects: Why Everyone Uses the Same App (Business and Economics)</h3>
+    <p><span class="jp">ネットワーク効果：みんなが同じアプリを使う理由 ｜ 話者：教授 ｜ Harder</span><span class="en">Speaker: Professor | Harder</span></p>
+  </div>
+  <div class="script-box">
+    <details>
+      <summary><span class="jp">スクリプトを見る（シグナルワードをハイライト付き）</span><span class="en">View transcript (signal words highlighted)</span></summary>
+      <p style="font-size:.82em;color:#6b7280;margin-bottom:6px;font-style:italic;">Narrator: Listen to part of a talk in an economics class.</p>
+      <div class="script-text">
+        <span class="highlight">Picture</span> the first person who ever purchased a telephone. The gadget was practically worthless, because there was nobody to call; <span class="highlight">yet each time</span> another household acquired one, that original telephone became more valuable, even though the device itself remained unaltered.<br><br>
+        Economists <span class="highlight">call this</span> a network effect: a product becomes more valuable as its users multiply. <span class="highlight">Compare that with</span> a sandwich, which tastes no better because a million strangers happen to be devouring the same one. A messaging app, <span class="highlight">in contrast</span>, is only as useful as the acquaintances it enables you to contact, so popularity tends to reinforce itself.<br><br>
+        <span class="highlight">This has a striking consequence.</span> Suppose a newcomer launches an app that's faster, safer, and more elegant than your current one. You may admire it, but you'll hesitate to switch because your friends haven't, and they're hesitating for precisely the same reason, a predicament that economists call lock-in. <span class="highlight">So whenever</span> one company dominates a market, there are two competing explanations: either its product is genuinely superior, or its customers are simply unable to coordinate their departure.<br><br>
+        <span class="highlight">Does that mean</span> the pioneer inevitably triumphs? <span class="highlight">Not necessarily.</span> Several dominant platforms have collapsed with astonishing speed, since the mechanism also operates in reverse: every defection makes the remaining users likelier to leave. <span class="highlight">Nor is</span> lock-in unavoidable. With email, for instance, you can correspond with anyone, whichever provider they've chosen, so no provider can hold its customers hostage. <span class="highlight">That's why</span> some regulators want messaging services to be compatible with one another, an arrangement that would compel companies to compete on quality rather than on sheer size.
+      </div>
+    </details>
+  </div>
+
+  <div class="q-card">
+    <div class="q-header">
+      <div class="q-num correct" id="q5icon">5</div>
+      <div class="q-prompt">What is the talk mainly about?</div>
+      <span class="q-badge main-topic">Main Idea</span>
+    </div>
+    <div class="q-body">
+      <div class="q-user is-correct" id="q5user"></div>
+      <div class="options-list">
+        <div class="opt-row"><span class="opt-label">(A)</span> How established companies respond when better products appear</div>
+        <div class="opt-row is-correct"><span class="opt-label">(B)</span> How the number of users affects a product's fortunes</div>
+        <div class="opt-row"><span class="opt-label">(C)</span> How customers judge the quality of competing products</div>
+        <div class="opt-row"><span class="opt-label">(D)</span> How regulators decide which companies have become too powerful</div>
+      </div>
+      <div class="q-explain"><strong><span class="jp">解説：</span><span class="en">Explanation:</span></strong> <span class="jp">「a product becomes more valuable as its users multiply」と定義し、その結果、よりよい新製品が出ても人が移りにくいこと、逆に使う人が減ると一気に崩れることを説明している。どちらも使う人の数の話なので (B) が正解。(A) 新しい会社のアプリは出てくるが、元の会社がどう対応するかは述べていない。(C) 客は質のちがいに気づいても移らない、という話で、質の見分け方の説明ではない。(D) 規制する側が望むことは出てくるが、判断の基準は述べていない。</span><span class="en">The speaker defines the idea, 'a product becomes more valuable as its users multiply,' and then explains how this keeps people from leaving and how a product can collapse when users leave. Both depend on the number of users, so (B) is correct. A newcomer's app is described, but not the reaction of the older company (A). People may see that another product is better and still stay; how they judge quality is not explained (C). The talk says what regulators want, not how they decide which companies are too powerful (D).</span></div>
+      <div class="q-hint">🔑 <span class="jp">Main Idea：定義の文（Economists call this 〜）と、This has a striking consequence. の後の内容の両方を含む選択肢を選ぶ。</span><span class="en">Main Idea: choose the option that covers both the definition ('Economists call this ...') and the part after 'This has a striking consequence.'</span></div>
+    </div>
+  </div>
+
+  <div class="q-card">
+    <div class="q-header">
+      <div class="q-num correct" id="q6icon">6</div>
+      <div class="q-prompt">Why does the speaker mention a sandwich?</div>
+      <span class="q-badge purpose">Purpose</span>
+    </div>
+    <div class="q-body">
+      <div class="q-user is-correct" id="q6user"></div>
+      <div class="options-list">
+        <div class="opt-row is-correct"><span class="opt-label">(A)</span> To provide a contrast with products that depend on other users</div>
+        <div class="opt-row"><span class="opt-label">(B)</span> To show that even simple products can become widely popular</div>
+        <div class="opt-row"><span class="opt-label">(C)</span> To argue that people often imitate the choices of strangers</div>
+        <div class="opt-row"><span class="opt-label">(D)</span> To illustrate how quickly customers can change their preferences</div>
+      </div>
+      <div class="q-explain"><strong><span class="jp">解説：</span><span class="en">Explanation:</span></strong> <span class="jp">「tastes no better because a million strangers happen to be devouring the same one」とある。食べる人が増えても価値は変わらない物の例で、続く in contrast の後で「only as useful as the acquaintances it enables you to contact」というアプリと比べている。(A) が正解。(B) は罠。「100万人が食べている」は、人気が出ることを示す例ではなく、人気があっても味は同じだという話。(C) strangers は出てくるが、まねをするとは述べていない。(D) 好みが変わる話はない。</span><span class="en">A sandwich 'tastes no better because a million strangers happen to be devouring the same one.' More users add no value. After 'in contrast,' the speaker describes an app that is 'only as useful as the acquaintances it enables you to contact,' so (A) is correct. (B) is a trap: the point is not that a sandwich can be popular but that popularity does not improve it. Strangers are mentioned, but nobody copies them (C). Changes in taste are not discussed (D).</span></div>
+      <div class="q-hint">🔑 <span class="jp">Purpose：Compare that with 〜 と in contrast が、対比の始まりと終わりのサイン。</span><span class="en">Purpose: 'Compare that with' and 'in contrast' mark the two sides of a comparison.</span></div>
+    </div>
+  </div>
+
+  <div class="q-card">
+    <div class="q-header">
+      <div class="q-num correct" id="q7icon">7</div>
+      <div class="q-prompt">What does the speaker suggest about users who stay with a dominant product?</div>
+      <span class="q-badge inference">Inference</span>
+    </div>
+    <div class="q-body">
+      <div class="q-user is-correct" id="q7user"></div>
+      <div class="options-list">
+        <div class="opt-row"><span class="opt-label">(A)</span> They tend to overestimate the quality of the product.</div>
+        <div class="opt-row"><span class="opt-label">(B)</span> They are usually the first people who adopted it.</div>
+        <div class="opt-row is-correct"><span class="opt-label">(C)</span> They may already know of a better alternative.</div>
+        <div class="opt-row"><span class="opt-label">(D)</span> They would leave if its price were raised.</div>
+      </div>
+      <div class="q-explain"><strong><span class="jp">解説：</span><span class="en">Explanation:</span></strong> <span class="jp">もっと速くて安全なアプリが出ても、「You may admire it, but you'll hesitate to switch because your friends haven't」と述べている。よりよい物があると知っていても、友人が残っているので移れない = (C)。(A) は罠。優れた製品だと思いこんでいるのではなく、「unable to coordinate their departure（みんなで一緒に移れない）」ので残っている。(B) 最初の利用者の話は電話の例で、残る人の特徴ではない。(D) 値段の話は出ていない。</span><span class="en">When a faster, safer app appears, 'You may admire it, but you'll hesitate to switch because your friends haven't.' People may know that something better exists and still stay, so (C) is correct. (A) is a trap: they do not stay because they think too highly of the product but because they are 'unable to coordinate their departure.' The first user (B) belongs to the example of the telephone. Prices are never mentioned (D).</span></div>
+      <div class="q-hint">🔑 <span class="jp">Inference：admire（よいと思う）と hesitate to switch（移るのをためらう）の両方を聞き取る。よさが分かっていても移れないのが lock-in。</span><span class="en">Inference: catch both 'admire' and 'hesitate to switch'. Lock-in means that people stay even when they see something better.</span></div>
+    </div>
+  </div>
+
+  <div class="q-card">
+    <div class="q-header">
+      <div class="q-num correct" id="q8icon">8</div>
+      <div class="q-prompt">What does the speaker use the example of email to show?</div>
+      <span class="q-badge purpose">Purpose</span>
+    </div>
+    <div class="q-body">
+      <div class="q-user is-correct" id="q8user"></div>
+      <div class="options-list">
+        <div class="opt-row"><span class="opt-label">(A)</span> Dominant services can lose their users very suddenly.</div>
+        <div class="opt-row"><span class="opt-label">(B)</span> Older technologies are rarely affected by new rivals.</div>
+        <div class="opt-row"><span class="opt-label">(C)</span> Rules for messaging services have already produced results.</div>
+        <div class="opt-row is-correct"><span class="opt-label">(D)</span> Staying in contact need not depend on sharing a provider.</div>
+      </div>
+      <div class="q-explain"><strong><span class="jp">解説：</span><span class="en">Explanation:</span></strong> <span class="jp">「Nor is lock-in unavoidable」の直後の例。メールは「you can correspond with anyone, whichever provider they've chosen」ので、相手とちがう会社を使っていても連絡できる。(D) が正解。(A) 急に崩れたのは「Several dominant platforms」で、メールの前の話。(B) メールが新しい競争相手に強いかどうかは述べていない。(C) 規制する側は、アプリもメールのようになることを「want」と言っているだけで、結果はまだ出ていない。</span><span class="en">The example comes right after 'Nor is lock-in unavoidable.' With email, 'you can correspond with anyone, whichever provider they've chosen,' so people can use different companies and still reach each other = (D). It was 'Several dominant platforms,' not email, that lost their users suddenly (A). The speaker does not say how email competes with newer tools (B). Regulators only 'want' messaging to work in the same way; no results are reported (C).</span></div>
+      <div class="q-hint">🔑 <span class="jp">Purpose：例の直前の文（Nor is lock-in unavoidable.）が、その例の役割を教えてくれる。hold 〜 hostage は「〜を人質にとる＝逃げられなくする」。</span><span class="en">Purpose: the sentence just before an example ('Nor is lock-in unavoidable') tells you what the example is for. 'Hold someone hostage' here means 'make it impossible to leave'.</span></div>
+    </div>
+  </div>
+</div>
+
+<div class="nav-bottom">
+  <a class="btn-back" href="practice-17.html"><span class="jp">← もう一度解く</span><span class="en">← Try again</span></a>
+  <a class="btn-back" href="../menu.html" style="background:#0a3d3d;color:#fff;border-color:#1f2d2b"><span class="jp">メニューに戻る</span><span class="en">Back to menu</span></a>
+</div>
+
+<script src="../../js/auth.js?v=20261231"></script>
+<script>if(typeof Auth!=='undefined'){Auth.require();}</script>
+<script>if(typeof __i18n==='undefined'){window.__i18n=function(jp,en){return (localStorage.getItem('tck_lang')||'jp')==='en'?en:jp;};}</script>
+<script>
+const labels = ['A','B','C','D'];
+const totalQ = 8;
+// Correct answers: Q1=B(1), Q2=A(0), Q3=D(3), Q4=C(2), Q5=B(1), Q6=A(0), Q7=C(2), Q8=D(3)
+const correctAnswers = [3, 2, 0, 1, 1, 0, 2, 3];
+
+function render(){
+  const stored = JSON.parse(sessionStorage.getItem('talkPractice17Answers')||'null');
+  let correct = 0, answered = 0;
+  if(stored && Array.isArray(stored)){
+    for(let i=0;i<totalQ;i++){
+      const userAns = stored[i];
+      const isCorrect = userAns === correctAnswers[i];
+      const isSkip = userAns === null || userAns === undefined;
+      if(!isSkip) answered++;
+      if(isCorrect) correct++;
+      const icon = document.getElementById('q'+(i+1)+'icon');
+      const user = document.getElementById('q'+(i+1)+'user');
+      if(isSkip){ icon.className='q-num skip'; user.className='q-user is-skip'; user.textContent=__i18n('⏱️ 未回答（タイムアウト）','⏱️ Not answered (timeout)'); }
+      else if(isCorrect){ icon.className='q-num correct'; user.className='q-user is-correct'; user.textContent=__i18n('✅ 正解！ あなたの回答: (','✅ Correct! Your answer: (')+labels[userAns]+')'; }
+      else { icon.className='q-num wrong'; user.className='q-user is-wrong'; user.textContent=__i18n('❌ あなたの回答: (','❌ Your answer: (')+labels[userAns]+__i18n(') → 正解: (',') → Correct: (')+labels[correctAnswers[i]]+')'; }
+    }
+    document.getElementById('scoreBig').textContent = correct + ' / ' + totalQ;
+    document.getElementById('scoreBar').style.width = (correct/totalQ*100)+'%';
+    const pct = Math.round(correct/totalQ*100);
+    var __lang=(localStorage.getItem('tck_lang')||'jp');
+    var msgJp = pct >= 75 ? '素晴らしい！🎉' : pct >= 50 ? 'いい調子！' : '復習して次に活かそう💪';
+    var msgEn = pct >= 75 ? 'Excellent! 🎉' : pct >= 50 ? 'Good pace!' : 'Review and use it next time 💪';
+    let msg = __lang==='en' ? msgEn : msgJp;
+    var __pctLabel = __lang==='en' ? '% correct — ' : '% 正答率 — ';
+    document.getElementById('scoreMsg').textContent = pct + __pctLabel + msg;
+  } else {
+    document.getElementById('scoreBig').textContent = '— / ' + totalQ;
+    document.getElementById('scoreMsg').innerHTML = '<span class="jp">問題を先に解いてからこのページを見ると、スコアが表示されます</span>'+'<span class="en">Complete the practice first to see your score.</span>';
+    for(let i=1;i<=totalQ;i++) document.getElementById('q'+i+'user').style.display='none';
+  }
+}
+render();
+</script>
+
+<script>
+(function(){
+  var stored=localStorage.getItem('tck_lang')||'jp';
+  setLang(stored);
+  document.querySelectorAll('[data-lang-btn]').forEach(function(b){b.addEventListener('click',function(){setLang(b.getAttribute('data-lang-btn'));});});
+  function setLang(l){document.body.setAttribute('data-lang',l);document.documentElement.setAttribute('lang',l==='jp'?'ja':'en');localStorage.setItem('tck_lang',l);document.querySelectorAll('[data-lang-btn]').forEach(function(b){b.classList.toggle('active',b.getAttribute('data-lang-btn')===l);});}
+})();
+</script>
+
+<script defer src="../../js/tm-footer.js?v=20261231"></script>
+</body>
+</html>

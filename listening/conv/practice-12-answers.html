@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- Favicon -->
+<link rel="icon" type="image/png" sizes="32x32" href="../../assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="../../assets/favicon-16.png">
+<link rel="shortcut icon" href="../../assets/favicon.ico">
+<link rel="apple-touch-icon" sizes="180x180" href="../../assets/favicon-180.png">
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Listen to a Conversation — Practice 12 解答解説">
+<meta property="og:description" content="TCK Reps — task-by-task TOEFL iBT® practice.">
+<meta property="og:image" content="https://apps.tckworkshop.co.jp/toefl-task-training/assets/ogp-card.jpg">
+<meta property="og:site_name" content="TCK Workshop">
+
+<title>Listen to a Conversation — Practice 12 解答解説</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;background:#f3faf9;color:#1f2d2b;line-height:1.8}
+.header{background:linear-gradient(135deg,#1f2d2b,#35433f);color:#fff;padding:28px 24px;text-align:center}
+.header h1{font-size:1.5em;margin-bottom:4px}
+.header p{font-size:.85em;opacity:.8}
+
+.score-summary{max-width:880px;margin:24px auto;background:#fff;border-radius:12px;box-shadow:0 2px 12px rgba(0,0,0,.06);padding:24px;text-align:center}
+.score-big{font-size:2.8em;font-weight:700;color:#00796b;margin:8px 0}
+.score-sub{font-size:.85em;color:#4f6f69}
+.score-bar{height:8px;background:#d6ebe6;border-radius:4px;margin:16px auto;max-width:300px}
+.score-bar-fill{height:100%;background:#00796b;border-radius:4px;transition:width .5s}
+
+/* Tips */
+.tips-banner{background:#fff;border-left:4px solid #00796b;margin:20px auto;max-width:880px;padding:20px 24px;border-radius:0 8px 8px 0;box-shadow:0 2px 8px rgba(0,0,0,.06)}
+.tips-banner h2{font-size:1em;color:#00796b;margin-bottom:14px}
+.tips-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+@media(max-width:700px){.tips-grid{grid-template-columns:1fr}}
+.tip-card{background:#d6ebe6;border-radius:8px;padding:14px;text-align:center}
+.tip-icon{font-size:1.5em;margin-bottom:6px}
+.tip-card h3{font-size:.85em;margin-bottom:4px}
+.tip-card p{font-size:.75em;color:#4f6f69}
+
+/* Conversation context */
+.conv-section{max-width:880px;margin:20px auto}
+.conv-header{background:#fff;border-radius:10px 10px 0 0;padding:16px 20px;border-bottom:2px solid #00796b;box-shadow:0 2px 8px rgba(0,0,0,.06)}
+.conv-header h3{font-size:1em;color:#00796b}
+.conv-header p{font-size:.82em;color:#4f6f69;margin-top:4px}
+.script-box{background:#fff;padding:16px 20px;margin-bottom:2px;box-shadow:0 1px 4px rgba(0,0,0,.04)}
+.script-box details{cursor:pointer}
+.script-box summary{font-size:.88em;font-weight:600;color:#00796b;padding:8px 0}
+.script-line{font-size:.82em;color:#4f6f69;margin:4px 0;padding-left:12px}
+.script-line strong{color:#1f2d2b}
+
+/* Question cards */
+.q-card{background:#fff;border-radius:10px;box-shadow:0 2px 8px rgba(0,0,0,.06);margin-bottom:16px;overflow:hidden}
+.q-header{display:flex;align-items:center;gap:12px;padding:16px 20px;border-bottom:1px solid #d6ebe6}
+.q-num{width:36px;height:36px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.85em;color:#fff;flex-shrink:0}
+.q-num.correct{background:#38a169}
+.q-num.wrong{background:#B85C3C}
+.q-num.skip{background:#a0aec0}
+.q-prompt{font-size:.92em;font-weight:600;flex:1}
+.q-badge{font-size:.72em;padding:3px 10px;border-radius:12px;font-weight:600}
+.q-badge.detail{background:#f3faf9;color:#00796b}
+.q-badge.inference{background:#fefcbf;color:#975a16}
+.q-body{padding:16px 20px}
+.q-user{font-size:.85em;margin-bottom:10px;padding:8px 12px;border-radius:6px}
+.q-user.is-correct{background:#f3faf9;color:#004d40}
+.q-user.is-wrong{background:#FDF4F0;color:#8A3E24}
+.q-user.is-skip{background:#f3faf9;color:#4f6f69}
+.options-list{margin:10px 0}
+.opt-row{display:flex;align-items:flex-start;gap:8px;padding:6px 10px;border-radius:6px;font-size:.85em;margin-bottom:4px}
+.opt-row.is-correct{background:#f3faf9;font-weight:600}
+.opt-row.is-wrong-selected{background:#FDF4F0;text-decoration:line-through;color:#B85C3C}
+.opt-label{font-weight:700;min-width:24px}
+.q-explain{background:#f3faf9;border-left:3px solid #00796b;padding:12px 16px;border-radius:0 6px 6px 0;margin-top:10px;font-size:.82em}
+.q-explain strong{color:#00796b}
+.q-hint{margin-top:6px;font-size:.8em;color:#4f6f69;font-style:italic}
+
+.nav-bottom{max-width:880px;margin:24px auto;text-align:center;padding-bottom:40px}
+.btn-back{display:inline-block;padding:12px 32px;background:#00796b;color:#fff;border:none;border-radius:8px;font-size:.95em;font-weight:600;cursor:pointer;text-decoration:none;margin:0 8px}
+.btn-back:hover{background:#00796b}
+
+/* TCK top nav for answer pages (injected by rebrand script) */
+.top-nav{background:#f3faf9;border-bottom:1px solid #d6ebe6;padding:16px 28px;display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:50}
+.top-nav-left{display:flex;align-items:center;gap:14px}
+.logo-mark{display:inline-flex;align-items:center;gap:8px}
+.logo-dot{width:8px;height:8px;border-radius:50%;background:#00796b}
+.tn-logo{font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;font-size:.72em;font-weight:800;color:#00796b;letter-spacing:.14em;text-transform:uppercase}
+.tn-divider{width:1px;height:16px;background:#e3eceb}
+.tn-title{font-size:.88em;color:#4f6f69;font-weight:500}
+.top-nav-right{display:flex;align-items:center;gap:12px}
+.tck-lang-toggle{display:inline-flex;background:#fff;border:1px solid #d6ebe6;border-radius:999px;padding:3px;font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;font-size:.72em;font-weight:600}
+.tck-lang-toggle button{border:none;background:transparent;padding:5px 12px;border-radius:999px;cursor:pointer;color:#4f6f69;font-family:inherit;font-weight:inherit;letter-spacing:.04em}
+.tck-lang-toggle button.active{background:#00796b;color:#fff}
+.back-pill{display:inline-flex;align-items:center;gap:6px;padding:8px 16px;background:#fff;border:1.5px solid #00796b;border-radius:999px;font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;font-size:.8em;font-weight:600;color:#004d40;text-decoration:none;cursor:pointer;transition:all .15s}
+.back-pill:hover{background:#00796b;color:#fff}
+.page-head-answers{max-width:880px;margin:0 auto;padding:32px 28px 16px}
+.page-head-answers .kicker{font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;font-size:.72em;font-weight:700;color:#00796b;letter-spacing:.16em;text-transform:uppercase;margin-bottom:10px}
+.page-head-answers h1{font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;font-size:2.2em;font-weight:800;color:#0a3d3d;line-height:1.15;letter-spacing:-0.02em;margin-bottom:4px}
+.page-head-answers .sub{font-size:.95em;color:#4f6f69}
+.jp{font-family:Meiryo,Hiragino Sans,Yu Gothic,"Noto Sans JP",sans-serif}
+.en{font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;letter-spacing:-0.005em}
+body[data-lang="jp"] .en{display:none}
+body[data-lang="en"] .jp{display:none}
+
+</style>
+<!-- Start of HubSpot Embed Code --><script type="text/javascript" id="hs-script-loader" async defer src="//js-na2.hs-scripts.com/242729130.js"></script><!-- End of HubSpot Embed Code -->
+<link rel="stylesheet" href="../../css/reps-practice.css?v=20261231">
+</head>
+<body data-lang="jp">
+
+<div class="top-nav" style="background:#f3faf9;border-bottom:1px solid #d6ebe6;padding:10px 28px;display:flex;align-items:center;justify-content:flex-end;position:sticky;top:0;z-index:50"><img class="brand-logo" src="../../assets/tck-logo.png" alt="TCK Workshop" style="height:28px;width:auto;margin-right:auto">
+  <div class="tck-lang-toggle" style="display:inline-flex;background:#fff;border:1px solid #d6ebe6;border-radius:999px;padding:3px;font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;font-size:.72em;font-weight:600">
+    <button type="button" data-lang-btn="jp" class="active" style="border:none;background:#00796b;color:#fff;padding:5px 12px;border-radius:999px;cursor:pointer">日本語</button>
+    <button type="button" data-lang-btn="en" style="border:none;background:transparent;color:#4f6f69;padding:5px 12px;border-radius:999px;cursor:pointer">EN</button>
+  </div>
+</div>
+
+
+<div class="header">
+  <h1><span class="jp">🎧 Listen to a Conversation — Practice 12 解答解説</span><span class="en">🎧 Listen to a Conversation — Practice 12 Answers</span></h1>
+  <p>Task Training — Conversation Practice 12</p>
+</div>
+
+<div class="score-summary">
+  <p class="score-sub"><span class="jp">あなたのスコア</span><span class="en">Your score</span></p>
+  <div class="score-big" id="scoreBig">— / 4</div>
+  <div class="score-bar"><div class="score-bar-fill" id="scoreBar" style="width:0%"></div></div>
+  <p class="score-sub" id="scoreMsg"></p>
+</div>
+
+<div class="tips-banner">
+  <h2><span class="jp">💡 Conversation 攻略のコツ</span><span class="en">💡 Conversation strategy tips</span></h2>
+  <div class="tips-grid">
+    <div class="tip-card">
+      <div class="tip-icon">📝</div>
+      <h3><span class="jp">メモの取り方</span><span class="en">How to take notes</span></h3>
+      <p><span class="jp">問題は何か？解決策は何か？をキーワードだけメモ。全文書き取ろうとしない！</span><span class="en">Note only the keywords for 'What is the problem? What is the solution?' Do not try to transcribe everything!</span></p>
+    </div>
+    <div class="tip-card">
+      <div class="tip-icon">🔄</div>
+      <h3><span class="jp">問題解決パターン</span><span class="en">Problem-solving pattern</span></h3>
+      <p><span class="jp">挨拶→問題提示→解決策提案→結論。キャンパス会話の多くはこのパターンに従う</span><span class="en">Greeting → problem → proposed solution → conclusion. Most campus conversations follow this pattern.</span></p>
+    </div>
+    <div class="tip-card">
+      <div class="tip-icon">😮</div>
+      <h3><span class="jp">感情表現に注目</span><span class="en">Watch for emotion words</span></h3>
+      <p><span class="jp">Oh, that's a relief! / That's frustrating. / Really? → 話者の感情は頻出の設問ポイント</span><span class="en">'Oh, that's a relief!' / 'That's frustrating.' / 'Really?' → speakers' feelings are a frequent question target.</span></p>
+    </div>
+  </div>
+</div>
+
+<!-- Conversation 1 -->
+<div class="conv-section">
+  <div class="conv-header">
+    <h3><span class="jp">🗣️ Conversation 1 — 芝居の券の変更</span><span class="en">🗣️ Conversation 1 — Changing theater tickets</span></h3>
+    <p><span class="jp">場面：劇場の券売所 — 係員（女性）と客（男性）</span><span class="en">Setting: A theater box office — a clerk (female) and a customer (male)</span></p>
+  </div>
+  <div class="script-box">
+    <details>
+      <summary><span class="jp">📜 スクリプトを見る（クリックで展開）</span><span class="en">📜 View transcript (click to expand)</span></summary>
+      <div class="script-line"><strong>[NARRATOR]</strong> Listen to a conversation at a theater box office.</div>
+      <div class="script-line"><strong>[CUSTOMER]</strong> Hi there. I've got two tickets for Thursday's play, but my boss has scheduled an emergency meeting that evening. Any chance I could exchange them?</div>
+      <div class="script-line"><strong>[CLERK]</strong> Certainly. There's no charge, provided you do it a day in advance. Which performance were you considering?</div>
+      <div class="script-line"><strong>[CUSTOMER]</strong> Saturday evening, ideally, if there's anything left.</div>
+      <div class="script-line"><strong>[CLERK]</strong> Let me see. Ooh, Saturday's practically sold out. All I have are two individual seats, one in row F and the other up in the balcony.</div>
+      <div class="script-line"><strong>[CUSTOMER]</strong> Hmm. It's our anniversary, so I'd rather not wave at my wife from across the auditorium.</div>
+      <div class="script-line"><strong>[CLERK]</strong> Fair enough! What about Sunday afternoon? There are two together in the third row, and they're actually five dollars cheaper.</div>
+      <div class="script-line"><strong>[CUSTOMER]</strong> Third row? We'll take them! And the difference, do I get that back?</div>
+      <div class="script-line"><strong>[CLERK]</strong> I could refund it to your card, although that takes about a week. Otherwise, it's good for anything at the refreshment counter on the day.</div>
+      <div class="script-line"><strong>[CUSTOMER]</strong> Well, my wife can't sit through a play without chocolate, so that's an easy decision.</div>
+    </details>
+  </div>
+
+  <div class="q-card">
+    <div class="q-header">
+      <div class="q-num correct" id="q1icon">1</div>
+      <div class="q-prompt">Why does the man mention waving at his wife?</div>
+      <span class="q-badge purpose">Purpose</span>
+    </div>
+    <div class="q-body">
+      <div class="q-user is-correct" id="q1user"></div>
+      <div class="options-list">
+        <div class="opt-row is-correct"><span class="opt-label">(A)</span> To turn down the seats that the clerk has found</div>
+        <div class="opt-row"><span class="opt-label">(B)</span> To ask for seats that are closer to the stage</div>
+        <div class="opt-row"><span class="opt-label">(C)</span> To explain why his wife cannot come on Thursday</div>
+        <div class="opt-row"><span class="opt-label">(D)</span> To describe what happened at an earlier play</div>
+      </div>
+      <div class="q-explain"><strong><span class="jp">解説：</span><span class="en">Explanation:</span></strong> <span class="jp">土曜日に残っているのは「two individual seats, one in row F and the other up in the balcony」、つまり離れた1人席が2つ。男性は「It's our anniversary, so I'd rather not wave at my wife from across the auditorium」と言う。離れて座り、客席の端から妻に手を振るのはいやだ、という冗談まじりの断りなので (A) が正解。(B) 気にしているのは舞台との距離ではなく、妻との距離。(C) 木曜日に来られないのは、会議が入った男性のほう。(D) 前に見た芝居の話ではなく、土曜の席に座ったらどうなるかを想像している。</span><span class="en">On Saturday there are only 'two individual seats, one in row F and the other up in the balcony.' The man says, 'It's our anniversary, so I'd rather not wave at my wife from across the auditorium.' This is a joking way to say no to seats that are far apart, so (A) is correct. He is worried about the distance from his wife, not from the stage (B). It is the man, not his wife, who cannot come on Thursday (C). He is imagining Saturday evening, not remembering an earlier play (D).</span></div>
+      <div class="q-hint">🔑 <span class="jp">ヒント位置：会話の中盤。I'd rather not 〜 は遠回しな断り。直前の「1人席が2つ」という情報と合わせて考える。</span><span class="en">Hint location: the middle of the conversation. 'I'd rather not ...' is an indirect refusal. Connect it with the 'two individual seats' mentioned just before.</span></div>
+    </div>
+  </div>
+
+  <div class="q-card">
+    <div class="q-header">
+      <div class="q-num correct" id="q2icon">2</div>
+      <div class="q-prompt">What will the man probably do on Sunday?</div>
+      <span class="q-badge inference">Inference</span>
+    </div>
+    <div class="q-body">
+      <div class="q-user is-correct" id="q2user"></div>
+      <div class="options-list">
+        <div class="opt-row"><span class="opt-label">(A)</span> Collect five dollars in cash at the box office</div>
+        <div class="opt-row"><span class="opt-label">(B)</span> Take his wife out to dinner after the play</div>
+        <div class="opt-row is-correct"><span class="opt-label">(C)</span> Use his credit to buy something sweet</div>
+        <div class="opt-row"><span class="opt-label">(D)</span> Ask to move down to the third row</div>
+      </div>
+      <div class="q-explain"><strong><span class="jp">解説：</span><span class="en">Explanation:</span></strong> <span class="jp">日曜の席は「five dollars cheaper」。差額は、カードに戻すか、「it's good for anything at the refreshment counter on the day（当日、売店で使える）」かの2択。男性は「my wife can't sit through a play without chocolate, so that's an easy decision」と答えるので、日曜日に売店でチョコレートを買うつもりだと分かる。(C) が正解。(A) 返金は現金ではなくカードに戻る方法で、しかも男性は選んでいない。(B) 記念日の話は出たが、食事の予定は話していない。(D) 3列目の席は「We'll take them!」で、もう決まっている。</span><span class="en">The Sunday seats are 'five dollars cheaper.' The clerk can refund the difference to his card, or 'it's good for anything at the refreshment counter on the day.' The man replies, 'my wife can't sit through a play without chocolate, so that's an easy decision.' He will use the money for chocolate at the theater, so (C) is correct. The refund would go to his card, not be paid in cash, and he does not choose it (A). The anniversary is mentioned, but not a dinner (B). The third-row seats are already settled with 'We'll take them!' (D).</span></div>
+      <div class="q-hint">🔑 <span class="jp">ヒント位置：会話の最後。男性はどちらを選ぶかをはっきり言わない。理由（チョコレート）から、選んだほうを考える。</span><span class="en">Hint location: the end of the conversation. He never names his choice. Work it out from the reason he gives, the chocolate.</span></div>
+    </div>
+  </div>
+</div>
+
+<!-- Conversation 2 -->
+<div class="conv-section">
+  <div class="conv-header">
+    <h3><span class="jp">🗣️ Conversation 2 — 統計の課題のデータ選び</span><span class="en">🗣️ Conversation 2 — Choosing data for a statistics project</span></h3>
+    <p><span class="jp">場面：大学の研究室 — 学生（女性）とティーチングアシスタント（男性）</span><span class="en">Setting: A campus office — a student (female) and a teaching assistant (male)</span></p>
+  </div>
+  <div class="script-box">
+    <details>
+      <summary><span class="jp">📜 スクリプトを見る（クリックで展開）</span><span class="en">📜 View transcript (click to expand)</span></summary>
+      <div class="script-line"><strong>[NARRATOR]</strong> Listen to a conversation between a student and a teaching assistant.</div>
+      <div class="script-line"><strong>[STUDENT]</strong> Daniel, are you still seeing students? I'm completely stuck on the statistics project.</div>
+      <div class="script-line"><strong>[TEACHING ASSISTANT]</strong> You've got me for another fifteen minutes. Stuck in what sense?</div>
+      <div class="script-line"><strong>[STUDENT]</strong> I can't settle on any data. I downloaded a file on earthquakes, but it's got two million rows, and my poor laptop freezes whenever I open it.</div>
+      <div class="script-line"><strong>[TEACHING ASSISTANT]</strong> I could show you how to extract a smaller sample. What are you hoping to find out, though?</div>
+      <div class="script-line"><strong>[STUDENT]</strong> Honestly? I figured something interesting would jump out at me.</div>
+      <div class="script-line"><strong>[TEACHING ASSISTANT]</strong> Ah. Then a smaller file won't solve anything. You're putting the cart before the horse. What do you do when you're not studying?</div>
+      <div class="script-line"><strong>[STUDENT]</strong> I swim, mostly. And complain about how overcrowded the pool gets.</div>
+      <div class="script-line"><strong>[TEACHING ASSISTANT]</strong> There you go! The pool records its attendance every hour and publishes the figures online. What might you ask about that?</div>
+      <div class="script-line"><strong>[STUDENT]</strong> Maybe whether it's busier on rainy days? Oh, I'd genuinely like to know that.</div>
+      <div class="script-line"><strong>[TEACHING ASSISTANT]</strong> Then write that down in one sentence, and run it by me before you touch any numbers.</div>
+    </details>
+  </div>
+
+  <div class="q-card">
+    <div class="q-header">
+      <div class="q-num correct" id="q3icon">3</div>
+      <div class="q-prompt">Why does the teaching assistant ask what the student does when she is not studying?</div>
+      <span class="q-badge purpose">Purpose</span>
+    </div>
+    <div class="q-body">
+      <div class="q-user is-correct" id="q3user"></div>
+      <div class="options-list">
+        <div class="opt-row"><span class="opt-label">(A)</span> To find out how much time she can give the project</div>
+        <div class="opt-row"><span class="opt-label">(B)</span> To suggest that she should spend less time on her hobbies</div>
+        <div class="opt-row"><span class="opt-label">(C)</span> To arrange another time when they can both meet</div>
+        <div class="opt-row is-correct"><span class="opt-label">(D)</span> To lead her to something she would like to investigate</div>
+      </div>
+      <div class="q-explain"><strong><span class="jp">解説：</span><span class="en">Explanation:</span></strong> <span class="jp">学生は、データを選べば「something interesting would jump out at me（何か面白いことが見つかる）」と思っていた。調べたいことが決まっていないと分かったので、アシスタントは「You're putting the cart before the horse（順番が逆だ）」と言い、ふだんの生活を聞く。答えがプールだと分かると「There you go! 〜 What might you ask about that?」と続け、身近なことから問いを見つけさせている。(D) が正解。(A) 課題に使える時間は話題になっていない。(B) 水泳をやめるように言うのではなく、課題に生かしている。(C)「another fifteen minutes」は今日の残り時間で、次に会う日の相談ではない。</span><span class="en">The student hoped that 'something interesting would jump out at me.' She has no question yet, so he says, 'You're putting the cart before the horse,' and asks about her daily life. When she mentions swimming, he says, 'There you go!' and then, 'What might you ask about that?' He is helping her to find a topic, so (D) is correct. They do not discuss how much time she has (A). He uses her hobby for the project instead of criticizing it (B). 'Another fifteen minutes' is the time left today, not a plan to meet again (C).</span></div>
+      <div class="q-hint">🔑 <span class="jp">目的問題：質問の直後ではなく、答えを聞いた後の反応（There you go!）を聞くと、何のための質問だったかが分かる。</span><span class="en">Purpose: listen to his reaction after she answers. 'There you go!' shows what he was looking for.</span></div>
+    </div>
+  </div>
+
+  <div class="q-card">
+    <div class="q-header">
+      <div class="q-num correct" id="q4icon">4</div>
+      <div class="q-prompt">What should the student do before she works with the pool's figures?</div>
+      <span class="q-badge inference">Inference</span>
+    </div>
+    <div class="q-body">
+      <div class="q-user is-correct" id="q4user"></div>
+      <div class="options-list">
+        <div class="opt-row"><span class="opt-label">(A)</span> Count the swimmers herself on a rainy day</div>
+        <div class="opt-row is-correct"><span class="opt-label">(B)</span> Show the teaching assistant what she plans to ask</div>
+        <div class="opt-row"><span class="opt-label">(C)</span> Get permission from the people who run the pool</div>
+        <div class="opt-row"><span class="opt-label">(D)</span> Reduce the file to a size that her laptop can open</div>
+      </div>
+      <div class="q-explain"><strong><span class="jp">解説：</span><span class="en">Explanation:</span></strong> <span class="jp">最後の指示は「write that down in one sentence, and run it by me before you touch any numbers」。that は「雨の日のほうが混むか」という問い、run it by me は「私に見せて意見を聞く」という意味。数字に触る前に問いを見せるので (B) が正解。(A) 人数はプールが「every hour」記録しているので、自分で数える必要はない。(C) 数字は「publishes the figures online」とあり、だれでも見られる。許可の話はない。(D) ファイルが大きすぎるのは地震のデータで、プールの話ではない。</span><span class="en">His last instruction is 'write that down in one sentence, and run it by me before you touch any numbers.' 'That' is her question about rainy days, and 'run it by me' means 'show it to me for my opinion,' so (B) is correct. The pool records its own attendance 'every hour,' so she does not need to count (A). It 'publishes the figures online,' and permission is never mentioned (C). The file that is too large is the one on earthquakes (D).</span></div>
+      <div class="q-hint">🔑 <span class="jp">before の問題：設問の before と、最後の文の before you touch any numbers が対応する。その直前にある指示が答え。</span><span class="en">Look for 'before': the question matches 'before you touch any numbers.' The instruction just in front of it is the answer.</span></div>
+    </div>
+  </div>
+</div>
+
+
+<div class="nav-bottom">
+  <a class="btn-back" href="practice-12.html"><span class="jp">← もう一度解く</span><span class="en">← Try again</span></a>
+  <a class="btn-back" href="../menu.html" style="background:#0a3d3d;color:#fff;border-color:#1f2d2b"><span class="jp">📋 メニューに戻る</span><span class="en">📋 Back to Menu</span></a>
+</div>
+
+<script src="../../js/auth.js?v=20261231"></script>
+<script>if(typeof Auth!=='undefined'){Auth.require();}</script>
+<script>
+const labels = ['A','B','C','D'];
+const correctAnswers = [0, 2, 3, 1]; // Q1=A, Q2=C, Q3=D, Q4=B
+
+function render(){
+  const stored = JSON.parse(sessionStorage.getItem('convAnswers')||'null');
+  let correct = 0, answered = 0;
+
+  if(stored && Array.isArray(stored)){
+    for(let i=0;i<4;i++){
+      const userAns = stored[i];
+      const isCorrect = userAns === correctAnswers[i];
+      const isSkip = userAns === null || userAns === undefined;
+      if(!isSkip) answered++;
+      if(isCorrect) correct++;
+
+      const icon = document.getElementById('q'+(i+1)+'icon');
+      const user = document.getElementById('q'+(i+1)+'user');
+
+      if(isSkip){
+        icon.className = 'q-num skip';
+        user.className = 'q-user is-skip';
+        user.innerHTML = '<span class="jp">⏱️ 未回答（タイムアウト）</span>'+'<span class="en">⏱️ Not answered (timeout)</span>';
+      } else if(isCorrect){
+        icon.className = 'q-num correct';
+        user.className = 'q-user is-correct';
+        user.innerHTML = '<span class="jp">✅ 正解！ あなたの回答: ('+labels[userAns]+')</span>'+'<span class="en">✅ Correct! Your answer: ('+labels[userAns]+')</span>';
+      } else {
+        icon.className = 'q-num wrong';
+        user.className = 'q-user is-wrong';
+        user.innerHTML = '<span class="jp">❌ あなたの回答: ('+labels[userAns]+') → 正解: ('+labels[correctAnswers[i]]+')</span>'+'<span class="en">❌ Your answer: ('+labels[userAns]+') → Correct: ('+labels[correctAnswers[i]]+')</span>';
+      }
+    }
+    document.getElementById('scoreBig').textContent = correct + ' / 4';
+    document.getElementById('scoreBar').style.width = (correct/4*100)+'%';
+    const pct = Math.round(correct/4*100);
+    var __lang=(localStorage.getItem('tck_lang')||'jp');
+    var msgJp = pct >= 75 ? '素晴らしい！🎉' : pct >= 50 ? 'いい調子！' : '復習して次に活かそう💪';
+    var msgEn = pct >= 75 ? 'Excellent! 🎉' : pct >= 50 ? 'Good pace!' : 'Review and use it next time 💪';
+    let msg = __lang==='en' ? msgEn : msgJp;
+    var __pctLabel = __lang==='en' ? '% correct — ' : '% 正答率 — ';
+    document.getElementById('scoreMsg').textContent = pct + __pctLabel + msg;
+  } else {
+    document.getElementById('scoreBig').textContent = '— / 4';
+    document.getElementById('scoreMsg').innerHTML = '<span class="jp">問題を先に解いてからこのページを見ると、スコアが表示されます</span>'+'<span class="en">Complete the practice first to see your score.</span>';
+    for(let i=1;i<=4;i++){
+      document.getElementById('q'+i+'user').style.display='none';
+    }
+  }
+}
+render();
+</script>
+
+<script>
+(function(){
+  var stored=localStorage.getItem('tck_lang')||'jp';
+  setLang(stored);
+  document.querySelectorAll('[data-lang-btn]').forEach(function(b){b.addEventListener('click',function(){setLang(b.getAttribute('data-lang-btn'));});});
+  function setLang(l){document.body.setAttribute('data-lang',l);document.documentElement.setAttribute('lang',l==='jp'?'ja':'en');localStorage.setItem('tck_lang',l);document.querySelectorAll('[data-lang-btn]').forEach(function(b){b.classList.toggle('active',b.getAttribute('data-lang-btn')===l);});}
+})();
+</script>
+
+<script>if(typeof __i18n==='undefined'){window.__i18n=function(jp,en){return (localStorage.getItem('tck_lang')||'jp')==='en'?en:jp;};}</script>
+<script defer src="../../js/tm-footer.js?v=20261231"></script>
+</body>
+</html>

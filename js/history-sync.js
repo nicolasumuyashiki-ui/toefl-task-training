@@ -430,7 +430,7 @@
         var section = document.querySelectorAll('.task-section')[ti];
         if (!section) return;
         var btns = section.querySelectorAll('.practice-btn');
-        for (var i = 1; i <= 10; i++) {
+        for (var i = 1; i <= btns.length; i++) {
           var btn = btns[i - 1];
           if (!btn || btn.classList.contains('locked')) continue;
           // idempotent: clear nodes we injected on a previous pass

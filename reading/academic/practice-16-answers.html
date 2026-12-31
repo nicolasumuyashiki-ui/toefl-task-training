@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- Favicon -->
+<link rel="icon" type="image/png" sizes="32x32" href="../../assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="../../assets/favicon-16.png">
+<link rel="shortcut icon" href="../../assets/favicon.ico">
+<link rel="apple-touch-icon" sizes="180x180" href="../../assets/favicon-180.png">
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="TOEFL iBT® - Academic Passage: Practice 16 — Answers &amp; Explanations">
+<meta property="og:description" content="TCK Reps — task-by-task TOEFL iBT® practice.">
+<meta property="og:image" content="https://apps.tckworkshop.co.jp/toefl-task-training/assets/ogp-card.jpg">
+<meta property="og:site_name" content="TCK Workshop">
+
+<title>TOEFL iBT® - Academic Passage: Practice 16 — Answers &amp; Explanations</title>
+<link rel="stylesheet" href="../../css/common.css?v=20261231">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;background:#f3faf9;min-height:100vh;color:#1f2d2b;line-height:1.7}
+.answers-header{background:#0a3d3d;color:#fff;padding:20px 28px;text-align:center}
+.answers-header h1{font-size:1.2em;font-weight:600;margin-bottom:4px}
+.answers-header p{font-size:.9em;color:rgba(255,255,255,.7)}
+.score-banner{background:#d6ebe6;border-bottom:1px solid #d6ebe6;padding:20px 28px;text-align:center}
+.score-big{font-size:2.2em;font-weight:700;color:#00796b}
+.score-label{font-size:.9em;color:#4f6f69;margin-top:4px}
+.answers-body{max-width:780px;margin:0 auto;padding:28px 20px 100px}
+.passage-block{margin-bottom:36px}
+.passage-title-bar{font-size:1.05em;font-weight:700;color:#1f2d2b;padding:12px 0;border-bottom:2px solid #d6ebe6;margin-bottom:20px}
+.passage-type-badge{display:inline-block;background:#0a3d3d;color:#fff;font-size:.75em;font-weight:600;padding:3px 10px;border-radius:10px;margin-left:8px;vertical-align:middle}
+.q-card{background:#fff;border:1px solid #d6ebe6;border-radius:10px;padding:20px;margin-bottom:16px;box-shadow:0 1px 3px rgba(0,0,0,.04)}
+.q-card.correct{border-left:4px solid #48bb78}
+.q-card.incorrect{border-left:4px solid #B85C3C}
+.q-num{font-weight:700;color:#00796b;margin-bottom:8px;font-size:.95em}
+.q-text{font-weight:600;margin-bottom:14px;font-size:.93em;line-height:1.6}
+.answer-row{display:flex;gap:16px;margin-bottom:10px;font-size:.9em;flex-wrap:wrap}
+.answer-tag{padding:4px 12px;border-radius:6px;font-weight:600;font-size:.85em}
+.tag-correct{background:#9fbdb7;color:#276749}
+.tag-yours{background:#F3DDD4;color:#8A3E24}
+.tag-yours.match{background:#9fbdb7;color:#276749}
+.explanation{background:#f3faf9;border-radius:8px;padding:14px 16px;margin-top:12px;font-size:.88em;line-height:1.65;color:#4f6f69}
+.explanation strong{color:#1f2d2b}
+.option-review{font-size:.88em;padding:6px 0;color:#4f6f69;display:flex;gap:8px}
+.option-review .label{font-weight:600;min-width:22px;color:#4f6f69}
+.option-review.is-correct .label{color:#276749}
+.option-review.is-correct{color:#276749;font-weight:500}
+.option-review.is-wrong-pick{color:#B85C3C;text-decoration:line-through;opacity:.7}
+
+/* TIPS */
+.tips-section{margin-top:8px;margin-bottom:36px}
+.tips-title{font-size:1.1em;font-weight:700;color:#1f2d2b;padding:14px 0;border-bottom:2px solid #d6ebe6;margin-bottom:20px}
+.tip-card{background:#fff;border:1px solid #d6ebe6;border-radius:10px;padding:20px;margin-bottom:14px;box-shadow:0 1px 3px rgba(0,0,0,.04)}
+.tip-card-title{font-weight:700;font-size:.95em;margin-bottom:10px;display:flex;align-items:center;gap:8px}
+.tip-num{background:#0a3d3d;color:#fff;width:24px;height:24px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font-size:.75em;flex-shrink:0}
+.tip-card-body{font-size:.88em;line-height:1.65;color:#4f6f69}
+.tip-card-body strong{color:#1f2d2b}
+.tip-card-body code{background:#d6ebe6;padding:2px 6px;border-radius:3px;font-size:.9em;color:#00796b}
+.tip-example{background:#fffff0;border:1px solid #f3d98a;border-radius:6px;padding:10px 14px;margin-top:10px;font-size:.85em;color:#5c4400;line-height:1.5}
+.tip-warn{background:#FDF4F0;border:1px solid #feb2b2;border-radius:6px;padding:10px 14px;margin-top:10px;font-size:.85em;color:#8A3E24;line-height:1.5}
+.paraphrase-box{background:#f3faf9;border:1px solid #9ae6b4;border-radius:6px;padding:10px 14px;margin-top:10px;font-size:.85em;color:#276749;line-height:1.5}
+
+.nav-footer{position:fixed;bottom:0;left:0;right:0;background:#fff;border-top:1px solid #d6ebe6;padding:14px 24px;display:flex;justify-content:center;gap:12px;z-index:100}
+.btn-menu{display:inline-flex;align-items:center;gap:8px;padding:12px 32px;font-size:.95em;font-family:inherit;font-weight:600;border:none;border-radius:8px;cursor:pointer;color:#fff;background:#0a3d3d;transition:all .2s}
+.btn-menu:hover{background:#35433f}
+
+/* TCK top nav for answer pages (injected by rebrand script) */
+.top-nav{background:#f3faf9;border-bottom:1px solid #d6ebe6;padding:16px 28px;display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:50}
+.top-nav-left{display:flex;align-items:center;gap:14px}
+.logo-mark{display:inline-flex;align-items:center;gap:8px}
+.logo-dot{width:8px;height:8px;border-radius:50%;background:#00796b}
+.tn-logo{font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;font-size:.72em;font-weight:800;color:#00796b;letter-spacing:.14em;text-transform:uppercase}
+.tn-divider{width:1px;height:16px;background:#e3eceb}
+.tn-title{font-size:.88em;color:#4f6f69;font-weight:500}
+.top-nav-right{display:flex;align-items:center;gap:12px}
+.tck-lang-toggle{display:inline-flex;background:#fff;border:1px solid #d6ebe6;border-radius:999px;padding:3px;font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;font-size:.72em;font-weight:600}
+.tck-lang-toggle button{border:none;background:transparent;padding:5px 12px;border-radius:999px;cursor:pointer;color:#4f6f69;font-family:inherit;font-weight:inherit;letter-spacing:.04em}
+.tck-lang-toggle button.active{background:#00796b;color:#fff}
+.back-pill{display:inline-flex;align-items:center;gap:6px;padding:8px 16px;background:#fff;border:1.5px solid #00796b;border-radius:999px;font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;font-size:.8em;font-weight:600;color:#004d40;text-decoration:none;cursor:pointer;transition:all .15s}
+.back-pill:hover{background:#00796b;color:#fff}
+.page-head-answers{max-width:880px;margin:0 auto;padding:32px 28px 16px}
+.page-head-answers .kicker{font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;font-size:.72em;font-weight:700;color:#00796b;letter-spacing:.16em;text-transform:uppercase;margin-bottom:10px}
+.page-head-answers h1{font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;font-size:2.2em;font-weight:800;color:#0a3d3d;line-height:1.15;letter-spacing:-0.02em;margin-bottom:4px}
+.page-head-answers .sub{font-size:.95em;color:#4f6f69}
+.jp{font-family:Meiryo,Hiragino Sans,Yu Gothic,"Noto Sans JP",sans-serif}
+.en{font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;letter-spacing:-0.005em}
+body[data-lang="jp"] .en{display:none}
+body[data-lang="en"] .jp{display:none}
+
+</style>
+<!-- Start of HubSpot Embed Code --><script type="text/javascript" id="hs-script-loader" async defer src="//js-na2.hs-scripts.com/242729130.js"></script><!-- End of HubSpot Embed Code -->
+<link rel="stylesheet" href="../../css/reps-practice.css?v=20261231">
+</head>
+<body data-lang="jp">
+
+<div class="top-nav">
+  <div class="top-nav-left">
+    <img class="brand-logo" src="../../assets/tck-logo.png" alt="TCK Workshop" style="height:28px;width:auto;margin-right:12px"><div class="logo-mark"><span class="logo-dot"></span><span class="tn-logo">TCK Workshop</span></div>
+    <span class="tn-divider"></span>
+    <span class="tn-title jp">解答・解説</span><span class="tn-title en">Answers &amp; Explanations</span>
+  </div>
+  <div class="top-nav-right">
+    <div class="tck-lang-toggle">
+      <button type="button" data-lang-btn="jp" class="active">日本語</button>
+      <button type="button" data-lang-btn="en">EN</button>
+    </div>
+    <a class="back-pill" href="../menu.html"><span>←</span><span class="jp">メニュー</span><span class="en">Menu</span></a>
+  </div>
+</div>
+<div class="page-head-answers">
+  <div class="kicker">Read an Academic Passage · Practice 16</div>
+  <h1>Answers</h1>
+  <p class="sub"><span class="jp">正解と解説、戦略 Tips。</span><span class="en">Answer key, explanations, and strategy tips.</span></p>
+</div>
+
+<div class="score-banner">
+  <div class="score-big" id="scoreDisplay">&ndash;/10</div>
+  <div class="score-label"><span class="jp">あなたのスコア (Q1〜Q10)</span><span class="en">Your Score (Q1&ndash;Q10)</span></div>
+</div>
+
+<div class="answers-body">
+
+  <!-- TIPS -->
+  <div class="tips-section">
+    <div class="tips-title"><span class="jp">Academic Reading 攻略 Tips</span><span class="en">Academic Reading Strategy Tips</span></div>
+
+    <div class="tip-card">
+      <div class="tip-card-title"><span class="tip-num">1</span> <span class="jp">主張は「しかし」の後で育っていく</span><span class="en">Follow the argument through its turning points</span></div>
+      <div class="tip-card-body">
+        <span class="jp"><strong>nevertheless / Paradoxically / however</strong> のたびに、筆者は考えを少しずつ修正する。主旨の問題では、<strong>修正の後まで</strong>含む選択肢を選ぶ。</span><span class="en">At <strong>"nevertheless," "Paradoxically,"</strong> and <strong>"however,"</strong> the author adjusts the idea. The main-idea answer must still be true <strong>after the last adjustment</strong>.</span>
+        <div class="tip-warn"><span class="jp"><strong>Q1の罠:</strong> 「農家が悪い」という B は、第3段落の「would be simplistic」で否定されている。</span><span class="en"><strong>Trap in Q1:</strong> B blames the farmers, but paragraph 3 says that this "would be simplistic."</span></div>
+      </div>
+    </div>
+
+    <div class="tip-card">
+      <div class="tip-card-title"><span class="tip-num">2</span> <span class="jp">Paradoxically の後は「予想と逆の結果」</span><span class="en">"Paradoxically": the result is the opposite of what you expect</span></div>
+      <div class="tip-card-body">
+        <span class="jp">値段が下がれば、作る量を減らすのがふつう。<strong>Paradoxically</strong> は、その予想と逆のことが起きたという合図。</span><span class="en">When prices fall, people usually produce less. <strong>"Paradoxically"</strong> tells you that the opposite happened.</span>
+        <div class="tip-example"><span class="jp"><strong>Q4:</strong> 値下がりが「accelerated the process」、つまり、耕す土地がさらに増えた。</span><span class="en"><strong>Q4:</strong> The fall in prices "accelerated the process": even more land was plowed.</span></div>
+      </div>
+    </div>
+
+    <div class="tip-card">
+      <div class="tip-card-title"><span class="tip-num">3</span> <span class="jp">文挿入では、this と結果の言葉を両方使う</span><span class="en">Sentence insertion: use "this" and the result word together</span></div>
+      <div class="tip-card-body">
+        <span class="jp">挿入文の <strong>in this manner</strong> は前の文を指し、次の文の <strong>As a consequence</strong> は原因を求めている。<strong>前後の両方</strong>がつながる所だけが正解。</span><span class="en"><strong>"In this manner"</strong> points back, and <strong>"As a consequence"</strong> in the next sentence needs a cause. The right place connects on <strong>both sides</strong>.</span>
+        <div class="tip-example"><span class="jp"><strong>Q8:</strong> 「声に出して繰り返す」→「注意を独占する」→「その結果、もう一方を思い出せない」。</span><span class="en"><strong>Q8:</strong> repeat the words aloud &rarr; this takes all the attention &rarr; "As a consequence," the other message is lost</span></div>
+      </div>
+    </div>
+
+    <div class="tip-card">
+      <div class="tip-card-title"><span class="tip-num">4</span> <span class="jp">対立する2つの説は、弱点を並べて整理する</span><span class="en">Two theories: list the weakness of each</span></div>
+      <div class="tip-card-body">
+        <span class="jp"><strong>早い段階で消す説</strong>は3分の1を説明できず、<strong>後で選ぶ説</strong>は3分の2を説明できない。どちらの説の話かを確かめてから選ぶ。</span><span class="en"><strong>Early filtering</strong> cannot explain one-third of the people; <strong>late selection</strong> cannot explain the other two-thirds. Check which theory each option is about.</span>
+        <div class="tip-example"><span class="jp"><strong>Q9:</strong> 「noticed nothing」の人たちは、後で選ぶ説にとって都合が悪い証拠。</span><span class="en"><strong>Q9:</strong> The people who "noticed nothing" are a problem for the late-selection theory.</span></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Passage 1 -->
+  <div class="passage-block">
+    <div class="passage-title"><span class="jp">パッセージ 1</span><span class="en">Passage 1</span>: The Dust Bowl</div>
+
+    <div class="q-card" id="card1">
+      <div class="q-num"><span class="jp">設問 1 — 主旨</span><span class="en">Question 1 — Main Idea</span></div>
+      <div class="q-text"><span class="jp">この文章の中心となる主張を最もよく表しているのはどれか。</span><span class="en">Which statement best expresses the main argument of the passage?</span></div>
+      <div class="answer-row">
+        <span class="answer-tag tag-correct"><span class="jp">正解: D</span><span class="en">Correct: D</span></span>
+        <span class="answer-tag" id="yours1"><span class="jp">あなたの回答: &mdash;</span><span class="en">Your answer: &mdash;</span></span>
+      </div>
+      <div style="margin:10px 0">
+        <div class="option-review" id="opt1A"><span class="label">A</span> <span class="jp">例のない長さの干ばつが、きちんと管理されていた農地をだめにした。</span><span class="en">A drought of unusual length ruined farmland that had been managed sensibly.</span></div>
+        <div class="option-review" id="opt1B"><span class="label">B</span> <span class="jp">不注意な農家が災害を起こし、よりよい指導がそれを元に戻した。</span><span class="en">Careless farmers caused a disaster that better instruction was able to reverse.</span></div>
+        <div class="option-review" id="opt1C"><span class="label">C</span> <span class="jp">小麦の値段が安くなり、農家はまだ作物のとれる土地を捨てるようになった。</span><span class="en">Low wheat prices persuaded farmers to abandon land that was still productive.</span></div>
+        <div class="option-review is-correct" id="opt1D"><span class="label">D</span> <span class="jp">経済的な圧力が、おなじみの脅威から土地を守っていたものを奪った。 &#10003;</span><span class="en">Economic pressure stripped the land of its defense against a familiar hazard. &#10003;</span></div>
+      </div>
+      <div class="explanation"><strong><span class="jp">解説:</span><span class="en">Explanation:</span></strong>
+        <span class="jp">第1段落は、以前の干ばつでは「without comparable destruction」だった、草の根が土を守っていたからだ、と述べる。第2段落は、小麦の値段に動かされて「That protection was dismantled」となったこと、第3段落は、農家が借金で動けなかったことを説明する。これをまとめた D が正解。a familiar hazard は、以前からあった干ばつのこと。<br><br>A は「encouraged farmers to cultivate even marginal land」とあり、土地は適切に使われていなかった。B は「Blaming individual farmers, however, would be simplistic」と合わず、対策も「went beyond instruction」だった。C の土地を捨てた農家は話の一部にすぎず、多くの農家は逆に耕す土地を増やした。</span><span class="en">Paragraph 1 says that earlier droughts came "without comparable destruction" because the roots of the grasses protected the soil. Paragraph 2 explains how wheat prices led farmers to remove "that protection," and paragraph 3 explains why debt kept them from stopping. D puts this together: the "familiar hazard" is drought.<br><br>A: the land was not managed sensibly, because farmers plowed "even marginal land." B conflicts with "Blaming individual farmers, however, would be simplistic," and the response "went beyond instruction." C: some farmers did abandon their fields, but this is only one detail, and many others plowed more.</span>
+      </div>
+    </div>
+
+    <div class="q-card" id="card2">
+      <div class="q-num"><span class="jp">設問 2 — 著者の意図</span><span class="en">Question 2 — Rhetorical Purpose</span></div>
+      <div class="q-text"><span class="jp">著者が第1段落で以前の干ばつに触れているのはなぜか。</span><span class="en">Why does the author refer to earlier droughts in paragraph 1?</span></div>
+      <div class="answer-row">
+        <span class="answer-tag tag-correct"><span class="jp">正解: B</span><span class="en">Correct: B</span></span>
+        <span class="answer-tag" id="yours2"><span class="jp">あなたの回答: &mdash;</span><span class="en">Your answer: &mdash;</span></span>
+      </div>
+      <div style="margin:10px 0">
+        <div class="option-review" id="opt2A"><span class="label">A</span> <span class="jp">その地域の気候が少しずつ乾燥してきたことを示すため</span><span class="en">To show that the climate of the region had become steadily drier</span></div>
+        <div class="option-review is-correct" id="opt2B"><span class="label">B</span> <span class="jp">雨不足だけでは災害を十分に説明できないと示すため &#10003;</span><span class="en">To suggest that a lack of rain cannot fully account for the disaster &#10003;</span></div>
+        <div class="option-review" id="opt2C"><span class="label">C</span> <span class="jp">もとからあった草が、びっしりと根を張るようになった過程を説明するため</span><span class="en">To explain how the native grasses had developed such dense roots</span></div>
+        <div class="option-review" id="opt2D"><span class="label">D</span> <span class="jp">以前の農家が、作物を失ったときにどう切り抜けたかを示すため</span><span class="en">To illustrate how farmers had previously coped with losing crops</span></div>
+      </div>
+      <div class="explanation"><strong><span class="jp">解説:</span><span class="en">Explanation:</span></strong>
+        <span class="jp">ダストボウルは「natural catastrophe（自然災害）」と思われがちだが、同じ地域には以前も「severe droughts」があり、これほどの被害は出なかった。つまり、天気以外にも原因があるという主張につながる = B。<br><br>A の、気候がだんだん乾いたという話はない。C の dense roots は、土を守っていた理由として出てくるだけで、根がどうやってできたかは書かれていない。D の、以前の農家の話も書かれていない。</span><span class="en">People see the Dust Bowl as "a natural catastrophe," but the region had "experienced severe droughts before without comparable destruction." So something other than the weather must have changed = B.<br><br>A: the author does not say that the climate was becoming drier. C: the "dense roots" explain why the soil was safe; the author does not say how they developed. D: earlier farmers are not mentioned.</span>
+      </div>
+    </div>
+
+    <div class="q-card" id="card3">
+      <div class="q-num"><span class="jp">設問 3 — 語彙・表現</span><span class="en">Question 3 — Vocabulary in Context</span></div>
+      <div class="q-text"><span class="jp">第2段落の offset に最も近い意味の語はどれか。</span><span class="en">The word "offset" in paragraph 2 is closest in meaning to</span></div>
+      <div class="answer-row">
+        <span class="answer-tag tag-correct"><span class="jp">正解: C</span><span class="en">Correct: C</span></span>
+        <span class="answer-tag" id="yours3"><span class="jp">あなたの回答: &mdash;</span><span class="en">Your answer: &mdash;</span></span>
+      </div>
+      <div style="margin:10px 0">
+        <div class="option-review" id="opt3A"><span class="label">A</span> <span class="jp">隠す</span><span class="en">conceal</span></div>
+        <div class="option-review" id="opt3B"><span class="label">B</span> <span class="jp">計算する</span><span class="en">calculate</span></div>
+        <div class="option-review is-correct" id="opt3C"><span class="label">C</span> <span class="jp">埋め合わせる &#10003;</span><span class="en">counterbalance &#10003;</span></div>
+        <div class="option-review" id="opt3D"><span class="label">D</span> <span class="jp">先に延ばす</span><span class="en">postpone</span></div>
+      </div>
+      <div class="explanation"><strong><span class="jp">解説:</span><span class="en">Explanation:</span></strong>
+        <span class="jp">値段が下がって損をした農家が、さらに土地を耕した。たくさん作って損を「埋め合わせる」ためなので counterbalance = C。<br><br>A と B は、土地を増やしても損を隠したり計算したりすることにはならない。D の「延ばす」は、損はすでに出ているので合わない。</span><span class="en">Prices fell, so farmers lost money. They plowed more land in order to earn more and make up for the loss = "counterbalance" (C).<br><br>Plowing more land does not hide (A) or count (B) a loss. D does not fit, because the losses had already happened.</span>
+      </div>
+    </div>
+
+    <div class="q-card" id="card4">
+      <div class="q-num"><span class="jp">設問 4 — 事実問題（情報詳細）</span><span class="en">Question 4 — Factual Information</span></div>
+      <div class="q-text"><span class="jp">第2段落によれば、小麦の値段が急に下がったとき、多くの農家はどうしたか。</span><span class="en">According to paragraph 2, how did many farmers respond when wheat prices collapsed?</span></div>
+      <div class="answer-row">
+        <span class="answer-tag tag-correct"><span class="jp">正解: A</span><span class="en">Correct: A</span></span>
+        <span class="answer-tag" id="yours4"><span class="jp">あなたの回答: &mdash;</span><span class="en">Your answer: &mdash;</span></span>
+      </div>
+      <div style="margin:10px 0">
+        <div class="option-review is-correct" id="opt4A"><span class="label">A</span> <span class="jp">耕す土地をさらに増やした。 &#10003;</span><span class="en">They brought more land under cultivation. &#10003;</span></div>
+        <div class="option-review" id="opt4B"><span class="label">B</span> <span class="jp">条件の悪い土地を近所の人に売った。</span><span class="en">They sold marginal land to their neighbors.</span></div>
+        <div class="option-review" id="opt4C"><span class="label">C</span> <span class="jp">もとからあった草が戻るようにした。</span><span class="en">They allowed the native grasses to return.</span></div>
+        <div class="option-review" id="opt4D"><span class="label">D</span> <span class="jp">お金のかかる機械を使うのをやめた。</span><span class="en">They gave up using expensive machinery.</span></div>
+      </div>
+      <div class="explanation"><strong><span class="jp">解説:</span><span class="en">Explanation:</span></strong>
+        <span class="jp">値段が下がったのに、土地を耕す動きは「accelerated the process（速まった）」。「to offset their losses, many farmers plowed additional acres」とあるので A が正解。Paradoxically（逆説的に）は、予想と逆だという合図。<br><br>B の marginal land は、戦争中の高い値段で耕された土地のことで、売ったとは書かれていない。C は、畑を捨てた人が土地を「left them bare（むき出しのまま）」にしたことと合わない。D の機械は、耕す土地が増えた原因として出てくるだけ。</span><span class="en">The fall in prices "accelerated the process": "to offset their losses, many farmers plowed additional acres" = A. "Paradoxically" signals that this is the opposite of what we expect.<br><br>B: "marginal land" was plowed because of the high prices during the war; selling it is not mentioned. C: farmers who gave up their fields "left them bare"; they did not bring the grasses back. D: "mechanized plowing" is a reason why more land was farmed, and the passage does not say that farmers stopped it.</span>
+      </div>
+    </div>
+
+    <div class="q-card" id="card5">
+      <div class="q-num"><span class="jp">設問 5 — 推論</span><span class="en">Question 5 — Inference</span></div>
+      <div class="q-text"><span class="jp">農家への支払いについて、第3段落から何が分かるか。</span><span class="en">What does paragraph 3 imply about the payments to farmers?</span></div>
+      <div class="answer-row">
+        <span class="answer-tag tag-correct"><span class="jp">正解: C</span><span class="en">Correct: C</span></span>
+        <span class="answer-tag" id="yours5"><span class="jp">あなたの回答: &mdash;</span><span class="en">Your answer: &mdash;</span></span>
+      </div>
+      <div style="margin:10px 0">
+        <div class="option-review" id="opt5A"><span class="label">A</span> <span class="jp">農家が専門家の助言を信用しなかったので必要だった。</span><span class="en">They were necessary because farmers distrusted the advice of experts.</span></div>
+        <div class="option-review" id="opt5B"><span class="label">B</span> <span class="jp">近所の人が捨てた畑を買えるようにした。</span><span class="en">They enabled families to buy fields that their neighbors had abandoned.</span></div>
+        <div class="option-review is-correct" id="opt5C"><span class="label">C</span> <span class="jp">農家には、助言だけで行動に移す余裕がないことを踏まえていた。 &#10003;</span><span class="en">They recognized that farmers could not afford to act on advice alone. &#10003;</span></div>
+        <div class="option-review" id="opt5D"><span class="label">D</span> <span class="jp">数年後に戻った雨ほどには、土を守れなかった。</span><span class="en">They saved less soil than the rainfall that returned some years later.</span></div>
+      </div>
+      <div class="explanation"><strong><span class="jp">解説:</span><span class="en">Explanation:</span></strong>
+        <span class="jp">農家は「Burdened with debt（借金を抱えて）」、土地を休ませる余裕がなかった。「This dilemma may explain why the government's response, launched in 1935, went beyond instruction」とあるので、教えるだけでは足りず、お金が必要だったと分かる = C。<br><br>A の不信感は書かれていない。問題は、信じるかどうかではなく余裕がないこと。B の土地の購入も書かれていない。D は、「even before steady rainfall returned」に土の被害が減っていたとされることと合わない。</span><span class="en">Farmers were "burdened with debt," and few could afford to rest their land. The passage says, "This dilemma may explain why the government's response, launched in 1935, went beyond instruction." Teaching was not enough; farmers needed money = C.<br><br>A: the problem was money, not trust. B: buying land is not mentioned. D: soil losses had reportedly fallen "even before steady rainfall returned," so the rain does not get the credit.</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Passage 2 -->
+  <div class="passage-block">
+    <div class="passage-title"><span class="jp">パッセージ 2</span><span class="en">Passage 2</span>: The Cocktail Party Effect</div>
+
+    <div class="q-card" id="card6">
+      <div class="q-num"><span class="jp">設問 6 — 語彙・表現</span><span class="en">Question 6 — Vocabulary in Context</span></div>
+      <div class="q-text"><span class="jp">第1段落の tangled に最も近い意味の語はどれか。</span><span class="en">The word "tangled" in paragraph 1 is closest in meaning to</span></div>
+      <div class="answer-row">
+        <span class="answer-tag tag-correct"><span class="jp">正解: B</span><span class="en">Correct: B</span></span>
+        <span class="answer-tag" id="yours6"><span class="jp">あなたの回答: &mdash;</span><span class="en">Your answer: &mdash;</span></span>
+      </div>
+      <div style="margin:10px 0">
+        <div class="option-review" id="opt6A"><span class="label">A</span> <span class="jp">耳が痛くなるほど大きい</span><span class="en">deafening</span></div>
+        <div class="option-review is-correct" id="opt6B"><span class="label">B</span> <span class="jp">ごちゃごちゃに混ざった &#10003;</span><span class="en">jumbled &#10003;</span></div>
+        <div class="option-review" id="opt6C"><span class="label">C</span> <span class="jp">遠くの</span><span class="en">distant</span></div>
+        <div class="option-review" id="opt6D"><span class="label">D</span> <span class="jp">途切れない</span><span class="en">continuous</span></div>
+      </div>
+      <div class="explanation"><strong><span class="jp">解説:</span><span class="en">Explanation:</span></strong>
+        <span class="jp">「dozens of overlapping conversations」、つまり重なり合う何十もの会話が、1つの信号になって耳に届く。糸がからまるように「混ざり合った」という意味なので jumbled = B。だから、1人の声だけを取り出せるのが不思議だ、という話につながる。<br><br>A の音の大きさ、C の距離、D の長さは、どれも signal の前に置けそうだが、「重なり合う」という手がかりと合わない。</span><span class="en">"Dozens of overlapping conversations" arrive as one signal, so the sounds are mixed together like threads in a knot = "jumbled" (B). This is why it is surprising that listeners can pull out one voice.<br><br>A is about how loud the sound is, C about how far away it is, and D about how long it lasts. All three could describe a signal, but they do not match the clue "overlapping."</span>
+      </div>
+    </div>
+
+    <div class="q-card" id="card7">
+      <div class="q-num"><span class="jp">設問 7 — 事実問題（情報詳細）</span><span class="en">Question 7 — Factual Information</span></div>
+      <div class="q-text"><span class="jp">第2段落によれば、Cherry の実験結果はどのように解釈されたか。</span><span class="en">According to paragraph 2, how were Cherry's results interpreted?</span></div>
+      <div class="answer-row">
+        <span class="answer-tag tag-correct"><span class="jp">正解: D</span><span class="en">Correct: D</span></span>
+        <span class="answer-tag" id="yours7"><span class="jp">あなたの回答: &mdash;</span><span class="en">Your answer: &mdash;</span></span>
+      </div>
+      <div style="margin:10px 0">
+        <div class="option-review" id="opt7A"><span class="label">A</span> <span class="jp">脳は無視した話の意味を調べるが、短い間しか覚えていない。</span><span class="en">The brain analyzes ignored speech but stores it only briefly.</span></div>
+        <div class="option-review" id="opt7B"><span class="label">B</span> <span class="jp">声が違えば、脳は2つの話を同時に追える。</span><span class="en">The brain can follow two messages if the voices are different.</span></div>
+        <div class="option-review" id="opt7C"><span class="label">C</span> <span class="jp">脳は、声に出して繰り返した言葉を理解できない。</span><span class="en">The brain fails to understand words that are repeated aloud.</span></div>
+        <div class="option-review is-correct" id="opt7D"><span class="label">D</span> <span class="jp">脳は、意味を調べる前に、無視した話を締め出す。 &#10003;</span><span class="en">The brain blocks ignored speech before its meaning is analyzed. &#10003;</span></div>
+      </div>
+      <div class="explanation"><strong><span class="jp">解説:</span><span class="en">Explanation:</span></strong>
+        <span class="jp">文4に「filters sound at an early stage, registering only the acoustic qualities of unattended speech and discarding its meaning」とある。声の特徴だけを残し、意味は早い段階で捨てるという解釈なので D が正解。<br><br>A は「いったん意味を調べる」としている点が逆（第3段落の別の説に近い）。B の声の違いは、参加者が気づいた特徴にすぎず、話の内容は追えていなかった。C は、思い出せなかったのは繰り返した方ではなく「the competing message」。</span><span class="en">Sentence 4 says that the brain "filters sound at an early stage, registering only the acoustic qualities of unattended speech and discarding its meaning." The meaning is never worked out = D.<br><br>A says that the meaning is analyzed first, which is closer to the other theory in paragraph 3. B: people noticed whether the other voice was male or female, but they did not follow what it said. C: they could not recall "the competing message," not the one they repeated.</span>
+      </div>
+    </div>
+
+    <div class="q-card" id="card8">
+      <div class="q-num"><span class="jp">設問 8 — 文挿入</span><span class="en">Question 8 — Sentence Insertion</span></div>
+      <div class="q-text"><span class="jp">次の文を入れるのに最も適した位置はどこか。</span><span class="en">Where would the following sentence best fit in the passage?</span><br><em>"Keeping up with a speaker in this manner, a technique known as shadowing, monopolizes a listener's attention."</em></div>
+      <div class="answer-row">
+        <span class="answer-tag tag-correct"><span class="jp">正解: C</span><span class="en">Correct: C</span></span>
+        <span class="answer-tag" id="yours8"><span class="jp">あなたの回答: &mdash;</span><span class="en">Your answer: &mdash;</span></span>
+      </div>
+      <div style="margin:10px 0">
+        <div class="option-review" id="opt8A"><span class="label">A</span> <span class="jp">文1の後（謎を調べる方法を考え出した）</span><span class="en">After sentence 1 (Cherry devised a way to study the puzzle)</span></div>
+        <div class="option-review" id="opt8B"><span class="label">B</span> <span class="jp">文2の後（左右の耳に違うメッセージを流した）</span><span class="en">After sentence 2 (a different message was played to each ear)</span></div>
+        <div class="option-review is-correct" id="opt8C"><span class="label">C</span> <span class="jp">文3の後（聞きながら声に出して繰り返した） &#10003;</span><span class="en">After sentence 3 (participants repeated one message while listening) &#10003;</span></div>
+        <div class="option-review" id="opt8D"><span class="label">D</span> <span class="jp">文4の後（もう一方の内容は思い出せなかった）</span><span class="en">After sentence 4 (they could not recall the other message)</span></div>
+      </div>
+      <div class="explanation"><strong><span class="jp">解説:</span><span class="en">Explanation:</span></strong>
+        <span class="jp">手がかりは2つ。① in this manner（このようにして）話について行くとは、直前の「repeat one message aloud, word by word, while listening to it」のこと。② 文4の As a consequence（その結果）は、「注意を独占する」という原因を受けて、「もう一方の話はほとんど思い出せなかった」につながる。両方を満たすのは C だけ。<br><br><strong>A・B：</strong>まだ「繰り返す」という指示が出ていないので、in this manner が指すものがない。<br><strong>D：</strong>実験の結果とその解釈を述べた後で、実験のやり方に戻ることになる。</span><span class="en">There are two clues. (1) "Keeping up with a speaker in this manner" refers to "repeat one message aloud, word by word, while listening to it" in sentence 3. (2) "As a consequence" in sentence 4 needs a cause: the task takes all the attention, so people recall almost nothing of the other message. Only C satisfies both.<br><br><strong>A and B:</strong> nobody has been asked to repeat anything yet. <strong>D:</strong> the text would go back to the method after giving the results and their interpretation.</span>
+      </div>
+    </div>
+
+    <div class="q-card" id="card9">
+      <div class="q-num"><span class="jp">設問 9 — 著者の意図</span><span class="en">Question 9 — Rhetorical Purpose</span></div>
+      <div class="q-text"><span class="jp">著者が、何も気づかなかった参加者に触れているのはなぜか。</span><span class="en">Why does the author mention the participants who noticed nothing?</span></div>
+      <div class="answer-row">
+        <span class="answer-tag tag-correct"><span class="jp">正解: A</span><span class="en">Correct: A</span></span>
+        <span class="answer-tag" id="yours9"><span class="jp">あなたの回答: &mdash;</span><span class="en">Your answer: &mdash;</span></span>
+      </div>
+      <div style="margin:10px 0">
+        <div class="option-review is-correct" id="opt9A"><span class="label">A</span> <span class="jp">代わりに出された説では説明できない点があると示すため &#10003;</span><span class="en">To reveal a gap in the theory that was proposed as an alternative &#10003;</span></div>
+        <div class="option-review" id="opt9B"><span class="label">B</span> <span class="jp">話はすべて意味まで調べられるという主張を支えるため</span><span class="en">To support the claim that all speech is analyzed for meaning</span></div>
+        <div class="option-review" id="opt9C"><span class="label">C</span> <span class="jp">名前を入れるタイミングが悪かったと示すため</span><span class="en">To suggest that the names had been inserted at the wrong moment</span></div>
+        <div class="option-review" id="opt9D"><span class="label">D</span> <span class="jp">記憶の容量が小さいと、名前に気づきにくくなると示すため</span><span class="en">To show that a limited memory makes names harder to detect</span></div>
+      </div>
+      <div class="explanation"><strong><span class="jp">解説:</span><span class="en">Explanation:</span></strong>
+        <span class="jp">直前に「all speech is analyzed for meaning and selection occurs only afterward」という、代わりの説がある。全部の話の意味を調べているなら、全員が自分の名前に気づくはず。ところが3分の2は気づかず、この説では「leaves unexplained」のまま = A。<br><br>B は逆で、この人たちはその主張にとって都合が悪い。C の、名前を入れるタイミングは問題にされていない。D も逆で、「limited capacity」の人の方が「considerably likelier to detect their names」だった。</span><span class="en">The alternative theory says that "all speech is analyzed for meaning and selection occurs only afterward." If so, everybody should notice their name, but two-thirds did not, and the theory "leaves unexplained" why = A.<br><br>B is the opposite: these people are a problem for that claim. C: the author does not discuss when the names were inserted. D is also the opposite: people with "a limited capacity" were "considerably likelier to detect their names."</span>
+      </div>
+    </div>
+
+    <div class="q-card" id="card10">
+      <div class="q-num"><span class="jp">設問 10 — 推論</span><span class="en">Question 10 — Inference</span></div>
+      <div class="q-text"><span class="jp">自分の名前に気づかなかった参加者について、文章からどのようなことが言えるか。</span><span class="en">What does the passage suggest about participants who did not detect their names?</span></div>
+      <div class="answer-row">
+        <span class="answer-tag tag-correct"><span class="jp">正解: D</span><span class="en">Correct: D</span></span>
+        <span class="answer-tag" id="yours10"><span class="jp">あなたの回答: &mdash;</span><span class="en">Your answer: &mdash;</span></span>
+      </div>
+      <div style="margin:10px 0">
+        <div class="option-review" id="opt10A"><span class="label">A</span> <span class="jp">おそらく、情報を一時的に覚えておく力が弱かった。</span><span class="en">They probably had less capacity to retain information temporarily.</span></div>
+        <div class="option-review" id="opt10B"><span class="label">B</span> <span class="jp">おそらく、名前は聞こえたが、ほとんどすぐに忘れた。</span><span class="en">They probably heard their names but forgot them almost at once.</span></div>
+        <div class="option-review" id="opt10C"><span class="label">C</span> <span class="jp">おそらく、声に出して繰り返すときの間違いが多かった。</span><span class="en">They probably made more mistakes in repeating the message aloud.</span></div>
+        <div class="option-review is-correct" id="opt10D"><span class="label">D</span> <span class="jp">おそらく、指示された方の話に、より集中し続けていた。 &#10003;</span><span class="en">They probably stayed more focused on the message assigned to them. &#10003;</span></div>
+      </div>
+      <div class="explanation"><strong><span class="jp">解説:</span><span class="en">Explanation:</span></strong>
+        <span class="jp">最後の文は、名前に気づくことを「a momentary lapse of concentration（一瞬の集中の途切れ）」と説明している。反対に、気づかなかった人は集中が途切れなかったと考えられる = D。<br><br>A は逆で、「limited capacity」の人は、名前に気づいた方に多かった。B の「忘れた」という説明は、第3段落には出てこない。C の間違いの数は書かれておらず、集中していたなら、むしろ正確に繰り返せたはず。</span><span class="en">The last sentence says that noticing a name may "represent a momentary lapse of concentration." So the people who did not notice probably kept their attention on the assigned message = D.<br><br>A is the opposite: people with "a limited capacity" were more likely to notice. B: the author never explains the result by forgetting. C: mistakes are not mentioned, and people who stay focused should repeat the message well.</span>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<div class="nav-footer">
+  <button class="btn-menu" onclick="location.href='../menu.html'">&larr; Back to Menu</button>
+</div>
+
+<script>
+var correctAnswers = {'1':'D','2':'B','3':'C','4':'A','5':'C','6':'B','7':'D','8':'C','9':'A','10':'D'};
+(function(){
+  var saved = sessionStorage.getItem('training_academic_p16_answers');
+  var answers = saved ? JSON.parse(saved) : {};
+  var score = 0;
+  for(var q in correctAnswers){
+    var userAns = answers[q] || '\u2014';
+    var isCorrect = (userAns === correctAnswers[q]);
+    if(isCorrect) score++;
+    var yoursEl = document.getElementById('yours'+q);
+    if(yoursEl){
+      yoursEl.innerHTML = '<span class="jp">あなたの回答: '+userAns+'</span><span class="en">Your answer: '+userAns+'</span>';
+      yoursEl.className = 'answer-tag tag-yours' + (userAns !== '\u2014' && isCorrect ? ' match' : '');
+    }
+    var card = document.getElementById('card'+q);
+    if(card) card.className = 'q-card ' + (userAns === '\u2014' ? '' : (isCorrect ? 'correct' : 'incorrect'));
+    if(userAns !== '\u2014' && !isCorrect){
+      var w = document.getElementById('opt'+q+userAns);
+      if(w) w.className = 'option-review is-wrong-pick';
+    }
+  }
+  document.getElementById('scoreDisplay').textContent = score+'/10';
+})();
+</script>
+<script src="../../js/auth.js?v=20261231"></script>
+<script>
+(function(){
+  var stored=localStorage.getItem('tck_lang')||'jp';
+  setLang(stored);
+  document.querySelectorAll('[data-lang-btn]').forEach(function(b){b.addEventListener('click',function(){setLang(b.getAttribute('data-lang-btn'));});});
+  function setLang(l){document.body.setAttribute('data-lang',l);document.documentElement.setAttribute('lang',l==='jp'?'ja':'en');localStorage.setItem('tck_lang',l);document.querySelectorAll('[data-lang-btn]').forEach(function(b){b.classList.toggle('active',b.getAttribute('data-lang-btn')===l);});}
+})();
+</script>
+<script defer src="../../js/tm-footer.js?v=20261231"></script>
+</body>
+</html>

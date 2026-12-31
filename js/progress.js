@@ -238,7 +238,9 @@
       + '.tck-exit-btn:hover{border-color:#B85C3C;color:#B85C3C;box-shadow:0 6px 18px rgba(184,92,60,.14)}'
       + '.tck-exit-btn span[aria-hidden]{font-size:.95em;line-height:1}'
       + '.tck-exit-label{letter-spacing:.02em}'
-      + '@media(max-width:520px){.tck-floating-cluster{left:12px;bottom:12px;gap:6px}.tck-exit-btn{padding:9px 14px 9px 12px}.tck-lang-mini{font-size:.68em}}';
+      + '@media(max-width:520px){.tck-floating-cluster{left:12px;bottom:12px;gap:6px}.tck-exit-btn{padding:9px 14px 9px 12px}.tck-lang-mini{font-size:.68em}'
+      /* スマホの Reading：下のバーの Back ボタンに重ならないよう、バーの上に出す */
+      + 'body:has(.reading-footer) .tck-floating-cluster{bottom:80px}body:has(.reading-footer) .question-panel{padding-bottom:150px}}';
     document.head.appendChild(s);
   })();
 

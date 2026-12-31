@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- Favicon -->
+<link rel="icon" type="image/png" sizes="32x32" href="../../assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="../../assets/favicon-16.png">
+<link rel="shortcut icon" href="../../assets/favicon.ico">
+<link rel="apple-touch-icon" sizes="180x180" href="../../assets/favicon-180.png">
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Academic Talk Practice 12 — 解答解説">
+<meta property="og:description" content="TCK Reps — task-by-task TOEFL iBT® practice.">
+<meta property="og:image" content="https://apps.tckworkshop.co.jp/toefl-task-training/assets/ogp-card.jpg">
+<meta property="og:site_name" content="TCK Workshop">
+
+<title>Academic Talk Practice 12 — 解答解説</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;background:#f3faf9;color:#1f2d2b;line-height:1.8}
+.header{background:linear-gradient(135deg,#1f2d2b,#35433f);color:#fff;padding:28px 24px;text-align:center}
+.header h1{font-size:1.5em;margin-bottom:4px}
+.header p{font-size:.85em;opacity:.8}
+.score-summary{max-width:880px;margin:24px auto;background:#fff;border-radius:12px;box-shadow:0 2px 12px rgba(0,0,0,.06);padding:24px;text-align:center}
+.score-big{font-size:2.8em;font-weight:700;color:#00796b;margin:8px 0}
+.score-sub{font-size:.85em;color:#4f6f69}
+.score-bar{height:8px;background:#d6ebe6;border-radius:4px;margin:16px auto;max-width:300px}
+.score-bar-fill{height:100%;background:#00796b;border-radius:4px;transition:width .5s}
+.tips-grid{max-width:880px;margin:20px auto;display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.tip-card{background:#fff;border-radius:10px;padding:18px;box-shadow:0 2px 8px rgba(0,0,0,.06);text-align:center}
+.tip-card .icon{font-size:1.6em;margin-bottom:8px}
+.tip-card h3{font-size:.85em;color:#00796b;margin-bottom:6px}
+.tip-card p{font-size:.78em;color:#4f6f69;line-height:1.6}
+.talk-section{max-width:880px;margin:20px auto}
+.talk-header{background:#fff;border-radius:10px 10px 0 0;padding:16px 20px;border-bottom:2px solid #00796b;box-shadow:0 2px 8px rgba(0,0,0,.06)}
+.talk-header h3{font-size:1em;color:#00796b}
+.talk-header p{font-size:.82em;color:#4f6f69;margin-top:4px}
+.script-box{background:#fff;padding:16px 20px;margin-bottom:2px;box-shadow:0 1px 4px rgba(0,0,0,.04)}
+.script-box details{cursor:pointer}
+.script-box summary{font-size:.88em;font-weight:600;color:#00796b;padding:8px 0}
+.script-text{font-size:.82em;color:#4f6f69;line-height:1.8;padding:8px 0}
+.script-text .highlight{background:#fefcbf;padding:1px 4px;border-radius:3px}
+.q-card{background:#fff;border-radius:10px;box-shadow:0 2px 8px rgba(0,0,0,.06);margin-bottom:16px;overflow:hidden}
+.q-header{display:flex;align-items:center;gap:12px;padding:16px 20px;border-bottom:1px solid #d6ebe6}
+.q-num{width:36px;height:36px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.85em;color:#fff;flex-shrink:0}
+.q-num.correct{background:#38a169}
+.q-num.wrong{background:#B85C3C}
+.q-num.skip{background:#a0aec0}
+.q-prompt{font-size:.92em;font-weight:600;flex:1}
+.q-badge{font-size:.72em;padding:3px 10px;border-radius:12px;font-weight:600}
+.q-badge.main-topic{background:#f3faf9;color:#00796b}
+.q-badge.detail{background:#f3faf9;color:#276749}
+.q-badge.purpose{background:#fed7e2;color:#97266d}
+.q-badge.inference{background:#e9d8fd;color:#553c9a}
+.q-badge.not-except{background:#fefcbf;color:#975a16}
+.q-body{padding:16px 20px}
+.q-user{font-size:.85em;margin-bottom:10px;padding:8px 12px;border-radius:6px}
+.q-user.is-correct{background:#f3faf9;color:#004d40}
+.q-user.is-wrong{background:#FDF4F0;color:#8A3E24}
+.q-user.is-skip{background:#f3faf9;color:#4f6f69}
+.options-list{margin:10px 0}
+.opt-row{display:flex;align-items:flex-start;gap:8px;padding:6px 10px;border-radius:6px;font-size:.85em;margin-bottom:4px}
+.opt-row.is-correct{background:#f3faf9;font-weight:600}
+.opt-row.is-wrong-selected{background:#FDF4F0;text-decoration:line-through;color:#B85C3C}
+.opt-label{font-weight:700;min-width:24px}
+.q-explain{background:#f3faf9;border-left:3px solid #00796b;padding:12px 16px;border-radius:0 6px 6px 0;margin-top:10px;font-size:.82em}
+.q-explain strong{color:#00796b}
+.q-hint{margin-top:6px;font-size:.8em;color:#4f6f69;font-style:italic}
+.nav-bottom{max-width:880px;margin:24px auto;text-align:center;padding-bottom:40px}
+.btn-back{display:inline-block;padding:12px 32px;background:#00796b;color:#fff;border:none;border-radius:8px;font-size:.95em;font-weight:600;cursor:pointer;text-decoration:none;margin:0 8px}
+.btn-back:hover{background:#00796b;}
+@media(max-width:640px){.tips-grid{grid-template-columns:1fr}}
+
+/* TCK top nav for answer pages (injected by rebrand script) */
+.top-nav{background:#f3faf9;border-bottom:1px solid #d6ebe6;padding:16px 28px;display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:50}
+.top-nav-left{display:flex;align-items:center;gap:14px}
+.logo-mark{display:inline-flex;align-items:center;gap:8px}
+.logo-dot{width:8px;height:8px;border-radius:50%;background:#00796b}
+.tn-logo{font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;font-size:.72em;font-weight:800;color:#00796b;letter-spacing:.14em;text-transform:uppercase}
+.tn-divider{width:1px;height:16px;background:#e3eceb}
+.tn-title{font-size:.88em;color:#4f6f69;font-weight:500}
+.top-nav-right{display:flex;align-items:center;gap:12px}
+.tck-lang-toggle{display:inline-flex;background:#fff;border:1px solid #d6ebe6;border-radius:999px;padding:3px;font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;font-size:.72em;font-weight:600}
+.tck-lang-toggle button{border:none;background:transparent;padding:5px 12px;border-radius:999px;cursor:pointer;color:#4f6f69;font-family:inherit;font-weight:inherit;letter-spacing:.04em}
+.tck-lang-toggle button.active{background:#00796b;color:#fff}
+.back-pill{display:inline-flex;align-items:center;gap:6px;padding:8px 16px;background:#fff;border:1.5px solid #00796b;border-radius:999px;font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;font-size:.8em;font-weight:600;color:#004d40;text-decoration:none;cursor:pointer;transition:all .15s}
+.back-pill:hover{background:#00796b;color:#fff}
+.page-head-answers{max-width:880px;margin:0 auto;padding:32px 28px 16px}
+.page-head-answers .kicker{font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;font-size:.72em;font-weight:700;color:#00796b;letter-spacing:.16em;text-transform:uppercase;margin-bottom:10px}
+.page-head-answers h1{font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;font-size:2.2em;font-weight:800;color:#0a3d3d;line-height:1.15;letter-spacing:-0.02em;margin-bottom:4px}
+.page-head-answers .sub{font-size:.95em;color:#4f6f69}
+.jp{font-family:Meiryo,Hiragino Sans,Yu Gothic,"Noto Sans JP",sans-serif}
+.en{font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;letter-spacing:-0.005em}
+body[data-lang="jp"] .en{display:none}
+body[data-lang="en"] .jp{display:none}
+
+</style>
+<!-- Start of HubSpot Embed Code --><script type="text/javascript" id="hs-script-loader" async defer src="//js-na2.hs-scripts.com/242729130.js"></script><!-- End of HubSpot Embed Code -->
+<link rel="stylesheet" href="../../css/reps-practice.css?v=20261231">
+</head>
+<body data-lang="jp">
+
+<div class="top-nav" style="background:#f3faf9;border-bottom:1px solid #d6ebe6;padding:10px 28px;display:flex;align-items:center;justify-content:flex-end;position:sticky;top:0;z-index:50"><img class="brand-logo" src="../../assets/tck-logo.png" alt="TCK Workshop" style="height:28px;width:auto;margin-right:auto">
+  <div class="tck-lang-toggle" style="display:inline-flex;background:#fff;border:1px solid #d6ebe6;border-radius:999px;padding:3px;font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;font-size:.72em;font-weight:600">
+    <button type="button" data-lang-btn="jp" class="active" style="border:none;background:#00796b;color:#fff;padding:5px 12px;border-radius:999px;cursor:pointer">日本語</button>
+    <button type="button" data-lang-btn="en" style="border:none;background:transparent;color:#4f6f69;padding:5px 12px;border-radius:999px;cursor:pointer">EN</button>
+  </div>
+</div>
+
+
+<div class="header">
+  <h1><span class="jp">Listen to an Academic Talk — Practice 12 解答解説</span><span class="en">Listen to an Academic Talk — Practice 12 Answers</span></h1>
+  <p>Task Training | Talk 1: Why We Yawn | Talk 2: Desire Paths: What Footpaths Tell Planners</p>
+</div>
+
+<div class="score-summary">
+  <p class="score-sub"><span class="jp">あなたのスコア</span><span class="en">Your score</span></p>
+  <div class="score-big" id="scoreBig">— / 8</div>
+  <div class="score-bar"><div class="score-bar-fill" id="scoreBar" style="width:0%"></div></div>
+  <p class="score-sub" id="scoreMsg"></p>
+</div>
+
+<div class="tips-grid">
+  <div class="tip-card">
+    <div class="icon">&#9733;</div>
+    <h3><span class="jp">シグナルワードに集中</span><span class="en">Focus on signal words</span></h3>
+    <p><span class="jp">「Today I want to talk about...」「A classic example is...」「However...」が聞こえたら、直後のキーワードだけメモ用紙に書き留めよう（リスニングでは試験官から配られるメモ用紙の使用が認められている）。</span><span class="en">When you hear 'Today I want to talk about...', 'A classic example is...', 'However...', catch it and jot only the keyword that follows on your scratch paper (note-taking on paper is permitted in Listening).</span></p>
+  </div>
+  <div class="tip-card">
+    <div class="icon">&#128221;</div>
+    <h3><span class="jp">ノートはキーワードだけ</span><span class="en">Notes are keywords only</span></h3>
+    <p><span class="jp">全文を書き取ろうとしない。トピック・キーポイント・例・結論を短い単語で記録する。聞くことが最優先。</span><span class="en">Don't try to transcribe everything. Record topic, key points, examples, and conclusion in short words. Listening comes first.</span></p>
+  </div>
+  <div class="tip-card">
+    <div class="icon">&#128269;</div>
+    <h3><span class="jp">NOT問題は消去法</span><span class="en">Solve NOT questions by elimination</span></h3>
+    <p><span class="jp">「NOT mentioned」「EXCEPT」の問題は、本文に言及のある3つを消し、残った1つが正解。メモにチェックを入れると確実。</span><span class="en">For 'NOT mentioned' / 'EXCEPT' questions, cross out the 3 mentioned items; the remaining one is the answer. Adding checkmarks in your notes makes it reliable.</span></p>
+  </div>
+</div>
+
+<!-- ===== Talk 1: Why We Yawn ===== -->
+<div class="talk-section">
+  <div class="talk-header">
+    <h3>Talk 1 — Why We Yawn (Life Science)</h3>
+    <p><span class="jp">あくびはなぜ出るのか：有力な説とその限界 ｜ 話者：教授 ｜ Standard</span><span class="en">Speaker: Professor | Standard</span></p>
+  </div>
+  <div class="script-box">
+    <details>
+      <summary><span class="jp">スクリプトを見る（シグナルワードをハイライト付き）</span><span class="en">View transcript (signal words highlighted)</span></summary>
+      <p style="font-size:.82em;color:#6b7280;margin-bottom:6px;font-style:italic;">Narrator: Listen to part of a talk in a biology class.</p>
+      <div class="script-text">
+        <span class="highlight">Here's a warning:</span> by the end of this talk, several of you will have yawned, and I won't take it personally. Merely hearing about yawning can trigger it.<br><br>
+        <span class="highlight">So what is it for?</span> Most of us grew up with the explanation that a yawn delivers extra oxygen when we're drowsy. It sounds plausible, but it collapsed under a straightforward test. In the 1980s, the psychologist Robert Provine had volunteers breathe air enriched with oxygen, and they yawned just as frequently as before.<br><br>
+        <span class="highlight">A more promising hypothesis</span> is that yawning helps to regulate the temperature of the brain. A deep yawn stretches the jaw, which stimulates blood flow, and it also draws in cool air. In one experiment, people who held a cold pack against their forehead yawned considerably less, presumably because the brain had already been cooled. That's consistent with the hypothesis, although it hardly settles the matter.<br><br>
+        <span class="highlight">Then there's the puzzle</span> of contagious yawning, that is, catching a yawn from somebody else. In laboratory studies, roughly half of adults yawn while watching a video of other people yawning, whereas children rarely do so until they're about four. That happens to be when they become noticeably better at recognizing what others feel. Some scientists therefore suspect a connection with empathy, the ability to share another person's emotions. Attempts to confirm it, however, have produced contradictory results.<br><br>
+        <span class="highlight">For next week,</span> keep a yawning diary for a single day, recording the time, the temperature, and who you were with. You may be surprised by which of those matters.
+      </div>
+    </details>
+  </div>
+
+  <div class="q-card">
+    <div class="q-header">
+      <div class="q-num correct" id="q1icon">1</div>
+      <div class="q-prompt">What is the talk mainly about?</div>
+      <span class="q-badge main-topic">Main Idea</span>
+    </div>
+    <div class="q-body">
+      <div class="q-user is-correct" id="q1user"></div>
+      <div class="options-list">
+        <div class="opt-row"><span class="opt-label">(A)</span> How researchers came to doubt that yawning is contagious</div>
+        <div class="opt-row"><span class="opt-label">(B)</span> How one theory of yawning defeated all of its rivals</div>
+        <div class="opt-row"><span class="opt-label">(C)</span> How yawning affects the brain, the jaw, and the lungs</div>
+        <div class="opt-row is-correct"><span class="opt-label">(D)</span> How different theories of yawning match the evidence</div>
+      </div>
+      <div class="q-explain"><strong><span class="jp">解説：</span><span class="en">Explanation:</span></strong> <span class="jp">「So what is it for?（何のためにあるのか）」と問いかけ、酸素の説、脳の温度の説、共感との関係を順に取り上げ、それぞれが実験結果と合うかどうかを検討している。(D) が正解。(A) あくびがうつることは疑われていない。食い違っているのは、共感との関係を調べた結果。(B) 脳の温度の説は「more promising」だが、「it hardly settles the matter」とあり、勝ったとは言えない。(C) あごと脳は1つの説の中で触れられるだけで、話の中心は体への影響ではない。</span><span class="en">The speaker asks, 'So what is it for?' and then tests three ideas, oxygen, brain temperature, and empathy, against the evidence, so (D) is correct. Nobody doubts that yawning spreads; only the link with empathy is uncertain (A). The temperature idea is 'more promising,' but the experiment 'hardly settles the matter,' so no theory has won (B). The jaw and the brain appear in only one of the ideas (C).</span></div>
+      <div class="q-hint">🔑 <span class="jp">Main Idea：どの説の後にも、collapsed / hardly settles / contradictory という「評価」の言葉が続く。それが話全体の軸。</span><span class="en">Main Idea: each idea is followed by a judgment: 'collapsed', 'hardly settles', 'contradictory'. Those judgments hold the talk together.</span></div>
+    </div>
+  </div>
+
+  <div class="q-card">
+    <div class="q-header">
+      <div class="q-num correct" id="q2icon">2</div>
+      <div class="q-prompt">Why does the speaker describe Robert Provine's experiment?</div>
+      <span class="q-badge purpose">Purpose</span>
+    </div>
+    <div class="q-body">
+      <div class="q-user is-correct" id="q2user"></div>
+      <div class="options-list">
+        <div class="opt-row"><span class="opt-label">(A)</span> To show how a new hypothesis was first proposed</div>
+        <div class="opt-row is-correct"><span class="opt-label">(B)</span> To show that a familiar idea did not hold up</div>
+        <div class="opt-row"><span class="opt-label">(C)</span> To give an example of a poorly designed test</div>
+        <div class="opt-row"><span class="opt-label">(D)</span> To prove that drowsy people yawn more than others</div>
+      </div>
+      <div class="q-explain"><strong><span class="jp">解説：</span><span class="en">Explanation:</span></strong> <span class="jp">酸素の説は「Most of us grew up with the explanation」、つまりだれもが知っている考え。しかし「it collapsed under a straightforward test」と述べ、その test としてプロヴァインの実験を紹介している。酸素を増やしても「they yawned just as frequently as before」だった。(B) が正解。(A) 新しい脳の温度の説は、この後に別の話として出てくる。(C) straightforward は「単純で分かりやすい」という意味で、実験への批判ではない。(D) 眠い人とほかの人を比べた実験ではない。</span><span class="en">'Most of us grew up with the explanation' that yawns bring in oxygen, but 'it collapsed under a straightforward test.' Provine's experiment is that test: with extra oxygen, people 'yawned just as frequently as before.' So (B) is correct. The new hypothesis about temperature comes later and does not start from this experiment (A). 'Straightforward' means simple and clear; it is not a criticism (C). The experiment did not compare drowsy people with others (D).</span></div>
+      <div class="q-hint">🔑 <span class="jp">Purpose：実験の直前の文（It sounds plausible, but it collapsed 〜）が、何のための例かを教えてくれる。</span><span class="en">Purpose: the sentence just before the experiment ('It sounds plausible, but it collapsed ...') tells you what the example is for.</span></div>
+    </div>
+  </div>
+
+  <div class="q-card">
+    <div class="q-header">
+      <div class="q-num correct" id="q3icon">3</div>
+      <div class="q-prompt">Why is the age of four significant, according to the speaker?</div>
+      <span class="q-badge inference">Inference</span>
+    </div>
+    <div class="q-body">
+      <div class="q-user is-correct" id="q3user"></div>
+      <div class="options-list">
+        <div class="opt-row"><span class="opt-label">(A)</span> Children begin to yawn less when they are tired.</div>
+        <div class="opt-row"><span class="opt-label">(B)</span> Younger children cannot be tested with videos.</div>
+        <div class="opt-row is-correct"><span class="opt-label">(C)</span> An important social skill improves around then.</div>
+        <div class="opt-row"><span class="opt-label">(D)</span> The brain reaches its adult temperature around then.</div>
+      </div>
+      <div class="q-explain"><strong><span class="jp">解説：</span><span class="en">Explanation:</span></strong> <span class="jp">子どもは4歳ごろまで、ほとんどあくびがうつらない。その時期は「when they become noticeably better at recognizing what others feel」、つまり他の人の気持ちを読み取る力が伸びる時期でもある。これを social skill と言い換えた (C) が正解。2つの時期が重なるので「Some scientists therefore suspect a connection with empathy」と続く。(A) 4歳ごろに増えるのは、うつるあくび。疲れたときのあくびが減るという話はない。(B) 小さい子どもも調べたから「rarely do so」と分かる。(D) 脳の温度は、1つ前の説の話。</span><span class="en">Children rarely catch yawns until they are about four, and that is also 'when they become noticeably better at recognizing what others feel.' (C) calls this 'an important social skill.' Because the two changes happen together, 'Some scientists therefore suspect a connection with empathy.' What increases at four is contagious yawning; nothing is said about yawning less when tired (A). Younger children were studied, which is how we know that they 'rarely do so' (B). Brain temperature belongs to the previous hypothesis (D).</span></div>
+      <div class="q-hint">🔑 <span class="jp">That happens to be when 〜 の That は「4歳ごろ」を指す。後に続く therefore が、2つのことを結びつける合図。</span><span class="en">In 'That happens to be when ...', 'that' means the age of about four. 'Therefore' then connects the two changes.</span></div>
+    </div>
+  </div>
+
+  <div class="q-card">
+    <div class="q-header">
+      <div class="q-num correct" id="q4icon">4</div>
+      <div class="q-prompt">How did the cold-pack experiment differ from Robert Provine's experiment?</div>
+      <span class="q-badge inference">Inference</span>
+    </div>
+    <div class="q-body">
+      <div class="q-user is-correct" id="q4user"></div>
+      <div class="options-list">
+        <div class="opt-row is-correct"><span class="opt-label">(A)</span> It changed how often the participants yawned.</div>
+        <div class="opt-row"><span class="opt-label">(B)</span> It was done with children as well as adults.</div>
+        <div class="opt-row"><span class="opt-label">(C)</span> It disproved the idea that it was testing.</div>
+        <div class="opt-row"><span class="opt-label">(D)</span> It measured how deeply the participants breathed.</div>
+      </div>
+      <div class="q-explain"><strong><span class="jp">解説：</span><span class="en">Explanation:</span></strong> <span class="jp">2つの実験の結果を比べる。酸素の実験では「they yawned just as frequently as before」で、変化がなかった。冷たいパックの実験では「yawned considerably less」と、回数がはっきり減った。(A) が正解。(B) 子どもが出てくるのは、うつるあくびの研究。(C) は逆で、試した考えが崩れたのは酸素の実験。冷たいパックの結果は「consistent with the hypothesis」。(D) どちらの実験でも、呼吸の深さを測ったとは言っていない。</span><span class="en">Compare the two results. With extra oxygen, people 'yawned just as frequently as before,' but with a cold pack they 'yawned considerably less.' Only the second experiment made a difference, so (A) is correct. Children appear in the studies of contagious yawning (B). (C) is the wrong way around: it was the oxygen idea that failed its test, while the cold-pack result is 'consistent with the hypothesis.' Neither experiment is said to have measured how deeply people breathed (D).</span></div>
+      <div class="q-hint">🔑 <span class="jp">離れた2つの例を比べる問題：as frequently as before（変化なし）と considerably less（減った）を対にしてメモする。</span><span class="en">To compare two examples, write their results side by side: 'as frequently as before' (no change) and 'considerably less' (a drop).</span></div>
+    </div>
+  </div>
+</div>
+
+<!-- ===== Talk 2: Desire Paths: What Footpaths Tell Planners ===== -->
+<div class="talk-section">
+  <div class="talk-header">
+    <h3>Talk 2 — Desire Paths: What Footpaths Tell Planners (Social Science)</h3>
+    <p><span class="jp">けもの道のような近道から分かること：デザイア・パス ｜ 話者：教授 ｜ Harder</span><span class="en">Speaker: Professor | Harder</span></p>
+  </div>
+  <div class="script-box">
+    <details>
+      <summary><span class="jp">スクリプトを見る（シグナルワードをハイライト付き）</span><span class="en">View transcript (signal words highlighted)</span></summary>
+      <p style="font-size:.82em;color:#6b7280;margin-bottom:6px;font-style:italic;">Narrator: Listen to part of a talk in an urban planning class.</p>
+      <div class="script-text">
+        <span class="highlight">You've all seen one:</span> a strip of bare earth cutting diagonally across a lawn, only a few steps from a perfectly serviceable sidewalk. Urban planners call these desire paths. Whereas the official route shows where somebody intended you to walk, a desire path is the accumulated evidence of where people actually went.<br><br>
+        <span class="highlight">The conventional response</span> is to regard such paths as misbehavior and install a fence. Typically, a second trail materializes around the barrier, because the underlying demand hasn't vanished.<br><br>
+        <span class="highlight">An alternative interpretation</span> treats the trail as data. Some universities have deliberately left new lawns unpaved for several months and then laid sidewalks wherever the grass had deteriorated. Planners in Finland have reportedly refined the technique, inspecting parks immediately after a snowfall, when footprints reveal pedestrians' preferred routes before any vegetation is damaged.<br><br>
+        <span class="highlight">But let me complicate that</span> somewhat. Footprints constitute a biased sample, meaning they don't represent everyone equally. They record people who are already comfortable crossing that space, while revealing nothing about the wheelchair user who requires a firm surface, or the resident who avoids an unlit corner at night. Paving every trail could therefore reinforce advantages that certain pedestrians already enjoy.<br><br>
+        <span class="highlight">So I'd encourage you</span> to interpret a desire path as a question rather than an instruction. It demonstrates that the existing design has failed to accommodate somebody. Determining whose needs those are, and who remains invisible, is a responsibility that no footprint can relieve you of.
+      </div>
+    </details>
+  </div>
+
+  <div class="q-card">
+    <div class="q-header">
+      <div class="q-num correct" id="q5icon">5</div>
+      <div class="q-prompt">What is the speaker's main point about desire paths?</div>
+      <span class="q-badge main-topic">Main Idea</span>
+    </div>
+    <div class="q-body">
+      <div class="q-user is-correct" id="q5user"></div>
+      <div class="options-list">
+        <div class="opt-row is-correct"><span class="opt-label">(A)</span> They record what some users want and miss what others need.</div>
+        <div class="opt-row"><span class="opt-label">(B)</span> They do more harm to parks than official sidewalks do.</div>
+        <div class="opt-row"><span class="opt-label">(C)</span> They give planners a more reliable guide than any survey of users.</div>
+        <div class="opt-row"><span class="opt-label">(D)</span> They show that people prefer short routes to safe ones.</div>
+      </div>
+      <div class="q-explain"><strong><span class="jp">解説：</span><span class="en">Explanation:</span></strong> <span class="jp">前半では「treats the trail as data」と、近道が人の本当の希望を示す情報になることを述べる。後半では「Footprints constitute a biased sample」と、車いすの利用者や暗い場所を避ける住民が表れないことを指摘する。両方を含む (A) が正解。(B) 草が傷むことには触れるが、公園への害を比べてはいない。(C) は前半だけを大げさにしたもので、「biased sample」という後半の注意に反する。(D) 暗い角を避ける人の例はむしろ逆で、安全のために通らない人もいる。</span><span class="en">The first half presents a view that 'treats the trail as data.' The second half warns that 'Footprints constitute a biased sample,' because wheelchair users and people who avoid dark corners do not appear in it. (A) covers both sides. Damage to grass is mentioned, but harm to parks is not compared (B). (C) exaggerates the first half and ignores the warning about bias. The resident who avoids an unlit corner shows that some people do care about safety (D).</span></div>
+      <div class="q-hint">🔑 <span class="jp">Main Idea：But let me complicate that で向きが変わる。前半の利点と後半の限界の両方が入った選択肢を選ぶ。</span><span class="en">Main Idea: the talk turns at 'But let me complicate that'. Choose the option with both the benefit and the limit.</span></div>
+    </div>
+  </div>
+
+  <div class="q-card">
+    <div class="q-header">
+      <div class="q-num correct" id="q6icon">6</div>
+      <div class="q-prompt">What can be inferred about fences from the talk?</div>
+      <span class="q-badge inference">Inference</span>
+    </div>
+    <div class="q-body">
+      <div class="q-user is-correct" id="q6user"></div>
+      <div class="options-list">
+        <div class="opt-row"><span class="opt-label">(A)</span> They work only if a sidewalk is nearby.</div>
+        <div class="opt-row"><span class="opt-label">(B)</span> They are more effective in parks than on campuses.</div>
+        <div class="opt-row is-correct"><span class="opt-label">(C)</span> They relocate the problem instead of removing it.</div>
+        <div class="opt-row"><span class="opt-label">(D)</span> They cost more than a new sidewalk would.</div>
+      </div>
+      <div class="q-explain"><strong><span class="jp">解説：</span><span class="en">Explanation:</span></strong> <span class="jp">柵を立てると「a second trail materializes around the barrier（柵を回り込む2本目の道ができる）」。理由は「because the underlying demand hasn't vanished」、つまり通りたいという要求が残っているから。道の場所が変わるだけで問題はなくならない、という (C) が正解。(A) 近くに歩道があっても人々は芝生を通った（only a few steps from a perfectly serviceable sidewalk）。(B) 公園と大学が出てくるのは別の方法の例で、柵の効果は比べていない。(D) 費用の話はない。</span><span class="en">After a fence goes up, 'a second trail materializes around the barrier, because the underlying demand hasn't vanished.' The path moves, but the problem remains, so (C) is correct. The paths appear 'only a few steps from a perfectly serviceable sidewalk,' so having one nearby does not help (A). Parks and campuses are examples of a different approach, and fences are not compared there (B). Cost is never mentioned (D).</span></div>
+      <div class="q-hint">🔑 <span class="jp">materializes（現れる）と underlying（もとにある）が鍵。結果と理由を合わせて、柵の効果を考える。</span><span class="en">The key words are 'materializes' (appears) and 'underlying' (lying beneath the surface). Put the result and the reason together.</span></div>
+    </div>
+  </div>
+
+  <div class="q-card">
+    <div class="q-header">
+      <div class="q-num correct" id="q7icon">7</div>
+      <div class="q-prompt">What advantage did the method used in Finland have over the universities' method?</div>
+      <span class="q-badge inference">Inference</span>
+    </div>
+    <div class="q-body">
+      <div class="q-user is-correct" id="q7user"></div>
+      <div class="options-list">
+        <div class="opt-row"><span class="opt-label">(A)</span> It could be used at any time of the year.</div>
+        <div class="opt-row is-correct"><span class="opt-label">(B)</span> It did not depend on the grass being worn away.</div>
+        <div class="opt-row"><span class="opt-label">(C)</span> It included people who use wheelchairs.</div>
+        <div class="opt-row"><span class="opt-label">(D)</span> It followed pedestrians' movements over a longer period.</div>
+      </div>
+      <div class="q-explain"><strong><span class="jp">解説：</span><span class="en">Explanation:</span></strong> <span class="jp">大学の方法は、数か月待って「wherever the grass had deteriorated」、つまり芝生が傷んだ所に歩道を造るもの。フィンランドの方法は雪の上の足跡を見るので、「before any vegetation is damaged」に道筋が分かる。(B) が正解。(A) は逆で、「immediately after a snowfall」でなければ使えない。(C) 車いすの利用者は、足跡では分からない人の例。(D) 長く待つのは大学のほうで、フィンランドは雪の直後に調べる。</span><span class="en">The universities waited for months and paved 'wherever the grass had deteriorated.' In Finland, footprints in the snow showed the routes 'before any vegetation is damaged,' so (B) is correct. (A) is the opposite of the truth, because the method works only 'immediately after a snowfall.' Wheelchair users are an example of people whom footprints do not show (C). It was the universities that waited for a long time (D).</span></div>
+      <div class="q-hint">🔑 <span class="jp">比較の問題：refined the technique（やり方に磨きをかけた）が「改良」の合図。その後の before 〜 が改良点。</span><span class="en">Comparison: 'refined the technique' signals an improvement, and the words after 'before' tell you what was improved.</span></div>
+    </div>
+  </div>
+
+  <div class="q-card">
+    <div class="q-header">
+      <div class="q-num correct" id="q8icon">8</div>
+      <div class="q-prompt">Why does the speaker mention an unlit corner?</div>
+      <span class="q-badge purpose">Purpose</span>
+    </div>
+    <div class="q-body">
+      <div class="q-user is-correct" id="q8user"></div>
+      <div class="options-list">
+        <div class="opt-row"><span class="opt-label">(A)</span> To explain why certain trails are used only during the day</div>
+        <div class="opt-row"><span class="opt-label">(B)</span> To recommend better lighting along official routes</div>
+        <div class="opt-row"><span class="opt-label">(C)</span> To suggest that the shortest route can be dangerous</div>
+        <div class="opt-row is-correct"><span class="opt-label">(D)</span> To give an example of a need that trails do not show</div>
+      </div>
+      <div class="q-explain"><strong><span class="jp">解説：</span><span class="en">Explanation:</span></strong> <span class="jp">足跡は、もうその場所を気軽に通っている人だけを記録し、車いすの利用者や「the resident who avoids an unlit corner at night」については「revealing nothing」だと述べている。暗い角を避ける人は足跡を残さないので、近道からは分からない要求の例になる。(D) が正解。(A) 昼だけ使われる道の話はない。(B) 照明を増やす提案はしていない。(C) 危険かどうかを注意しているのではなく、だれが記録に残らないかを述べている。</span><span class="en">Footprints record people who already feel comfortable, 'while revealing nothing about' the wheelchair user or 'the resident who avoids an unlit corner at night.' Someone who stays away leaves no trace, so this is a need that a trail cannot show. (D) is correct. The speaker does not talk about paths used only in the daytime (A) or recommend more lights (B). The point is not to warn about danger but to show who is missing from the evidence (C).</span></div>
+      <div class="q-hint">🔑 <span class="jp">Purpose：例の前にある revealing nothing about 〜 が、何の例かを示す。直前の a biased sample の説明でもある。</span><span class="en">Purpose: the words before the example, 'revealing nothing about', tell you what it illustrates. It explains 'a biased sample'.</span></div>
+    </div>
+  </div>
+</div>
+
+<div class="nav-bottom">
+  <a class="btn-back" href="practice-12.html"><span class="jp">← もう一度解く</span><span class="en">← Try again</span></a>
+  <a class="btn-back" href="../menu.html" style="background:#0a3d3d;color:#fff;border-color:#1f2d2b"><span class="jp">メニューに戻る</span><span class="en">Back to menu</span></a>
+</div>
+
+<script src="../../js/auth.js?v=20261231"></script>
+<script>if(typeof Auth!=='undefined'){Auth.require();}</script>
+<script>if(typeof __i18n==='undefined'){window.__i18n=function(jp,en){return (localStorage.getItem('tck_lang')||'jp')==='en'?en:jp;};}</script>
+<script>
+const labels = ['A','B','C','D'];
+const totalQ = 8;
+// Correct answers: Q1=B(1), Q2=A(0), Q3=D(3), Q4=C(2), Q5=B(1), Q6=A(0), Q7=C(2), Q8=D(3)
+const correctAnswers = [3, 1, 2, 0, 0, 2, 1, 3];
+
+function render(){
+  const stored = JSON.parse(sessionStorage.getItem('talkPractice12Answers')||'null');
+  let correct = 0, answered = 0;
+  if(stored && Array.isArray(stored)){
+    for(let i=0;i<totalQ;i++){
+      const userAns = stored[i];
+      const isCorrect = userAns === correctAnswers[i];
+      const isSkip = userAns === null || userAns === undefined;
+      if(!isSkip) answered++;
+      if(isCorrect) correct++;
+      const icon = document.getElementById('q'+(i+1)+'icon');
+      const user = document.getElementById('q'+(i+1)+'user');
+      if(isSkip){ icon.className='q-num skip'; user.className='q-user is-skip'; user.textContent=__i18n('⏱️ 未回答（タイムアウト）','⏱️ Not answered (timeout)'); }
+      else if(isCorrect){ icon.className='q-num correct'; user.className='q-user is-correct'; user.textContent=__i18n('✅ 正解！ あなたの回答: (','✅ Correct! Your answer: (')+labels[userAns]+')'; }
+      else { icon.className='q-num wrong'; user.className='q-user is-wrong'; user.textContent=__i18n('❌ あなたの回答: (','❌ Your answer: (')+labels[userAns]+__i18n(') → 正解: (',') → Correct: (')+labels[correctAnswers[i]]+')'; }
+    }
+    document.getElementById('scoreBig').textContent = correct + ' / ' + totalQ;
+    document.getElementById('scoreBar').style.width = (correct/totalQ*100)+'%';
+    const pct = Math.round(correct/totalQ*100);
+    var __lang=(localStorage.getItem('tck_lang')||'jp');
+    var msgJp = pct >= 75 ? '素晴らしい！🎉' : pct >= 50 ? 'いい調子！' : '復習して次に活かそう💪';
+    var msgEn = pct >= 75 ? 'Excellent! 🎉' : pct >= 50 ? 'Good pace!' : 'Review and use it next time 💪';
+    let msg = __lang==='en' ? msgEn : msgJp;
+    var __pctLabel = __lang==='en' ? '% correct — ' : '% 正答率 — ';
+    document.getElementById('scoreMsg').textContent = pct + __pctLabel + msg;
+  } else {
+    document.getElementById('scoreBig').textContent = '— / ' + totalQ;
+    document.getElementById('scoreMsg').innerHTML = '<span class="jp">問題を先に解いてからこのページを見ると、スコアが表示されます</span>'+'<span class="en">Complete the practice first to see your score.</span>';
+    for(let i=1;i<=totalQ;i++) document.getElementById('q'+i+'user').style.display='none';
+  }
+}
+render();
+</script>
+
+<script>
+(function(){
+  var stored=localStorage.getItem('tck_lang')||'jp';
+  setLang(stored);
+  document.querySelectorAll('[data-lang-btn]').forEach(function(b){b.addEventListener('click',function(){setLang(b.getAttribute('data-lang-btn'));});});
+  function setLang(l){document.body.setAttribute('data-lang',l);document.documentElement.setAttribute('lang',l==='jp'?'ja':'en');localStorage.setItem('tck_lang',l);document.querySelectorAll('[data-lang-btn]').forEach(function(b){b.classList.toggle('active',b.getAttribute('data-lang-btn')===l);});}
+})();
+</script>
+
+<script defer src="../../js/tm-footer.js?v=20261231"></script>
+</body>
+</html>

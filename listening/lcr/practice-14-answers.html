@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- Favicon -->
+<link rel="icon" type="image/png" sizes="32x32" href="../../assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="../../assets/favicon-16.png">
+<link rel="shortcut icon" href="../../assets/favicon.ico">
+<link rel="apple-touch-icon" sizes="180x180" href="../../assets/favicon-180.png">
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="LCR Practice 14 — 解答解説">
+<meta property="og:description" content="TCK Reps — task-by-task TOEFL iBT® practice.">
+<meta property="og:image" content="https://apps.tckworkshop.co.jp/toefl-task-training/assets/ogp-card.jpg">
+<meta property="og:site_name" content="TCK Workshop">
+
+<title>LCR Practice 14 — 解答解説</title>
+<link rel="stylesheet" href="../../css/common.css?v=20261231">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;background:#f3faf9;color:#1f2d2b;line-height:1.7}
+
+.answers-header{background:#0a3d3d;color:#fff;padding:20px 28px;text-align:center}
+.answers-header h1{font-size:1.2em;font-weight:600;margin-bottom:4px}
+.answers-header p{font-size:.9em;color:rgba(255,255,255,.7)}
+
+.score-banner{background:#d6ebe6;border-bottom:1px solid #d6ebe6;padding:20px 28px;text-align:center}
+.score-big{font-size:2em;font-weight:800;color:#1f2d2b}
+.score-bar-wrap{width:200px;height:8px;background:#d6ebe6;border-radius:4px;margin:8px auto;overflow:hidden}
+.score-bar{height:100%;background:#48bb78;border-radius:4px;width:0%;transition:width .5s}
+.score-msg{font-size:.85em;color:#4f6f69;margin-top:4px}
+
+.answers-body{max-width:800px;margin:0 auto;padding:24px 20px 120px}
+
+/* TIPS */
+.tips-section{background:#fffaf0;border:1.5px solid #fbd38d;border-radius:12px;padding:20px 24px;margin-bottom:28px}
+.tips-title{font-size:1em;font-weight:700;color:#e8912d;margin-bottom:12px}
+.tip-card{display:flex;gap:12px;margin-bottom:14px}
+.tip-num{background:#e8912d;color:#fff;width:24px;height:24px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font-size:.75em;flex-shrink:0;font-weight:700}
+.tip-body{font-size:.88em;color:#4f6f69;line-height:1.6}
+.tip-body strong{color:#1f2d2b}
+
+/* Q CARD */
+.q-card{background:#fff;border:1px solid #d6ebe6;border-radius:12px;padding:0;margin-bottom:20px;overflow:hidden}
+.q-card-header{background:#f3faf9;padding:16px 20px;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #d6ebe6}
+.q-num{width:28px;height:28px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font-size:.8em;font-weight:700;color:#fff;background:#a0aec0}
+.q-num.correct{background:#48bb78}
+.q-num.wrong{background:#f56565}
+.q-num.skip{background:#d6ebe6;color:#4f6f69}
+.q-prompt{flex:1;margin-left:12px;font-size:.92em;font-weight:600;color:#1f2d2b}
+.q-badge{font-size:.7em;font-weight:700;padding:3px 10px;border-radius:12px;text-transform:uppercase;letter-spacing:.5px}
+.q-badge.detail{background:#d6ebe6;color:#3b82c8}
+.q-badge.inference{background:#f3f0fa;color:#7c5cbf}
+.q-card-body{padding:16px 20px}
+.q-user{font-size:.85em;padding:8px 12px;border-radius:8px;margin-bottom:12px}
+.q-user.is-correct{background:#f3faf9;color:#276749}
+.q-user.is-wrong{background:#FDF4F0;color:#c53030}
+.q-user.is-skip{background:#f3faf9;color:#4f6f69}
+
+.options-list{margin-bottom:16px}
+.opt-row{padding:8px 12px;border-radius:6px;font-size:.88em;margin-bottom:4px;display:flex;gap:8px}
+.opt-row.is-correct{background:#f3faf9;border:1px solid #9fbdb7;font-weight:600;color:#276749}
+.opt-row.is-wrong-selected{background:#FDF4F0;border:1px solid #F3DDD4;color:#c53030;text-decoration:line-through}
+.opt-label{font-weight:700;flex-shrink:0}
+
+.q-transcript{background:#f3faf9;border-radius:8px;padding:12px 16px;margin-bottom:12px;font-size:.85em}
+.q-transcript strong{color:#00796b}
+.q-explain{font-size:.85em;color:#4f6f69;line-height:1.65;margin-bottom:8px}
+.q-explain strong{color:#1f2d2b}
+.q-hint{font-size:.82em;color:#4f6f69;background:#f3faf9;padding:8px 12px;border-radius:6px;border-left:3px solid #e8912d}
+
+/* FOOTER */
+.nav-footer{position:fixed;bottom:0;left:0;right:0;background:#fff;border-top:1px solid #d6ebe6;padding:14px 24px;display:flex;justify-content:center;gap:12px;z-index:100}
+.btn-menu{display:inline-flex;align-items:center;gap:8px;padding:12px 32px;font-size:.95em;font-family:inherit;font-weight:600;border:none;border-radius:8px;cursor:pointer;color:#fff;background:#0a3d3d;transition:all .2s}
+.btn-menu:hover{background:#35433f}
+
+/* TCK top nav for answer pages (injected by rebrand script) */
+.top-nav{background:#f3faf9;border-bottom:1px solid #d6ebe6;padding:16px 28px;display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:50}
+.top-nav-left{display:flex;align-items:center;gap:14px}
+.logo-mark{display:inline-flex;align-items:center;gap:8px}
+.logo-dot{width:8px;height:8px;border-radius:50%;background:#00796b}
+.tn-logo{font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;font-size:.72em;font-weight:800;color:#00796b;letter-spacing:.14em;text-transform:uppercase}
+.tn-divider{width:1px;height:16px;background:#e3eceb}
+.tn-title{font-size:.88em;color:#4f6f69;font-weight:500}
+.top-nav-right{display:flex;align-items:center;gap:12px}
+.tck-lang-toggle{display:inline-flex;background:#fff;border:1px solid #d6ebe6;border-radius:999px;padding:3px;font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;font-size:.72em;font-weight:600}
+.tck-lang-toggle button{border:none;background:transparent;padding:5px 12px;border-radius:999px;cursor:pointer;color:#4f6f69;font-family:inherit;font-weight:inherit;letter-spacing:.04em}
+.tck-lang-toggle button.active{background:#00796b;color:#fff}
+.back-pill{display:inline-flex;align-items:center;gap:6px;padding:8px 16px;background:#fff;border:1.5px solid #00796b;border-radius:999px;font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;font-size:.8em;font-weight:600;color:#004d40;text-decoration:none;cursor:pointer;transition:all .15s}
+.back-pill:hover{background:#00796b;color:#fff}
+.page-head-answers{max-width:880px;margin:0 auto;padding:32px 28px 16px}
+.page-head-answers .kicker{font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;font-size:.72em;font-weight:700;color:#00796b;letter-spacing:.16em;text-transform:uppercase;margin-bottom:10px}
+.page-head-answers h1{font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;font-size:2.2em;font-weight:800;color:#0a3d3d;line-height:1.15;letter-spacing:-0.02em;margin-bottom:4px}
+.page-head-answers .sub{font-size:.95em;color:#4f6f69}
+.jp{font-family:Meiryo,Hiragino Sans,Yu Gothic,"Noto Sans JP",sans-serif}
+.en{font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;letter-spacing:-0.005em}
+body[data-lang="jp"] .en{display:none}
+body[data-lang="en"] .jp{display:none}
+
+</style>
+<!-- Start of HubSpot Embed Code --><script type="text/javascript" id="hs-script-loader" async defer src="//js-na2.hs-scripts.com/242729130.js"></script><!-- End of HubSpot Embed Code -->
+<link rel="stylesheet" href="../../css/reps-practice.css?v=20261231">
+</head>
+<body data-lang="jp">
+
+<div class="top-nav">
+  <div class="top-nav-left">
+    <img class="brand-logo" src="../../assets/tck-logo.png" alt="TCK Workshop" style="height:28px;width:auto;margin-right:12px"><div class="logo-mark"><span class="logo-dot"></span><span class="tn-logo">TCK Workshop</span></div>
+    <span class="tn-divider"></span>
+    <span class="tn-title jp">解答・解説</span><span class="tn-title en">Answers &amp; Explanations</span>
+  </div>
+  <div class="top-nav-right">
+    <div class="tck-lang-toggle">
+      <button type="button" data-lang-btn="jp" class="active">日本語</button>
+      <button type="button" data-lang-btn="en">EN</button>
+    </div>
+    <a class="back-pill" href="../menu.html"><span>←</span><span class="jp">メニュー</span><span class="en">Menu</span></a>
+  </div>
+</div>
+<div class="page-head-answers">
+  <div class="kicker">Listen and Choose a Response · Practice 14</div>
+  <h1>Answers</h1>
+  <p class="sub"><span class="jp">正解と解説、戦略 Tips。</span><span class="en">Answer key, explanations, and strategy tips.</span></p>
+</div>
+
+<div class="score-banner">
+  <div class="score-big" id="scoreBig">&#8212; / 8</div>
+  <div class="score-bar-wrap"><div class="score-bar" id="scoreBar"></div></div>
+  <div class="score-msg" id="scoreMsg"><span class="jp">&#21839;&#38988;&#12434;&#20808;&#12395;&#35299;&#12356;&#12390;&#12363;&#12425;&#12371;&#12398;&#12506;&#12540;&#12472;&#12434;&#35211;&#12427;&#12392;&#12289;&#12473;&#12467;&#12450;&#12364;&#34920;&#31034;&#12373;&#12428;&#12414;&#12377;</span><span class="en">Solve the practice first, then return here to see your score.</span></div>
+</div>
+
+<div class="answers-body">
+
+  <div class="tips-section">
+    <div class="tips-title"><span class="jp">&#128161; LCR &#25915;&#30053;&#12398;&#12467;&#12484;</span><span class="en">&#128161; LCR strategy tips</span></div>
+    <div class="tip-card"><span class="tip-num">1</span><div class="tip-body"><span class="jp"><strong>&#26368;&#21021;&#12398;2&#35486;&#12395;&#20840;&#38598;&#20013;</strong> &#8212; Where can &#8594; &#22580;&#25152;&#12398;&#24773;&#22577;&#12289;Do you know &#8594; &#20855;&#20307;&#30340;&#12394;&#24773;&#22577;&#25552;&#20379;&#12289;Is... &#8594; Yes/No+&#35036;&#36275;</span><span class="en"><strong>Focus on the first 2 words</strong> &#8212; Where / Do you know / Can I &#8594; instantly identify the question type</span></div></div>
+    <div class="tip-card"><span class="tip-num">2</span><div class="tip-body"><span class="jp"><strong>&#12300;&#20250;&#35441;&#12434;&#21069;&#12395;&#36914;&#12417;&#12427;&#24540;&#31572;&#12301;&#12364;&#27491;&#35299;</strong> &#8212; &#36074;&#21839;&#12398;&#21336;&#35486;&#12364;&#21547;&#12414;&#12428;&#12390;&#12356;&#12390;&#12418;&#12289;&#20250;&#35441;&#12364;&#27490;&#12414;&#12427;&#36984;&#25246;&#32930;&#12399;&#19981;&#27491;&#35299;</span><span class="en"><strong>Procedure questions need steps</strong> &#8212; not just where, but how to do it</span></div></div>
+    <div class="tip-card"><span class="tip-num">3</span><div class="tip-body"><span class="jp"><strong>&#19981;&#28288;&#12539;&#22256;&#12426;&#20107;&#12395;&#12399;&#35299;&#27770;&#31574;</strong> &#8212; &#21839;&#38988;&#12434;&#36848;&#12409;&#12390;&#12356;&#12427;&#30456;&#25163;&#12395;&#12399;&#12450;&#12489;&#12496;&#12452;&#12473;&#12420;&#25552;&#26696;&#12364;&#33258;&#28982;&#12394;&#24540;&#31572;</span><span class="en"><strong>Trouble talk → practical fix</strong> &#8212; an empathetic option without a fix is weak</span></div></div>
+    <div class="tip-card"><span class="tip-num">4</span><div class="tip-body"><span class="jp"><strong>&#19968;&#33324;&#35542;&#12399;&#19981;&#27491;&#35299;&#12398;&#12469;&#12452;&#12531;</strong> &#8212; &#20855;&#20307;&#30340;&#12394;&#29366;&#27841;&#12395;&#19968;&#33324;&#30340;&#12394;&#35500;&#26126;&#12391;&#36820;&#12377;&#36984;&#25246;&#32930;&#12399;&#36991;&#12369;&#12427;</span><span class="en"><strong>Watch deadline/condition questions</strong> &#8212; clear yes/no + the exact deadline/condition is the strongest reply</span></div></div>
+  </div>
+
+  <div id="qSection"></div>
+
+</div>
+
+<div class="nav-footer">
+  <button class="btn-menu" onclick="location.href='practice-14.html'"><span class="jp">&#8592; &#12418;&#12358;&#19968;&#24230;&#35299;&#12367;</span><span class="en">&#8592; Try again</span></button>
+  <button class="btn-menu" onclick="location.href='../menu.html'" style="background:#0a3d3d"><span class="jp">&#128203; &#12513;&#12491;&#12517;&#12540;&#12395;&#25147;&#12427;</span><span class="en">&#128203; Back to menu</span></button>
+</div>
+
+<script src="../../js/auth.js?v=20261231"></script>
+<script>
+const QS = [
+  {
+    "q": "The printer on this floor is jammed again, and my report's due in ten minutes.",
+    "type": "detail",
+    "opts": [
+      "Sure, you can print it next week.",
+      "I'd rather have strawberry jam, please.",
+      "The one by the elevator's usually free.",
+      "It's due by the end of the month."
+    ],
+    "correct": 2,
+    "explain": "「この階のプリンターがまた紙詰まりで、レポートの締め切りは10分後」という困りごとに、エレベーターのそばの1台なら空いていると教えている (C) が正解。one は printer を指す。",
+    "hint": "困りごとの報告 → 代わりの案。時間の条件を聞き落とさないこと。(A) は「来週」では10分後の締め切りに間に合わない。(D) は「月末が締め切り」で、相手の話と矛盾する。(B) は jam（紙詰まり）を食べるジャムの意味で使ったひっかけ。",
+    "explain_en": "The printer is stuck and the report is due in ten minutes. (C) offers another printer, the one by the elevator. 'One' means 'printer'.",
+    "hint_en": "A problem → another option. Do not miss the time limit. (A) suggests next week, which is too late. (D) contradicts the speaker, whose report is due in ten minutes. (B) uses 'jam' for the sweet spread."
+  },
+  {
+    "q": "When do you need that ladder back? I could drop it off tonight.",
+    "type": "detail",
+    "opts": [
+      "Hang on to it. We've finished painting.",
+      "About three meters when it's fully extended.",
+      "Tonight works. I'll bring it over to you.",
+      "I needed it to reach the kitchen ceiling."
+    ],
+    "correct": 0,
+    "explain": "はしごをいつ返せばよいかという質問に、日付は言わず「そのまま持っていて。もう塗り終わったから」と答えている (A) が正解。急いで返さなくてよい、という意味。",
+    "hint": "hang on to 〜 は「〜を手元に持っておく」。(C) が一番の罠。Tonight works までは合うが、はしごを持っているのは質問した人なので、「私が持っていく」では運ぶ人が逆になる。(B) は長さ、(D) は使った目的の答えで、いつ返すかが分からない。",
+    "explain_en": "Asked when to return the ladder, the speaker in (A) gives no date but tells the other person to keep it, because the painting is done. There is no hurry.",
+    "hint_en": "'Hang on to something' means 'keep it'. (C) is the strongest trap: 'Tonight works' fits, but the person asking has the ladder, so 'I'll bring it over to you' has the wrong person carrying it. (B) gives the length, and (D) says why it was needed, not when."
+  },
+  {
+    "q": "We're still two people short for Thursday's bake sale, and nobody's answering my messages.",
+    "type": "inference",
+    "opts": [
+      "Thanks, two dozen cookies would be plenty.",
+      "I could step in, provided it's after two.",
+      "Yes, it went better than last Thursday's.",
+      "She's too short to reach the top shelf."
+    ],
+    "correct": 1,
+    "explain": "「まだ2人足りないのに、誰も返事をくれない」という話は、手伝ってほしいという合図。「2時より後なら代わりに入れる」と条件をつけて引き受けている (B) が正解。",
+    "hint": "two people short は「2人足りない」、step in は「代わりに入る」、provided は「〜という条件で」。(A) はクッキーを持ってくると言われたときの返事。(C) は、これから行われるバザーを終わったことのように話している。(D) は short を「背が低い」の意味で使ったひっかけ。",
+    "explain_en": "Saying that two helpers are missing and nobody replies is an indirect request. (B) agrees to help on one condition: only after two.",
+    "hint_en": "'Two people short' = 'two people are missing'; 'step in' = 'take someone's place'; 'provided' = 'if'. (A) would answer an offer of cookies. (C) treats the sale as finished, but it has not happened yet. (D) uses 'short' for a person's height."
+  },
+  {
+    "q": "I knocked coffee all over my biology notes, and the exam's the day after tomorrow.",
+    "type": "inference",
+    "opts": [
+      "I'd love one. Black, no sugar, please.",
+      "Good thing the exam's already over.",
+      "You really should've taken some notes.",
+      "Oh no! You're welcome to copy mine."
+    ],
+    "correct": 3,
+    "explain": "ノートにコーヒーをこぼし、試験はあさって。「それは大変！」と気持ちを寄せ、自分のノートを写してよいと言っている (D) が正解。mine は my notes のこと。",
+    "hint": "悪い知らせ → 共感 ＋ 助け。(B) は「試験がもう終わっていてよかった」で、あさって試験があるという話と矛盾する。(C) は「ノートを取るべきだった」だが、相手はノートを取っていた。(A) はコーヒーをすすめられたときの返事。",
+    "explain_en": "The speaker's notes are covered in coffee, and the exam is in two days. (D) shows sympathy and offers the listener's own notes. 'Mine' means 'my notes'.",
+    "hint_en": "Bad news → sympathy and help. (B) says that the exam is over, but it is still two days away. (C) says that the speaker should have taken notes, but the speaker did take them. (A) answers an offer of coffee."
+  },
+  {
+    "q": "Could you give me a hand opening this window? It must be stuck again.",
+    "type": "inference",
+    "opts": [
+      "Actually, that one's sealed shut until spring.",
+      "Sure, I'll shut it. It's freezing.",
+      "Thanks, but I can open it myself.",
+      "The shop window? It's being redecorated."
+    ],
+    "correct": 0,
+    "explain": "「また引っかかっているに違いない」という相手の考えを、Actually で直している (A) が正解。わざと春までふさいであるので、手伝っても開かないという意味。",
+    "hint": "give me a hand は「手伝う」。頼みごとへの返事は「はい・いいえ」だけではなく、前提の間違いを直すこともある。(B) は Sure で始まるが、開けたい人に「閉める」と言っている。(C) は手伝いを申し出られた人の返事で、立場が逆。(D) は店のショーウィンドーの話。",
+    "explain_en": "The speaker thinks the window is stuck, and (A) corrects this with 'Actually': it was closed up on purpose until spring, so help would make no difference.",
+    "hint_en": "'Give me a hand' = 'help me'. A reply can correct a wrong idea behind a request. (B) starts with 'Sure' but offers to shut the window, not open it. (C) is what someone says when help is offered, so the roles are reversed. (D) is about a shop's display window."
+  },
+  {
+    "q": "Weren't you supposed to be running the chess club this afternoon?",
+    "type": "inference",
+    "opts": [
+      "He won both of his matches, actually.",
+      "Sure, I'd be happy to teach you.",
+      "I suppose she's running a little late.",
+      "Don't tell me that was today!"
+    ],
+    "correct": 3,
+    "explain": "「今日の午後、チェスクラブを担当するはずだったのでは？」と言われて、「まさか今日だったなんて！」と、忘れていたことに気づいた (D) が正解。",
+    "hint": "Weren't you supposed to 〜? は「〜するはずだったのでは？」。Don't tell me 〜! は「まさか〜じゃないよね」という驚きの決まり文句で、「言わないで」という意味ではない。(A) は別の人の試合の結果、(B) は教えてほしいと頼まれたときの返事。(C) は suppose と running をくり返しているが、she が誰か分からず、話し手自身のことに答えていない。",
+    "explain_en": "Reminded about the chess club, the speaker in (D) suddenly realizes that it was today. The exclamation shows that they had forgotten.",
+    "hint_en": "'Weren't you supposed to ...?' points out something the person should have done. 'Don't tell me ...!' expresses alarm; it does not mean 'keep quiet'. (A) reports another person's results, and (B) answers a request for lessons. (C) repeats 'suppose' and 'running', but it is about 'she', not about the person being asked."
+  },
+  {
+    "q": "You'd think they could keep this lecture hall warmer in January, wouldn't you?",
+    "type": "inference",
+    "opts": [
+      "Not really, I thought she explained it clearly.",
+      "I kept my gloves on all through yesterday's class.",
+      "I know, I could hardly breathe in that heat.",
+      "January's fine with me, if the room's free."
+    ],
+    "correct": 1,
+    "explain": "「1月くらい、この教室をもっと暖かくしてくれてもいいのに」という不満に、「昨日は授業の間ずっと手袋をしていた」と自分の体験で同意している (B) が正解。",
+    "hint": "You'd think they could 〜 は「〜してくれてもよさそうなのに（してくれない）」という不満。Yes / No の代わりに体験で答えている。(C) は I know と同意しているが、「暑くて息ができない」では逆の話になる。(A) は講義の内容の感想。(D) は January と room をくり返しているが、日程を相談されたときの返事。",
+    "explain_en": "The speaker complains that the room is cold, and (B) agrees by describing an experience: wearing gloves for the whole class.",
+    "hint_en": "'You'd think they could ...' is a complaint: they should do it, but they do not. The answer is a story, not 'yes'. (C) begins with 'I know' but then complains about heat, the opposite problem. (A) judges the lecture, not the room. (D) repeats 'January' and mentions a room, but it answers a question about scheduling."
+  },
+  {
+    "q": "So we can count on you for the solo at tomorrow's rehearsal, right?",
+    "type": "inference",
+    "opts": [
+      "Right, you'll be wonderful. Don't be nervous.",
+      "I counted about thirty singers last time.",
+      "I can barely talk, let alone sing.",
+      "It went beautifully. Thanks for asking."
+    ],
+    "correct": 2,
+    "explain": "「明日の練習で独唱をお願いできるよね」と確かめられて、「話すのもやっとで、歌うなんてとても」と答えている (C) が正解。No とは言わずに断っている。",
+    "hint": "count on 〜 は「〜を当てにする」。A, let alone B は「A もできないのに、B はなおさら無理」。(A) は Right で始まるが、独唱するのは質問された本人なので、相手を励ますのは逆。(D) は終わった発表の感想で、練習は明日。(B) は count を「数える」の意味で使ったひっかけ。",
+    "explain_en": "Asked to confirm the solo, the speaker in (C) explains that even talking is difficult. This is a polite way of saying that singing is impossible.",
+    "hint_en": "'Count on' = 'depend on'. 'I can barely A, let alone B' means that A is hard and B is out of the question. (A) starts with 'Right' but encourages the wrong person, because the listener is the soloist. (D) describes a past performance, but the rehearsal is tomorrow. (B) uses 'count' in the sense of numbers."
+  }
+];
+
+const labels = ['A','B','C','D'];
+
+function render(){
+  const stored = JSON.parse(sessionStorage.getItem('lcrAnswers')||'{}');
+  const hasRecord = Object.keys(stored).length > 0;
+  let correct = 0, answered = 0;
+  for(let i=1;i<=8;i++){
+    if(stored['q'+i]){
+      answered++;
+      if(stored['q'+i].isCorrect) correct++;
+    }
+  }
+  if(answered > 0){
+    document.getElementById('scoreBig').textContent = correct + ' / 8';
+    document.getElementById('scoreBar').style.width = (correct/8*100)+'%';
+    const pct = Math.round(correct/8*100);
+    var __lang = (localStorage.getItem('tck_lang')||'jp');
+    var msgJp = pct >= 80 ? '\u7d20\u6674\u3089\u3057\u3044\uff01\ud83c\udf89' : pct >= 50 ? '\u3044\u3044\u8abf\u5b50\uff01\u3082\u3046\u5c11\u3057\uff01' : '\u5fa9\u7fd2\u3057\u3066\u6b21\u306b\u6d3b\u304b\u305d\u3046\ud83d\udcaa';
+    var msgEn = pct >= 80 ? 'Excellent! \ud83c\udf89' : pct >= 50 ? 'Good pace! Keep going!' : 'Review and use it next time \ud83d\udcaa';
+    let msg = __lang === 'en' ? msgEn : msgJp;
+    var pctLabel = __lang === 'en' ? '% correct \u2014 ' : '% \u6b63\u7b54\u7387 \u2014 ';
+    document.getElementById('scoreMsg').textContent = pct + pctLabel + msg;
+  }
+
+  const section = document.getElementById('qSection');
+  let html = '';
+  QS.forEach((q, i) => {
+    const qNum = i + 1;
+    const userData = stored['q'+qNum];
+    const userSelected = userData ? userData.selected : null;
+    const userIdx = userSelected ? labels.indexOf(userSelected) : -1;
+    const isCorrect = userData ? userData.isCorrect : false;
+    const isSkip = !userData;
+
+    const numClass = isSkip ? 'skip' : (isCorrect ? 'correct' : 'wrong');
+    const typeBadge = q.type === 'inference' ? '<span class="q-badge inference">Inference</span>' : '<span class="q-badge detail">Detail</span>';
+
+    let userLine = '';
+    if(isSkip){
+      userLine = hasRecord ? '<div class="q-user is-skip">'+
+        '<span class="jp">\u23f1\ufe0f \u672a\u56de\u7b54\uff08\u30bf\u30a4\u30e0\u30a2\u30a6\u30c8\uff09</span>'+
+        '<span class="en">\u23f1\ufe0f Not answered (timeout)</span>'+
+        '</div>' : '<div class="q-user is-skip">'+
+        '<span class="jp">この端末に回答記録が見つかりません（過去の記録がある場合は自動で復元されます）</span>'+
+        '<span class="en">No answer record on this device (past attempts are restored automatically)</span>'+
+        '</div>';
+    } else if(isCorrect){
+      userLine = '<div class="q-user is-correct">'+
+        '<span class="jp">\u2705 \u6b63\u89e3\uff01 \u3042\u306a\u305f\u306e\u56de\u7b54: ('+userSelected+')</span>'+
+        '<span class="en">\u2705 Correct! Your answer: ('+userSelected+')</span>'+
+        '</div>';
+    } else {
+      userLine = '<div class="q-user is-wrong">'+
+        '<span class="jp">\u274c \u3042\u306a\u305f\u306e\u56de\u7b54: ('+userSelected+') \u2192 \u6b63\u89e3: ('+labels[q.correct]+')</span>'+
+        '<span class="en">\u274c Your answer: ('+userSelected+') \u2192 Correct: ('+labels[q.correct]+')</span>'+
+        '</div>';
+    }
+
+    let optsHtml = '';
+    q.opts.forEach((opt, oi) => {
+      let cls = '';
+      if(oi === q.correct) cls = ' is-correct';
+      else if(oi === userIdx && !isCorrect) cls = ' is-wrong-selected';
+      optsHtml += '<div class="opt-row'+cls+'"><span class="opt-label">('+labels[oi]+')</span> '+opt+'</div>';
+    });
+
+    html += '<div class="q-card">' +
+      '<div class="q-card-header"><div class="q-num '+numClass+'">'+qNum+'</div>' +
+      '<div class="q-prompt">'+q.q+'</div>'+typeBadge+'</div>' +
+      '<div class="q-card-body">' +
+      userLine +
+      '<div class="options-list">'+optsHtml+'</div>' +
+      '<div class="q-explain">'+
+        '<span class="jp"><strong>\u89e3\u8aac\uff1a</strong> '+q.explain+'</span>'+
+        '<span class="en"><strong>Explanation:</strong> '+q.explain_en+'</span>'+
+        '</div>' +
+      '<div class="q-hint">'+
+        '<span class="jp">\ud83d\udd11 '+q.hint+'</span>'+
+        '<span class="en">\ud83d\udd11 '+q.hint_en+'</span>'+
+        '</div>' +
+      '</div></div>';
+  });
+  section.innerHTML = html;
+}
+render();
+
+if(typeof Auth !== 'undefined'){ Auth.require(); }
+</script>
+
+<script>
+(function(){
+  var stored=localStorage.getItem('tck_lang')||'jp';
+  setLang(stored);
+  document.querySelectorAll('[data-lang-btn]').forEach(function(b){b.addEventListener('click',function(){setLang(b.getAttribute('data-lang-btn'));});});
+  function setLang(l){document.body.setAttribute('data-lang',l);document.documentElement.setAttribute('lang',l==='jp'?'ja':'en');localStorage.setItem('tck_lang',l);document.querySelectorAll('[data-lang-btn]').forEach(function(b){b.classList.toggle('active',b.getAttribute('data-lang-btn')===l);});}
+})();
+</script>
+<script defer src="../../js/tm-footer.js?v=20261231"></script>
+</body>
+</html>

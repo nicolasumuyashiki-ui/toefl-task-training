@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- Favicon -->
+<link rel="icon" type="image/png" sizes="32x32" href="../../assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="../../assets/favicon-16.png">
+<link rel="shortcut icon" href="../../assets/favicon.ico">
+<link rel="apple-touch-icon" sizes="180x180" href="../../assets/favicon-180.png">
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="TOEFL iBT® - Academic Passage: Practice 18 — Answers &amp; Explanations">
+<meta property="og:description" content="TCK Reps — task-by-task TOEFL iBT® practice.">
+<meta property="og:image" content="https://apps.tckworkshop.co.jp/toefl-task-training/assets/ogp-card.jpg">
+<meta property="og:site_name" content="TCK Workshop">
+
+<title>TOEFL iBT® - Academic Passage: Practice 18 — Answers &amp; Explanations</title>
+<link rel="stylesheet" href="../../css/common.css?v=20261231">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;background:#f3faf9;min-height:100vh;color:#1f2d2b;line-height:1.7}
+.answers-header{background:#0a3d3d;color:#fff;padding:20px 28px;text-align:center}
+.answers-header h1{font-size:1.2em;font-weight:600;margin-bottom:4px}
+.answers-header p{font-size:.9em;color:rgba(255,255,255,.7)}
+.score-banner{background:#d6ebe6;border-bottom:1px solid #d6ebe6;padding:20px 28px;text-align:center}
+.score-big{font-size:2.2em;font-weight:700;color:#00796b}
+.score-label{font-size:.9em;color:#4f6f69;margin-top:4px}
+.answers-body{max-width:780px;margin:0 auto;padding:28px 20px 100px}
+.passage-block{margin-bottom:36px}
+.passage-title-bar{font-size:1.05em;font-weight:700;color:#1f2d2b;padding:12px 0;border-bottom:2px solid #d6ebe6;margin-bottom:20px}
+.passage-type-badge{display:inline-block;background:#0a3d3d;color:#fff;font-size:.75em;font-weight:600;padding:3px 10px;border-radius:10px;margin-left:8px;vertical-align:middle}
+.q-card{background:#fff;border:1px solid #d6ebe6;border-radius:10px;padding:20px;margin-bottom:16px;box-shadow:0 1px 3px rgba(0,0,0,.04)}
+.q-card.correct{border-left:4px solid #48bb78}
+.q-card.incorrect{border-left:4px solid #B85C3C}
+.q-num{font-weight:700;color:#00796b;margin-bottom:8px;font-size:.95em}
+.q-text{font-weight:600;margin-bottom:14px;font-size:.93em;line-height:1.6}
+.answer-row{display:flex;gap:16px;margin-bottom:10px;font-size:.9em;flex-wrap:wrap}
+.answer-tag{padding:4px 12px;border-radius:6px;font-weight:600;font-size:.85em}
+.tag-correct{background:#9fbdb7;color:#276749}
+.tag-yours{background:#F3DDD4;color:#8A3E24}
+.tag-yours.match{background:#9fbdb7;color:#276749}
+.explanation{background:#f3faf9;border-radius:8px;padding:14px 16px;margin-top:12px;font-size:.88em;line-height:1.65;color:#4f6f69}
+.explanation strong{color:#1f2d2b}
+.option-review{font-size:.88em;padding:6px 0;color:#4f6f69;display:flex;gap:8px}
+.option-review .label{font-weight:600;min-width:22px;color:#4f6f69}
+.option-review.is-correct .label{color:#276749}
+.option-review.is-correct{color:#276749;font-weight:500}
+.option-review.is-wrong-pick{color:#B85C3C;text-decoration:line-through;opacity:.7}
+
+/* TIPS */
+.tips-section{margin-top:8px;margin-bottom:36px}
+.tips-title{font-size:1.1em;font-weight:700;color:#1f2d2b;padding:14px 0;border-bottom:2px solid #d6ebe6;margin-bottom:20px}
+.tip-card{background:#fff;border:1px solid #d6ebe6;border-radius:10px;padding:20px;margin-bottom:14px;box-shadow:0 1px 3px rgba(0,0,0,.04)}
+.tip-card-title{font-weight:700;font-size:.95em;margin-bottom:10px;display:flex;align-items:center;gap:8px}
+.tip-num{background:#0a3d3d;color:#fff;width:24px;height:24px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font-size:.75em;flex-shrink:0}
+.tip-card-body{font-size:.88em;line-height:1.65;color:#4f6f69}
+.tip-card-body strong{color:#1f2d2b}
+.tip-card-body code{background:#d6ebe6;padding:2px 6px;border-radius:3px;font-size:.9em;color:#00796b}
+.tip-example{background:#fffff0;border:1px solid #f3d98a;border-radius:6px;padding:10px 14px;margin-top:10px;font-size:.85em;color:#5c4400;line-height:1.5}
+.tip-warn{background:#FDF4F0;border:1px solid #feb2b2;border-radius:6px;padding:10px 14px;margin-top:10px;font-size:.85em;color:#8A3E24;line-height:1.5}
+.paraphrase-box{background:#f3faf9;border:1px solid #9ae6b4;border-radius:6px;padding:10px 14px;margin-top:10px;font-size:.85em;color:#276749;line-height:1.5}
+
+.nav-footer{position:fixed;bottom:0;left:0;right:0;background:#fff;border-top:1px solid #d6ebe6;padding:14px 24px;display:flex;justify-content:center;gap:12px;z-index:100}
+.btn-menu{display:inline-flex;align-items:center;gap:8px;padding:12px 32px;font-size:.95em;font-family:inherit;font-weight:600;border:none;border-radius:8px;cursor:pointer;color:#fff;background:#0a3d3d;transition:all .2s}
+.btn-menu:hover{background:#35433f}
+
+/* TCK top nav for answer pages (injected by rebrand script) */
+.top-nav{background:#f3faf9;border-bottom:1px solid #d6ebe6;padding:16px 28px;display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:50}
+.top-nav-left{display:flex;align-items:center;gap:14px}
+.logo-mark{display:inline-flex;align-items:center;gap:8px}
+.logo-dot{width:8px;height:8px;border-radius:50%;background:#00796b}
+.tn-logo{font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;font-size:.72em;font-weight:800;color:#00796b;letter-spacing:.14em;text-transform:uppercase}
+.tn-divider{width:1px;height:16px;background:#e3eceb}
+.tn-title{font-size:.88em;color:#4f6f69;font-weight:500}
+.top-nav-right{display:flex;align-items:center;gap:12px}
+.tck-lang-toggle{display:inline-flex;background:#fff;border:1px solid #d6ebe6;border-radius:999px;padding:3px;font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;font-size:.72em;font-weight:600}
+.tck-lang-toggle button{border:none;background:transparent;padding:5px 12px;border-radius:999px;cursor:pointer;color:#4f6f69;font-family:inherit;font-weight:inherit;letter-spacing:.04em}
+.tck-lang-toggle button.active{background:#00796b;color:#fff}
+.back-pill{display:inline-flex;align-items:center;gap:6px;padding:8px 16px;background:#fff;border:1.5px solid #00796b;border-radius:999px;font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;font-size:.8em;font-weight:600;color:#004d40;text-decoration:none;cursor:pointer;transition:all .15s}
+.back-pill:hover{background:#00796b;color:#fff}
+.page-head-answers{max-width:880px;margin:0 auto;padding:32px 28px 16px}
+.page-head-answers .kicker{font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;font-size:.72em;font-weight:700;color:#00796b;letter-spacing:.16em;text-transform:uppercase;margin-bottom:10px}
+.page-head-answers h1{font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;font-size:2.2em;font-weight:800;color:#0a3d3d;line-height:1.15;letter-spacing:-0.02em;margin-bottom:4px}
+.page-head-answers .sub{font-size:.95em;color:#4f6f69}
+.jp{font-family:Meiryo,Hiragino Sans,Yu Gothic,"Noto Sans JP",sans-serif}
+.en{font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;letter-spacing:-0.005em}
+body[data-lang="jp"] .en{display:none}
+body[data-lang="en"] .jp{display:none}
+
+</style>
+<!-- Start of HubSpot Embed Code --><script type="text/javascript" id="hs-script-loader" async defer src="//js-na2.hs-scripts.com/242729130.js"></script><!-- End of HubSpot Embed Code -->
+<link rel="stylesheet" href="../../css/reps-practice.css?v=20261231">
+</head>
+<body data-lang="jp">
+
+<div class="top-nav">
+  <div class="top-nav-left">
+    <img class="brand-logo" src="../../assets/tck-logo.png" alt="TCK Workshop" style="height:28px;width:auto;margin-right:12px"><div class="logo-mark"><span class="logo-dot"></span><span class="tn-logo">TCK Workshop</span></div>
+    <span class="tn-divider"></span>
+    <span class="tn-title jp">解答・解説</span><span class="tn-title en">Answers &amp; Explanations</span>
+  </div>
+  <div class="top-nav-right">
+    <div class="tck-lang-toggle">
+      <button type="button" data-lang-btn="jp" class="active">日本語</button>
+      <button type="button" data-lang-btn="en">EN</button>
+    </div>
+    <a class="back-pill" href="../menu.html"><span>←</span><span class="jp">メニュー</span><span class="en">Menu</span></a>
+  </div>
+</div>
+<div class="page-head-answers">
+  <div class="kicker">Read an Academic Passage · Practice 18</div>
+  <h1>Answers</h1>
+  <p class="sub"><span class="jp">正解と解説、戦略 Tips。</span><span class="en">Answer key, explanations, and strategy tips.</span></p>
+</div>
+
+<div class="score-banner">
+  <div class="score-big" id="scoreDisplay">&ndash;/10</div>
+  <div class="score-label"><span class="jp">あなたのスコア (Q1〜Q10)</span><span class="en">Your Score (Q1&ndash;Q10)</span></div>
+</div>
+
+<div class="answers-body">
+
+  <!-- TIPS -->
+  <div class="tips-section">
+    <div class="tips-title"><span class="jp">Academic Reading 攻略 Tips</span><span class="en">Academic Reading Strategy Tips</span></div>
+
+    <div class="tip-card">
+      <div class="tip-card-title"><span class="tip-num">1</span> <span class="jp">主張は「評価の語」が集まる文で読み取る</span><span class="en">Find the argument where the author makes judgments</span></div>
+      <div class="tip-card-body">
+        <span class="jp">難しめの文章では、筆者は事実の後で評価をする。<strong>appears to / told a different story / risk confusing / overlooked</strong> のような語が出た文を合わせると、主張が見える。</span><span class="en">In harder passages, the author judges the facts. Put together the sentences with words such as <strong>appears to, told a different story, risk confusing, overlooked</strong>, and the argument appears.</span>
+        <div class="tip-example"><span class="jp"><strong>Q1:</strong> 最後の「exclusion can persist through inconvenience」が全体の結論。制度ではなく、実際の壁の話だと分かる。</span><span class="en"><strong>Q1:</strong> The final idea, "exclusion can persist through inconvenience," is the conclusion of the whole passage: it is about practical barriers, not official policy.</span></div>
+      </div>
+    </div>
+
+    <div class="tip-card">
+      <div class="tip-card-title"><span class="tip-num">2</span> <span class="jp">段落の関係は「何の壁か」のように1語で比べる</span><span class="en">Compare paragraphs by naming each one's topic</span></div>
+      <div class="tip-card-body">
+        <span class="jp">段落どうしの関係を問う設問では、<strong>各段落の中心を短い名詞で言い表して</strong>から並べる。反対の内容なのか、別の種類の話なのかを区別しよう。</span><span class="en">For questions about how paragraphs relate, <strong>name the center of each paragraph in a few words</strong> first. Then decide: is the second one the opposite, or simply another kind?</span>
+        <div class="tip-example"><span class="jp"><strong>Q5:</strong> 第2段落＝手続きの壁、第3段落＝開館時間の壁。手続きの「その後」を語っているのではなく、別の壁を加えている。</span><span class="en"><strong>Q5:</strong> Paragraph 2 = rules for entry; paragraph 3 = opening hours. The second does not tell you what happened to the rules; it adds another barrier.</span></div>
+      </div>
+    </div>
+
+    <div class="tip-card">
+      <div class="tip-card-title"><span class="tip-num">3</span> <span class="jp">in other words の文は、何と何をまとめているかを調べる</span><span class="en">"In other words": find the ideas that the sentence sums up</span></div>
+      <div class="tip-card-body">
+        <span class="jp"><strong>in other words</strong> はまとめの合図。as much on A as on B のように2つの内容を並べていたら、<strong>A と B が両方とも前に出ている位置</strong>だけが残る。</span><span class="en"><strong>"In other words"</strong> signals a summary. If it joins two ideas ("as much on X as on Y"), <strong>both X and Y must already have appeared</strong> before that position.</span>
+        <div class="tip-example"><span class="jp"><strong>Q8:</strong> sturdy construction は文2と文3（脂質と結合）、continual repair of this kind は文4の「refold whatever has come apart」。両方がそろうのは文4の後だけ。</span><span class="en"><strong>Q8:</strong> "sturdy construction" covers sentences 2 and 3 (fats and bonds), and "continual repair of this kind" is "refold whatever has come apart" in sentence 4. Both are in place only after sentence 4.</span></div>
+      </div>
+    </div>
+
+    <div class="tip-card">
+      <div class="tip-card-title"><span class="tip-num">4</span> <span class="jp">他人の意見を紹介する文は、「だれの考えか」に注意する</span><span class="en">When the author reports a view, ask whose view it is</span></div>
+      <div class="tip-card-body">
+        <span class="jp"><strong>cited by those who argue that 〜</strong> は、その考えを持つ人々の紹介。筆者が何のためにその事実を出したかと、選択肢の内容の向きを確かめる。</span><span class="en"><strong>"cited by those who argue that ..."</strong> introduces other people's view. Check why the fact is there and whether an option turns the view around.</span>
+        <div class="tip-warn"><span class="jp"><strong>Q10の罠:</strong> D は「実用を考えて基礎研究を計画すべきだ」という内容で、文章で紹介された考えと正反対。</span><span class="en"><strong>Trap in Q10:</strong> Option D, planning basic research with practical uses in mind, is the exact opposite of the view that is reported.</span></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Passage 1 -->
+  <div class="passage-block">
+    <div class="passage-title"><span class="jp">パッセージ 1</span><span class="en">Passage 1</span>: How Museums Opened Their Doors to the Public</div>
+
+    <div class="q-card" id="card1">
+      <div class="q-num"><span class="jp">設問 1 — 主旨</span><span class="en">Question 1 — Main Idea</span></div>
+      <div class="q-text"><span class="jp">この文章の主張を最もよく表しているのはどれか。</span><span class="en">Which statement best expresses the main argument of the passage?</span></div>
+      <div class="answer-row">
+        <span class="answer-tag tag-correct"><span class="jp">正解: D</span><span class="en">Correct: D</span></span>
+        <span class="answer-tag" id="yours1"><span class="jp">あなたの回答: &mdash;</span><span class="en">Your answer: &mdash;</span></span>
+      </div>
+      <div style="margin:10px 0">
+        <div class="option-review" id="opt1A"><span class="label">A</span> <span class="jp">博物館を最終的にすべての人に開いたのは、無料の入館ではなく、国民による所有だった。</span><span class="en">Public ownership, not free admission, was what finally opened museums to everyone.</span></div>
+        <div class="option-review" id="opt1B"><span class="label">B</span> <span class="jp">個人の収集が公共の博物館に代わったのは、学者がもっと広い公開を求めたからだ。</span><span class="en">Private collections gave way to public museums because scholars demanded wider access.</span></div>
+        <div class="option-review" id="opt1C"><span class="label">C</span> <span class="jp">大英博物館をつくった人々には、一般の人に使わせるつもりがまったくなかった。</span><span class="en">The founders of the British Museum never intended ordinary people to use it.</span></div>
+        <div class="option-review is-correct" id="opt1D"><span class="label">D</span> <span class="jp">制度の上で開かれていても、来館を妨げる実際上の制約に取り組むまでは不完全だった。 &#10003;</span><span class="en">Official openness was incomplete until practical limits on attendance were also addressed. &#10003;</span></div>
+      </div>
+      <div class="explanation"><strong><span class="jp">解説:</span><span class="en">Explanation:</span></strong>
+        <span class="jp">第2段落は、無料でも手続きが壁になったこと、第3段落は、国民の所有になっても昼間に働く人が来られず、夜の開館で初めて解決に向かったことを述べる。最後の「exclusion can persist through inconvenience long after it has been abolished as policy」が結論で、これをまとめた D が正解。<br><br>A は、ルーブルが「went further」とあるので迷いやすいが、筆者はそれでも労働者を呼び込めなかったと続けている。B の学者は、個人の収集を見せてもらえた側で、公開を求めたとは書かれていない。C は「legally intended for public benefit」と矛盾。目的はあったのに、実際の手続きが伴わなかった。</span><span class="en">Paragraph 2 shows that rules kept people out although admission was free; paragraph 3 shows that working hours kept laborers out until evening opening. The conclusion is that "exclusion can persist through inconvenience long after it has been abolished as policy" = D.<br><br>A is tempting because the Louvre "went further," but the author adds that ownership still did not bring in laborers. B: scholars were among those admitted to private collections; they are not said to have demanded anything. C contradicts "legally intended for public benefit": the aim existed, but the procedures did not match it.</span>
+      </div>
+    </div>
+
+    <div class="q-card" id="card2">
+      <div class="q-num"><span class="jp">設問 2 — 推論</span><span class="en">Question 2 — Inference</span></div>
+      <div class="q-text"><span class="jp">著者は、1759年についての一部の歴史家の見方に、どのような問題があると考えているか。</span><span class="en">What problem does the author see in some historians' view of 1759?</span></div>
+      <div class="answer-row">
+        <span class="answer-tag tag-correct"><span class="jp">正解: B</span><span class="en">Correct: B</span></span>
+        <span class="answer-tag" id="yours2"><span class="jp">あなたの回答: &mdash;</span><span class="en">Your answer: &mdash;</span></span>
+      </div>
+      <div style="margin:10px 0">
+        <div class="option-review" id="opt2A"><span class="label">A</span> <span class="jp">博物館が議会によってつくられた事実を無視している。</span><span class="en">They ignore the fact that the museum was created by Parliament.</span></div>
+        <div class="option-review is-correct" id="opt2B"><span class="label">B</span> <span class="jp">日々の運営ではなく、掲げた目的によって博物館を評価している。 &#10003;</span><span class="en">They judge the museum by its aims instead of its daily operation. &#10003;</span></div>
+        <div class="option-review" id="opt2C"><span class="label">C</span> <span class="jp">人々が収集品を見たがっていた度合いを大げさに述べている。</span><span class="en">They exaggerate how much the public wanted to see the collection.</span></div>
+        <div class="option-review" id="opt2D"><span class="label">D</span> <span class="jp">博物館の誕生に個人の収集家が果たした役割を見落としている。</span><span class="en">They overlook the part that private collectors played in its creation.</span></div>
+      </div>
+      <div class="explanation"><strong><span class="jp">解説:</span><span class="en">Explanation:</span></strong>
+        <span class="jp">「risk confusing a declared principle with an established practice」とある。宣言された原則（みんなのための博物館）と、実際に行われていたことを混同しているという批判なので、B が正解。直前の、申請や少人数の見学の話が「実際」に当たる。<br><br>A の「founded by Parliament」は筆者が挙げた事実で、歴史家が無視したとは書かれていない。C は、見たい人の多さが話題になっていない。D の個人の収集家は第1段落の話で、歴史家への批判とは結びついていない。</span><span class="en">These historians "risk confusing a declared principle with an established practice." They look at what the museum promised, not at what visitors actually met: written applications and small, supervised groups = B.<br><br>A: "founded by Parliament" is a fact given by the author, who never says that historians ignore it. C: the size of public demand is not discussed. D: private collectors belong to paragraph 1 and are not part of this criticism.</span>
+      </div>
+    </div>
+
+    <div class="q-card" id="card3">
+      <div class="q-num"><span class="jp">設問 3 — 著者の意図</span><span class="en">Question 3 — Rhetorical Purpose</span></div>
+      <div class="q-text"><span class="jp">第3段落で、サウス・ケンジントン博物館はどのような役割を果たしているか。</span><span class="en">What role does the South Kensington Museum play in paragraph 3?</span></div>
+      <div class="answer-row">
+        <span class="answer-tag tag-correct"><span class="jp">正解: A</span><span class="en">Correct: A</span></span>
+        <span class="answer-tag" id="yours3"><span class="jp">あなたの回答: &mdash;</span><span class="en">Your answer: &mdash;</span></span>
+      </div>
+      <div style="margin:10px 0">
+        <div class="option-review is-correct" id="opt3A"><span class="label">A</span> <span class="jp">ルーブルでは残ったままだった問題に、ささやかな解決策を示している。 &#10003;</span><span class="en">It offers a modest solution to a difficulty that the Louvre had left in place. &#10003;</span></div>
+        <div class="option-review" id="opt3B"><span class="label">B</span> <span class="jp">ルーブルの例が、ヨーロッパのほかの首都に広がったことを説明する。</span><span class="en">It illustrates how the example of the Louvre spread to other European capitals.</span></div>
+        <div class="option-review" id="opt3C"><span class="label">C</span> <span class="jp">博物館にとって、政治の理想より新しい技術の方が大切だったと示す。</span><span class="en">It shows that new technology mattered more to museums than political ideals did.</span></div>
+        <div class="option-review" id="opt3D"><span class="label">D</span> <span class="jp">博物館が労働者の来館者を奪い合い始めた時期を示す。</span><span class="en">It marks the point at which museums began to compete for working-class visitors.</span></div>
+      </div>
+      <div class="explanation"><strong><span class="jp">解説:</span><span class="en">Explanation:</span></strong>
+        <span class="jp">ルーブルの絵が国民のものになっても、昼間に働く人は来られなかった。次の文の「That obstacle was confronted in the 1850s」で、夜の開館が登場する。「less dramatic than a revolution」とあるように、目立たないが有効な対策なので A が正解。<br><br>B は、どちらも首都の博物館なので迷いやすいが、ルーブルをまねたという関係は書かれていない。C のガス灯は夜に開けるための手段で、技術と政治のどちらが重要かを比べてはいない。D の、博物館どうしの競争の話はない。</span><span class="en">At the Louvre, laborers were still unable to come during the day. "That obstacle was confronted in the 1850s" by opening in the evening, a step "less dramatic than a revolution" but useful = A.<br><br>B: both museums were in capitals, but the passage never says that one copied the other. C: gas lamps made evening opening possible, but technology and politics are not compared in this way. D: competition between museums is not mentioned.</span>
+      </div>
+    </div>
+
+    <div class="q-card" id="card4">
+      <div class="q-num"><span class="jp">設問 4 — 語彙・表現</span><span class="en">Question 4 — Vocabulary in Context</span></div>
+      <div class="q-text"><span class="jp">第3段落の draw に最も近い意味の語はどれか。</span><span class="en">The word "draw" in paragraph 3 is closest in meaning to</span></div>
+      <div class="answer-row">
+        <span class="answer-tag tag-correct"><span class="jp">正解: C</span><span class="en">Correct: C</span></span>
+        <span class="answer-tag" id="yours4"><span class="jp">あなたの回答: &mdash;</span><span class="en">Your answer: &mdash;</span></span>
+      </div>
+      <div style="margin:10px 0">
+        <div class="option-review" id="opt4A"><span class="label">A</span> <span class="jp">選び出す</span><span class="en">select</span></div>
+        <div class="option-review" id="opt4B"><span class="label">B</span> <span class="jp">描く</span><span class="en">depict</span></div>
+        <div class="option-review is-correct" id="opt4C"><span class="label">C</span> <span class="jp">引きつける &#10003;</span><span class="en">attract &#10003;</span></div>
+        <div class="option-review" id="opt4D"><span class="label">D</span> <span class="jp">取り出す</span><span class="en">extract</span></div>
+      </div>
+      <div class="explanation"><strong><span class="jp">解説:</span><span class="en">Explanation:</span></strong>
+        <span class="jp">「draw laborers who worked throughout daylight hours」は、昼間ずっと働く人々を来館者として引き寄せるという意味なので、attract = C が正解。<br><br>4つとも draw の意味になりうるので、文脈で決める。B の depict は「絵をかく」の draw。直前に paintings があるので迷いやすいが、ここでは人を来させる話。A の select は、くじなどを引いて選ぶ場合の draw。D の extract は、水や情報などを取り出す場合の draw。</span><span class="en">To "draw laborers who worked throughout daylight hours" is to bring them in as visitors = "attract" (C).<br><br>All four words can be meanings of "draw," so the context decides. B is "draw" in the sense of making a picture; "paintings" appears nearby, but the topic here is getting people to come. A is the sense used for choosing a name or a card at random. D is the sense used for taking out water or information.</span>
+      </div>
+    </div>
+
+    <div class="q-card" id="card5">
+      <div class="q-num"><span class="jp">設問 5 — 推論</span><span class="en">Question 5 — Inference</span></div>
+      <div class="q-text"><span class="jp">第2段落と第3段落はどのような関係にあるか。</span><span class="en">What is the relationship between paragraphs 2 and 3?</span></div>
+      <div class="answer-row">
+        <span class="answer-tag tag-correct"><span class="jp">正解: B</span><span class="en">Correct: B</span></span>
+        <span class="answer-tag" id="yours5"><span class="jp">あなたの回答: &mdash;</span><span class="en">Your answer: &mdash;</span></span>
+      </div>
+      <div style="margin:10px 0">
+        <div class="option-review" id="opt5A"><span class="label">A</span> <span class="jp">第3段落は、第2段落で述べた手続きが最終的になくなった経緯を説明している。</span><span class="en">Paragraph 3 explains how the procedures described in paragraph 2 were eventually abandoned.</span></div>
+        <div class="option-review is-correct" id="opt5B"><span class="label">B</span> <span class="jp">第3段落は、入館の手続きを簡単にしても取り除けなかったはずの障害に話を移している。 &#10003;</span><span class="en">Paragraph 3 turns to an obstacle that simpler admission procedures would not have removed. &#10003;</span></div>
+        <div class="option-review" id="opt5C"><span class="label">C</span> <span class="jp">第3段落は、第2段落で述べた厳しい手続きの理由を挙げている。</span><span class="en">Paragraph 3 gives the reasons for the strict procedures described in paragraph 2.</span></div>
+        <div class="option-review" id="opt5D"><span class="label">D</span> <span class="jp">第3段落は、第2段落の主張を疑う歴史家に答えている。</span><span class="en">Paragraph 3 answers historians who doubted the argument made in paragraph 2.</span></div>
+      </div>
+      <div class="explanation"><strong><span class="jp">解説:</span><span class="en">Explanation:</span></strong>
+        <span class="jp">第2段落の壁は、「applied in writing, awaited approval」という入館の手続き。第3段落の壁は、「daylight hours」に働く人は来られないという時間の問題。手続きがどれほど簡単でも、働いている時間には来られないので B が正解。<br><br>A は、時代順に改善が進んだ話に見えて迷いやすいが、大英博物館の手続きがその後どうなったかは書かれていない。C の手続きの理由は述べられていない。D の歴史家は第2段落で批判される側で、第3段落には出てこない。</span><span class="en">In paragraph 2 the barrier is the procedure for entering (visitors "applied in writing, awaited approval"). In paragraph 3 it is time: laborers worked throughout "daylight hours," so even a simple procedure would not have helped them = B.<br><br>A is tempting because the passage moves forward in time, but it never says what happened to the British Museum's procedures. C: the reasons for them are never given. D: the historians are criticized in paragraph 2 and do not appear in paragraph 3.</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Passage 2 -->
+  <div class="passage-block">
+    <div class="passage-title"><span class="jp">パッセージ 2</span><span class="en">Passage 2</span>: Life in Boiling Water: Hot Springs</div>
+
+    <div class="q-card" id="card6">
+      <div class="q-num"><span class="jp">設問 6 — 語彙・表現</span><span class="en">Question 6 — Vocabulary in Context</span></div>
+      <div class="q-text"><span class="jp">第3段落の yielded に最も近い意味の語はどれか。</span><span class="en">The word "yielded" in paragraph 3 is closest in meaning to</span></div>
+      <div class="answer-row">
+        <span class="answer-tag tag-correct"><span class="jp">正解: A</span><span class="en">Correct: A</span></span>
+        <span class="answer-tag" id="yours6"><span class="jp">あなたの回答: &mdash;</span><span class="en">Your answer: &mdash;</span></span>
+      </div>
+      <div style="margin:10px 0">
+        <div class="option-review is-correct" id="opt6A"><span class="label">A</span> <span class="jp">もたらした &#10003;</span><span class="en">supplied &#10003;</span></div>
+        <div class="option-review" id="opt6B"><span class="label">B</span> <span class="jp">必要とした</span><span class="en">required</span></div>
+        <div class="option-review" id="opt6C"><span class="label">C</span> <span class="jp">明け渡した</span><span class="en">surrendered</span></div>
+        <div class="option-review" id="opt6D"><span class="label">D</span> <span class="jp">似ていた</span><span class="en">resembled</span></div>
+      </div>
+      <div class="explanation"><strong><span class="jp">解説:</span><span class="en">Explanation:</span></strong>
+        <span class="jp">「One of Brock's bacteria yielded an enzyme」は「細菌の1つから、ある酵素が得られた」という意味。もたらす、という意味の supplied = A が正解。<br><br>C の surrendered は「譲る・降参する」の yield で、争っている相手に渡す場合に使う。B の required は文の形には合うが、次に来るのは、研究者がその酵素を手に入れて使った話なので、流れに合わない。D の resembled でも、酵素が実験技術に使われた話につながらない。</span><span class="en">"One of Brock's bacteria yielded an enzyme" means that the enzyme was obtained from the bacteria = "supplied" (A).<br><br>C is "yield" in the sense of giving something up to an opponent. B fits the grammar, but the next idea is that researchers obtained the enzyme and used it, not that the bacteria needed it. D does not lead to that idea either.</span>
+      </div>
+    </div>
+
+    <div class="q-card" id="card7">
+      <div class="q-num"><span class="jp">設問 7 — 推論</span><span class="en">Question 7 — Inference</span></div>
+      <div class="q-text"><span class="jp">熱に強い酵素が使われる前の DNA のコピー技術について、何が推測できるか。</span><span class="en">What can be inferred about the DNA-copying technique before the heat-resistant enzyme was adopted?</span></div>
+      <div class="answer-row">
+        <span class="answer-tag tag-correct"><span class="jp">正解: C</span><span class="en">Correct: C</span></span>
+        <span class="answer-tag" id="yours7"><span class="jp">あなたの回答: &mdash;</span><span class="en">Your answer: &mdash;</span></span>
+      </div>
+      <div style="margin:10px 0">
+        <div class="option-review" id="opt7A"><span class="label">A</span> <span class="jp">酵素を守るため、もっと低い温度で行われていた。</span><span class="en">It was carried out at lower temperatures to protect the enzyme.</span></div>
+        <div class="option-review" id="opt7B"><span class="label">B</span> <span class="jp">1回に少しのコピーしか作れなかった。</span><span class="en">It could produce only a small number of copies each time.</span></div>
+        <div class="option-review is-correct" id="opt7C"><span class="label">C</span> <span class="jp">コピーの1回ごとに、次の回に必要なものがだめになっていた。 &#10003;</span><span class="en">Each round of copying damaged something that the next round needed. &#10003;</span></div>
+        <div class="option-review" id="opt7D"><span class="label">D</span> <span class="jp">熱を好む微生物から取った酵素をすでに使っていた。</span><span class="en">It already used an enzyme taken from heat-loving microbes.</span></div>
+      </div>
+      <div class="explanation"><strong><span class="jp">解説:</span><span class="en">Explanation:</span></strong>
+        <span class="jp">「every copying cycle requires intense heating, which destroyed the enzyme previously employed」とある。加熱のたびに酵素が壊れ、次の回のために「replenish it repeatedly（何度も補充する）」必要があった。毎回、次に要る物をだめにしていたので C が正解。<br><br>A は「every copying cycle requires intense heating」と矛盾。加熱したからこそ酵素が壊れた。B の、作れるコピーの数は述べられていない。面倒だったのは補充の作業。D の熱に強い微生物の酵素は、後から使われるようになったもの。</span><span class="en">"Every copying cycle requires intense heating, which destroyed the enzyme previously employed," so researchers had "to replenish it repeatedly." Each cycle ruined the enzyme that the following cycle needed = C.<br><br>A contradicts "every copying cycle requires intense heating"; the heating is what destroyed the enzyme. B: the number of copies is not mentioned; the trouble was adding more enzyme. D: the enzyme from heat-loving microbes is the later one, which solved the problem.</span>
+      </div>
+    </div>
+
+    <div class="q-card" id="card8">
+      <div class="q-num"><span class="jp">設問 8 — 文挿入</span><span class="en">Question 8 — Sentence Insertion</span></div>
+      <div class="q-text"><span class="jp">次の文を入れるのに最も適した位置はどこか。</span><span class="en">Where would the following sentence best fit in the passage?</span><br><em>"Survival in such conditions, in other words, depends as much on continual repair of this kind as on sturdy construction."</em></div>
+      <div class="answer-row">
+        <span class="answer-tag tag-correct"><span class="jp">正解: D</span><span class="en">Correct: D</span></span>
+        <span class="answer-tag" id="yours8"><span class="jp">あなたの回答: &mdash;</span><span class="en">Your answer: &mdash;</span></span>
+      </div>
+      <div style="margin:10px 0">
+        <div class="option-review" id="opt8A"><span class="label">A</span> <span class="jp">文1の後（熱は膜とタンパク質を壊す）</span><span class="en">After sentence 1 (heat damages membranes and proteins)</span></div>
+        <div class="option-review" id="opt8B"><span class="label">B</span> <span class="jp">文2の後（膜は丈夫な脂質でできている）</span><span class="en">After sentence 2 (membranes made of resilient fats)</span></div>
+        <div class="option-review" id="opt8C"><span class="label">C</span> <span class="jp">文3の後（タンパク質は内部の結合が多い）</span><span class="en">After sentence 3 (additional internal bonds in proteins)</span></div>
+        <div class="option-review is-correct" id="opt8D"><span class="label">D</span> <span class="jp">文4の後（傷んだ分は折りたたみ直す） &#10003;</span><span class="en">After sentence 4 (molecules that refold damaged parts) &#10003;</span></div>
+      </div>
+      <div class="explanation"><strong><span class="jp">解説:</span><span class="en">Explanation:</span></strong>
+        <span class="jp">手がかりは2つ。① continual repair of this kind（この種の絶え間ない修復）は、文4の「refold whatever has come apart」を指す。② sturdy construction（丈夫な作り）は、文2の「resilient fats」と文3の「additional internal bonds」をまとめた言葉。両方が前に出ているのは D だけで、in other words（言いかえれば）という、まとめの言葉とも合う。<br><br><strong>A：</strong>熱が細胞を壊すという話だけで、丈夫な作りも修復もまだ出ていない。<br><strong>B・C：</strong>丈夫な作りの話は始まっているが、this kind が指す修復の話がまだない。C では、文3の結合を受ける文4の Even so（それでも）も、文3から離れてしまう。</span><span class="en">There are two clues. (1) "continual repair of this kind" refers to "refold whatever has come apart" in sentence 4. (2) "sturdy construction" sums up the "resilient fats" in sentence 2 and the "additional internal bonds" in sentence 3. Both ideas have appeared only at D, which also suits the summary signal "in other words."<br><br><strong>A:</strong> the paragraph has only said that heat damages cells; neither sturdy parts nor repair has been mentioned. <strong>B and C:</strong> sturdy parts have been mentioned, but there is no repair yet for "this kind" to refer to. At C, "Even so" in sentence 4 would also be separated from the bonds in sentence 3.</span>
+      </div>
+    </div>
+
+    <div class="q-card" id="card9">
+      <div class="q-num"><span class="jp">設問 9 — 推論</span><span class="en">Question 9 — Inference</span></div>
+      <div class="q-text"><span class="jp">著者は、熱を好む微生物のタンパク質について何を示唆しているか。</span><span class="en">What does the author imply about the proteins of heat-loving microbes?</span></div>
+      <div class="answer-row">
+        <span class="answer-tag tag-correct"><span class="jp">正解: A</span><span class="en">Correct: A</span></span>
+        <span class="answer-tag" id="yours9"><span class="jp">あなたの回答: &mdash;</span><span class="en">Your answer: &mdash;</span></span>
+      </div>
+      <div style="margin:10px 0">
+        <div class="option-review is-correct" id="opt9A"><span class="label">A</span> <span class="jp">結合が多くても、形が崩れることがある。 &#10003;</span><span class="en">They sometimes lose their shape in spite of their extra bonds. &#10003;</span></div>
+        <div class="option-review" id="opt9B"><span class="label">B</span> <span class="jp">周りに丈夫な脂質があるおかげで、形を保っているにすぎない。</span><span class="en">They hold together only because resilient fats surround them.</span></div>
+        <div class="option-review" id="opt9C"><span class="label">C</span> <span class="jp">熱で傷むたびに分解され、新しいものと取り替えられる。</span><span class="en">They are broken down and replaced whenever heat damages them.</span></div>
+        <div class="option-review" id="opt9D"><span class="label">D</span> <span class="jp">沸点よりかなり低い温度の水の中で最もよく働く。</span><span class="en">They work best in water that is well below the boiling point.</span></div>
+      </div>
+      <div class="explanation"><strong><span class="jp">解説:</span><span class="en">Explanation:</span></strong>
+        <span class="jp">第2段落で「stabilized by additional internal bonds」と述べた後、「some deterioration is inevitable（多少の傷みは避けられない）」と続け、ばらばらになった分を折りたたみ直す分子が必要だと説明している。A が正解。<br><br>B の脂質は膜の材料で、タンパク質の形を保つのは内部の結合。C は「refold」（折りたたみ直す）の読み違い。取り替えるのではなく、元の形に戻す。D の、最もよく働く温度は述べられていない。</span><span class="en">These proteins are "stabilized by additional internal bonds," but "some deterioration is inevitable," and the cells need special molecules that refold "whatever has come apart." So the proteins do sometimes lose their shape = A.<br><br>B: the resilient fats form the membranes; internal bonds hold the proteins in shape. C misreads "refold": damaged proteins are put back into shape, not replaced. D: the passage does not say at what temperature they work best.</span>
+      </div>
+    </div>
+
+    <div class="q-card" id="card10">
+      <div class="q-num"><span class="jp">設問 10 — 著者の意図</span><span class="en">Question 10 — Rhetorical Purpose</span></div>
+      <div class="q-text"><span class="jp">著者が、そのような応用をだれも予想していなかったと述べているのはなぜか。</span><span class="en">Why does the author mention that nobody had anticipated such an application?</span></div>
+      <div class="answer-row">
+        <span class="answer-tag tag-correct"><span class="jp">正解: C</span><span class="en">Correct: C</span></span>
+        <span class="answer-tag" id="yours10"><span class="jp">あなたの回答: &mdash;</span><span class="en">Your answer: &mdash;</span></span>
+      </div>
+      <div style="margin:10px 0">
+        <div class="option-review" id="opt10A"><span class="label">A</span> <span class="jp">当時の科学者がブロックの仕事を正しく評価しなかったと示唆するため</span><span class="en">To suggest that scientists of the time failed to appreciate Brock's work</span></div>
+        <div class="option-review" id="opt10B"><span class="label">B</span> <span class="jp">酵素が1980年代まで使われなかった理由を説明するため</span><span class="en">To explain why the enzyme was not put to use until the 1980s</span></div>
+        <div class="option-review is-correct" id="opt10C"><span class="label">C</span> <span class="jp">研究の評価をめぐる議論で、この例が持ち出される理由を示すため &#10003;</span><span class="en">To show why the case is raised in debates about judging research &#10003;</span></div>
+        <div class="option-review" id="opt10D"><span class="label">D</span> <span class="jp">基礎研究は実用を考えて計画すべきだと勧めるため</span><span class="en">To recommend that basic research be planned with practical uses in mind</span></div>
+      </div>
+      <div class="explanation"><strong><span class="jp">解説:</span><span class="en">Explanation:</span></strong>
+        <span class="jp">同じ文に「frequently cited by those who argue that research should not be judged solely by its foreseeable benefits」と続く。予想外の応用が生まれたからこそ、研究をどう評価すべきかを論じる人々がこの例を引く = C。<br><br>A は、応用をだれも予想できなかったと述べているだけで、評価が低かったとは言っていない。B は、直前に1980年代の話があるので迷いやすいが、使われるまでに時間がかかった理由は述べられていない。D は、紹介されている考えと正反対。</span><span class="en">The same sentence continues: the case is "frequently cited by those who argue that research should not be judged solely by its foreseeable benefits." Because the use was a surprise, it is a good example for people who discuss how research should be judged = C.<br><br>A: nobody could have predicted this use, but the passage does not say that the work was undervalued. B is tempting because the 1980s have just been mentioned, but no reason for the delay is given. D is the exact opposite of the view that is reported.</span>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<div class="nav-footer">
+  <button class="btn-menu" onclick="location.href='../menu.html'">&larr; Back to Menu</button>
+</div>
+
+<script>
+var correctAnswers = {'1':'D','2':'B','3':'A','4':'C','5':'B','6':'A','7':'C','8':'D','9':'A','10':'C'};
+(function(){
+  var saved = sessionStorage.getItem('training_academic_p18_answers');
+  var answers = saved ? JSON.parse(saved) : {};
+  var score = 0;
+  for(var q in correctAnswers){
+    var userAns = answers[q] || '\u2014';
+    var isCorrect = (userAns === correctAnswers[q]);
+    if(isCorrect) score++;
+    var yoursEl = document.getElementById('yours'+q);
+    if(yoursEl){
+      yoursEl.innerHTML = '<span class="jp">あなたの回答: '+userAns+'</span><span class="en">Your answer: '+userAns+'</span>';
+      yoursEl.className = 'answer-tag tag-yours' + (userAns !== '\u2014' && isCorrect ? ' match' : '');
+    }
+    var card = document.getElementById('card'+q);
+    if(card) card.className = 'q-card ' + (userAns === '\u2014' ? '' : (isCorrect ? 'correct' : 'incorrect'));
+    if(userAns !== '\u2014' && !isCorrect){
+      var w = document.getElementById('opt'+q+userAns);
+      if(w) w.className = 'option-review is-wrong-pick';
+    }
+  }
+  document.getElementById('scoreDisplay').textContent = score+'/10';
+})();
+</script>
+<script src="../../js/auth.js?v=20261231"></script>
+<script>
+(function(){
+  var stored=localStorage.getItem('tck_lang')||'jp';
+  setLang(stored);
+  document.querySelectorAll('[data-lang-btn]').forEach(function(b){b.addEventListener('click',function(){setLang(b.getAttribute('data-lang-btn'));});});
+  function setLang(l){document.body.setAttribute('data-lang',l);document.documentElement.setAttribute('lang',l==='jp'?'ja':'en');localStorage.setItem('tck_lang',l);document.querySelectorAll('[data-lang-btn]').forEach(function(b){b.classList.toggle('active',b.getAttribute('data-lang-btn')===l);});}
+})();
+</script>
+<script defer src="../../js/tm-footer.js?v=20261231"></script>
+</body>
+</html>

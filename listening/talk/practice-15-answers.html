@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- Favicon -->
+<link rel="icon" type="image/png" sizes="32x32" href="../../assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="../../assets/favicon-16.png">
+<link rel="shortcut icon" href="../../assets/favicon.ico">
+<link rel="apple-touch-icon" sizes="180x180" href="../../assets/favicon-180.png">
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Academic Talk Practice 15 — 解答解説">
+<meta property="og:description" content="TCK Reps — task-by-task TOEFL iBT® practice.">
+<meta property="og:image" content="https://apps.tckworkshop.co.jp/toefl-task-training/assets/ogp-card.jpg">
+<meta property="og:site_name" content="TCK Workshop">
+
+<title>Academic Talk Practice 15 — 解答解説</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;background:#f3faf9;color:#1f2d2b;line-height:1.8}
+.header{background:linear-gradient(135deg,#1f2d2b,#35433f);color:#fff;padding:28px 24px;text-align:center}
+.header h1{font-size:1.5em;margin-bottom:4px}
+.header p{font-size:.85em;opacity:.8}
+.score-summary{max-width:880px;margin:24px auto;background:#fff;border-radius:12px;box-shadow:0 2px 12px rgba(0,0,0,.06);padding:24px;text-align:center}
+.score-big{font-size:2.8em;font-weight:700;color:#00796b;margin:8px 0}
+.score-sub{font-size:.85em;color:#4f6f69}
+.score-bar{height:8px;background:#d6ebe6;border-radius:4px;margin:16px auto;max-width:300px}
+.score-bar-fill{height:100%;background:#00796b;border-radius:4px;transition:width .5s}
+.tips-grid{max-width:880px;margin:20px auto;display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.tip-card{background:#fff;border-radius:10px;padding:18px;box-shadow:0 2px 8px rgba(0,0,0,.06);text-align:center}
+.tip-card .icon{font-size:1.6em;margin-bottom:8px}
+.tip-card h3{font-size:.85em;color:#00796b;margin-bottom:6px}
+.tip-card p{font-size:.78em;color:#4f6f69;line-height:1.6}
+.talk-section{max-width:880px;margin:20px auto}
+.talk-header{background:#fff;border-radius:10px 10px 0 0;padding:16px 20px;border-bottom:2px solid #00796b;box-shadow:0 2px 8px rgba(0,0,0,.06)}
+.talk-header h3{font-size:1em;color:#00796b}
+.talk-header p{font-size:.82em;color:#4f6f69;margin-top:4px}
+.script-box{background:#fff;padding:16px 20px;margin-bottom:2px;box-shadow:0 1px 4px rgba(0,0,0,.04)}
+.script-box details{cursor:pointer}
+.script-box summary{font-size:.88em;font-weight:600;color:#00796b;padding:8px 0}
+.script-text{font-size:.82em;color:#4f6f69;line-height:1.8;padding:8px 0}
+.script-text .highlight{background:#fefcbf;padding:1px 4px;border-radius:3px}
+.q-card{background:#fff;border-radius:10px;box-shadow:0 2px 8px rgba(0,0,0,.06);margin-bottom:16px;overflow:hidden}
+.q-header{display:flex;align-items:center;gap:12px;padding:16px 20px;border-bottom:1px solid #d6ebe6}
+.q-num{width:36px;height:36px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.85em;color:#fff;flex-shrink:0}
+.q-num.correct{background:#38a169}
+.q-num.wrong{background:#B85C3C}
+.q-num.skip{background:#a0aec0}
+.q-prompt{font-size:.92em;font-weight:600;flex:1}
+.q-badge{font-size:.72em;padding:3px 10px;border-radius:12px;font-weight:600}
+.q-badge.main-topic{background:#f3faf9;color:#00796b}
+.q-badge.detail{background:#f3faf9;color:#276749}
+.q-badge.purpose{background:#fed7e2;color:#97266d}
+.q-badge.inference{background:#e9d8fd;color:#553c9a}
+.q-badge.not-except{background:#fefcbf;color:#975a16}
+.q-body{padding:16px 20px}
+.q-user{font-size:.85em;margin-bottom:10px;padding:8px 12px;border-radius:6px}
+.q-user.is-correct{background:#f3faf9;color:#004d40}
+.q-user.is-wrong{background:#FDF4F0;color:#8A3E24}
+.q-user.is-skip{background:#f3faf9;color:#4f6f69}
+.options-list{margin:10px 0}
+.opt-row{display:flex;align-items:flex-start;gap:8px;padding:6px 10px;border-radius:6px;font-size:.85em;margin-bottom:4px}
+.opt-row.is-correct{background:#f3faf9;font-weight:600}
+.opt-row.is-wrong-selected{background:#FDF4F0;text-decoration:line-through;color:#B85C3C}
+.opt-label{font-weight:700;min-width:24px}
+.q-explain{background:#f3faf9;border-left:3px solid #00796b;padding:12px 16px;border-radius:0 6px 6px 0;margin-top:10px;font-size:.82em}
+.q-explain strong{color:#00796b}
+.q-hint{margin-top:6px;font-size:.8em;color:#4f6f69;font-style:italic}
+.nav-bottom{max-width:880px;margin:24px auto;text-align:center;padding-bottom:40px}
+.btn-back{display:inline-block;padding:12px 32px;background:#00796b;color:#fff;border:none;border-radius:8px;font-size:.95em;font-weight:600;cursor:pointer;text-decoration:none;margin:0 8px}
+.btn-back:hover{background:#00796b;}
+@media(max-width:640px){.tips-grid{grid-template-columns:1fr}}
+
+/* TCK top nav for answer pages (injected by rebrand script) */
+.top-nav{background:#f3faf9;border-bottom:1px solid #d6ebe6;padding:16px 28px;display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:50}
+.top-nav-left{display:flex;align-items:center;gap:14px}
+.logo-mark{display:inline-flex;align-items:center;gap:8px}
+.logo-dot{width:8px;height:8px;border-radius:50%;background:#00796b}
+.tn-logo{font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;font-size:.72em;font-weight:800;color:#00796b;letter-spacing:.14em;text-transform:uppercase}
+.tn-divider{width:1px;height:16px;background:#e3eceb}
+.tn-title{font-size:.88em;color:#4f6f69;font-weight:500}
+.top-nav-right{display:flex;align-items:center;gap:12px}
+.tck-lang-toggle{display:inline-flex;background:#fff;border:1px solid #d6ebe6;border-radius:999px;padding:3px;font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;font-size:.72em;font-weight:600}
+.tck-lang-toggle button{border:none;background:transparent;padding:5px 12px;border-radius:999px;cursor:pointer;color:#4f6f69;font-family:inherit;font-weight:inherit;letter-spacing:.04em}
+.tck-lang-toggle button.active{background:#00796b;color:#fff}
+.back-pill{display:inline-flex;align-items:center;gap:6px;padding:8px 16px;background:#fff;border:1.5px solid #00796b;border-radius:999px;font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;font-size:.8em;font-weight:600;color:#004d40;text-decoration:none;cursor:pointer;transition:all .15s}
+.back-pill:hover{background:#00796b;color:#fff}
+.page-head-answers{max-width:880px;margin:0 auto;padding:32px 28px 16px}
+.page-head-answers .kicker{font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;font-size:.72em;font-weight:700;color:#00796b;letter-spacing:.16em;text-transform:uppercase;margin-bottom:10px}
+.page-head-answers h1{font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;font-size:2.2em;font-weight:800;color:#0a3d3d;line-height:1.15;letter-spacing:-0.02em;margin-bottom:4px}
+.page-head-answers .sub{font-size:.95em;color:#4f6f69}
+.jp{font-family:Meiryo,Hiragino Sans,Yu Gothic,"Noto Sans JP",sans-serif}
+.en{font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;letter-spacing:-0.005em}
+body[data-lang="jp"] .en{display:none}
+body[data-lang="en"] .jp{display:none}
+
+</style>
+<!-- Start of HubSpot Embed Code --><script type="text/javascript" id="hs-script-loader" async defer src="//js-na2.hs-scripts.com/242729130.js"></script><!-- End of HubSpot Embed Code -->
+<link rel="stylesheet" href="../../css/reps-practice.css?v=20261231">
+</head>
+<body data-lang="jp">
+
+<div class="top-nav" style="background:#f3faf9;border-bottom:1px solid #d6ebe6;padding:10px 28px;display:flex;align-items:center;justify-content:flex-end;position:sticky;top:0;z-index:50"><img class="brand-logo" src="../../assets/tck-logo.png" alt="TCK Workshop" style="height:28px;width:auto;margin-right:auto">
+  <div class="tck-lang-toggle" style="display:inline-flex;background:#fff;border:1px solid #d6ebe6;border-radius:999px;padding:3px;font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;font-size:.72em;font-weight:600">
+    <button type="button" data-lang-btn="jp" class="active" style="border:none;background:#00796b;color:#fff;padding:5px 12px;border-radius:999px;cursor:pointer">日本語</button>
+    <button type="button" data-lang-btn="en" style="border:none;background:transparent;color:#4f6f69;padding:5px 12px;border-radius:999px;cursor:pointer">EN</button>
+  </div>
+</div>
+
+
+<div class="header">
+  <h1><span class="jp">Listen to an Academic Talk — Practice 15 解答解説</span><span class="en">Listen to an Academic Talk — Practice 15 Answers</span></h1>
+  <p>Task Training | Talk 1: How Woodpeckers Protect Their Brains—or Do They? | Talk 2: Cooling Without Power: Wind Towers</p>
+</div>
+
+<div class="score-summary">
+  <p class="score-sub"><span class="jp">あなたのスコア</span><span class="en">Your score</span></p>
+  <div class="score-big" id="scoreBig">— / 8</div>
+  <div class="score-bar"><div class="score-bar-fill" id="scoreBar" style="width:0%"></div></div>
+  <p class="score-sub" id="scoreMsg"></p>
+</div>
+
+<div class="tips-grid">
+  <div class="tip-card">
+    <div class="icon">&#9733;</div>
+    <h3><span class="jp">シグナルワードに集中</span><span class="en">Focus on signal words</span></h3>
+    <p><span class="jp">「Today I want to talk about...」「A classic example is...」「However...」が聞こえたら、直後のキーワードだけメモ用紙に書き留めよう（リスニングでは試験官から配られるメモ用紙の使用が認められている）。</span><span class="en">When you hear 'Today I want to talk about...', 'A classic example is...', 'However...', catch it and jot only the keyword that follows on your scratch paper (note-taking on paper is permitted in Listening).</span></p>
+  </div>
+  <div class="tip-card">
+    <div class="icon">&#128221;</div>
+    <h3><span class="jp">ノートはキーワードだけ</span><span class="en">Notes are keywords only</span></h3>
+    <p><span class="jp">全文を書き取ろうとしない。トピック・キーポイント・例・結論を短い単語で記録する。聞くことが最優先。</span><span class="en">Don't try to transcribe everything. Record topic, key points, examples, and conclusion in short words. Listening comes first.</span></p>
+  </div>
+  <div class="tip-card">
+    <div class="icon">&#128269;</div>
+    <h3><span class="jp">NOT問題は消去法</span><span class="en">Solve NOT questions by elimination</span></h3>
+    <p><span class="jp">「NOT mentioned」「EXCEPT」の問題は、本文に言及のある3つを消し、残った1つが正解。メモにチェックを入れると確実。</span><span class="en">For 'NOT mentioned' / 'EXCEPT' questions, cross out the 3 mentioned items; the remaining one is the answer. Adding checkmarks in your notes makes it reliable.</span></p>
+  </div>
+</div>
+
+<!-- ===== Talk 1: How Woodpeckers Protect Their Brains—or Do They? ===== -->
+<div class="talk-section">
+  <div class="talk-header">
+    <h3>Talk 1 — How Woodpeckers Protect Their Brains—or Do They? (Life Science)</h3>
+    <p><span class="jp">キツツキの脳はどう守られているのか ｜ 話者：教授 ｜ Standard</span><span class="en">Speaker: Professor | Standard</span></p>
+  </div>
+  <div class="script-box">
+    <details>
+      <summary><span class="jp">スクリプトを見る（シグナルワードをハイライト付き）</span><span class="en">View transcript (signal words highlighted)</span></summary>
+      <p style="font-size:.82em;color:#6b7280;margin-bottom:6px;font-style:italic;">Narrator: Listen to part of a talk in a biology class.</p>
+      <div class="script-text">
+        <span class="highlight">Picture</span> a bird slamming its beak into a tree trunk up to twenty times a second, thousands of times a day. That's an ordinary morning for a woodpecker. <span class="highlight">So why</span> doesn't it suffer a concussion, the kind of brain injury that sends athletes to the hospital?<br><br>
+        <span class="highlight">For decades,</span> the standard explanation was shock absorption, meaning that something soaks up the force of an impact before it reaches anything fragile. A woodpecker has a patch of spongy bone at the front of its skull, and researchers assumed that it functioned like the foam in a bicycle helmet. The idea was so appealing that engineers borrowed it for protective equipment.<br><br>
+        <span class="highlight">But consider</span> what cushioning would actually do. Wrap a hammer in a pillow, try to drive a nail, and most of your energy disappears into the pillow. A cushioned skull would create exactly the same dilemma: the better it protected the brain, the worse it would perform as a tool. <span class="highlight">And sure enough,</span> when biologists analyzed high-speed footage, they discovered that the skull stays remarkably rigid, with hardly any cushioning.<br><br>
+        <span class="highlight">Then what</span> protects the brain? Primarily its size, because a tiny, lightweight object can tolerate an abrupt stop that would seriously injure a human brain. <span class="highlight">That doesn't mean</span> woodpeckers are invulnerable; collisions with windows still kill them. It simply means that ordinary pecking never reaches the danger threshold.<br><br>
+        <span class="highlight">What fascinates me</span> is less the bird than the reasoning. An explanation can be intuitive, widely repeated, even commercially attractive, and still collapse once somebody measures it. <span class="highlight">Now,</span> let's look at some of that footage.
+      </div>
+    </details>
+  </div>
+
+  <div class="q-card">
+    <div class="q-header">
+      <div class="q-num correct" id="q1icon">1</div>
+      <div class="q-prompt">What is the talk mainly about?</div>
+      <span class="q-badge main-topic">Main Idea</span>
+    </div>
+    <div class="q-body">
+      <div class="q-user is-correct" id="q1user"></div>
+      <div class="options-list">
+        <div class="opt-row"><span class="opt-label">(A)</span> How a bird's skull led engineers to improve protective equipment</div>
+        <div class="opt-row"><span class="opt-label">(B)</span> How a bird's skull is adapted to absorb repeated impacts</div>
+        <div class="opt-row is-correct"><span class="opt-label">(C)</span> Why a familiar account of a bird's safety turned out wrong</div>
+        <div class="opt-row"><span class="opt-label">(D)</span> Why some birds recover quickly from injuries that would harm athletes</div>
+      </div>
+      <div class="q-explain"><strong><span class="jp">解説：</span><span class="en">Explanation:</span></strong> <span class="jp">「For decades, the standard explanation was shock absorption」と、長く信じられてきた説明を紹介し、But consider の後で、測定によってそれが崩れたことを述べている。最後も「still collapse once somebody measures it」とまとめているので (C) が正解。(A) 防具の話は、昔の説が魅力的だった証拠として出てくるだけで、防具がよくなったとも言っていない。(B) は否定された昔の説そのもの。(D) スポーツ選手の話は脳震盪の説明に出てくるだけ。鳥がけがから回復する話ではなく、つついてもけがをしない理由の話。</span><span class="en">The speaker presents 'the standard explanation,' shows after 'But consider' why it fails, and ends by saying that an explanation can 'still collapse once somebody measures it,' so (C) is correct. The equipment (A) only shows how attractive the old idea was; nothing says that it was improved. (B) is the very idea that the talk rejects. Athletes (D) are mentioned only to define a concussion, and the talk is about why pecking causes no injury, not about recovery.</span></div>
+      <div class="q-hint">🔑 <span class="jp">Main Idea：昔の説明 → But consider → 新しい説明、という流れをつかむ。(B) のように「否定された説」を正しい内容として書いた選択肢に注意。</span><span class="en">Main Idea: follow the order: old explanation, 'But consider', new explanation. Watch out for options such as (B) that state the rejected idea as if it were true.</span></div>
+    </div>
+  </div>
+
+  <div class="q-card">
+    <div class="q-header">
+      <div class="q-num correct" id="q2icon">2</div>
+      <div class="q-prompt">What does the speaker imply about a woodpecker that flies into a window?</div>
+      <span class="q-badge inference">Inference</span>
+    </div>
+    <div class="q-body">
+      <div class="q-user is-correct" id="q2user"></div>
+      <div class="options-list">
+        <div class="opt-row"><span class="opt-label">(A)</span> Its spongy bone cannot cushion a blow from that angle.</div>
+        <div class="opt-row is-correct"><span class="opt-label">(B)</span> The stop goes beyond the limit that its brain can tolerate.</div>
+        <div class="opt-row"><span class="opt-label">(C)</span> Its beak is not rigid enough to take such a blow.</div>
+        <div class="opt-row"><span class="opt-label">(D)</span> The bird is less prepared than when it strikes a tree.</div>
+      </div>
+      <div class="q-explain"><strong><span class="jp">解説：</span><span class="en">Explanation:</span></strong> <span class="jp">脳を守っているのは「Primarily its size」で、小さくて軽い物は急に止まっても耐えられる、と説明した後に、「collisions with windows still kill them」と補足している。続けて、ふつうにつつくだけなら「never reaches the danger threshold」と言っているので、窓への衝突ではその限界を超えると分かる。(B) が正解。(A) 骨が衝撃を吸収するという考えは、映像で否定されている。(C) くちばしの硬さは話に出ていない。硬いと分かったのは skull で、そのことが問題だとも言っていない。(D) もっともらしいが、鳥が身構えているかどうかには触れていない。</span><span class="en">The brain is protected 'Primarily' by its size, but the speaker adds that 'collisions with windows still kill them.' Ordinary pecking 'never reaches the danger threshold,' so a collision with a window must go past it (B). The idea that bone cushions the brain was disproved by the footage (A). The speaker does not discuss how rigid the beak is (C) or whether the bird is prepared for the blow (D).</span></div>
+      <div class="q-hint">🔑 <span class="jp">Inference：That doesn't mean 〜 の後の例外と、It simply means 〜 の後のまとめをつなげる。threshold は「（それを超えると変化が起きる）境目」。</span><span class="en">Inference: connect the exception after 'That doesn't mean ...' with the summary after 'It simply means ...'. A 'threshold' is the point at which something begins to happen.</span></div>
+    </div>
+  </div>
+
+  <div class="q-card">
+    <div class="q-header">
+      <div class="q-num correct" id="q3icon">3</div>
+      <div class="q-prompt">Why does the speaker mention a hammer wrapped in a pillow?</div>
+      <span class="q-badge purpose">Purpose</span>
+    </div>
+    <div class="q-body">
+      <div class="q-user is-correct" id="q3user"></div>
+      <div class="options-list">
+        <div class="opt-row"><span class="opt-label">(A)</span> To explain how much energy each peck requires</div>
+        <div class="opt-row"><span class="opt-label">(B)</span> To compare spongy bone with the material in helmets</div>
+        <div class="opt-row"><span class="opt-label">(C)</span> To show why a rigid skull could injure the brain</div>
+        <div class="opt-row is-correct"><span class="opt-label">(D)</span> To show that softness would waste the force of a peck</div>
+      </div>
+      <div class="q-explain"><strong><span class="jp">解説：</span><span class="en">Explanation:</span></strong> <span class="jp">枕で包んだハンマーでは「most of your energy disappears into the pillow」。続けて「A cushioned skull would create exactly the same dilemma」と言い、頭が衝撃を吸収するほど、木をつつく道具としては役に立たなくなると説明している。柔らかいと、つつく力がむだになるということなので (D) が正解。(A) エネルギーがむだになるという話で、1回つつくのに必要な量は説明していない。(B) ヘルメットとの比較は、前の段落に出てくる別のたとえ。(C) は逆で、話し手は硬いほうが道具として役に立つと考えている。</span><span class="en">With the pillow, 'most of your energy disappears,' and 'A cushioned skull would create exactly the same dilemma': the more it protects, the worse it works as a tool. A soft skull would waste the force of each peck (D). The speaker talks about energy that is lost, not the amount each peck needs (A). The helmet is a separate comparison in the paragraph before (B). (C) is the opposite: a rigid skull makes a better tool.</span></div>
+      <div class="q-hint">🔑 <span class="jp">Purpose：たとえ話の後の exactly the same dilemma に注目。その後のコロン（the better 〜, the worse …）が、本当に言いたいこと。</span><span class="en">Purpose: 'exactly the same dilemma' links the comparison to the bird. What follows ('the better ..., the worse ...') is the real point.</span></div>
+    </div>
+  </div>
+
+  <div class="q-card">
+    <div class="q-header">
+      <div class="q-num correct" id="q4icon">4</div>
+      <div class="q-prompt">What does the speaker imply about the protective equipment inspired by woodpeckers?</div>
+      <span class="q-badge inference">Inference</span>
+    </div>
+    <div class="q-body">
+      <div class="q-user is-correct" id="q4user"></div>
+      <div class="options-list">
+        <div class="opt-row is-correct"><span class="opt-label">(A)</span> It was based on an idea that had not been properly tested.</div>
+        <div class="opt-row"><span class="opt-label">(B)</span> It protected people less effectively than ordinary bicycle helmets did.</div>
+        <div class="opt-row"><span class="opt-label">(C)</span> It copied the hard outer part of the skull too closely.</div>
+        <div class="opt-row"><span class="opt-label">(D)</span> It was developed only after the footage had been analyzed.</div>
+      </div>
+      <div class="q-explain"><strong><span class="jp">解説：</span><span class="en">Explanation:</span></strong> <span class="jp">第2段落で、研究者は骨が衝撃を吸収すると「assumed（思い込んだ）」と述べ、「engineers borrowed it for protective equipment」と続けている。最後の段落では「An explanation can be intuitive, widely repeated, even commercially attractive, and still collapse once somebody measures it」とまとめる。測定する前の考えをもとに作られたことになるので (A) が正解。(B) 防具の性能については何も言っていない。(C) まねをしたのは硬い部分ではなく、spongy bone の考え方。(D) は順番が逆で、映像の分析は防具の話より後に出てくる。</span><span class="en">Researchers only 'assumed' that the bone worked like foam, and 'engineers borrowed it for protective equipment.' At the end, the speaker says that an explanation can be 'even commercially attractive, and still collapse once somebody measures it.' So the equipment relied on an idea that nobody had checked properly (A). The speaker never says how well the equipment worked (B). The engineers borrowed the idea of the spongy bone, not of a hard part (C). (D) reverses the order: the footage came after the idea had already been borrowed.</span></div>
+      <div class="q-hint">🔑 <span class="jp">Inference：最後の段落の commercially attractive が、第2段落の engineers borrowed it とつながる。離れた2か所を結びつける問題。</span><span class="en">Inference: connect two distant places: 'commercially attractive' in the last paragraph and 'engineers borrowed it' in the second.</span></div>
+    </div>
+  </div>
+</div>
+
+<!-- ===== Talk 2: Cooling Without Power: Wind Towers ===== -->
+<div class="talk-section">
+  <div class="talk-header">
+    <h3>Talk 2 — Cooling Without Power: Wind Towers (Art and Architecture)</h3>
+    <p><span class="jp">電気を使わない冷房：風の塔 ｜ 話者：教授 ｜ Harder</span><span class="en">Speaker: Professor | Harder</span></p>
+  </div>
+  <div class="script-box">
+    <details>
+      <summary><span class="jp">スクリプトを見る（シグナルワードをハイライト付き）</span><span class="en">View transcript (signal words highlighted)</span></summary>
+      <p style="font-size:.82em;color:#6b7280;margin-bottom:6px;font-style:italic;">Narrator: Listen to part of a talk in an architecture class.</p>
+      <div class="script-text">
+        <span class="highlight">Long before</span> anyone owned an air conditioner, families in Yazd, a desert city in central Iran, endured summers of forty degrees Celsius. The evidence still dominates the skyline: slender towers that resemble chimneys but never emitted any smoke, known as wind towers or, in Persian, badgirs, literally 'wind catchers.'<br><br>
+        <span class="highlight">The conventional account</span> is that vertical openings at the top capture the breeze, which moves faster above the rooftops than at street level, and direct it down into the living quarters. <span class="highlight">But that's</span> only half the story. On the sheltered side of the tower, where the pressure is lower, stale air is drawn upward and out, and even when the wind drops, warm air tends to rise through the shaft. So what looks like an entrance for air is, just as importantly, an exit.<br><br>
+        <span class="highlight">Now, circulating air</span> feels pleasant, but it isn't necessarily cooler, which is why many builders positioned the tower above a pool or an underground water channel. As dry air passes over the water, some of it evaporates, and evaporation absorbs heat. <span class="highlight">That, incidentally,</span> exposes the limitation: where the atmosphere is already humid, very little evaporates, so that part of the benefit largely vanishes.<br><br>
+        <span class="highlight">Yet the principle</span> is hardly obsolete. The visitor center at Zion National Park, in Utah, relies on cooling towers based on comparable physics, and it consumes considerably less electricity than a conventional building of its size. <span class="highlight">I wouldn't claim</span> that every city should imitate it; my point is that, before choosing a machine, an architect ought to ask what the local climate already offers for free.
+      </div>
+    </details>
+  </div>
+
+  <div class="q-card">
+    <div class="q-header">
+      <div class="q-num correct" id="q5icon">5</div>
+      <div class="q-prompt">What is the speaker's main point?</div>
+      <span class="q-badge main-topic">Main Idea</span>
+    </div>
+    <div class="q-body">
+      <div class="q-user is-correct" id="q5user"></div>
+      <div class="options-list">
+        <div class="opt-row"><span class="opt-label">(A)</span> In dry regions, traditional cooling methods are superior to modern machines</div>
+        <div class="opt-row is-correct"><span class="opt-label">(B)</span> The natural conditions of a place deserve attention before equipment is chosen</div>
+        <div class="opt-row"><span class="opt-label">(C)</span> Wind towers depend on evaporation and are therefore useless in damp regions</div>
+        <div class="opt-row"><span class="opt-label">(D)</span> Architects can save electricity by copying the towers of Yazd more widely</div>
+      </div>
+      <div class="q-explain"><strong><span class="jp">解説：</span><span class="en">Explanation:</span></strong> <span class="jp">風の塔が、風・圧力の差・乾いた空気と水を利用する仕組みを説明し、最後に「my point is that, before choosing a machine, an architect ought to ask what the local climate already offers for free」とまとめている。機械を選ぶ前に、その土地の自然条件を考えるべきだという (B) が正解。(A) 塔と機械のどちらが優れているかは比べていない。(C) 湿った場所でなくなるのは「that part of the benefit」、つまり冷やす効果だけで、役に立たないとは言っていない。(D) は「I wouldn't claim that every city should imitate it」と合わない。</span><span class="en">The speaker explains how the towers use wind, pressure, and dry air over water, and concludes that 'before choosing a machine, an architect ought to ask what the local climate already offers for free' (B). The talk does not say that towers are better than machines (A). In damp places only 'that part of the benefit,' the cooling, is lost, so the towers are not useless (C). (D) goes against 'I wouldn't claim that every city should imitate it.'</span></div>
+      <div class="q-hint">🔑 <span class="jp">Main Idea：my point is that の後が結論。その直前の I wouldn't claim that 〜 は、言い過ぎの選択肢 (D) を消すヒント。</span><span class="en">Main Idea: the conclusion follows 'my point is that'. 'I wouldn't claim that ...', just before it, rules out option (D).</span></div>
+    </div>
+  </div>
+
+  <div class="q-card">
+    <div class="q-header">
+      <div class="q-num correct" id="q6icon">6</div>
+      <div class="q-prompt">Why does the speaker say that the conventional account is "only half the story"?</div>
+      <span class="q-badge inference">Inference</span>
+    </div>
+    <div class="q-body">
+      <div class="q-user is-correct" id="q6user"></div>
+      <div class="options-list">
+        <div class="opt-row"><span class="opt-label">(A)</span> It ignores the water that many builders placed below the tower.</div>
+        <div class="opt-row"><span class="opt-label">(B)</span> It assumes that wind is faster above the roofs than below.</div>
+        <div class="opt-row"><span class="opt-label">(C)</span> It explains how air moves but not how it becomes cooler.</div>
+        <div class="opt-row is-correct"><span class="opt-label">(D)</span> It describes how air comes in but not how it goes out.</div>
+      </div>
+      <div class="q-explain"><strong><span class="jp">解説：</span><span class="en">Explanation:</span></strong> <span class="jp">よくある説明は、塔が風を取り込んで部屋に送る、というもの。But that's only half the story の直後に「stale air is drawn upward and out」と、空気を外へ出す働きが説明され、「just as importantly, an exit」とまとめている。足りないのは出口としての役割なので (D) が正解。(A) と (C) は罠。水と冷やす仕組みの話も後で出てくるが、それは次の段落の Now から始まる別の話題で、ここで補っている「残りの半分」ではない。(B) 屋根の上の風が速いことは、話し手も認めている。</span><span class="en">The usual account describes how the tower brings air in. Right after 'only half the story,' the speaker adds that 'stale air is drawn upward and out,' so the tower is 'just as importantly, an exit' (D). (A) and (C) are traps: water and cooling do come up, but only in the next paragraph, after 'Now', as a new topic. They are not the missing half here. The speaker accepts that wind is faster above the rooftops (B).</span></div>
+      <div class="q-hint">🔑 <span class="jp">表現の意図を問う問題：only half the story のすぐ後に「残りの半分」が来る。So what looks like 〜 is, just as importantly, … がそのまとめ。</span><span class="en">Meaning in context: the other half comes immediately after 'only half the story', and 'just as importantly, an exit' sums it up.</span></div>
+    </div>
+  </div>
+
+  <div class="q-card">
+    <div class="q-header">
+      <div class="q-num correct" id="q7icon">7</div>
+      <div class="q-prompt">What does the speaker imply about a wind tower above a pool in a humid coastal city?</div>
+      <span class="q-badge inference">Inference</span>
+    </div>
+    <div class="q-body">
+      <div class="q-user is-correct" id="q7user"></div>
+      <div class="options-list">
+        <div class="opt-row"><span class="opt-label">(A)</span> It would work well, but only at times when the wind dropped.</div>
+        <div class="opt-row"><span class="opt-label">(B)</span> It would need a larger pool to cool the rooms equally well.</div>
+        <div class="opt-row is-correct"><span class="opt-label">(C)</span> It would still be useful, but mainly for moving the air.</div>
+        <div class="opt-row"><span class="opt-label">(D)</span> It would take in damp air and then be unable to release it.</div>
+      </div>
+      <div class="q-explain"><strong><span class="jp">解説：</span><span class="en">Explanation:</span></strong> <span class="jp">塔の働きは2つある。空気を動かすことと、水の蒸発で熱を奪うこと。湿った場所では「very little evaporates, so that part of the benefit largely vanishes」なので、冷やす効果はほとんどなくなるが、空気を動かす働きは残る。(C) が正解。(A) 風がやんだときの話は、暖かい空気が上る説明で出てきただけ。(B) 問題は空気がすでに湿っていることで、池を大きくすればよいとは言っていない。(D) 空気を外へ出す働きは圧力の差によるもので、湿度のせいで止まるとは述べていない。</span><span class="en">A tower does two things: it moves air, and with water it also cools it. In a humid place, 'very little evaporates, so that part of the benefit largely vanishes.' The cooling is mostly lost, but the air still moves (C). Times when 'the wind drops' are mentioned only to explain how warm air rises (A). The problem is that the air is already humid; a larger pool is not suggested (B). Air leaves because of the difference in pressure, and nothing says that damp air would stay inside (D).</span></div>
+      <div class="q-hint">🔑 <span class="jp">Inference：that part of the benefit（その部分の利点）がヒント。なくなるのは「冷やす」働きだけで、「空気を動かす」働きは残る。</span><span class="en">Inference: notice 'that part of the benefit'. Only the cooling effect is lost; the movement of air remains.</span></div>
+    </div>
+  </div>
+
+  <div class="q-card">
+    <div class="q-header">
+      <div class="q-num correct" id="q8icon">8</div>
+      <div class="q-prompt">Why does the speaker mention the visitor center in Utah?</div>
+      <span class="q-badge purpose">Purpose</span>
+    </div>
+    <div class="q-body">
+      <div class="q-user is-correct" id="q8user"></div>
+      <div class="options-list">
+        <div class="opt-row is-correct"><span class="opt-label">(A)</span> To answer the possible objection that such towers are outdated</div>
+        <div class="opt-row"><span class="opt-label">(B)</span> To illustrate how modern equipment has improved the traditional towers</div>
+        <div class="opt-row"><span class="opt-label">(C)</span> To show that a tower can overcome the problem of humid air</div>
+        <div class="opt-row"><span class="opt-label">(D)</span> To propose a model that other cities would do well to copy</div>
+      </div>
+      <div class="q-explain"><strong><span class="jp">解説：</span><span class="en">Explanation:</span></strong> <span class="jp">「Yet the principle is hardly obsolete（この原理は決して時代遅れではない）」の直後に出てくる例。似た仕組みの塔を使い、電気の使用量が普通の建物よりかなり少ない。昔の技術だと思われそうな考え方が今も役に立つ、と示しているので (A) が正解。(B) 比べているのは同じ大きさの普通の建物で、Yazd の塔より優れているとは言っていない。(C) 湿った空気の弱点は直前に出てくるが、この建物が解決したとは述べていない。(D) は「I wouldn't claim that every city should imitate it」と合わない。</span><span class="en">The example follows 'Yet the principle is hardly obsolete.' The building uses similar towers and 'consumes considerably less electricity,' so it answers anyone who thinks the idea belongs to the past (A). The comparison is with an ordinary building of the same size, not with the towers in Yazd (B). Humid air was the weakness just discussed, but nothing says that this building solved it (C). (D) conflicts with 'I wouldn't claim that every city should imitate it.'</span></div>
+      <div class="q-hint">🔑 <span class="jp">Purpose：例の直前の文を見る。Yet の後で、弱点の話から「今も使える」という話に変わっている。hardly は「ほとんど〜ない」という否定の意味。</span><span class="en">Purpose: look at the sentence before the example. 'Yet' turns the talk from the weakness to the lasting value, and 'hardly' means 'almost not'.</span></div>
+    </div>
+  </div>
+</div>
+
+<div class="nav-bottom">
+  <a class="btn-back" href="practice-15.html"><span class="jp">← もう一度解く</span><span class="en">← Try again</span></a>
+  <a class="btn-back" href="../menu.html" style="background:#0a3d3d;color:#fff;border-color:#1f2d2b"><span class="jp">メニューに戻る</span><span class="en">Back to menu</span></a>
+</div>
+
+<script src="../../js/auth.js?v=20261231"></script>
+<script>if(typeof Auth!=='undefined'){Auth.require();}</script>
+<script>if(typeof __i18n==='undefined'){window.__i18n=function(jp,en){return (localStorage.getItem('tck_lang')||'jp')==='en'?en:jp;};}</script>
+<script>
+const labels = ['A','B','C','D'];
+const totalQ = 8;
+// Correct answers: Q1=B(1), Q2=A(0), Q3=D(3), Q4=C(2), Q5=B(1), Q6=A(0), Q7=C(2), Q8=D(3)
+const correctAnswers = [2, 1, 3, 0, 1, 3, 2, 0];
+
+function render(){
+  const stored = JSON.parse(sessionStorage.getItem('talkPractice15Answers')||'null');
+  let correct = 0, answered = 0;
+  if(stored && Array.isArray(stored)){
+    for(let i=0;i<totalQ;i++){
+      const userAns = stored[i];
+      const isCorrect = userAns === correctAnswers[i];
+      const isSkip = userAns === null || userAns === undefined;
+      if(!isSkip) answered++;
+      if(isCorrect) correct++;
+      const icon = document.getElementById('q'+(i+1)+'icon');
+      const user = document.getElementById('q'+(i+1)+'user');
+      if(isSkip){ icon.className='q-num skip'; user.className='q-user is-skip'; user.textContent=__i18n('⏱️ 未回答（タイムアウト）','⏱️ Not answered (timeout)'); }
+      else if(isCorrect){ icon.className='q-num correct'; user.className='q-user is-correct'; user.textContent=__i18n('✅ 正解！ あなたの回答: (','✅ Correct! Your answer: (')+labels[userAns]+')'; }
+      else { icon.className='q-num wrong'; user.className='q-user is-wrong'; user.textContent=__i18n('❌ あなたの回答: (','❌ Your answer: (')+labels[userAns]+__i18n(') → 正解: (',') → Correct: (')+labels[correctAnswers[i]]+')'; }
+    }
+    document.getElementById('scoreBig').textContent = correct + ' / ' + totalQ;
+    document.getElementById('scoreBar').style.width = (correct/totalQ*100)+'%';
+    const pct = Math.round(correct/totalQ*100);
+    var __lang=(localStorage.getItem('tck_lang')||'jp');
+    var msgJp = pct >= 75 ? '素晴らしい！🎉' : pct >= 50 ? 'いい調子！' : '復習して次に活かそう💪';
+    var msgEn = pct >= 75 ? 'Excellent! 🎉' : pct >= 50 ? 'Good pace!' : 'Review and use it next time 💪';
+    let msg = __lang==='en' ? msgEn : msgJp;
+    var __pctLabel = __lang==='en' ? '% correct — ' : '% 正答率 — ';
+    document.getElementById('scoreMsg').textContent = pct + __pctLabel + msg;
+  } else {
+    document.getElementById('scoreBig').textContent = '— / ' + totalQ;
+    document.getElementById('scoreMsg').innerHTML = '<span class="jp">問題を先に解いてからこのページを見ると、スコアが表示されます</span>'+'<span class="en">Complete the practice first to see your score.</span>';
+    for(let i=1;i<=totalQ;i++) document.getElementById('q'+i+'user').style.display='none';
+  }
+}
+render();
+</script>
+
+<script>
+(function(){
+  var stored=localStorage.getItem('tck_lang')||'jp';
+  setLang(stored);
+  document.querySelectorAll('[data-lang-btn]').forEach(function(b){b.addEventListener('click',function(){setLang(b.getAttribute('data-lang-btn'));});});
+  function setLang(l){document.body.setAttribute('data-lang',l);document.documentElement.setAttribute('lang',l==='jp'?'ja':'en');localStorage.setItem('tck_lang',l);document.querySelectorAll('[data-lang-btn]').forEach(function(b){b.classList.toggle('active',b.getAttribute('data-lang-btn')===l);});}
+})();
+</script>
+
+<script defer src="../../js/tm-footer.js?v=20261231"></script>
+</body>
+</html>

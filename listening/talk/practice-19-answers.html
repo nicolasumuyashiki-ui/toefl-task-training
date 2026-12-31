@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- Favicon -->
+<link rel="icon" type="image/png" sizes="32x32" href="../../assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="../../assets/favicon-16.png">
+<link rel="shortcut icon" href="../../assets/favicon.ico">
+<link rel="apple-touch-icon" sizes="180x180" href="../../assets/favicon-180.png">
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Academic Talk Practice 19 — 解答解説">
+<meta property="og:description" content="TCK Reps — task-by-task TOEFL iBT® practice.">
+<meta property="og:image" content="https://apps.tckworkshop.co.jp/toefl-task-training/assets/ogp-card.jpg">
+<meta property="og:site_name" content="TCK Workshop">
+
+<title>Academic Talk Practice 19 — 解答解説</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;background:#f3faf9;color:#1f2d2b;line-height:1.8}
+.header{background:linear-gradient(135deg,#1f2d2b,#35433f);color:#fff;padding:28px 24px;text-align:center}
+.header h1{font-size:1.5em;margin-bottom:4px}
+.header p{font-size:.85em;opacity:.8}
+.score-summary{max-width:880px;margin:24px auto;background:#fff;border-radius:12px;box-shadow:0 2px 12px rgba(0,0,0,.06);padding:24px;text-align:center}
+.score-big{font-size:2.8em;font-weight:700;color:#00796b;margin:8px 0}
+.score-sub{font-size:.85em;color:#4f6f69}
+.score-bar{height:8px;background:#d6ebe6;border-radius:4px;margin:16px auto;max-width:300px}
+.score-bar-fill{height:100%;background:#00796b;border-radius:4px;transition:width .5s}
+.tips-grid{max-width:880px;margin:20px auto;display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.tip-card{background:#fff;border-radius:10px;padding:18px;box-shadow:0 2px 8px rgba(0,0,0,.06);text-align:center}
+.tip-card .icon{font-size:1.6em;margin-bottom:8px}
+.tip-card h3{font-size:.85em;color:#00796b;margin-bottom:6px}
+.tip-card p{font-size:.78em;color:#4f6f69;line-height:1.6}
+.talk-section{max-width:880px;margin:20px auto}
+.talk-header{background:#fff;border-radius:10px 10px 0 0;padding:16px 20px;border-bottom:2px solid #00796b;box-shadow:0 2px 8px rgba(0,0,0,.06)}
+.talk-header h3{font-size:1em;color:#00796b}
+.talk-header p{font-size:.82em;color:#4f6f69;margin-top:4px}
+.script-box{background:#fff;padding:16px 20px;margin-bottom:2px;box-shadow:0 1px 4px rgba(0,0,0,.04)}
+.script-box details{cursor:pointer}
+.script-box summary{font-size:.88em;font-weight:600;color:#00796b;padding:8px 0}
+.script-text{font-size:.82em;color:#4f6f69;line-height:1.8;padding:8px 0}
+.script-text .highlight{background:#fefcbf;padding:1px 4px;border-radius:3px}
+.q-card{background:#fff;border-radius:10px;box-shadow:0 2px 8px rgba(0,0,0,.06);margin-bottom:16px;overflow:hidden}
+.q-header{display:flex;align-items:center;gap:12px;padding:16px 20px;border-bottom:1px solid #d6ebe6}
+.q-num{width:36px;height:36px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.85em;color:#fff;flex-shrink:0}
+.q-num.correct{background:#38a169}
+.q-num.wrong{background:#B85C3C}
+.q-num.skip{background:#a0aec0}
+.q-prompt{font-size:.92em;font-weight:600;flex:1}
+.q-badge{font-size:.72em;padding:3px 10px;border-radius:12px;font-weight:600}
+.q-badge.main-topic{background:#f3faf9;color:#00796b}
+.q-badge.detail{background:#f3faf9;color:#276749}
+.q-badge.purpose{background:#fed7e2;color:#97266d}
+.q-badge.inference{background:#e9d8fd;color:#553c9a}
+.q-badge.not-except{background:#fefcbf;color:#975a16}
+.q-body{padding:16px 20px}
+.q-user{font-size:.85em;margin-bottom:10px;padding:8px 12px;border-radius:6px}
+.q-user.is-correct{background:#f3faf9;color:#004d40}
+.q-user.is-wrong{background:#FDF4F0;color:#8A3E24}
+.q-user.is-skip{background:#f3faf9;color:#4f6f69}
+.options-list{margin:10px 0}
+.opt-row{display:flex;align-items:flex-start;gap:8px;padding:6px 10px;border-radius:6px;font-size:.85em;margin-bottom:4px}
+.opt-row.is-correct{background:#f3faf9;font-weight:600}
+.opt-row.is-wrong-selected{background:#FDF4F0;text-decoration:line-through;color:#B85C3C}
+.opt-label{font-weight:700;min-width:24px}
+.q-explain{background:#f3faf9;border-left:3px solid #00796b;padding:12px 16px;border-radius:0 6px 6px 0;margin-top:10px;font-size:.82em}
+.q-explain strong{color:#00796b}
+.q-hint{margin-top:6px;font-size:.8em;color:#4f6f69;font-style:italic}
+.nav-bottom{max-width:880px;margin:24px auto;text-align:center;padding-bottom:40px}
+.btn-back{display:inline-block;padding:12px 32px;background:#00796b;color:#fff;border:none;border-radius:8px;font-size:.95em;font-weight:600;cursor:pointer;text-decoration:none;margin:0 8px}
+.btn-back:hover{background:#00796b;}
+@media(max-width:640px){.tips-grid{grid-template-columns:1fr}}
+
+/* TCK top nav for answer pages (injected by rebrand script) */
+.top-nav{background:#f3faf9;border-bottom:1px solid #d6ebe6;padding:16px 28px;display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:50}
+.top-nav-left{display:flex;align-items:center;gap:14px}
+.logo-mark{display:inline-flex;align-items:center;gap:8px}
+.logo-dot{width:8px;height:8px;border-radius:50%;background:#00796b}
+.tn-logo{font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;font-size:.72em;font-weight:800;color:#00796b;letter-spacing:.14em;text-transform:uppercase}
+.tn-divider{width:1px;height:16px;background:#e3eceb}
+.tn-title{font-size:.88em;color:#4f6f69;font-weight:500}
+.top-nav-right{display:flex;align-items:center;gap:12px}
+.tck-lang-toggle{display:inline-flex;background:#fff;border:1px solid #d6ebe6;border-radius:999px;padding:3px;font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;font-size:.72em;font-weight:600}
+.tck-lang-toggle button{border:none;background:transparent;padding:5px 12px;border-radius:999px;cursor:pointer;color:#4f6f69;font-family:inherit;font-weight:inherit;letter-spacing:.04em}
+.tck-lang-toggle button.active{background:#00796b;color:#fff}
+.back-pill{display:inline-flex;align-items:center;gap:6px;padding:8px 16px;background:#fff;border:1.5px solid #00796b;border-radius:999px;font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;font-size:.8em;font-weight:600;color:#004d40;text-decoration:none;cursor:pointer;transition:all .15s}
+.back-pill:hover{background:#00796b;color:#fff}
+.page-head-answers{max-width:880px;margin:0 auto;padding:32px 28px 16px}
+.page-head-answers .kicker{font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;font-size:.72em;font-weight:700;color:#00796b;letter-spacing:.16em;text-transform:uppercase;margin-bottom:10px}
+.page-head-answers h1{font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;font-size:2.2em;font-weight:800;color:#0a3d3d;line-height:1.15;letter-spacing:-0.02em;margin-bottom:4px}
+.page-head-answers .sub{font-size:.95em;color:#4f6f69}
+.jp{font-family:Meiryo,Hiragino Sans,Yu Gothic,"Noto Sans JP",sans-serif}
+.en{font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;letter-spacing:-0.005em}
+body[data-lang="jp"] .en{display:none}
+body[data-lang="en"] .jp{display:none}
+
+</style>
+<!-- Start of HubSpot Embed Code --><script type="text/javascript" id="hs-script-loader" async defer src="//js-na2.hs-scripts.com/242729130.js"></script><!-- End of HubSpot Embed Code -->
+<link rel="stylesheet" href="../../css/reps-practice.css?v=20261231">
+</head>
+<body data-lang="jp">
+
+<div class="top-nav" style="background:#f3faf9;border-bottom:1px solid #d6ebe6;padding:10px 28px;display:flex;align-items:center;justify-content:flex-end;position:sticky;top:0;z-index:50"><img class="brand-logo" src="../../assets/tck-logo.png" alt="TCK Workshop" style="height:28px;width:auto;margin-right:auto">
+  <div class="tck-lang-toggle" style="display:inline-flex;background:#fff;border:1px solid #d6ebe6;border-radius:999px;padding:3px;font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;font-size:.72em;font-weight:600">
+    <button type="button" data-lang-btn="jp" class="active" style="border:none;background:#00796b;color:#fff;padding:5px 12px;border-radius:999px;cursor:pointer">日本語</button>
+    <button type="button" data-lang-btn="en" style="border:none;background:transparent;color:#4f6f69;padding:5px 12px;border-radius:999px;cursor:pointer">EN</button>
+  </div>
+</div>
+
+
+<div class="header">
+  <h1><span class="jp">Listen to an Academic Talk — Practice 19 解答解説</span><span class="en">Listen to an Academic Talk — Practice 19 Answers</span></h1>
+  <p>Task Training | Talk 1: How the Potato Changed Europe | Talk 2: The Sunk Cost Trap</p>
+</div>
+
+<div class="score-summary">
+  <p class="score-sub"><span class="jp">あなたのスコア</span><span class="en">Your score</span></p>
+  <div class="score-big" id="scoreBig">— / 8</div>
+  <div class="score-bar"><div class="score-bar-fill" id="scoreBar" style="width:0%"></div></div>
+  <p class="score-sub" id="scoreMsg"></p>
+</div>
+
+<div class="tips-grid">
+  <div class="tip-card">
+    <div class="icon">&#9733;</div>
+    <h3><span class="jp">シグナルワードに集中</span><span class="en">Focus on signal words</span></h3>
+    <p><span class="jp">「Today I want to talk about...」「A classic example is...」「However...」が聞こえたら、直後のキーワードだけメモ用紙に書き留めよう（リスニングでは試験官から配られるメモ用紙の使用が認められている）。</span><span class="en">When you hear 'Today I want to talk about...', 'A classic example is...', 'However...', catch it and jot only the keyword that follows on your scratch paper (note-taking on paper is permitted in Listening).</span></p>
+  </div>
+  <div class="tip-card">
+    <div class="icon">&#128221;</div>
+    <h3><span class="jp">ノートはキーワードだけ</span><span class="en">Notes are keywords only</span></h3>
+    <p><span class="jp">全文を書き取ろうとしない。トピック・キーポイント・例・結論を短い単語で記録する。聞くことが最優先。</span><span class="en">Don't try to transcribe everything. Record topic, key points, examples, and conclusion in short words. Listening comes first.</span></p>
+  </div>
+  <div class="tip-card">
+    <div class="icon">&#128269;</div>
+    <h3><span class="jp">NOT問題は消去法</span><span class="en">Solve NOT questions by elimination</span></h3>
+    <p><span class="jp">「NOT mentioned」「EXCEPT」の問題は、本文に言及のある3つを消し、残った1つが正解。メモにチェックを入れると確実。</span><span class="en">For 'NOT mentioned' / 'EXCEPT' questions, cross out the 3 mentioned items; the remaining one is the answer. Adding checkmarks in your notes makes it reliable.</span></p>
+  </div>
+</div>
+
+<!-- ===== Talk 1: How the Potato Changed Europe ===== -->
+<div class="talk-section">
+  <div class="talk-header">
+    <h3>Talk 1 — How the Potato Changed Europe (History)</h3>
+    <p><span class="jp">ジャガイモが広まった2つの説明と、その後の影響 ｜ 話者：教授 ｜ Standard</span><span class="en">Speaker: Professor | Standard</span></p>
+  </div>
+  <div class="script-box">
+    <details>
+      <summary><span class="jp">スクリプトを見る（シグナルワードをハイライト付き）</span><span class="en">View transcript (signal words highlighted)</span></summary>
+      <p style="font-size:.82em;color:#6b7280;margin-bottom:6px;font-style:italic;">Narrator: Listen to part of a talk in a history class.</p>
+      <div class="script-text">
+        <span class="highlight">What persuaded</span> an entire continent to embrace a vegetable it had once considered suitable only for livestock? <span class="highlight">I'm referring, of course,</span> to the humble potato.<br><br>
+        When Spanish ships carried potatoes from South America to Europe in the sixteenth century, the reception was decidedly chilly. They looked peculiar, and they belonged to the same plant family as several notorious poisons. <span class="highlight">So what changed?</span><br><br>
+        <span class="highlight">The popular explanation</span> is clever promotion. In France, a scientist named Parmentier supposedly planted potatoes near Paris and stationed guards around the field, but only during the day. Curious neighbors concluded that the crop must be precious, crept in after dark, and stole it, which was precisely what he'd intended. <span class="highlight">It's a delightful story,</span> but one man's ingenuity can hardly account for a transformation that stretched from Ireland to Russia.<br><br>
+        <span class="highlight">Many historians emphasize</span> something less charming: war. Hungry soldiers routinely seized the grain stored in farmers' barns, whereas potatoes could remain hidden in the soil until they were needed. They also yielded considerably more food per field than wheat, so families with little land had every incentive to experiment.<br><br>
+        <span class="highlight">The consequences were enormous.</span> A dependable food supply allowed populations to expand, and that, in turn, provided workers for the new factories. <span class="highlight">But I'd add one qualification:</span> abundance isn't the same as security. In the 1840s, a plant disease devastated the harvest in Ireland, where millions had come to rely on little else, and roughly a million people perished. <span class="highlight">So as you read tonight's chapter,</span> remember that the crop that nourished Europe also left some of its people dangerously vulnerable.
+      </div>
+    </details>
+  </div>
+
+  <div class="q-card">
+    <div class="q-header">
+      <div class="q-num correct" id="q1icon">1</div>
+      <div class="q-prompt">What is the talk mainly about?</div>
+      <span class="q-badge main-topic">Main Idea</span>
+    </div>
+    <div class="q-body">
+      <div class="q-user is-correct" id="q1user"></div>
+      <div class="options-list">
+        <div class="opt-row"><span class="opt-label">(A)</span> How one scientist changed farming and eating habits across Europe</div>
+        <div class="opt-row"><span class="opt-label">(B)</span> How armies carried a new crop across Europe and benefited from it</div>
+        <div class="opt-row is-correct"><span class="opt-label">(C)</span> How Europe came to accept a new crop and what followed</div>
+        <div class="opt-row"><span class="opt-label">(D)</span> How Europe gave up growing wheat and what this cost</div>
+      </div>
+      <div class="q-explain"><strong><span class="jp">解説：</span><span class="en">Explanation:</span></strong> <span class="jp">最初は嫌われていたジャガイモが広まった理由を2つ（宣伝と戦争）比べ、その後の人口・工場・アイルランドの飢饉という結果まで話している。(C) が正解。(A) は一部だけ。しかも話し手は、Parmentier 1人では説明できないと言っている。(B) は罠。戦争は出てくるが、兵士は穀物を奪う側で、ジャガイモを運んだのではない。(D) 小麦は収穫量の比較に出るだけで、作るのをやめたとは言っていない。</span><span class="en">The talk asks why a disliked crop was accepted, compares two explanations, and then describes the results: larger populations, factory workers, and the disaster in Ireland (C). (A) is one part, and the speaker says that one man 'can hardly account for' the change. (B) is a trap: war is important, but soldiers appear as people who took grain, not as people who spread potatoes. Wheat is used for comparison; she does not say that farmers stopped growing it (D).</span></div>
+      <div class="q-hint">🔑 <span class="jp">Main Idea：So what changed? で理由へ、The consequences were enormous. で結果へ移る。この2つの部分を両方含む選択肢を選ぶ。</span><span class="en">Main Idea: 'So what changed?' leads to causes, and 'The consequences were enormous' leads to results. Choose the option that covers both.</span></div>
+    </div>
+  </div>
+
+  <div class="q-card">
+    <div class="q-header">
+      <div class="q-num correct" id="q2icon">2</div>
+      <div class="q-prompt">According to the speaker, what advantage did potatoes have in wartime?</div>
+      <span class="q-badge detail">Detail</span>
+    </div>
+    <div class="q-body">
+      <div class="q-user is-correct" id="q2user"></div>
+      <div class="options-list">
+        <div class="opt-row"><span class="opt-label">(A)</span> They could be carried over long distances.</div>
+        <div class="opt-row"><span class="opt-label">(B)</span> They could be stored longer than grain.</div>
+        <div class="opt-row"><span class="opt-label">(C)</span> They could be grown with less labor.</div>
+        <div class="opt-row is-correct"><span class="opt-label">(D)</span> They could be kept out of sight.</div>
+      </div>
+      <div class="q-explain"><strong><span class="jp">解説：</span><span class="en">Explanation:</span></strong> <span class="jp">「Hungry soldiers routinely seized the grain stored in farmers' barns, whereas potatoes could remain hidden in the soil until they were needed」とある。土の中にあって兵士に見つかりにくかった、という (D) が正解。hidden を out of sight と言い換えている。(A) 船で運ばれたのは戦争とは別の話。(B) は罠。納屋にしまってあったのは穀物で、どちらが長持ちするかは比べていない。(C) 小麦より多いのは畑あたりの収穫量で、手間の話ではない。</span><span class="en">The speaker says, 'Hungry soldiers routinely seized the grain stored in farmers' barns, whereas potatoes could remain hidden in the soil until they were needed.' 'Hidden' becomes 'out of sight' (D). Ships carried potatoes to Europe, but that has nothing to do with war (A). (B) is a trap: grain was stored in barns, but she does not compare how long the two foods lasted. Potatoes gave more food per field than wheat, but nothing is said about less work (C).</span></div>
+      <div class="q-hint">🔑 <span class="jp">Detail：whereas（一方で）の前後の対比をつかむ。穀物は納屋にあって奪われる。ジャガイモは土の中に隠れている。</span><span class="en">Detail: notice the contrast on each side of 'whereas': grain in barns is taken, while potatoes in the soil stay hidden.</span></div>
+    </div>
+  </div>
+
+  <div class="q-card">
+    <div class="q-header">
+      <div class="q-num correct" id="q3icon">3</div>
+      <div class="q-prompt">What does the speaker think of the story about Parmentier?</div>
+      <span class="q-badge inference">Inference</span>
+    </div>
+    <div class="q-body">
+      <div class="q-user is-correct" id="q3user"></div>
+      <div class="options-list">
+        <div class="opt-row"><span class="opt-label">(A)</span> It has been proved false by recent historians.</div>
+        <div class="opt-row is-correct"><span class="opt-label">(B)</span> It does not explain enough of the change.</div>
+        <div class="opt-row"><span class="opt-label">(C)</span> It deserves more attention than it usually receives.</div>
+        <div class="opt-row"><span class="opt-label">(D)</span> It is more convincing than the explanation based on war.</div>
+      </div>
+      <div class="q-explain"><strong><span class="jp">解説：</span><span class="en">Explanation:</span></strong> <span class="jp">話し手は「It's a delightful story, but」と続け、「one man's ingenuity can hardly account for a transformation that stretched from Ireland to Russia」と述べている。1人の工夫では、これほど広い変化を説明しきれないという (B) が正解。(A) は罠。supposedly（〜だと言われている）と距離を置いてはいるが、うそだと証明されたとは言っていない。(C) は、もう「The popular explanation」なので、よく知られている。(D) は逆で、次に紹介する戦争の説明のほうを重く見ている。</span><span class="en">The speaker says, 'It's a delightful story, but one man's ingenuity can hardly account for a transformation that stretched from Ireland to Russia.' The story is not enough to explain so large a change (B). (A) is a trap: 'supposedly' shows some doubt, but she does not say that anyone has proved the story false. It is already 'The popular explanation,' so it does not lack attention (C). (D) is the opposite: she moves on to war because the story is not enough.</span></div>
+      <div class="q-hint">🔑 <span class="jp">Inference：話し手の評価は、ほめ言葉の後の but に続く。hardly（ほとんど〜ない）を聞き逃さない。</span><span class="en">Inference: her opinion follows 'but', after the praise. Do not miss 'hardly' (= almost not).</span></div>
+    </div>
+  </div>
+
+  <div class="q-card">
+    <div class="q-header">
+      <div class="q-num correct" id="q4icon">4</div>
+      <div class="q-prompt">Why does the speaker mention what happened in Ireland in the 1840s?</div>
+      <span class="q-badge purpose">Purpose</span>
+    </div>
+    <div class="q-body">
+      <div class="q-user is-correct" id="q4user"></div>
+      <div class="options-list">
+        <div class="opt-row is-correct"><span class="opt-label">(A)</span> To show that plentiful food could still leave people at risk</div>
+        <div class="opt-row"><span class="opt-label">(B)</span> To explain why Europeans had distrusted potatoes at first</div>
+        <div class="opt-row"><span class="opt-label">(C)</span> To describe where the new factories found their workers</div>
+        <div class="opt-row"><span class="opt-label">(D)</span> To compare the effects of war and disease on farming</div>
+      </div>
+      <div class="q-explain"><strong><span class="jp">解説：</span><span class="en">Explanation:</span></strong> <span class="jp">直前に「abundance isn't the same as security」とあり、アイルランドはその例。食料が多くても、「millions had come to rely on little else」という状態では危険だった、ということなので (A) が正解。abundance を plentiful food と言い換えている。(B) 最初に嫌われたのは16世紀の話で、見た目と「notorious poisons」の仲間だったことが理由。(C) は罠。工場の働き手は直前に出てくるが、食料が増えて人口が伸びた結果で、アイルランドの話ではない。(D) 戦争はジャガイモが広まった理由で、病気の被害と比べてはいない。</span><span class="en">Just before the example, the speaker says that 'abundance isn't the same as security.' In Ireland, 'millions had come to rely on little else,' so a plentiful crop did not keep them safe when disease came (A). Europeans distrusted potatoes in the sixteenth century because of their appearance and their link to 'notorious poisons' (B). (C) is a trap: factory workers are mentioned just before, as a result of population growth, not as part of the story of Ireland. War is a reason why potatoes spread; she does not compare it with disease (D).</span></div>
+      <div class="q-hint">🔑 <span class="jp">Purpose：例の直前の文を確かめる。But I'd add one qualification（ただし1つ付け加えると）の後の主張を、アイルランドの例が支えている。</span><span class="en">Purpose: check the sentence just before the example. The claim after 'But I'd add one qualification' is what the case of Ireland supports.</span></div>
+    </div>
+  </div>
+</div>
+
+<!-- ===== Talk 2: The Sunk Cost Trap ===== -->
+<div class="talk-section">
+  <div class="talk-header">
+    <h3>Talk 2 — The Sunk Cost Trap (Business and Economics)</h3>
+    <p><span class="jp">サンクコスト（取り戻せない費用）のわなと、その2つの説明 ｜ 話者：教授 ｜ Harder</span><span class="en">Speaker: Professor | Harder</span></p>
+  </div>
+  <div class="script-box">
+    <details>
+      <summary><span class="jp">スクリプトを見る（シグナルワードをハイライト付き）</span><span class="en">View transcript (signal words highlighted)</span></summary>
+      <p style="font-size:.82em;color:#6b7280;margin-bottom:6px;font-style:italic;">Narrator: Listen to part of a talk in a business class.</p>
+      <div class="script-text">
+        <span class="highlight">Suppose</span> you've paid for a nonrefundable boat tour, and that morning you find yourself feverish and sneezing. Do you drag yourself there anyway, because the money would otherwise be squandered? <span class="highlight">If so,</span> you've fallen into the sunk cost trap.<br><br>
+        <span class="highlight">A sunk cost is</span> an expense that's already been incurred and can't be recovered, whatever you do next. Economic theory considers it irrelevant, since a rational decision weighs only future costs against future benefits. <span class="highlight">And yet it influences us.</span> In one well-known experiment, a university theater randomly gave some season-ticket subscribers a discount; those who'd paid the full price attended more of the early performances, although the plays were identical for everyone.<br><br>
+        <span class="highlight">Why does this happen?</span> One explanation is that we simply detest waste. Another emphasizes reputation: abandoning a project means acknowledging, often publicly, that the original decision was misguided. <span class="highlight">Consider the Concorde,</span> the supersonic jet developed by Britain and France. Long before it entered service, skeptics predicted that it would be unprofitable, but cancellation would have publicly exposed a colossal expenditure as futile, so, critics contend, the funding continued.<br><br>
+        <span class="highlight">If the second explanation is right,</span> calculating more carefully won't be sufficient. Managers should instead have struggling projects scrutinized by colleagues who weren't involved in the original decision and therefore have no reputation to defend. <span class="highlight">Now, persistence isn't invariably foolish.</span> Some troubled projects genuinely deserve patience, but the justification has to lie in their prospects, not in their past.
+      </div>
+    </details>
+  </div>
+
+  <div class="q-card">
+    <div class="q-header">
+      <div class="q-num correct" id="q5icon">5</div>
+      <div class="q-prompt">What is the main point of the talk?</div>
+      <span class="q-badge main-topic">Main Idea</span>
+    </div>
+    <div class="q-body">
+      <div class="q-user is-correct" id="q5user"></div>
+      <div class="options-list">
+        <div class="opt-row is-correct"><span class="opt-label">(A)</span> Money already spent affects decisions for emotional and social reasons</div>
+        <div class="opt-row"><span class="opt-label">(B)</span> Money already spent should be included when managers calculate future costs</div>
+        <div class="opt-row"><span class="opt-label">(C)</span> Projects that lose money early rarely succeed in the end</div>
+        <div class="opt-row"><span class="opt-label">(D)</span> Projects are easier to abandon when their costs are calculated carefully</div>
+      </div>
+      <div class="q-explain"><strong><span class="jp">解説：</span><span class="en">Explanation:</span></strong> <span class="jp">取り戻せない費用は判断に関係ないはずなのに「And yet it influences us」と述べ、その理由として、むだを嫌う気持ち（emotional）と、評判を守りたい気持ち（social）を挙げている。両方をまとめた (A) が正解。(B) は逆で、合理的な判断では「only future costs against future benefits」を比べる。(C) は言っていない。「Some troubled projects genuinely deserve patience」とある。(D) は罠。評判が理由なら、「calculating more carefully won't be sufficient」と述べている。</span><span class="en">The speaker says that sunk costs should be irrelevant, 'And yet it influences us,' and gives two reasons: we 'detest waste' (emotional), and we worry about our reputation (social) (A). (B) is the opposite: a rational decision weighs 'only future costs against future benefits.' He does not say (C); in fact, 'Some troubled projects genuinely deserve patience.' (D) is a trap: if reputation is the reason, 'calculating more carefully won't be sufficient.'</span></div>
+      <div class="q-hint">🔑 <span class="jp">Main Idea：And yet it influences us. が中心。その後の Why does this happen? で理由、最後の段落で対策に進む。</span><span class="en">Main Idea: the center of the talk is 'And yet it influences us.' 'Why does this happen?' leads to reasons, and the last part gives a remedy.</span></div>
+    </div>
+  </div>
+
+  <div class="q-card">
+    <div class="q-header">
+      <div class="q-num correct" id="q6icon">6</div>
+      <div class="q-prompt">What did the experiment at the university theater show?</div>
+      <span class="q-badge detail">Detail</span>
+    </div>
+    <div class="q-body">
+      <div class="q-user is-correct" id="q6user"></div>
+      <div class="options-list">
+        <div class="opt-row"><span class="opt-label">(A)</span> Subscribers with a discount went to more plays overall</div>
+        <div class="opt-row"><span class="opt-label">(B)</span> Subscribers with a discount went more often later on</div>
+        <div class="opt-row"><span class="opt-label">(C)</span> Subscribers without a discount enjoyed the plays more</div>
+        <div class="opt-row is-correct"><span class="opt-label">(D)</span> Subscribers without a discount went more often at first</div>
+      </div>
+      <div class="q-explain"><strong><span class="jp">解説：</span><span class="en">Explanation:</span></strong> <span class="jp">「those who'd paid the full price attended more of the early performances」とある。full price を without a discount、early を at first と言い換えた (D) が正解。(A) は逆の人たち。(B) 割引を受けた人が後から多く来たとは言っていない。(C) は罠。調べたのは出席した回数で、楽しさではない。</span><span class="en">The speaker says that 'those who'd paid the full price attended more of the early performances.' (D) restates 'full price' as 'without a discount' and 'early' as 'at first'. (A) names the wrong group. He does not say that people with discounts came more often later (B). (C) is a trap: the experiment measured attendance, not enjoyment.</span></div>
+      <div class="q-hint">🔑 <span class="jp">Detail：experiment の後は「誰が・どうした」を聞く。early という限定も聞き逃さない。</span><span class="en">Detail: after 'experiment', listen for who did what. Do not miss the small word 'early'.</span></div>
+    </div>
+  </div>
+
+  <div class="q-card">
+    <div class="q-header">
+      <div class="q-num correct" id="q7icon">7</div>
+      <div class="q-prompt">Why does the speaker discuss the Concorde?</div>
+      <span class="q-badge purpose">Purpose</span>
+    </div>
+    <div class="q-body">
+      <div class="q-user is-correct" id="q7user"></div>
+      <div class="options-list">
+        <div class="opt-row"><span class="opt-label">(A)</span> To give an example of a project that was judged too early</div>
+        <div class="opt-row"><span class="opt-label">(B)</span> To give an example of a project that deserved more patience</div>
+        <div class="opt-row is-correct"><span class="opt-label">(C)</span> To give an example of a project that was kept alive to avoid embarrassment</div>
+        <div class="opt-row"><span class="opt-label">(D)</span> To give an example of a project that was kept alive because of poor calculations</div>
+      </div>
+      <div class="q-explain"><strong><span class="jp">解説：</span><span class="en">Explanation:</span></strong> <span class="jp">直前の説明は「abandoning a project means acknowledging, often publicly, that the original decision was misguided」。コンコルドも、中止すれば大金が「futile（むだ）」だったと公になるため、「the funding continued」と批判されている。恥をかくのを避けて続けた例なので (C) が正解。(A) 疑っていた人たちの判断が早すぎたとは言っていない。(B) は罠。patience は最後に出てくるが、別の種類の計画の話。(D) は、もうからないという予測は早くから出ていたので、計算の失敗が続けた理由ではない。</span><span class="en">Just before this example, the speaker says that 'abandoning a project means acknowledging, often publicly, that the original decision was misguided.' Canceling the jet would have shown everyone that the money was spent for nothing, so 'the funding continued' (C). He does not say that the skeptics judged it too early (A). (B) is a trap: patience is mentioned at the end, but for other projects. Skeptics had already predicted that it would be 'unprofitable,' so bad calculations were not the reason for continuing (D).</span></div>
+      <div class="q-hint">🔑 <span class="jp">Purpose：Consider 〜 が例の始まりのサイン。直前の文（評判についての説明）を例が支えている。</span><span class="en">Purpose: 'Consider' signals an example. Check the sentence just before it: the explanation about reputation is what the example supports.</span></div>
+    </div>
+  </div>
+
+  <div class="q-card">
+    <div class="q-header">
+      <div class="q-num correct" id="q8icon">8</div>
+      <div class="q-prompt">Whom would the speaker most likely trust to evaluate a struggling project?</div>
+      <span class="q-badge inference">Inference</span>
+    </div>
+    <div class="q-body">
+      <div class="q-user is-correct" id="q8user"></div>
+      <div class="options-list">
+        <div class="opt-row"><span class="opt-label">(A)</span> The accountant who prepared the original budget</div>
+        <div class="opt-row is-correct"><span class="opt-label">(B)</span> A colleague who joined after it was approved</div>
+        <div class="opt-row"><span class="opt-label">(C)</span> The manager who understands its history best</div>
+        <div class="opt-row"><span class="opt-label">(D)</span> An investor who has supported it for years</div>
+      </div>
+      <div class="q-explain"><strong><span class="jp">解説：</span><span class="en">Explanation:</span></strong> <span class="jp">苦しい計画の評価は、「colleagues who weren't involved in the original decision」に任せるべきで、その人たちには「no reputation to defend（守るべき評判がない）」とある。承認の後に入った同僚がこれに当たるので (B) が正解。(A) は罠。計算が得意でも、最初の予算を作った人は決定に関わっている。話し手は、計算だけでは足りないとも言っている。(C) 経緯に詳しい人は、「not in their past（過去ではなく）」という考えに合わず、評判も守りたくなる。(D) 長く支えてきた人は、むだにしたくない気持ちが働きやすい。</span><span class="en">The speaker wants projects to be examined by 'colleagues who weren't involved in the original decision and therefore have no reputation to defend.' Someone who joined after the approval fits this description (B). (A) is a trap: an accountant can calculate, but this one took part in the original plan, and careful calculation 'won't be sufficient.' Knowing the history is not an advantage, because the reasons for continuing must not lie 'in their past' (C). A long-time supporter has already put money into the project and would not want to see it wasted (D).</span></div>
+      <div class="q-hint">🔑 <span class="jp">Inference：話し手の条件（関わっていない・守る評判がない）を、選択肢の人物に当てはめる。くわしい人ほど良いとは限らない。</span><span class="en">Inference: apply the speaker's conditions (not involved, no reputation to defend) to each person. The one who knows most is not always the best judge.</span></div>
+    </div>
+  </div>
+</div>
+
+<div class="nav-bottom">
+  <a class="btn-back" href="practice-19.html"><span class="jp">← もう一度解く</span><span class="en">← Try again</span></a>
+  <a class="btn-back" href="../menu.html" style="background:#0a3d3d;color:#fff;border-color:#1f2d2b"><span class="jp">メニューに戻る</span><span class="en">Back to menu</span></a>
+</div>
+
+<script src="../../js/auth.js?v=20261231"></script>
+<script>if(typeof Auth!=='undefined'){Auth.require();}</script>
+<script>if(typeof __i18n==='undefined'){window.__i18n=function(jp,en){return (localStorage.getItem('tck_lang')||'jp')==='en'?en:jp;};}</script>
+<script>
+const labels = ['A','B','C','D'];
+const totalQ = 8;
+// Correct answers: Q1=B(1), Q2=A(0), Q3=D(3), Q4=C(2), Q5=B(1), Q6=A(0), Q7=C(2), Q8=D(3)
+const correctAnswers = [2, 3, 1, 0, 0, 3, 2, 1];
+
+function render(){
+  const stored = JSON.parse(sessionStorage.getItem('talkPractice19Answers')||'null');
+  let correct = 0, answered = 0;
+  if(stored && Array.isArray(stored)){
+    for(let i=0;i<totalQ;i++){
+      const userAns = stored[i];
+      const isCorrect = userAns === correctAnswers[i];
+      const isSkip = userAns === null || userAns === undefined;
+      if(!isSkip) answered++;
+      if(isCorrect) correct++;
+      const icon = document.getElementById('q'+(i+1)+'icon');
+      const user = document.getElementById('q'+(i+1)+'user');
+      if(isSkip){ icon.className='q-num skip'; user.className='q-user is-skip'; user.textContent=__i18n('⏱️ 未回答（タイムアウト）','⏱️ Not answered (timeout)'); }
+      else if(isCorrect){ icon.className='q-num correct'; user.className='q-user is-correct'; user.textContent=__i18n('✅ 正解！ あなたの回答: (','✅ Correct! Your answer: (')+labels[userAns]+')'; }
+      else { icon.className='q-num wrong'; user.className='q-user is-wrong'; user.textContent=__i18n('❌ あなたの回答: (','❌ Your answer: (')+labels[userAns]+__i18n(') → 正解: (',') → Correct: (')+labels[correctAnswers[i]]+')'; }
+    }
+    document.getElementById('scoreBig').textContent = correct + ' / ' + totalQ;
+    document.getElementById('scoreBar').style.width = (correct/totalQ*100)+'%';
+    const pct = Math.round(correct/totalQ*100);
+    var __lang=(localStorage.getItem('tck_lang')||'jp');
+    var msgJp = pct >= 75 ? '素晴らしい！🎉' : pct >= 50 ? 'いい調子！' : '復習して次に活かそう💪';
+    var msgEn = pct >= 75 ? 'Excellent! 🎉' : pct >= 50 ? 'Good pace!' : 'Review and use it next time 💪';
+    let msg = __lang==='en' ? msgEn : msgJp;
+    var __pctLabel = __lang==='en' ? '% correct — ' : '% 正答率 — ';
+    document.getElementById('scoreMsg').textContent = pct + __pctLabel + msg;
+  } else {
+    document.getElementById('scoreBig').textContent = '— / ' + totalQ;
+    document.getElementById('scoreMsg').innerHTML = '<span class="jp">問題を先に解いてからこのページを見ると、スコアが表示されます</span>'+'<span class="en">Complete the practice first to see your score.</span>';
+    for(let i=1;i<=totalQ;i++) document.getElementById('q'+i+'user').style.display='none';
+  }
+}
+render();
+</script>
+
+<script>
+(function(){
+  var stored=localStorage.getItem('tck_lang')||'jp';
+  setLang(stored);
+  document.querySelectorAll('[data-lang-btn]').forEach(function(b){b.addEventListener('click',function(){setLang(b.getAttribute('data-lang-btn'));});});
+  function setLang(l){document.body.setAttribute('data-lang',l);document.documentElement.setAttribute('lang',l==='jp'?'ja':'en');localStorage.setItem('tck_lang',l);document.querySelectorAll('[data-lang-btn]').forEach(function(b){b.classList.toggle('active',b.getAttribute('data-lang-btn')===l);});}
+})();
+</script>
+
+<script defer src="../../js/tm-footer.js?v=20261231"></script>
+</body>
+</html>

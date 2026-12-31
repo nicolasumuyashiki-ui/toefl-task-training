@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- Favicon -->
+<link rel="icon" type="image/png" sizes="32x32" href="../../assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="../../assets/favicon-16.png">
+<link rel="shortcut icon" href="../../assets/favicon.ico">
+<link rel="apple-touch-icon" sizes="180x180" href="../../assets/favicon-180.png">
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="TOEFL iBT® - Academic Passage: Practice 11 — Answers &amp; Explanations">
+<meta property="og:description" content="TCK Reps — task-by-task TOEFL iBT® practice.">
+<meta property="og:image" content="https://apps.tckworkshop.co.jp/toefl-task-training/assets/ogp-card.jpg">
+<meta property="og:site_name" content="TCK Workshop">
+
+<title>TOEFL iBT® - Academic Passage: Practice 11 — Answers &amp; Explanations</title>
+<link rel="stylesheet" href="../../css/common.css?v=20261231">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;background:#f3faf9;min-height:100vh;color:#1f2d2b;line-height:1.7}
+.answers-header{background:#0a3d3d;color:#fff;padding:20px 28px;text-align:center}
+.answers-header h1{font-size:1.2em;font-weight:600;margin-bottom:4px}
+.answers-header p{font-size:.9em;color:rgba(255,255,255,.7)}
+.score-banner{background:#d6ebe6;border-bottom:1px solid #d6ebe6;padding:20px 28px;text-align:center}
+.score-big{font-size:2.2em;font-weight:700;color:#00796b}
+.score-label{font-size:.9em;color:#4f6f69;margin-top:4px}
+.answers-body{max-width:780px;margin:0 auto;padding:28px 20px 100px}
+.passage-block{margin-bottom:36px}
+.passage-title-bar{font-size:1.05em;font-weight:700;color:#1f2d2b;padding:12px 0;border-bottom:2px solid #d6ebe6;margin-bottom:20px}
+.passage-type-badge{display:inline-block;background:#0a3d3d;color:#fff;font-size:.75em;font-weight:600;padding:3px 10px;border-radius:10px;margin-left:8px;vertical-align:middle}
+.q-card{background:#fff;border:1px solid #d6ebe6;border-radius:10px;padding:20px;margin-bottom:16px;box-shadow:0 1px 3px rgba(0,0,0,.04)}
+.q-card.correct{border-left:4px solid #48bb78}
+.q-card.incorrect{border-left:4px solid #B85C3C}
+.q-num{font-weight:700;color:#00796b;margin-bottom:8px;font-size:.95em}
+.q-text{font-weight:600;margin-bottom:14px;font-size:.93em;line-height:1.6}
+.answer-row{display:flex;gap:16px;margin-bottom:10px;font-size:.9em;flex-wrap:wrap}
+.answer-tag{padding:4px 12px;border-radius:6px;font-weight:600;font-size:.85em}
+.tag-correct{background:#9fbdb7;color:#276749}
+.tag-yours{background:#F3DDD4;color:#8A3E24}
+.tag-yours.match{background:#9fbdb7;color:#276749}
+.explanation{background:#f3faf9;border-radius:8px;padding:14px 16px;margin-top:12px;font-size:.88em;line-height:1.65;color:#4f6f69}
+.explanation strong{color:#1f2d2b}
+.option-review{font-size:.88em;padding:6px 0;color:#4f6f69;display:flex;gap:8px}
+.option-review .label{font-weight:600;min-width:22px;color:#4f6f69}
+.option-review.is-correct .label{color:#276749}
+.option-review.is-correct{color:#276749;font-weight:500}
+.option-review.is-wrong-pick{color:#B85C3C;text-decoration:line-through;opacity:.7}
+
+/* TIPS */
+.tips-section{margin-top:8px;margin-bottom:36px}
+.tips-title{font-size:1.1em;font-weight:700;color:#1f2d2b;padding:14px 0;border-bottom:2px solid #d6ebe6;margin-bottom:20px}
+.tip-card{background:#fff;border:1px solid #d6ebe6;border-radius:10px;padding:20px;margin-bottom:14px;box-shadow:0 1px 3px rgba(0,0,0,.04)}
+.tip-card-title{font-weight:700;font-size:.95em;margin-bottom:10px;display:flex;align-items:center;gap:8px}
+.tip-num{background:#0a3d3d;color:#fff;width:24px;height:24px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font-size:.75em;flex-shrink:0}
+.tip-card-body{font-size:.88em;line-height:1.65;color:#4f6f69}
+.tip-card-body strong{color:#1f2d2b}
+.tip-card-body code{background:#d6ebe6;padding:2px 6px;border-radius:3px;font-size:.9em;color:#00796b}
+.tip-example{background:#fffff0;border:1px solid #f3d98a;border-radius:6px;padding:10px 14px;margin-top:10px;font-size:.85em;color:#5c4400;line-height:1.5}
+.tip-warn{background:#FDF4F0;border:1px solid #feb2b2;border-radius:6px;padding:10px 14px;margin-top:10px;font-size:.85em;color:#8A3E24;line-height:1.5}
+.paraphrase-box{background:#f3faf9;border:1px solid #9ae6b4;border-radius:6px;padding:10px 14px;margin-top:10px;font-size:.85em;color:#276749;line-height:1.5}
+
+.nav-footer{position:fixed;bottom:0;left:0;right:0;background:#fff;border-top:1px solid #d6ebe6;padding:14px 24px;display:flex;justify-content:center;gap:12px;z-index:100}
+.btn-menu{display:inline-flex;align-items:center;gap:8px;padding:12px 32px;font-size:.95em;font-family:inherit;font-weight:600;border:none;border-radius:8px;cursor:pointer;color:#fff;background:#0a3d3d;transition:all .2s}
+.btn-menu:hover{background:#35433f}
+
+/* TCK top nav for answer pages (injected by rebrand script) */
+.top-nav{background:#f3faf9;border-bottom:1px solid #d6ebe6;padding:16px 28px;display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:50}
+.top-nav-left{display:flex;align-items:center;gap:14px}
+.logo-mark{display:inline-flex;align-items:center;gap:8px}
+.logo-dot{width:8px;height:8px;border-radius:50%;background:#00796b}
+.tn-logo{font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;font-size:.72em;font-weight:800;color:#00796b;letter-spacing:.14em;text-transform:uppercase}
+.tn-divider{width:1px;height:16px;background:#e3eceb}
+.tn-title{font-size:.88em;color:#4f6f69;font-weight:500}
+.top-nav-right{display:flex;align-items:center;gap:12px}
+.tck-lang-toggle{display:inline-flex;background:#fff;border:1px solid #d6ebe6;border-radius:999px;padding:3px;font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;font-size:.72em;font-weight:600}
+.tck-lang-toggle button{border:none;background:transparent;padding:5px 12px;border-radius:999px;cursor:pointer;color:#4f6f69;font-family:inherit;font-weight:inherit;letter-spacing:.04em}
+.tck-lang-toggle button.active{background:#00796b;color:#fff}
+.back-pill{display:inline-flex;align-items:center;gap:6px;padding:8px 16px;background:#fff;border:1.5px solid #00796b;border-radius:999px;font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;font-size:.8em;font-weight:600;color:#004d40;text-decoration:none;cursor:pointer;transition:all .15s}
+.back-pill:hover{background:#00796b;color:#fff}
+.page-head-answers{max-width:880px;margin:0 auto;padding:32px 28px 16px}
+.page-head-answers .kicker{font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;font-size:.72em;font-weight:700;color:#00796b;letter-spacing:.16em;text-transform:uppercase;margin-bottom:10px}
+.page-head-answers h1{font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;font-size:2.2em;font-weight:800;color:#0a3d3d;line-height:1.15;letter-spacing:-0.02em;margin-bottom:4px}
+.page-head-answers .sub{font-size:.95em;color:#4f6f69}
+.jp{font-family:Meiryo,Hiragino Sans,Yu Gothic,"Noto Sans JP",sans-serif}
+.en{font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;letter-spacing:-0.005em}
+body[data-lang="jp"] .en{display:none}
+body[data-lang="en"] .jp{display:none}
+
+</style>
+<!-- Start of HubSpot Embed Code --><script type="text/javascript" id="hs-script-loader" async defer src="//js-na2.hs-scripts.com/242729130.js"></script><!-- End of HubSpot Embed Code -->
+<link rel="stylesheet" href="../../css/reps-practice.css?v=20261231">
+</head>
+<body data-lang="jp">
+
+<div class="top-nav">
+  <div class="top-nav-left">
+    <img class="brand-logo" src="../../assets/tck-logo.png" alt="TCK Workshop" style="height:28px;width:auto;margin-right:12px"><div class="logo-mark"><span class="logo-dot"></span><span class="tn-logo">TCK Workshop</span></div>
+    <span class="tn-divider"></span>
+    <span class="tn-title jp">解答・解説</span><span class="tn-title en">Answers &amp; Explanations</span>
+  </div>
+  <div class="top-nav-right">
+    <div class="tck-lang-toggle">
+      <button type="button" data-lang-btn="jp" class="active">日本語</button>
+      <button type="button" data-lang-btn="en">EN</button>
+    </div>
+    <a class="back-pill" href="../menu.html"><span>←</span><span class="jp">メニュー</span><span class="en">Menu</span></a>
+  </div>
+</div>
+<div class="page-head-answers">
+  <div class="kicker">Read an Academic Passage · Practice 11</div>
+  <h1>Answers</h1>
+  <p class="sub"><span class="jp">正解と解説、戦略 Tips。</span><span class="en">Answer key, explanations, and strategy tips.</span></p>
+</div>
+
+<div class="score-banner">
+  <div class="score-big" id="scoreDisplay">&ndash;/10</div>
+  <div class="score-label"><span class="jp">あなたのスコア (Q1〜Q10)</span><span class="en">Your Score (Q1&ndash;Q10)</span></div>
+</div>
+
+<div class="answers-body">
+
+  <!-- TIPS -->
+  <div class="tips-section">
+    <div class="tips-title"><span class="jp">Academic Reading 攻略 Tips</span><span class="en">Academic Reading Strategy Tips</span></div>
+
+    <div class="tip-card">
+      <div class="tip-card-title"><span class="tip-num">1</span> <span class="jp">主旨の問題は「なぜそうなったか」まで合う選択肢を選ぶ</span><span class="en">Main idea: the reason has to match, too</span></div>
+      <div class="tip-card-body">
+        <span class="jp">どの選択肢も本文の話題に触れている。違うのは<strong>原因の説明</strong>。最後の段落で著者が挙げた理由と合うかを確かめよう。</span><span class="en">Every option mentions the topic. What differs is <strong>the cause it gives</strong>. Check it against the reason the author gives in the last paragraph.</span>
+        <div class="tip-example"><span class="jp"><strong>Q1の例:</strong> 本文「any community that clung to the sun merely isolated itself」→ 正解「places that refused it were left out」</span><span class="en"><strong>Example, Q1:</strong> "any community that clung to the sun merely isolated itself" &rarr; "places that refused it were left out"</span></div>
+      </div>
+    </div>
+
+    <div class="tip-card">
+      <div class="tip-card-title"><span class="tip-num">2</span> <span class="jp">「一見〜と思える」の後には反対の内容が来る</span><span class="en">"It is tempting to..." signals a turn</span></div>
+      <div class="tip-card-body">
+        <span class="jp"><strong>It is tempting to conclude / Admittedly / Nevertheless</strong> は、著者がどの意見に距離を置いているかを示すサイン。続く however まで読んでから役割を判断する。</span><span class="en">Phrases such as <strong>It is tempting to conclude, Admittedly, Nevertheless</strong> show which view the author is stepping back from. Read on to "however" before deciding what the sentence does.</span>
+        <div class="tip-example"><span class="jp"><strong>Q5:</strong> 「It is tempting to conclude that〜」→「The aftermath, however, was less orderly.」この1文目は、著者の結論ではない。</span><span class="en"><strong>Q5:</strong> "It is tempting to conclude that ..." &rarr; "The aftermath, however, was less orderly." The first sentence is not the author's own conclusion.</span></div>
+      </div>
+    </div>
+
+    <div class="tip-card">
+      <div class="tip-card-title"><span class="tip-num">3</span> <span class="jp">文挿入は前の名詞と、次の文のつなぎ言葉の両方で決める</span><span class="en">Sentence insertion: match the noun before and the connector after</span></div>
+      <div class="tip-card-body">
+        <span class="jp">挿入する文の<strong>These ＋ 名詞</strong>が指すものと、<strong>次の文の therefore</strong> が受ける内容。両方がつながる場所は1つしかない。</span><span class="en">Check what <strong>"These + noun"</strong> refers to and what <strong>"therefore" in the next sentence</strong> follows from. Only one position satisfies both.</span>
+        <div class="tip-example"><span class="jp"><strong>Q8:</strong> These interlocking crystals は直前の crystallize を、次の文の therefore は「ひびが広がりにくい」を受ける。</span><span class="en"><strong>Q8:</strong> "These interlocking crystals" points back to "crystallize," and "therefore" follows from cracks not spreading.</span></div>
+      </div>
+    </div>
+
+    <div class="tip-card">
+      <div class="tip-card-title"><span class="tip-num">4</span> <span class="jp">知っている単語ほど、文に入れて確かめる</span><span class="en">Vocabulary: test even familiar words in the sentence</span></div>
+      <div class="tip-card-body">
+        <span class="jp">語彙問題では、<strong>よく知っている単語の、別の意味</strong>が問われることがある。最初に浮かんだ訳で選ばず、4つの選択肢を1つずつ文に入れて、前後と意味がつながるかを確かめよう。</span><span class="en">Vocabulary questions may ask about <strong>a less common meaning of a word you know</strong>. Do not choose the first translation that comes to mind. Put each option into the sentence and check that it fits what comes before and after.</span>
+        <div class="tip-warn"><span class="jp"><strong>Q4の罠:</strong> secure には「守る」の意味もあるが、「secured its acceptance」では「受け入れを確実にした」。Q6の represent も「描く」「象徴する」ではない。</span><span class="en"><strong>Trap in Q4:</strong> "Secure" can mean "protect," but in "secured its acceptance" it means "made certain." In Q6, too, "represent" does not mean "portray" or "symbolize."</span></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Passage 1 -->
+  <div class="passage-block">
+    <div class="passage-title"><span class="jp">パッセージ 1</span><span class="en">Passage 1</span>: How Railroads Changed the Clock</div>
+
+    <div class="q-card" id="card1">
+      <div class="q-num"><span class="jp">設問 1 — 主旨</span><span class="en">Question 1 — Main Idea</span></div>
+      <div class="q-text"><span class="jp">この文章の中心となる主張を最もよく表しているのはどれか。</span><span class="en">Which statement best expresses the central argument of the passage?</span></div>
+      <div class="answer-row">
+        <span class="answer-tag tag-correct"><span class="jp">正解: C</span><span class="en">Correct: C</span></span>
+        <span class="answer-tag" id="yours1"><span class="jp">あなたの回答: &mdash;</span><span class="en">Your answer: &mdash;</span></span>
+      </div>
+      <div style="margin:10px 0">
+        <div class="option-review" id="opt1A"><span class="label">A</span> <span class="jp">鉄道会社が成功したのは、町に1つの時刻を強制できたからである。</span><span class="en">The railroads succeeded because they could force towns to follow a single time.</span></div>
+        <div class="option-review" id="opt1B"><span class="label">B</span> <span class="jp">標準時が成功したのは、旅行者が地元の伝統より効率を重んじたからである。</span><span class="en">Standard time succeeded because travelers valued efficiency more than local tradition.</span></div>
+        <div class="option-review is-correct" id="opt1C"><span class="label">C</span> <span class="jp">標準時が成功したのは、拒んだ地域が取り残されたからである。 &#10003;</span><span class="en">Standard time succeeded because places that refused it were left out. &#10003;</span></div>
+        <div class="option-review" id="opt1D"><span class="label">D</span> <span class="jp">時間帯が成功したのは、政府がやがて法的な力を与えたからである。</span><span class="en">The zones succeeded because the government eventually gave them the force of law.</span></div>
+      </div>
+      <div class="explanation"><strong><span class="jp">解説:</span><span class="en">Explanation:</span></strong>
+        <span class="jp">どの選択肢も、標準時が広まった理由を述べている。著者の答えは第3段落の「What ultimately secured its acceptance was arguably interdependence」。続けて「any community that clung to the sun merely isolated itself」とあり、従わない地域は孤立した = C。<br><br>A は罠。鉄道会社が時刻を押しつけたのは自社の駅で、町には従わない自由があった（Detroit の例）。B は「It is tempting to conclude」で紹介される見方で、著者は「The aftermath, however, was less orderly」と距離を置いている。D は、議会が認めたのは1918年で、広まった後のこと。</span><span class="en">Every option gives a reason why standard time spread. The author's answer is in paragraph 3: "What ultimately secured its acceptance was arguably interdependence." Then "any community that clung to the sun merely isolated itself" = C.<br><br>A is a trap: the companies imposed their time on the stations they served, but towns such as Detroit were free to refuse. B is the view introduced by "It is tempting to conclude," which the author questions: "The aftermath, however, was less orderly." D: Congress acted only in 1918, long after the system had spread.</span>
+      </div>
+    </div>
+
+    <div class="q-card" id="card2">
+      <div class="q-num"><span class="jp">設問 2 — 推論</span><span class="en">Question 2 — Inference</span></div>
+      <div class="q-text"><span class="jp">鉄道ができる前の地方時のずれについて、著者は何を示唆しているか。</span><span class="en">What does the author imply about differences in local time before the railroads?</span></div>
+      <div class="answer-row">
+        <span class="answer-tag tag-correct"><span class="jp">正解: A</span><span class="en">Correct: A</span></span>
+        <span class="answer-tag" id="yours2"><span class="jp">あなたの回答: &mdash;</span><span class="en">Your answer: &mdash;</span></span>
+      </div>
+      <div style="margin:10px 0">
+        <div class="option-review is-correct" id="opt2A"><span class="label">A</span> <span class="jp">気づく理由のある人は、ほとんどいなかった。 &#10003;</span><span class="en">Few people had any reason to notice them. &#10003;</span></div>
+        <div class="option-review" id="opt2B"><span class="label">B</span> <span class="jp">多くの町は、誇りとしてそれを守っていた。</span><span class="en">Most towns kept them as a matter of pride.</span></div>
+        <div class="option-review" id="opt2C"><span class="label">C</span> <span class="jp">長い旅の計画を立てにくくしていた。</span><span class="en">They made longer journeys difficult to plan.</span></div>
+        <div class="option-review" id="opt2D"><span class="label">D</span> <span class="jp">町どうしの取引が増えるにつれて小さくなった。</span><span class="en">They grew smaller as trade between towns increased.</span></div>
+      </div>
+      <div class="explanation"><strong><span class="jp">解説:</span><span class="en">Explanation:</span></strong>
+        <span class="jp">「Because travel was slow, such discrepancies were barely perceptible, let alone troublesome」とある。移動が遅かったので、ずれはほとんど気づかれず、困ることもなかった = A。<br><br>B の誇りの話は書かれていない。C は罠。旅が混乱したのは、第2段落の鉄道の時代になってから。D は、ずれが小さくなったとは書かれておらず、どの町も太陽に合わせて時計を決めていた。</span><span class="en">Paragraph 1 says, "Because travel was slow, such discrepancies were barely perceptible, let alone troublesome." People hardly noticed the differences because nothing made them important = A.<br><br>B: pride is not mentioned. C is a trap: journeys became confusing only in the railroad age described in paragraph 2. D: the passage does not say that the differences became smaller; each town simply followed the sun.</span>
+      </div>
+    </div>
+
+    <div class="q-card" id="card3">
+      <div class="q-num"><span class="jp">設問 3 — 著者の意図</span><span class="en">Question 3 — Rhetorical Purpose</span></div>
+      <div class="q-text"><span class="jp">著者が、1本の線路を共有する列車に触れているのはなぜか。</span><span class="en">Why does the author mention trains that shared a single track?</span></div>
+      <div class="answer-row">
+        <span class="answer-tag tag-correct"><span class="jp">正解: D</span><span class="en">Correct: D</span></span>
+        <span class="answer-tag" id="yours3"><span class="jp">あなたの回答: &mdash;</span><span class="en">Your answer: &mdash;</span></span>
+      </div>
+      <div style="margin:10px 0">
+        <div class="option-review" id="opt3A"><span class="label">A</span> <span class="jp">乗客が乗り継ぎに失敗した理由を挙げるため</span><span class="en">To give a reason why passengers missed their connections</span></div>
+        <div class="option-review" id="opt3B"><span class="label">B</span> <span class="jp">会社が本社の時刻を使った理由を説明するため</span><span class="en">To explain why companies used the time of their headquarters</span></div>
+        <div class="option-review" id="opt3C"><span class="label">C</span> <span class="jp">1800年代半ばまでに鉄道がどれほど利用されていたかを示すため</span><span class="en">To show how heavily the railroads were used by the mid-1800s</span></div>
+        <div class="option-review is-correct" id="opt3D"><span class="label">D</span> <span class="jp">時刻がばらばらなことの、より深刻な影響を付け加えるため &#10003;</span><span class="en">To add a more serious consequence of inconsistent times &#10003;</span></div>
+      </div>
+      <div class="explanation"><strong><span class="jp">解説:</span><span class="en">Explanation:</span></strong>
+        <span class="jp">「Bewildered passengers missed connections; worse, trains sharing a single track depended on precise timing to avoid collisions」とある。worse（さらに悪いことに）が手がかり。乗り継ぎの失敗に続けて、衝突の危険という、もっと深刻な影響を加えている = D。<br><br>A は罠。乗り継ぎの失敗は、その前に挙げられた別の影響で、線路の共有が原因ではない。B の本社の時刻は、混乱の原因として前の文に出てくる。C の利用の多さは話題になっていない。</span><span class="en">The text says, "Bewildered passengers missed connections; worse, trains sharing a single track depended on precise timing to avoid collisions." The clue is "worse": after an inconvenience, the author adds a danger = D.<br><br>A is a trap: missed connections are a separate effect, mentioned first, and were not caused by shared tracks. B: headquarters time appears in the sentence before as a cause of the confusion. C: how many people used the railroads is not the topic.</span>
+      </div>
+    </div>
+
+    <div class="q-card" id="card4">
+      <div class="q-num"><span class="jp">設問 4 — 語彙・表現</span><span class="en">Question 4 — Vocabulary in Context</span></div>
+      <div class="q-text"><span class="jp">第3段落の secured に最も近い意味の語はどれか。</span><span class="en">The word "secured" in paragraph 3 is closest in meaning to</span></div>
+      <div class="answer-row">
+        <span class="answer-tag tag-correct"><span class="jp">正解: B</span><span class="en">Correct: B</span></span>
+        <span class="answer-tag" id="yours4"><span class="jp">あなたの回答: &mdash;</span><span class="en">Your answer: &mdash;</span></span>
+      </div>
+      <div style="margin:10px 0">
+        <div class="option-review" id="opt4A"><span class="label">A</span> <span class="jp">守った</span><span class="en">protected</span></div>
+        <div class="option-review is-correct" id="opt4B"><span class="label">B</span> <span class="jp">確実にした &#10003;</span><span class="en">ensured &#10003;</span></div>
+        <div class="option-review" id="opt4C"><span class="label">C</span> <span class="jp">遅らせた</span><span class="en">delayed</span></div>
+        <div class="option-review" id="opt4D"><span class="label">D</span> <span class="jp">固定した</span><span class="en">fastened</span></div>
+      </div>
+      <div class="explanation"><strong><span class="jp">解説:</span><span class="en">Explanation:</span></strong>
+        <span class="jp">「What ultimately secured its acceptance was arguably interdependence」は、標準時が受け入れられることを最終的に「確実にした」のは互いに頼り合う関係だった、という意味 = B。次の文で、従わない地域は孤立すると説明され、受け入れが決定的になった流れと合う。<br><br>A と D は secure の別の意味。「守る」や「固定する」では、受け入れられていなかったものが受け入れられた、という話にならない。C は、Detroit がなかなか従わなかった話から選びたくなるが、この文は広まった理由を述べている。</span><span class="en">"What ultimately secured its acceptance was arguably interdependence" means that interdependence finally made the acceptance certain = "ensured" (B). The next sentence supports this: a community that refused was isolated, so in the end everyone accepted the system.<br><br>A and D are other meanings of "secure," but here nothing is being guarded from danger or tied in place. C may seem possible after the example of Detroit, but this sentence explains why the system was accepted, not why it took time.</span>
+      </div>
+    </div>
+
+    <div class="q-card" id="card5">
+      <div class="q-num"><span class="jp">設問 5 — 著者の意図</span><span class="en">Question 5 — Rhetorical Purpose</span></div>
+      <div class="q-text"><span class="jp">第3段落の最初の文は、段落の残りの部分とどのような関係にあるか。</span><span class="en">How does the first sentence of paragraph 3 relate to the rest of the paragraph?</span></div>
+      <div class="answer-row">
+        <span class="answer-tag tag-correct"><span class="jp">正解: A</span><span class="en">Correct: A</span></span>
+        <span class="answer-tag" id="yours5"><span class="jp">あなたの回答: &mdash;</span><span class="en">Your answer: &mdash;</span></span>
+      </div>
+      <div style="margin:10px 0">
+        <div class="option-review is-correct" id="opt5A"><span class="label">A</span> <span class="jp">残りの部分が疑問を示す見方を挙げている。 &#10003;</span><span class="en">It presents a view that the rest of the paragraph questions. &#10003;</span></div>
+        <div class="option-review" id="opt5B"><span class="label">B</span> <span class="jp">残りの部分が裏づける主張を述べている。</span><span class="en">It makes a claim that the rest of the paragraph supports.</span></div>
+        <div class="option-review" id="opt5C"><span class="label">C</span> <span class="jp">残りの部分が解決する問題を述べている。</span><span class="en">It describes a problem that the rest of the paragraph solves.</span></div>
+        <div class="option-review" id="opt5D"><span class="label">D</span> <span class="jp">残りの部分が影響を列挙する、その原因を挙げている。</span><span class="en">It names a cause whose effects the rest of the paragraph lists.</span></div>
+      </div>
+      <div class="explanation"><strong><span class="jp">解説:</span><span class="en">Explanation:</span></strong>
+        <span class="jp">1文目は「It is tempting to conclude that efficiency simply triumphed over tradition（効率が伝統に勝っただけだと結論づけたくなる）」。すぐ後に「The aftermath, however, was less orderly」と続き、Detroit の例や法律の遅れを挙げて、話はそれほど単純ではないと示している = A。<br><br>B は罠。段落の1文目は主張であることが多いが、ここでは however で向きが変わる。C の問題と解決策は第2段落の内容。D は、残りの部分が「効率の勝利」の影響を並べているわけではないので誤り。</span><span class="en">The first sentence is "It is tempting to conclude that efficiency simply triumphed over tradition." The next one turns against it: "The aftermath, however, was less orderly." Detroit and the late law then show that the story was not so simple = A.<br><br>B is a trap: a first sentence often states the author's claim, but here "however" changes the direction. C: the problem and its remedy belong to paragraph 2. D: the rest of the paragraph does not list effects of the victory of efficiency.</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Passage 2 -->
+  <div class="passage-block">
+    <div class="passage-title"><span class="jp">パッセージ 2</span><span class="en">Passage 2</span>: The Durability of Roman Concrete</div>
+
+    <div class="q-card" id="card6">
+      <div class="q-num"><span class="jp">設問 6 — 語彙・表現</span><span class="en">Question 6 — Vocabulary in Context</span></div>
+      <div class="q-text"><span class="jp">第3段落の represent に最も近い意味の語はどれか。</span><span class="en">The word "represent" in paragraph 3 is closest in meaning to</span></div>
+      <div class="answer-row">
+        <span class="answer-tag tag-correct"><span class="jp">正解: D</span><span class="en">Correct: D</span></span>
+        <span class="answer-tag" id="yours6"><span class="jp">あなたの回答: &mdash;</span><span class="en">Your answer: &mdash;</span></span>
+      </div>
+      <div style="margin:10px 0">
+        <div class="option-review" id="opt6A"><span class="label">A</span> <span class="jp">描く</span><span class="en">portray</span></div>
+        <div class="option-review" id="opt6B"><span class="label">B</span> <span class="jp">擁護する</span><span class="en">defend</span></div>
+        <div class="option-review" id="opt6C"><span class="label">C</span> <span class="jp">象徴する</span><span class="en">symbolize</span></div>
+        <div class="option-review is-correct" id="opt6D"><span class="label">D</span> <span class="jp">〜にあたる・〜である &#10003;</span><span class="en">constitute &#10003;</span></div>
+      </div>
+      <div class="explanation"><strong><span class="jp">解説:</span><span class="en">Explanation:</span></strong>
+        <span class="jp">「the structures still standing may represent only the most successful specimens」は、今も立っている構造物は、特に出来のよかった例「だけなのかもしれない」という意味。be 動詞に近い使い方なので constitute（〜にあたる）= D。<br><br>A の「描く」、B の「（代表として）擁護する」、C の「象徴する」は、どれも represent の別の意味に近いが、構造物が何かを描いたり、だれかを守ったり、考えを表したりする話ではない。</span><span class="en">In "the structures still standing may represent only the most successful specimens," the author means that these structures may be only the best examples. Here "represent" works almost like the verb "be" = "constitute" (D).<br><br>A, B, and C are close to other uses of "represent": a painting portrays a scene, a lawyer defends a client, and a flag symbolizes a country. None of these describes how the surviving buildings are related to the best specimens.</span>
+      </div>
+    </div>
+
+    <div class="q-card" id="card7">
+      <div class="q-num"><span class="jp">設問 7 — 事実問題（情報詳細）</span><span class="en">Question 7 — Factual Information</span></div>
+      <div class="q-text"><span class="jp">第2段落によれば、海水がローマのコンクリートに入ると何が起こるか。</span><span class="en">According to paragraph 2, what happens when seawater enters Roman concrete?</span></div>
+      <div class="answer-row">
+        <span class="answer-tag tag-correct"><span class="jp">正解: B</span><span class="en">Correct: B</span></span>
+        <span class="answer-tag" id="yours7"><span class="jp">あなたの回答: &mdash;</span><span class="en">Your answer: &mdash;</span></span>
+      </div>
+      <div style="margin:10px 0">
+        <div class="option-review" id="opt7A"><span class="label">A</span> <span class="jp">石灰の一部が溶けて、すき間をふさぐ。</span><span class="en">Some of the lime dissolves and closes the cavities.</span></div>
+        <div class="option-review is-correct" id="opt7B"><span class="label">B</span> <span class="jp">灰の一部が、新しくできる鉱物に置き換わる。 &#10003;</span><span class="en">Some of the ash gives way to newly formed minerals. &#10003;</span></div>
+        <div class="option-review" id="opt7C"><span class="label">C</span> <span class="jp">水に含まれる塩がたまり、表面を強くする。</span><span class="en">Salt from the water collects and strengthens the surface.</span></div>
+        <div class="option-review" id="opt7D"><span class="label">D</span> <span class="jp">灰が水を吸ってふくらみ、すき間を埋める。</span><span class="en">The ash absorbs the water and swells to fill the cavities.</span></div>
+      </div>
+      <div class="explanation"><strong><span class="jp">解説:</span><span class="en">Explanation:</span></strong>
+        <span class="jp">「it dissolves some of the ash and allows new minerals to crystallize in the cavities」とある。灰の一部が溶け、代わりに新しい鉱物がすき間にできる = B。<br><br>A は罠。石灰が溶けてふさぐのは、第3段落の「ひび」の話で、第2段落で溶けるのは灰。C は、塩がたまるとも、表面が強くなるとも書かれていない。鉱物ができるのは中のすき間。D は、すき間を埋めるのがふくらんだ灰になっている点が誤り。灰は溶ける。</span><span class="en">Seawater "dissolves some of the ash and allows new minerals to crystallize in the cavities." Part of the ash is lost, and new minerals form in its place = B.<br><br>A is a trap: lime that dissolves and seals an opening is described in paragraph 3, about cracks; in paragraph 2 it is the ash that dissolves. C: salt is not mentioned, and the minerals grow inside, not on the surface. D: the ash dissolves; it does not swell.</span>
+      </div>
+    </div>
+
+    <div class="q-card" id="card8">
+      <div class="q-num"><span class="jp">設問 8 — 文挿入</span><span class="en">Question 8 — Sentence Insertion</span></div>
+      <div class="q-text"><span class="jp">次の文を入れるのに最も適した位置はどこか。</span><span class="en">Where would the following sentence best fit in the passage?</span><br><em>"These interlocking crystals, in turn, impede the spread of cracks."</em></div>
+      <div class="answer-row">
+        <span class="answer-tag tag-correct"><span class="jp">正解: C</span><span class="en">Correct: C</span></span>
+        <span class="answer-tag" id="yours8"><span class="jp">あなたの回答: &mdash;</span><span class="en">Your answer: &mdash;</span></span>
+      </div>
+      <div style="margin:10px 0">
+        <div class="option-review" id="opt8A"><span class="label">A</span> <span class="jp">文1の後（説明の一部は材料にある）</span><span class="en">After sentence 1 (part of the explanation lies in the ingredients)</span></div>
+        <div class="option-review" id="opt8B"><span class="label">B</span> <span class="jp">文2の後（石灰と火山灰を混ぜた）</span><span class="en">After sentence 2 (lime combined with volcanic ash)</span></div>
+        <div class="option-review is-correct" id="opt8C"><span class="label">C</span> <span class="jp">文3の後（すき間に新しい鉱物が結晶する） &#10003;</span><span class="en">After sentence 3 (new minerals crystallize in the cavities) &#10003;</span></div>
+        <div class="option-review" id="opt8D"><span class="label">D</span> <span class="jp">文4の後（古代の構造物を強くした）</span><span class="en">After sentence 4 (the process reinforced ancient structures)</span></div>
+      </div>
+      <div class="explanation"><strong><span class="jp">解説:</span><span class="en">Explanation:</span></strong>
+        <span class="jp">手がかりは2つ。① These interlocking crystals の These は、直前に出た結晶を指す。結晶が初めて出るのは文3の「new minerals to crystallize」。② 文4の therefore（したがって）は、直前の内容の結論を示す。「ひびが広がりにくい」→「したがって強くなった」とつながる。両方を満たすのは C だけ。<br><br><strong>A・B：</strong>まだ結晶が出ていないので、These が指すものがない。<br><strong>D：</strong>文4で「古代の構造物を強くした」という結論が出た後に、その理由へ戻ることになり、流れが切れる。</span><span class="en">There are two clues. (1) "These interlocking crystals" needs crystals that have just been mentioned, and they first appear in sentence 3 ("new minerals to crystallize"). (2) "Therefore" in sentence 4 draws a conclusion from the sentence before it: cracks spread less easily, therefore the structure became stronger. Only C satisfies both.<br><br><strong>A and B:</strong> no crystals have been mentioned yet. <strong>D:</strong> sentence 4 has already drawn the conclusion, so going back to the reason would break the flow.</span>
+      </div>
+    </div>
+
+    <div class="q-card" id="card9">
+      <div class="q-num"><span class="jp">設問 9 — 推論</span><span class="en">Question 9 — Inference</span></div>
+      <div class="q-text"><span class="jp">今も残るローマの構造物について、著者は何をほのめかしているか。</span><span class="en">What does the author imply about the Roman structures that are still standing?</span></div>
+      <div class="answer-row">
+        <span class="answer-tag tag-correct"><span class="jp">正解: A</span><span class="en">Correct: A</span></span>
+        <span class="answer-tag" id="yours9"><span class="jp">あなたの回答: &mdash;</span><span class="en">Your answer: &mdash;</span></span>
+      </div>
+      <div style="margin:10px 0">
+        <div class="option-review is-correct" id="opt9A"><span class="label">A</span> <span class="jp">ローマのコンクリート全体の典型例ではないかもしれない。 &#10003;</span><span class="en">They may not be typical of Roman concrete in general. &#10003;</span></div>
+        <div class="option-review" id="opt9B"><span class="label">B</span> <span class="jp">特に丁寧に混ぜられたおかげで残ったのかもしれない。</span><span class="en">They may owe their survival to unusually careful mixing.</span></div>
+        <div class="option-review" id="opt9C"><span class="label">C</span> <span class="jp">ほかの構造物より穏やかな環境に置かれていたのかもしれない。</span><span class="en">They may have been exposed to milder conditions than others.</span></div>
+        <div class="option-review" id="opt9D"><span class="label">D</span> <span class="jp">石灰の塊は、かつて考えられていたより少ないのかもしれない。</span><span class="en">They may contain fewer lumps of lime than was once believed.</span></div>
+      </div>
+      <div class="explanation"><strong><span class="jp">解説:</span><span class="en">Explanation:</span></strong>
+        <span class="jp">「the structures still standing may represent only the most successful specimens」は、残っているのは特に出来のよいものだけかもしれない、ということ。出来の悪いものはもう崩れているので、残った物だけを見て全体を判断することはできない = A。<br><br>B は罠。「careless mixing」は、石灰の塊についての昔の見方として出てくるだけで、残った理由を混ぜ方だとは言っていない。C の環境の違いは書かれていない。D は、変わったのは塊の数ではなく、塊が欠陥だという評価。</span><span class="en">If "the structures still standing may represent only the most successful specimens," weaker ones have probably disappeared already. The survivors therefore cannot tell us how good Roman concrete usually was = A.<br><br>B is a trap: "careless mixing" appears only in the old view of the white lumps, and the author does not say that careful mixing saved these structures. C: the passage does not compare the conditions they faced. D: what changed was the opinion about the lumps (once seen as a defect), not their number.</span>
+      </div>
+    </div>
+
+    <div class="q-card" id="card10">
+      <div class="q-num"><span class="jp">設問 10 — 推論</span><span class="en">Question 10 — Inference</span></div>
+      <div class="q-text"><span class="jp">現代のコンクリートが自己修復できるようになれば、どのような結果になると著者は示唆しているか。</span><span class="en">What does the author suggest would result if modern concrete could repair itself?</span></div>
+      <div class="answer-row">
+        <span class="answer-tag tag-correct"><span class="jp">正解: D</span><span class="en">Correct: D</span></span>
+        <span class="answer-tag" id="yours10"><span class="jp">あなたの回答: &mdash;</span><span class="en">Your answer: &mdash;</span></span>
+      </div>
+      <div style="margin:10px 0">
+        <div class="option-review" id="opt10A"><span class="label">A</span> <span class="jp">構造物をより安く建てられるようになる。</span><span class="en">Structures would become cheaper to build.</span></div>
+        <div class="option-review" id="opt10B"><span class="label">B</span> <span class="jp">火山灰がセメントに取って代わる。</span><span class="en">Volcanic ash would take the place of cement.</span></div>
+        <div class="option-review" id="opt10C"><span class="label">C</span> <span class="jp">有害な排出を出さずにセメントを作れるようになる。</span><span class="en">Cement could be made without harmful emissions.</span></div>
+        <div class="option-review is-correct" id="opt10D"><span class="label">D</span> <span class="jp">必要なセメントの量が減る。 &#10003;</span><span class="en">Smaller quantities of cement would be needed. &#10003;</span></div>
+      </div>
+      <div class="explanation"><strong><span class="jp">解説:</span><span class="en">Explanation:</span></strong>
+        <span class="jp">「structures would need replacing less frequently, thereby curtailing the considerable emissions associated with cement production」とある。建て替えが減ると、なぜセメント生産の排出も減るのか。その間には「作るセメントの量が減る」という、書かれていない段階がある = D。<br><br>A の費用の話は出てこない。B の火山灰は古代の材料として説明されているだけで、セメントの代わりに使う提案はない。C は罠。減るのは生産の回数や量のためで、作り方が変わって排出がなくなるわけではない。</span><span class="en">The author writes that "structures would need replacing less frequently, thereby curtailing the considerable emissions associated with cement production." Why would emissions fall if buildings last longer? The unstated step is that less cement would have to be made = D.<br><br>A: building costs are not mentioned. B: volcanic ash is described as a Roman ingredient, not proposed as a replacement for cement. C is a trap: emissions would fall because less is produced, not because the way of making cement would become clean.</span>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<div class="nav-footer">
+  <button class="btn-menu" onclick="location.href='../menu.html'">&larr; Back to Menu</button>
+</div>
+
+<script>
+var correctAnswers = {'1':'C','2':'A','3':'D','4':'B','5':'A','6':'D','7':'B','8':'C','9':'A','10':'D'};
+(function(){
+  var saved = sessionStorage.getItem('training_academic_p11_answers');
+  var answers = saved ? JSON.parse(saved) : {};
+  var score = 0;
+  for(var q in correctAnswers){
+    var userAns = answers[q] || '\u2014';
+    var isCorrect = (userAns === correctAnswers[q]);
+    if(isCorrect) score++;
+    var yoursEl = document.getElementById('yours'+q);
+    if(yoursEl){
+      yoursEl.innerHTML = '<span class="jp">あなたの回答: '+userAns+'</span><span class="en">Your answer: '+userAns+'</span>';
+      yoursEl.className = 'answer-tag tag-yours' + (userAns !== '\u2014' && isCorrect ? ' match' : '');
+    }
+    var card = document.getElementById('card'+q);
+    if(card) card.className = 'q-card ' + (userAns === '\u2014' ? '' : (isCorrect ? 'correct' : 'incorrect'));
+    if(userAns !== '\u2014' && !isCorrect){
+      var w = document.getElementById('opt'+q+userAns);
+      if(w) w.className = 'option-review is-wrong-pick';
+    }
+  }
+  document.getElementById('scoreDisplay').textContent = score+'/10';
+})();
+</script>
+<script src="../../js/auth.js?v=20261231"></script>
+<script>
+(function(){
+  var stored=localStorage.getItem('tck_lang')||'jp';
+  setLang(stored);
+  document.querySelectorAll('[data-lang-btn]').forEach(function(b){b.addEventListener('click',function(){setLang(b.getAttribute('data-lang-btn'));});});
+  function setLang(l){document.body.setAttribute('data-lang',l);document.documentElement.setAttribute('lang',l==='jp'?'ja':'en');localStorage.setItem('tck_lang',l);document.querySelectorAll('[data-lang-btn]').forEach(function(b){b.classList.toggle('active',b.getAttribute('data-lang-btn')===l);});}
+})();
+</script>
+<script defer src="../../js/tm-footer.js?v=20261231"></script>
+</body>
+</html>

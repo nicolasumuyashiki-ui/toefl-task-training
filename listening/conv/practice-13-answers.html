@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- Favicon -->
+<link rel="icon" type="image/png" sizes="32x32" href="../../assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="../../assets/favicon-16.png">
+<link rel="shortcut icon" href="../../assets/favicon.ico">
+<link rel="apple-touch-icon" sizes="180x180" href="../../assets/favicon-180.png">
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Listen to a Conversation — Practice 13 解答解説">
+<meta property="og:description" content="TCK Reps — task-by-task TOEFL iBT® practice.">
+<meta property="og:image" content="https://apps.tckworkshop.co.jp/toefl-task-training/assets/ogp-card.jpg">
+<meta property="og:site_name" content="TCK Workshop">
+
+<title>Listen to a Conversation — Practice 13 解答解説</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;background:#f3faf9;color:#1f2d2b;line-height:1.8}
+.header{background:linear-gradient(135deg,#1f2d2b,#35433f);color:#fff;padding:28px 24px;text-align:center}
+.header h1{font-size:1.5em;margin-bottom:4px}
+.header p{font-size:.85em;opacity:.8}
+
+.score-summary{max-width:880px;margin:24px auto;background:#fff;border-radius:12px;box-shadow:0 2px 12px rgba(0,0,0,.06);padding:24px;text-align:center}
+.score-big{font-size:2.8em;font-weight:700;color:#00796b;margin:8px 0}
+.score-sub{font-size:.85em;color:#4f6f69}
+.score-bar{height:8px;background:#d6ebe6;border-radius:4px;margin:16px auto;max-width:300px}
+.score-bar-fill{height:100%;background:#00796b;border-radius:4px;transition:width .5s}
+
+/* Tips */
+.tips-banner{background:#fff;border-left:4px solid #00796b;margin:20px auto;max-width:880px;padding:20px 24px;border-radius:0 8px 8px 0;box-shadow:0 2px 8px rgba(0,0,0,.06)}
+.tips-banner h2{font-size:1em;color:#00796b;margin-bottom:14px}
+.tips-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+@media(max-width:700px){.tips-grid{grid-template-columns:1fr}}
+.tip-card{background:#d6ebe6;border-radius:8px;padding:14px;text-align:center}
+.tip-icon{font-size:1.5em;margin-bottom:6px}
+.tip-card h3{font-size:.85em;margin-bottom:4px}
+.tip-card p{font-size:.75em;color:#4f6f69}
+
+/* Conversation context */
+.conv-section{max-width:880px;margin:20px auto}
+.conv-header{background:#fff;border-radius:10px 10px 0 0;padding:16px 20px;border-bottom:2px solid #00796b;box-shadow:0 2px 8px rgba(0,0,0,.06)}
+.conv-header h3{font-size:1em;color:#00796b}
+.conv-header p{font-size:.82em;color:#4f6f69;margin-top:4px}
+.script-box{background:#fff;padding:16px 20px;margin-bottom:2px;box-shadow:0 1px 4px rgba(0,0,0,.04)}
+.script-box details{cursor:pointer}
+.script-box summary{font-size:.88em;font-weight:600;color:#00796b;padding:8px 0}
+.script-line{font-size:.82em;color:#4f6f69;margin:4px 0;padding-left:12px}
+.script-line strong{color:#1f2d2b}
+
+/* Question cards */
+.q-card{background:#fff;border-radius:10px;box-shadow:0 2px 8px rgba(0,0,0,.06);margin-bottom:16px;overflow:hidden}
+.q-header{display:flex;align-items:center;gap:12px;padding:16px 20px;border-bottom:1px solid #d6ebe6}
+.q-num{width:36px;height:36px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.85em;color:#fff;flex-shrink:0}
+.q-num.correct{background:#38a169}
+.q-num.wrong{background:#B85C3C}
+.q-num.skip{background:#a0aec0}
+.q-prompt{font-size:.92em;font-weight:600;flex:1}
+.q-badge{font-size:.72em;padding:3px 10px;border-radius:12px;font-weight:600}
+.q-badge.detail{background:#f3faf9;color:#00796b}
+.q-badge.inference{background:#fefcbf;color:#975a16}
+.q-body{padding:16px 20px}
+.q-user{font-size:.85em;margin-bottom:10px;padding:8px 12px;border-radius:6px}
+.q-user.is-correct{background:#f3faf9;color:#004d40}
+.q-user.is-wrong{background:#FDF4F0;color:#8A3E24}
+.q-user.is-skip{background:#f3faf9;color:#4f6f69}
+.options-list{margin:10px 0}
+.opt-row{display:flex;align-items:flex-start;gap:8px;padding:6px 10px;border-radius:6px;font-size:.85em;margin-bottom:4px}
+.opt-row.is-correct{background:#f3faf9;font-weight:600}
+.opt-row.is-wrong-selected{background:#FDF4F0;text-decoration:line-through;color:#B85C3C}
+.opt-label{font-weight:700;min-width:24px}
+.q-explain{background:#f3faf9;border-left:3px solid #00796b;padding:12px 16px;border-radius:0 6px 6px 0;margin-top:10px;font-size:.82em}
+.q-explain strong{color:#00796b}
+.q-hint{margin-top:6px;font-size:.8em;color:#4f6f69;font-style:italic}
+
+.nav-bottom{max-width:880px;margin:24px auto;text-align:center;padding-bottom:40px}
+.btn-back{display:inline-block;padding:12px 32px;background:#00796b;color:#fff;border:none;border-radius:8px;font-size:.95em;font-weight:600;cursor:pointer;text-decoration:none;margin:0 8px}
+.btn-back:hover{background:#00796b}
+
+/* TCK top nav for answer pages (injected by rebrand script) */
+.top-nav{background:#f3faf9;border-bottom:1px solid #d6ebe6;padding:16px 28px;display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:50}
+.top-nav-left{display:flex;align-items:center;gap:14px}
+.logo-mark{display:inline-flex;align-items:center;gap:8px}
+.logo-dot{width:8px;height:8px;border-radius:50%;background:#00796b}
+.tn-logo{font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;font-size:.72em;font-weight:800;color:#00796b;letter-spacing:.14em;text-transform:uppercase}
+.tn-divider{width:1px;height:16px;background:#e3eceb}
+.tn-title{font-size:.88em;color:#4f6f69;font-weight:500}
+.top-nav-right{display:flex;align-items:center;gap:12px}
+.tck-lang-toggle{display:inline-flex;background:#fff;border:1px solid #d6ebe6;border-radius:999px;padding:3px;font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;font-size:.72em;font-weight:600}
+.tck-lang-toggle button{border:none;background:transparent;padding:5px 12px;border-radius:999px;cursor:pointer;color:#4f6f69;font-family:inherit;font-weight:inherit;letter-spacing:.04em}
+.tck-lang-toggle button.active{background:#00796b;color:#fff}
+.back-pill{display:inline-flex;align-items:center;gap:6px;padding:8px 16px;background:#fff;border:1.5px solid #00796b;border-radius:999px;font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;font-size:.8em;font-weight:600;color:#004d40;text-decoration:none;cursor:pointer;transition:all .15s}
+.back-pill:hover{background:#00796b;color:#fff}
+.page-head-answers{max-width:880px;margin:0 auto;padding:32px 28px 16px}
+.page-head-answers .kicker{font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;font-size:.72em;font-weight:700;color:#00796b;letter-spacing:.16em;text-transform:uppercase;margin-bottom:10px}
+.page-head-answers h1{font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;font-size:2.2em;font-weight:800;color:#0a3d3d;line-height:1.15;letter-spacing:-0.02em;margin-bottom:4px}
+.page-head-answers .sub{font-size:.95em;color:#4f6f69}
+.jp{font-family:Meiryo,Hiragino Sans,Yu Gothic,"Noto Sans JP",sans-serif}
+.en{font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;letter-spacing:-0.005em}
+body[data-lang="jp"] .en{display:none}
+body[data-lang="en"] .jp{display:none}
+
+</style>
+<!-- Start of HubSpot Embed Code --><script type="text/javascript" id="hs-script-loader" async defer src="//js-na2.hs-scripts.com/242729130.js"></script><!-- End of HubSpot Embed Code -->
+<link rel="stylesheet" href="../../css/reps-practice.css?v=20261231">
+</head>
+<body data-lang="jp">
+
+<div class="top-nav" style="background:#f3faf9;border-bottom:1px solid #d6ebe6;padding:10px 28px;display:flex;align-items:center;justify-content:flex-end;position:sticky;top:0;z-index:50"><img class="brand-logo" src="../../assets/tck-logo.png" alt="TCK Workshop" style="height:28px;width:auto;margin-right:auto">
+  <div class="tck-lang-toggle" style="display:inline-flex;background:#fff;border:1px solid #d6ebe6;border-radius:999px;padding:3px;font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;font-size:.72em;font-weight:600">
+    <button type="button" data-lang-btn="jp" class="active" style="border:none;background:#00796b;color:#fff;padding:5px 12px;border-radius:999px;cursor:pointer">日本語</button>
+    <button type="button" data-lang-btn="en" style="border:none;background:transparent;color:#4f6f69;padding:5px 12px;border-radius:999px;cursor:pointer">EN</button>
+  </div>
+</div>
+
+
+<div class="header">
+  <h1><span class="jp">🎧 Listen to a Conversation — Practice 13 解答解説</span><span class="en">🎧 Listen to a Conversation — Practice 13 Answers</span></h1>
+  <p>Task Training — Conversation Practice 13</p>
+</div>
+
+<div class="score-summary">
+  <p class="score-sub"><span class="jp">あなたのスコア</span><span class="en">Your score</span></p>
+  <div class="score-big" id="scoreBig">— / 4</div>
+  <div class="score-bar"><div class="score-bar-fill" id="scoreBar" style="width:0%"></div></div>
+  <p class="score-sub" id="scoreMsg"></p>
+</div>
+
+<div class="tips-banner">
+  <h2><span class="jp">💡 Conversation 攻略のコツ</span><span class="en">💡 Conversation strategy tips</span></h2>
+  <div class="tips-grid">
+    <div class="tip-card">
+      <div class="tip-icon">📝</div>
+      <h3><span class="jp">メモの取り方</span><span class="en">How to take notes</span></h3>
+      <p><span class="jp">問題は何か？解決策は何か？をキーワードだけメモ。全文書き取ろうとしない！</span><span class="en">Note only the keywords for 'What is the problem? What is the solution?' Do not try to transcribe everything!</span></p>
+    </div>
+    <div class="tip-card">
+      <div class="tip-icon">🔄</div>
+      <h3><span class="jp">問題解決パターン</span><span class="en">Problem-solving pattern</span></h3>
+      <p><span class="jp">挨拶→問題提示→解決策提案→結論。キャンパス会話の多くはこのパターンに従う</span><span class="en">Greeting → problem → proposed solution → conclusion. Most campus conversations follow this pattern.</span></p>
+    </div>
+    <div class="tip-card">
+      <div class="tip-icon">😮</div>
+      <h3><span class="jp">感情表現に注目</span><span class="en">Watch for emotion words</span></h3>
+      <p><span class="jp">Oh, that's a relief! / That's frustrating. / Really? → 話者の感情は頻出の設問ポイント</span><span class="en">'Oh, that's a relief!' / 'That's frustrating.' / 'Really?' → speakers' feelings are a frequent question target.</span></p>
+    </div>
+  </div>
+</div>
+
+<!-- Conversation 1 -->
+<div class="conv-section">
+  <div class="conv-header">
+    <h3><span class="jp">🗣️ Conversation 1 — 帰省の車に相乗り</span><span class="en">🗣️ Conversation 1 — Sharing a ride home</span></h3>
+    <p><span class="jp">場面：学生ラウンジ — 友人どうし（女性と男性）</span><span class="en">Setting: A student lounge — two friends (female and male)</span></p>
+  </div>
+  <div class="script-box">
+    <details>
+      <summary><span class="jp">📜 スクリプトを見る（クリックで展開）</span><span class="en">📜 View transcript (click to expand)</span></summary>
+      <div class="script-line"><strong>[NARRATOR]</strong> Listen to a conversation between two friends.</div>
+      <div class="script-line"><strong>[FRIEND 1]</strong> Hey, Dev, rumor has it you're driving to Easton for the break, so is there any chance of a spare seat?</div>
+      <div class="script-line"><strong>[FRIEND 2]</strong> There was, until I promised to haul Nora's drums home. They've swallowed the entire back row, but the front's still up for grabs.</div>
+      <div class="script-line"><strong>[FRIEND 1]</strong> I'll take it! I was planning to drag home a suitcase full of laundry, but I guess a backpack will have to do.</div>
+      <div class="script-line"><strong>[FRIEND 2]</strong> Smart thinking. We're leaving after lunch on Friday.</div>
+      <div class="script-line"><strong>[FRIEND 1]</strong> Perfect. What do I owe you for gas, considering the bus would've cost me thirty dollars?</div>
+      <div class="script-line"><strong>[FRIEND 2]</strong> Just keep me talking, because I practically dozed off at the wheel last time.</div>
+      <div class="script-line"><strong>[FRIEND 1]</strong> Deal! And you're heading back that Sunday, like everybody else?</div>
+      <div class="script-line"><strong>[FRIEND 2]</strong> That was the plan, but my father's having an operation, so I've arranged to stay another week.</div>
+      <div class="script-line"><strong>[FRIEND 1]</strong> Oh, I hope everything goes smoothly. The trouble is, I've got an exam that Monday.</div>
+      <div class="script-line"><strong>[FRIEND 2]</strong> Then I wouldn't wait too long, because those Sunday buses always sell out.</div>
+      <div class="script-line"><strong>[FRIEND 1]</strong> Right. So much for saving thirty dollars.</div>
+    </details>
+  </div>
+
+  <div class="q-card">
+    <div class="q-header">
+      <div class="q-num correct" id="q1icon">1</div>
+      <div class="q-prompt">Why does the woman change her mind about what to bring?</div>
+      <span class="q-badge inference">Inference</span>
+    </div>
+    <div class="q-body">
+      <div class="q-user is-correct" id="q1user"></div>
+      <div class="options-list">
+        <div class="opt-row"><span class="opt-label">(A)</span> She will be away for less time than she expected.</div>
+        <div class="opt-row"><span class="opt-label">(B)</span> She can wash her clothes before the trip after all.</div>
+        <div class="opt-row is-correct"><span class="opt-label">(C)</span> Nora's belongings will take up most of the space.</div>
+        <div class="opt-row"><span class="opt-label">(D)</span> The man is leaving earlier than she had thought.</div>
+      </div>
+      <div class="q-explain"><strong><span class="jp">解説：</span><span class="en">Explanation:</span></strong> <span class="jp">男性はノラのドラムについて「They've swallowed the entire back row（後ろの席を全部占領した）」と言い、女性はそれを聞いて、スーツケースをやめて「a backpack will have to do（リュックで我慢するしかない）」と答えている。荷物を置く場所がほとんどないからなので (C) が正解。(A) 休みの長さは変わっていない。滞在を延ばすのは男性の方。(B) laundry は家に持ち帰るつもりだった物で、先に洗えるとは言っていない。(D) 出発の時間を聞いたのは、荷物を決めた後。</span><span class="en">The man says that Nora's drums have 'swallowed the entire back row,' and the woman gives up her suitcase: 'a backpack will have to do.' There is almost no space for luggage, so (C) is correct. (A) The length of her trip has not changed; it is the man who will stay longer. (B) She was planning to take her laundry home; she does not say that she can wash it first. (D) She hears the departure time only after she has made this decision.</span></div>
+      <div class="q-hint">🔑 <span class="jp">推論問題：swallowed（飲み込んだ）は「場所を全部取った」というたとえ。女性が考えを変えたのは、何を聞いた直後だったかを思い出す。</span><span class="en">Inference: 'swallowed' means 'took up all the space'. Ask yourself what she heard just before she changed her plan.</span></div>
+    </div>
+  </div>
+
+  <div class="q-card">
+    <div class="q-header">
+      <div class="q-num correct" id="q2icon">2</div>
+      <div class="q-prompt">What will the woman most likely do?</div>
+      <span class="q-badge inference">Inference</span>
+    </div>
+    <div class="q-body">
+      <div class="q-user is-correct" id="q2user"></div>
+      <div class="options-list">
+        <div class="opt-row"><span class="opt-label">(A)</span> Pay the man thirty dollars for the ride</div>
+        <div class="opt-row is-correct"><span class="opt-label">(B)</span> Reserve a seat on a bus for Sunday</div>
+        <div class="opt-row"><span class="opt-label">(C)</span> Spend an extra week in Easton</div>
+        <div class="opt-row"><span class="opt-label">(D)</span> Arrange to take her exam later</div>
+      </div>
+      <div class="q-explain"><strong><span class="jp">解説：</span><span class="en">Explanation:</span></strong> <span class="jp">男性は「I've arranged to stay another week」で日曜には戻らず、女性には「an exam that Monday」がある。男性が「those Sunday buses always sell out」と急ぐよう勧めると、女性は「So much for saving thirty dollars（30ドルの節約もこれまでか）」と言う。30ドルはバス代なので、日曜のバスで帰るつもりだと分かる。(B) が正解。(A) 30ドルをガソリン代と取り違えた場合の罠。男性は、お金の代わりに話し相手になってくれればよいと言っている。(C) もう1週間残るのは男性で、女性が残ると月曜の試験に間に合わない。(D) 試験の日を変える話はしていない。</span><span class="en">The man has 'arranged to stay another week,' but the woman has 'an exam that Monday.' When he warns her that 'those Sunday buses always sell out,' she says, 'So much for saving thirty dollars.' Thirty dollars was the price of the bus, so she now expects to take it: (B) is correct. (A) is a trap for listeners who connect the thirty dollars with gas; he asks only that she keep him talking. (C) It is the man who will stay longer, and she would miss her exam. (D) Changing the exam is never suggested.</span></div>
+      <div class="q-hint">🔑 <span class="jp">推論問題：So much for 〜 は「〜はもうだめだ」とあきらめる表現。thirty dollars が会話の前半で何の値段だったかを思い出す。</span><span class="en">Inference: 'So much for ...' means that a plan has failed. Remember what cost 'thirty dollars' earlier in the conversation.</span></div>
+    </div>
+  </div>
+</div>
+
+<!-- Conversation 2 -->
+<div class="conv-section">
+  <div class="conv-header">
+    <h3><span class="jp">🗣️ Conversation 2 — 古い新聞の閲覧</span><span class="en">🗣️ Conversation 2 — Looking at old newspapers</span></h3>
+    <p><span class="jp">場面：資料館の受付 — 学生（女性）と資料館の職員（男性）</span><span class="en">Setting: An archive — a student (female) and an archivist (male)</span></p>
+  </div>
+  <div class="script-box">
+    <details>
+      <summary><span class="jp">📜 スクリプトを見る（クリックで展開）</span><span class="en">📜 View transcript (click to expand)</span></summary>
+      <div class="script-line"><strong>[NARRATOR]</strong> Listen to a conversation between a student and an archivist.</div>
+      <div class="script-line"><strong>[STUDENT]</strong> Hi. I'm researching the great flood of 1936 for my history class, and I hear you've got the town newspapers from back then.</div>
+      <div class="script-line"><strong>[ARCHIVIST]</strong> Every single issue. They've all been scanned, too, so you could read them tonight in your pajamas.</div>
+      <div class="script-line"><strong>[STUDENT]</strong> I've been through the scans, actually. Somebody trimmed them down to the articles, and what I'm after is what the shops were advertising that week.</div>
+      <div class="script-line"><strong>[ARCHIVIST]</strong> Ah, then it's the originals for you. They crumble if you so much as look at them, so no pens, no food, and no flash photography.</div>
+      <div class="script-line"><strong>[STUDENT]</strong> Understood. Could I get started this afternoon?</div>
+      <div class="script-line"><strong>[ARCHIVIST]</strong> They're stored in a warehouse across town, I'm afraid. How does Wednesday sound?</div>
+      <div class="script-line"><strong>[STUDENT]</strong> Fine. In that case, could you bring over the entire year, just so I don't miss anything?</div>
+      <div class="script-line"><strong>[ARCHIVIST]</strong> I could, and you'd be in good company. People who request that generally say goodbye to me around the middle of January.</div>
+      <div class="script-line"><strong>[STUDENT]</strong> Point taken. The last two weeks of March, then.</div>
+      <div class="script-line"><strong>[ARCHIVIST]</strong> Now you're talking. Jot down the dates for me.</div>
+    </details>
+  </div>
+
+  <div class="q-card">
+    <div class="q-header">
+      <div class="q-num correct" id="q3icon">3</div>
+      <div class="q-prompt">What does the woman imply about the scanned newspapers?</div>
+      <span class="q-badge inference">Inference</span>
+    </div>
+    <div class="q-body">
+      <div class="q-user is-correct" id="q3user"></div>
+      <div class="options-list">
+        <div class="opt-row"><span class="opt-label">(A)</span> Several issues from that week are missing.</div>
+        <div class="opt-row"><span class="opt-label">(B)</span> The print is often too faint to read easily.</div>
+        <div class="opt-row"><span class="opt-label">(C)</span> They contain few articles about the flood.</div>
+        <div class="opt-row is-correct"><span class="opt-label">(D)</span> They do not show the complete pages.</div>
+      </div>
+      <div class="q-explain"><strong><span class="jp">解説：</span><span class="en">Explanation:</span></strong> <span class="jp">女性はデータ版を「I've been through the scans（もう全部見た）」と言い、「Somebody trimmed them down to the articles（記事だけに切り取られていた）」と説明している。見たい「what the shops were advertising」、つまり広告が切り落とされ、ページ全体は残っていないので (D) が正解。(A) は逆で、男性が「Every single issue. They've all been scanned」と言っている。(B) 字が読みにくいとは言っていない。(C) articles は残っている部分。洪水の記事が少ないという不満ではない。</span><span class="en">The woman has 'been through the scans,' but somebody 'trimmed them down to the articles.' She is looking for 'what the shops were advertising,' and the advertisements were cut out, so the scans show only part of each page: (D) is correct. (A) is the opposite, since the man says, 'Every single issue. They've all been scanned.' (B) She does not say that they are hard to read. (C) The articles are the part that was kept, and she does not complain that there are too few.</span></div>
+      <div class="q-hint">🔑 <span class="jp">推論問題：actually の後は、相手の思い込みを直す内容。trim down to 〜 は「余分を切って〜だけにする」。何が残り、何が切られたのかを考える。</span><span class="en">Inference: after 'actually', she corrects the man's assumption. 'Trim down to' means 'cut everything except'. Ask yourself what was kept and what was cut.</span></div>
+    </div>
+  </div>
+
+  <div class="q-card">
+    <div class="q-header">
+      <div class="q-num correct" id="q4icon">4</div>
+      <div class="q-prompt">What does the archivist mean when he mentions the middle of January?</div>
+      <span class="q-badge inference">Inference</span>
+    </div>
+    <div class="q-body">
+      <div class="q-user is-correct" id="q4user"></div>
+      <div class="options-list">
+        <div class="opt-row is-correct"><span class="opt-label">(A)</span> Few people get very far with such a request.</div>
+        <div class="opt-row"><span class="opt-label">(B)</span> The archive has fewer visitors at that time of year.</div>
+        <div class="opt-row"><span class="opt-label">(C)</span> The woman will probably need that long to finish.</div>
+        <div class="opt-row"><span class="opt-label">(D)</span> Newspapers from that month are requested most often.</div>
+      </div>
+      <div class="q-explain"><strong><span class="jp">解説：</span><span class="en">Explanation:</span></strong> <span class="jp">女性は1年分の新聞を頼もうとしている。それに対する「People who request that generally say goodbye to me around the middle of January」の January は、実際の季節ではなく、読んでいる新聞の日付。1年分を頼んだ人は、1月半ばの新聞まで読んだところであきらめて帰る、という冗談なので (A) が正解。(B) と (C) は、January を実際の時期だと思った場合の罠。(D) 1月の新聞に人気があるのではなく、1月から読み始めて、そこで止まってしまうということ。</span><span class="en">The woman has asked for a whole year of newspapers. In 'People who request that generally say goodbye to me around the middle of January,' January is the date on the newspapers, not the time of the visit. They read about two weeks' worth and then quit, so (A) is correct. (B) and (C) are traps for listeners who take January as a real date. (D) January is not popular; it is simply where people start, and where they stop.</span></div>
+      <div class="q-hint">🔑 <span class="jp">推論問題：女性が「Point taken（言いたいことは分かった）」と言って、2週間分に減らしたことが手がかり。</span><span class="en">Inference: the woman's reaction is the clue. She says 'Point taken' and asks for only two weeks.</span></div>
+    </div>
+  </div>
+</div>
+
+
+<div class="nav-bottom">
+  <a class="btn-back" href="practice-13.html"><span class="jp">← もう一度解く</span><span class="en">← Try again</span></a>
+  <a class="btn-back" href="../menu.html" style="background:#0a3d3d;color:#fff;border-color:#1f2d2b"><span class="jp">📋 メニューに戻る</span><span class="en">📋 Back to Menu</span></a>
+</div>
+
+<script src="../../js/auth.js?v=20261231"></script>
+<script>if(typeof Auth!=='undefined'){Auth.require();}</script>
+<script>
+const labels = ['A','B','C','D'];
+const correctAnswers = [2, 1, 3, 0]; // Q1=C, Q2=B, Q3=D, Q4=A
+
+function render(){
+  const stored = JSON.parse(sessionStorage.getItem('convAnswers')||'null');
+  let correct = 0, answered = 0;
+
+  if(stored && Array.isArray(stored)){
+    for(let i=0;i<4;i++){
+      const userAns = stored[i];
+      const isCorrect = userAns === correctAnswers[i];
+      const isSkip = userAns === null || userAns === undefined;
+      if(!isSkip) answered++;
+      if(isCorrect) correct++;
+
+      const icon = document.getElementById('q'+(i+1)+'icon');
+      const user = document.getElementById('q'+(i+1)+'user');
+
+      if(isSkip){
+        icon.className = 'q-num skip';
+        user.className = 'q-user is-skip';
+        user.innerHTML = '<span class="jp">⏱️ 未回答（タイムアウト）</span>'+'<span class="en">⏱️ Not answered (timeout)</span>';
+      } else if(isCorrect){
+        icon.className = 'q-num correct';
+        user.className = 'q-user is-correct';
+        user.innerHTML = '<span class="jp">✅ 正解！ あなたの回答: ('+labels[userAns]+')</span>'+'<span class="en">✅ Correct! Your answer: ('+labels[userAns]+')</span>';
+      } else {
+        icon.className = 'q-num wrong';
+        user.className = 'q-user is-wrong';
+        user.innerHTML = '<span class="jp">❌ あなたの回答: ('+labels[userAns]+') → 正解: ('+labels[correctAnswers[i]]+')</span>'+'<span class="en">❌ Your answer: ('+labels[userAns]+') → Correct: ('+labels[correctAnswers[i]]+')</span>';
+      }
+    }
+    document.getElementById('scoreBig').textContent = correct + ' / 4';
+    document.getElementById('scoreBar').style.width = (correct/4*100)+'%';
+    const pct = Math.round(correct/4*100);
+    var __lang=(localStorage.getItem('tck_lang')||'jp');
+    var msgJp = pct >= 75 ? '素晴らしい！🎉' : pct >= 50 ? 'いい調子！' : '復習して次に活かそう💪';
+    var msgEn = pct >= 75 ? 'Excellent! 🎉' : pct >= 50 ? 'Good pace!' : 'Review and use it next time 💪';
+    let msg = __lang==='en' ? msgEn : msgJp;
+    var __pctLabel = __lang==='en' ? '% correct — ' : '% 正答率 — ';
+    document.getElementById('scoreMsg').textContent = pct + __pctLabel + msg;
+  } else {
+    document.getElementById('scoreBig').textContent = '— / 4';
+    document.getElementById('scoreMsg').innerHTML = '<span class="jp">問題を先に解いてからこのページを見ると、スコアが表示されます</span>'+'<span class="en">Complete the practice first to see your score.</span>';
+    for(let i=1;i<=4;i++){
+      document.getElementById('q'+i+'user').style.display='none';
+    }
+  }
+}
+render();
+</script>
+
+<script>
+(function(){
+  var stored=localStorage.getItem('tck_lang')||'jp';
+  setLang(stored);
+  document.querySelectorAll('[data-lang-btn]').forEach(function(b){b.addEventListener('click',function(){setLang(b.getAttribute('data-lang-btn'));});});
+  function setLang(l){document.body.setAttribute('data-lang',l);document.documentElement.setAttribute('lang',l==='jp'?'ja':'en');localStorage.setItem('tck_lang',l);document.querySelectorAll('[data-lang-btn]').forEach(function(b){b.classList.toggle('active',b.getAttribute('data-lang-btn')===l);});}
+})();
+</script>
+
+<script>if(typeof __i18n==='undefined'){window.__i18n=function(jp,en){return (localStorage.getItem('tck_lang')||'jp')==='en'?en:jp;};}</script>
+<script defer src="../../js/tm-footer.js?v=20261231"></script>
+</body>
+</html>

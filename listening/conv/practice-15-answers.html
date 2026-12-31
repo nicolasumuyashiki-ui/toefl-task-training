@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- Favicon -->
+<link rel="icon" type="image/png" sizes="32x32" href="../../assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="../../assets/favicon-16.png">
+<link rel="shortcut icon" href="../../assets/favicon.ico">
+<link rel="apple-touch-icon" sizes="180x180" href="../../assets/favicon-180.png">
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Listen to a Conversation — Practice 15 解答解説">
+<meta property="og:description" content="TCK Reps — task-by-task TOEFL iBT® practice.">
+<meta property="og:image" content="https://apps.tckworkshop.co.jp/toefl-task-training/assets/ogp-card.jpg">
+<meta property="og:site_name" content="TCK Workshop">
+
+<title>Listen to a Conversation — Practice 15 解答解説</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;background:#f3faf9;color:#1f2d2b;line-height:1.8}
+.header{background:linear-gradient(135deg,#1f2d2b,#35433f);color:#fff;padding:28px 24px;text-align:center}
+.header h1{font-size:1.5em;margin-bottom:4px}
+.header p{font-size:.85em;opacity:.8}
+
+.score-summary{max-width:880px;margin:24px auto;background:#fff;border-radius:12px;box-shadow:0 2px 12px rgba(0,0,0,.06);padding:24px;text-align:center}
+.score-big{font-size:2.8em;font-weight:700;color:#00796b;margin:8px 0}
+.score-sub{font-size:.85em;color:#4f6f69}
+.score-bar{height:8px;background:#d6ebe6;border-radius:4px;margin:16px auto;max-width:300px}
+.score-bar-fill{height:100%;background:#00796b;border-radius:4px;transition:width .5s}
+
+/* Tips */
+.tips-banner{background:#fff;border-left:4px solid #00796b;margin:20px auto;max-width:880px;padding:20px 24px;border-radius:0 8px 8px 0;box-shadow:0 2px 8px rgba(0,0,0,.06)}
+.tips-banner h2{font-size:1em;color:#00796b;margin-bottom:14px}
+.tips-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+@media(max-width:700px){.tips-grid{grid-template-columns:1fr}}
+.tip-card{background:#d6ebe6;border-radius:8px;padding:14px;text-align:center}
+.tip-icon{font-size:1.5em;margin-bottom:6px}
+.tip-card h3{font-size:.85em;margin-bottom:4px}
+.tip-card p{font-size:.75em;color:#4f6f69}
+
+/* Conversation context */
+.conv-section{max-width:880px;margin:20px auto}
+.conv-header{background:#fff;border-radius:10px 10px 0 0;padding:16px 20px;border-bottom:2px solid #00796b;box-shadow:0 2px 8px rgba(0,0,0,.06)}
+.conv-header h3{font-size:1em;color:#00796b}
+.conv-header p{font-size:.82em;color:#4f6f69;margin-top:4px}
+.script-box{background:#fff;padding:16px 20px;margin-bottom:2px;box-shadow:0 1px 4px rgba(0,0,0,.04)}
+.script-box details{cursor:pointer}
+.script-box summary{font-size:.88em;font-weight:600;color:#00796b;padding:8px 0}
+.script-line{font-size:.82em;color:#4f6f69;margin:4px 0;padding-left:12px}
+.script-line strong{color:#1f2d2b}
+
+/* Question cards */
+.q-card{background:#fff;border-radius:10px;box-shadow:0 2px 8px rgba(0,0,0,.06);margin-bottom:16px;overflow:hidden}
+.q-header{display:flex;align-items:center;gap:12px;padding:16px 20px;border-bottom:1px solid #d6ebe6}
+.q-num{width:36px;height:36px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.85em;color:#fff;flex-shrink:0}
+.q-num.correct{background:#38a169}
+.q-num.wrong{background:#B85C3C}
+.q-num.skip{background:#a0aec0}
+.q-prompt{font-size:.92em;font-weight:600;flex:1}
+.q-badge{font-size:.72em;padding:3px 10px;border-radius:12px;font-weight:600}
+.q-badge.detail{background:#f3faf9;color:#00796b}
+.q-badge.inference{background:#fefcbf;color:#975a16}
+.q-body{padding:16px 20px}
+.q-user{font-size:.85em;margin-bottom:10px;padding:8px 12px;border-radius:6px}
+.q-user.is-correct{background:#f3faf9;color:#004d40}
+.q-user.is-wrong{background:#FDF4F0;color:#8A3E24}
+.q-user.is-skip{background:#f3faf9;color:#4f6f69}
+.options-list{margin:10px 0}
+.opt-row{display:flex;align-items:flex-start;gap:8px;padding:6px 10px;border-radius:6px;font-size:.85em;margin-bottom:4px}
+.opt-row.is-correct{background:#f3faf9;font-weight:600}
+.opt-row.is-wrong-selected{background:#FDF4F0;text-decoration:line-through;color:#B85C3C}
+.opt-label{font-weight:700;min-width:24px}
+.q-explain{background:#f3faf9;border-left:3px solid #00796b;padding:12px 16px;border-radius:0 6px 6px 0;margin-top:10px;font-size:.82em}
+.q-explain strong{color:#00796b}
+.q-hint{margin-top:6px;font-size:.8em;color:#4f6f69;font-style:italic}
+
+.nav-bottom{max-width:880px;margin:24px auto;text-align:center;padding-bottom:40px}
+.btn-back{display:inline-block;padding:12px 32px;background:#00796b;color:#fff;border:none;border-radius:8px;font-size:.95em;font-weight:600;cursor:pointer;text-decoration:none;margin:0 8px}
+.btn-back:hover{background:#00796b}
+
+/* TCK top nav for answer pages (injected by rebrand script) */
+.top-nav{background:#f3faf9;border-bottom:1px solid #d6ebe6;padding:16px 28px;display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:50}
+.top-nav-left{display:flex;align-items:center;gap:14px}
+.logo-mark{display:inline-flex;align-items:center;gap:8px}
+.logo-dot{width:8px;height:8px;border-radius:50%;background:#00796b}
+.tn-logo{font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;font-size:.72em;font-weight:800;color:#00796b;letter-spacing:.14em;text-transform:uppercase}
+.tn-divider{width:1px;height:16px;background:#e3eceb}
+.tn-title{font-size:.88em;color:#4f6f69;font-weight:500}
+.top-nav-right{display:flex;align-items:center;gap:12px}
+.tck-lang-toggle{display:inline-flex;background:#fff;border:1px solid #d6ebe6;border-radius:999px;padding:3px;font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;font-size:.72em;font-weight:600}
+.tck-lang-toggle button{border:none;background:transparent;padding:5px 12px;border-radius:999px;cursor:pointer;color:#4f6f69;font-family:inherit;font-weight:inherit;letter-spacing:.04em}
+.tck-lang-toggle button.active{background:#00796b;color:#fff}
+.back-pill{display:inline-flex;align-items:center;gap:6px;padding:8px 16px;background:#fff;border:1.5px solid #00796b;border-radius:999px;font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;font-size:.8em;font-weight:600;color:#004d40;text-decoration:none;cursor:pointer;transition:all .15s}
+.back-pill:hover{background:#00796b;color:#fff}
+.page-head-answers{max-width:880px;margin:0 auto;padding:32px 28px 16px}
+.page-head-answers .kicker{font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;font-size:.72em;font-weight:700;color:#00796b;letter-spacing:.16em;text-transform:uppercase;margin-bottom:10px}
+.page-head-answers h1{font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;font-size:2.2em;font-weight:800;color:#0a3d3d;line-height:1.15;letter-spacing:-0.02em;margin-bottom:4px}
+.page-head-answers .sub{font-size:.95em;color:#4f6f69}
+.jp{font-family:Meiryo,Hiragino Sans,Yu Gothic,"Noto Sans JP",sans-serif}
+.en{font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;letter-spacing:-0.005em}
+body[data-lang="jp"] .en{display:none}
+body[data-lang="en"] .jp{display:none}
+
+</style>
+<!-- Start of HubSpot Embed Code --><script type="text/javascript" id="hs-script-loader" async defer src="//js-na2.hs-scripts.com/242729130.js"></script><!-- End of HubSpot Embed Code -->
+<link rel="stylesheet" href="../../css/reps-practice.css?v=20261231">
+</head>
+<body data-lang="jp">
+
+<div class="top-nav" style="background:#f3faf9;border-bottom:1px solid #d6ebe6;padding:10px 28px;display:flex;align-items:center;justify-content:flex-end;position:sticky;top:0;z-index:50"><img class="brand-logo" src="../../assets/tck-logo.png" alt="TCK Workshop" style="height:28px;width:auto;margin-right:auto">
+  <div class="tck-lang-toggle" style="display:inline-flex;background:#fff;border:1px solid #d6ebe6;border-radius:999px;padding:3px;font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;font-size:.72em;font-weight:600">
+    <button type="button" data-lang-btn="jp" class="active" style="border:none;background:#00796b;color:#fff;padding:5px 12px;border-radius:999px;cursor:pointer">日本語</button>
+    <button type="button" data-lang-btn="en" style="border:none;background:transparent;color:#4f6f69;padding:5px 12px;border-radius:999px;cursor:pointer">EN</button>
+  </div>
+</div>
+
+
+<div class="header">
+  <h1><span class="jp">🎧 Listen to a Conversation — Practice 15 解答解説</span><span class="en">🎧 Listen to a Conversation — Practice 15 Answers</span></h1>
+  <p>Task Training — Conversation Practice 15</p>
+</div>
+
+<div class="score-summary">
+  <p class="score-sub"><span class="jp">あなたのスコア</span><span class="en">Your score</span></p>
+  <div class="score-big" id="scoreBig">— / 4</div>
+  <div class="score-bar"><div class="score-bar-fill" id="scoreBar" style="width:0%"></div></div>
+  <p class="score-sub" id="scoreMsg"></p>
+</div>
+
+<div class="tips-banner">
+  <h2><span class="jp">💡 Conversation 攻略のコツ</span><span class="en">💡 Conversation strategy tips</span></h2>
+  <div class="tips-grid">
+    <div class="tip-card">
+      <div class="tip-icon">📝</div>
+      <h3><span class="jp">メモの取り方</span><span class="en">How to take notes</span></h3>
+      <p><span class="jp">問題は何か？解決策は何か？をキーワードだけメモ。全文書き取ろうとしない！</span><span class="en">Note only the keywords for 'What is the problem? What is the solution?' Do not try to transcribe everything!</span></p>
+    </div>
+    <div class="tip-card">
+      <div class="tip-icon">🔄</div>
+      <h3><span class="jp">問題解決パターン</span><span class="en">Problem-solving pattern</span></h3>
+      <p><span class="jp">挨拶→問題提示→解決策提案→結論。キャンパス会話の多くはこのパターンに従う</span><span class="en">Greeting → problem → proposed solution → conclusion. Most campus conversations follow this pattern.</span></p>
+    </div>
+    <div class="tip-card">
+      <div class="tip-icon">😮</div>
+      <h3><span class="jp">感情表現に注目</span><span class="en">Watch for emotion words</span></h3>
+      <p><span class="jp">Oh, that's a relief! / That's frustrating. / Really? → 話者の感情は頻出の設問ポイント</span><span class="en">'Oh, that's a relief!' / 'That's frustrating.' / 'Really?' → speakers' feelings are a frequent question target.</span></p>
+    </div>
+  </div>
+</div>
+
+<!-- Conversation 1 -->
+<div class="conv-section">
+  <div class="conv-header">
+    <h3><span class="jp">🗣️ Conversation 1 — カフェの勤務日を代わってもらう</span><span class="en">🗣️ Conversation 1 — Swapping shifts at a café</span></h3>
+    <p><span class="jp">場面：カフェ — 学生アルバイト（女性）と店長（男性）</span><span class="en">Setting: A café — a student worker (female) and the manager (male)</span></p>
+  </div>
+  <div class="script-box">
+    <details>
+      <summary><span class="jp">📜 スクリプトを見る（クリックで展開）</span><span class="en">📜 View transcript (click to expand)</span></summary>
+      <div class="script-line"><strong>[NARRATOR]</strong> Listen to a conversation between a student worker and a café manager.</div>
+      <div class="script-line"><strong>[MANAGER]</strong> There you are, Lucia. All set for the lunch rush?</div>
+      <div class="script-line"><strong>[STUDENT WORKER]</strong> Almost. About Thursday, though. I'm down to open, but my chemistry midterm just got moved to that morning.</div>
+      <div class="script-line"><strong>[MANAGER]</strong> Ooh, that's awkward. Couldn't you come in once it's over?</div>
+      <div class="script-line"><strong>[STUDENT WORKER]</strong> I could, but somebody still has to unlock. Andre's offered to cover for me if I take his Saturday shift.</div>
+      <div class="script-line"><strong>[MANAGER]</strong> Andre's terrific with customers. The bread delivery comes at six, though, and last time he signed for forty loaves we'd never even ordered.</div>
+      <div class="script-line"><strong>[STUDENT WORKER]</strong> Oh dear. So I should find somebody else?</div>
+      <div class="script-line"><strong>[MANAGER]</strong> Not necessarily. I was planning to do the accounts at home on Thursday, but I suppose I could spread them out here just as easily.</div>
+      <div class="script-line"><strong>[STUDENT WORKER]</strong> Really? Then Andre could stick to the customers, and you'd be around for the bread.</div>
+      <div class="script-line"><strong>[MANAGER]</strong> Exactly. You do realize Saturday's the street fair? It'll be chaos from dawn to dusk.</div>
+      <div class="script-line"><strong>[STUDENT WORKER]</strong> Chaos means generous tips. I'll survive.</div>
+      <div class="script-line"><strong>[MANAGER]</strong> That's the spirit. Update the schedule in the kitchen, would you, before anybody gets confused?</div>
+    </details>
+  </div>
+
+  <div class="q-card">
+    <div class="q-header">
+      <div class="q-num correct" id="q1icon">1</div>
+      <div class="q-prompt">Why does the man mention the forty loaves of bread?</div>
+      <span class="q-badge purpose">Purpose</span>
+    </div>
+    <div class="q-body">
+      <div class="q-user is-correct" id="q1user"></div>
+      <div class="options-list">
+        <div class="opt-row"><span class="opt-label">(A)</span> To warn the woman that Thursday's delivery will be unusually large</div>
+        <div class="opt-row is-correct"><span class="opt-label">(B)</span> To point out a weakness in the plan she has suggested</div>
+        <div class="opt-row"><span class="opt-label">(C)</span> To show how busy the café becomes during the street fair</div>
+        <div class="opt-row"><span class="opt-label">(D)</span> To remind her to check the next order more carefully</div>
+      </div>
+      <div class="q-explain"><strong><span class="jp">解説：</span><span class="en">Explanation:</span></strong> <span class="jp">女性が「Andre's offered to cover for me」と案を出すと、店長は接客をほめた後、though をはさんで「last time he signed for forty loaves we'd never even ordered」と続けている。注文していないパンを受け取ってしまった失敗の話で、Andre に開店を任せる案には心配な点がある、と伝えているので (B) が正解。(A) 40個のパンは前回の話で、今度の木曜日の量ではない。(C) street fair は土曜日の話で、パンの話とは別に後で出てくる。(D) 受け取りを間違えたのは Andre で、女性に確認を頼んでいるのではない。</span><span class="en">The woman suggests that Andre could open for her. The manager praises him and then adds, 'though, and last time he signed for forty loaves we'd never even ordered.' Andre accepted bread by mistake, so leaving him with the delivery is a weak point in her plan (B). The forty loaves came last time, not this Thursday (A). The street fair is on Saturday and comes up later (C). It was Andre who made the mistake; the woman is not being told to check anything (D).</span></div>
+      <div class="q-hint">🔑 <span class="jp">目的を問う問題：ほめ言葉の後の though に注目。Andre's terrific with customers の後に、本当に言いたい心配が来る。女性も「So I should find somebody else?」と、案に反対されたように受け取っている。</span><span class="en">Purpose: listen for 'though' after a compliment, because the real concern follows it. The woman also hears it as an objection: 'So I should find somebody else?'</span></div>
+    </div>
+  </div>
+
+  <div class="q-card">
+    <div class="q-header">
+      <div class="q-num correct" id="q2icon">2</div>
+      <div class="q-prompt">What will most likely happen at the café on Thursday morning?</div>
+      <span class="q-badge inference">Inference</span>
+    </div>
+    <div class="q-body">
+      <div class="q-user is-correct" id="q2user"></div>
+      <div class="options-list">
+        <div class="opt-row is-correct"><span class="opt-label">(A)</span> The man will receive the bread while Andre serves.</div>
+        <div class="opt-row"><span class="opt-label">(B)</span> The woman will open up after she finishes her exam.</div>
+        <div class="opt-row"><span class="opt-label">(C)</span> Andre will work alone while the man does the accounts at home.</div>
+        <div class="opt-row"><span class="opt-label">(D)</span> The man will serve customers while Andre checks the bread.</div>
+      </div>
+      <div class="q-explain"><strong><span class="jp">解説：</span><span class="en">Explanation:</span></strong> <span class="jp">いくつかの発言を組み合わせる。店長は、家でするつもりだった経理の仕事を「I could spread them out here just as easily」と言い、店でする考えに変えた。そこで女性が「Andre could stick to the customers, and you'd be around for the bread」とまとめ、店長は「Exactly」と答えている。したがって (A) が正解。(B) は店長が最初に出した案で、「somebody still has to unlock」という理由で使えない。(C) は店長の最初の予定。(D) は2人の役割が逆になっている。</span><span class="en">Combine several remarks. The manager had planned to do the accounts at home but says, 'I could spread them out here just as easily.' The woman sums up the new plan: 'Andre could stick to the customers, and you'd be around for the bread.' He answers, 'Exactly,' so (A) is correct. (B) is his first idea, which fails because 'somebody still has to unlock.' (C) is his original plan. (D) reverses the two jobs.</span></div>
+      <div class="q-hint">🔑 <span class="jp">推論問題：I was planning to 〜, but … は予定が変わるサイン。最初の案（家で経理）と最後の案（店で経理）を分けて聞く。</span><span class="en">Inference: 'I was planning to ..., but ...' signals a change of plan. Keep the first plan (accounts at home) apart from the final one (accounts at the café).</span></div>
+    </div>
+  </div>
+</div>
+
+<!-- Conversation 2 -->
+<div class="conv-section">
+  <div class="conv-header">
+    <h3><span class="jp">🗣️ Conversation 2 — 見つからない実験ノート</span><span class="en">🗣️ Conversation 2 — The missing lab notebook</span></h3>
+    <p><span class="jp">場面：キャンパス — 実験のパートナーどうしの学生（女性と男性）</span><span class="en">Setting: On campus — two lab partners (female and male)</span></p>
+  </div>
+  <div class="script-box">
+    <details>
+      <summary><span class="jp">📜 スクリプトを見る（クリックで展開）</span><span class="en">📜 View transcript (click to expand)</span></summary>
+      <div class="script-line"><strong>[NARRATOR]</strong> Listen to a conversation between two lab partners.</div>
+      <div class="script-line"><strong>[STUDENT 1]</strong> Dominic, please tell me you've got our lab notebook.</div>
+      <div class="script-line"><strong>[STUDENT 2]</strong> Me? I assumed you'd taken it home to make the graphs.</div>
+      <div class="script-line"><strong>[STUDENT 1]</strong> I was about to, but you were still copying Tuesday's measurements.</div>
+      <div class="script-line"><strong>[STUDENT 2]</strong> Oh, right. So I finished copying, I rinsed the beakers, and then... nope, my mind's a blank.</div>
+      <div class="script-line"><strong>[STUDENT 1]</strong> Wonderful. And the laboratory's locked until tomorrow. It couldn't be in your gym bag, could it?</div>
+      <div class="script-line"><strong>[STUDENT 2]</strong> Already searched it. Nothing but socks. Hang on, though! I photographed every single page before I cleaned up.</div>
+      <div class="script-line"><strong>[STUDENT 1]</strong> Seriously? Then we're saved! We can just print those and hand them in.</div>
+      <div class="script-line"><strong>[STUDENT 2]</strong> Um, you remember what happened when Bettina's group submitted photocopies?</div>
+      <div class="script-line"><strong>[STUDENT 1]</strong> Oh. They lost half their points. Okay, so your pictures are good enough for me to do the graphs tonight, but not for anything else.</div>
+      <div class="script-line"><strong>[STUDENT 2]</strong> Right. The technician unlocks at eight, so I'll be standing outside by seven fifty-five.</div>
+      <div class="script-line"><strong>[STUDENT 1]</strong> You'd better be, considering the whole thing's due at ten.</div>
+    </details>
+  </div>
+
+  <div class="q-card">
+    <div class="q-header">
+      <div class="q-num correct" id="q3icon">3</div>
+      <div class="q-prompt">Why does the man bring up Bettina's group?</div>
+      <span class="q-badge purpose">Purpose</span>
+    </div>
+    <div class="q-body">
+      <div class="q-user is-correct" id="q3user"></div>
+      <div class="options-list">
+        <div class="opt-row"><span class="opt-label">(A)</span> To suggest a group that could lend them its measurements</div>
+        <div class="opt-row"><span class="opt-label">(B)</span> To explain why he took pictures of the pages at all</div>
+        <div class="opt-row is-correct"><span class="opt-label">(C)</span> To point out what handing in the pictures could cost them</div>
+        <div class="opt-row"><span class="opt-label">(D)</span> To show that the technician is strict with every group</div>
+      </div>
+      <div class="q-explain"><strong><span class="jp">解説：</span><span class="en">Explanation:</span></strong> <span class="jp">女性が「We can just print those and hand them in」と、写真を印刷して出す案を出した直後の発言。Bettina のグループはコピーを出して「They lost half their points」という結果になった。同じことをすると減点される、と気づかせているので (C) が正解。(A) ほかのグループの測定値を借りる話はない。(B) 写真を撮った理由は説明していない。「I photographed every single page」と思い出しただけ。(D) technician は実験室を開ける人として出てくるだけで、減点した人だとは言っていない。</span><span class="en">The woman has just said, 'We can just print those and hand them in.' The man reminds her of a group that submitted photocopies, and she recalls the result: 'They lost half their points.' He is pointing out that her idea could cost them marks (C). Nobody suggests borrowing data (A). He never explains why he took the pictures (B). The technician is mentioned only as the person who unlocks the door (D).</span></div>
+      <div class="q-hint">🔑 <span class="jp">目的を問う問題：Um, you remember what happened when 〜? は、反対の気持ちを遠回しに伝える言い方。直前の女性の案と、直後の「They lost half their points」をつなげて考える。</span><span class="en">Purpose: 'Um, you remember what happened when ...?' is an indirect way to object. Connect it with the plan just before it and the result just after it.</span></div>
+    </div>
+  </div>
+
+  <div class="q-card">
+    <div class="q-header">
+      <div class="q-num correct" id="q4icon">4</div>
+      <div class="q-prompt">Why does the man plan to be at the laboratory before eight?</div>
+      <span class="q-badge inference">Inference</span>
+    </div>
+    <div class="q-body">
+      <div class="q-user is-correct" id="q4user"></div>
+      <div class="options-list">
+        <div class="opt-row"><span class="opt-label">(A)</span> To print the pictures before the work is collected</div>
+        <div class="opt-row"><span class="opt-label">(B)</span> To copy the measurements again before the deadline</div>
+        <div class="opt-row"><span class="opt-label">(C)</span> To ask the technician whether pictures are acceptable</div>
+        <div class="opt-row is-correct"><span class="opt-label">(D)</span> To look for the notebook before the work is due</div>
+      </div>
+      <div class="q-explain"><strong><span class="jp">解説：</span><span class="en">Explanation:</span></strong> <span class="jp">写真は「good enough for me to do the graphs tonight, but not for anything else」なので、提出には使えない。つまりノートの現物が必要で、実験室は「locked until tomorrow」。男性は開く時間に合わせて行き、10時の締め切りまでにノートを探すと考えられるので (D) が正解。(A) 写真を印刷して出すのは、男性の一言でやめた案。(B) 測定値を写したのは火曜日の分で、もう終わっている。(C) 写真では減点されると2人とも分かっているので、聞く必要はない。</span><span class="en">The pictures are 'good enough for me to do the graphs tonight, but not for anything else,' so they still need the notebook itself, and the laboratory is 'locked until tomorrow.' He will go when it opens to look for it before the ten o'clock deadline (D). Printing the pictures (A) is the idea they gave up. He has already finished copying Tuesday's measurements (B). They both know that copies lose points, so there is nothing to ask (C).</span></div>
+      <div class="q-hint">🔑 <span class="jp">推論問題：「探しに行く」とは一度も言っていない。写真では足りない → 現物が必要 → 開く時間に行く、と順に考える。</span><span class="en">Inference: nobody says 'I'll look for it.' Work it out: the pictures are not enough, so they need the real notebook, so he goes when the door opens.</span></div>
+    </div>
+  </div>
+</div>
+
+
+<div class="nav-bottom">
+  <a class="btn-back" href="practice-15.html"><span class="jp">← もう一度解く</span><span class="en">← Try again</span></a>
+  <a class="btn-back" href="../menu.html" style="background:#0a3d3d;color:#fff;border-color:#1f2d2b"><span class="jp">📋 メニューに戻る</span><span class="en">📋 Back to Menu</span></a>
+</div>
+
+<script src="../../js/auth.js?v=20261231"></script>
+<script>if(typeof Auth!=='undefined'){Auth.require();}</script>
+<script>
+const labels = ['A','B','C','D'];
+const correctAnswers = [1, 0, 2, 3]; // Q1=B, Q2=A, Q3=C, Q4=D
+
+function render(){
+  const stored = JSON.parse(sessionStorage.getItem('convAnswers')||'null');
+  let correct = 0, answered = 0;
+
+  if(stored && Array.isArray(stored)){
+    for(let i=0;i<4;i++){
+      const userAns = stored[i];
+      const isCorrect = userAns === correctAnswers[i];
+      const isSkip = userAns === null || userAns === undefined;
+      if(!isSkip) answered++;
+      if(isCorrect) correct++;
+
+      const icon = document.getElementById('q'+(i+1)+'icon');
+      const user = document.getElementById('q'+(i+1)+'user');
+
+      if(isSkip){
+        icon.className = 'q-num skip';
+        user.className = 'q-user is-skip';
+        user.innerHTML = '<span class="jp">⏱️ 未回答（タイムアウト）</span>'+'<span class="en">⏱️ Not answered (timeout)</span>';
+      } else if(isCorrect){
+        icon.className = 'q-num correct';
+        user.className = 'q-user is-correct';
+        user.innerHTML = '<span class="jp">✅ 正解！ あなたの回答: ('+labels[userAns]+')</span>'+'<span class="en">✅ Correct! Your answer: ('+labels[userAns]+')</span>';
+      } else {
+        icon.className = 'q-num wrong';
+        user.className = 'q-user is-wrong';
+        user.innerHTML = '<span class="jp">❌ あなたの回答: ('+labels[userAns]+') → 正解: ('+labels[correctAnswers[i]]+')</span>'+'<span class="en">❌ Your answer: ('+labels[userAns]+') → Correct: ('+labels[correctAnswers[i]]+')</span>';
+      }
+    }
+    document.getElementById('scoreBig').textContent = correct + ' / 4';
+    document.getElementById('scoreBar').style.width = (correct/4*100)+'%';
+    const pct = Math.round(correct/4*100);
+    var __lang=(localStorage.getItem('tck_lang')||'jp');
+    var msgJp = pct >= 75 ? '素晴らしい！🎉' : pct >= 50 ? 'いい調子！' : '復習して次に活かそう💪';
+    var msgEn = pct >= 75 ? 'Excellent! 🎉' : pct >= 50 ? 'Good pace!' : 'Review and use it next time 💪';
+    let msg = __lang==='en' ? msgEn : msgJp;
+    var __pctLabel = __lang==='en' ? '% correct — ' : '% 正答率 — ';
+    document.getElementById('scoreMsg').textContent = pct + __pctLabel + msg;
+  } else {
+    document.getElementById('scoreBig').textContent = '— / 4';
+    document.getElementById('scoreMsg').innerHTML = '<span class="jp">問題を先に解いてからこのページを見ると、スコアが表示されます</span>'+'<span class="en">Complete the practice first to see your score.</span>';
+    for(let i=1;i<=4;i++){
+      document.getElementById('q'+i+'user').style.display='none';
+    }
+  }
+}
+render();
+</script>
+
+<script>
+(function(){
+  var stored=localStorage.getItem('tck_lang')||'jp';
+  setLang(stored);
+  document.querySelectorAll('[data-lang-btn]').forEach(function(b){b.addEventListener('click',function(){setLang(b.getAttribute('data-lang-btn'));});});
+  function setLang(l){document.body.setAttribute('data-lang',l);document.documentElement.setAttribute('lang',l==='jp'?'ja':'en');localStorage.setItem('tck_lang',l);document.querySelectorAll('[data-lang-btn]').forEach(function(b){b.classList.toggle('active',b.getAttribute('data-lang-btn')===l);});}
+})();
+</script>
+
+<script>if(typeof __i18n==='undefined'){window.__i18n=function(jp,en){return (localStorage.getItem('tck_lang')||'jp')==='en'?en:jp;};}</script>
+<script defer src="../../js/tm-footer.js?v=20261231"></script>
+</body>
+</html>

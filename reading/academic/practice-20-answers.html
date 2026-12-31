@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- Favicon -->
+<link rel="icon" type="image/png" sizes="32x32" href="../../assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="../../assets/favicon-16.png">
+<link rel="shortcut icon" href="../../assets/favicon.ico">
+<link rel="apple-touch-icon" sizes="180x180" href="../../assets/favicon-180.png">
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="TOEFL iBT® - Academic Passage: Practice 20 — Answers &amp; Explanations">
+<meta property="og:description" content="TCK Reps — task-by-task TOEFL iBT® practice.">
+<meta property="og:image" content="https://apps.tckworkshop.co.jp/toefl-task-training/assets/ogp-card.jpg">
+<meta property="og:site_name" content="TCK Workshop">
+
+<title>TOEFL iBT® - Academic Passage: Practice 20 — Answers &amp; Explanations</title>
+<link rel="stylesheet" href="../../css/common.css?v=20261231">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;background:#f3faf9;min-height:100vh;color:#1f2d2b;line-height:1.7}
+.answers-header{background:#0a3d3d;color:#fff;padding:20px 28px;text-align:center}
+.answers-header h1{font-size:1.2em;font-weight:600;margin-bottom:4px}
+.answers-header p{font-size:.9em;color:rgba(255,255,255,.7)}
+.score-banner{background:#d6ebe6;border-bottom:1px solid #d6ebe6;padding:20px 28px;text-align:center}
+.score-big{font-size:2.2em;font-weight:700;color:#00796b}
+.score-label{font-size:.9em;color:#4f6f69;margin-top:4px}
+.answers-body{max-width:780px;margin:0 auto;padding:28px 20px 100px}
+.passage-block{margin-bottom:36px}
+.passage-title-bar{font-size:1.05em;font-weight:700;color:#1f2d2b;padding:12px 0;border-bottom:2px solid #d6ebe6;margin-bottom:20px}
+.passage-type-badge{display:inline-block;background:#0a3d3d;color:#fff;font-size:.75em;font-weight:600;padding:3px 10px;border-radius:10px;margin-left:8px;vertical-align:middle}
+.q-card{background:#fff;border:1px solid #d6ebe6;border-radius:10px;padding:20px;margin-bottom:16px;box-shadow:0 1px 3px rgba(0,0,0,.04)}
+.q-card.correct{border-left:4px solid #48bb78}
+.q-card.incorrect{border-left:4px solid #B85C3C}
+.q-num{font-weight:700;color:#00796b;margin-bottom:8px;font-size:.95em}
+.q-text{font-weight:600;margin-bottom:14px;font-size:.93em;line-height:1.6}
+.answer-row{display:flex;gap:16px;margin-bottom:10px;font-size:.9em;flex-wrap:wrap}
+.answer-tag{padding:4px 12px;border-radius:6px;font-weight:600;font-size:.85em}
+.tag-correct{background:#9fbdb7;color:#276749}
+.tag-yours{background:#F3DDD4;color:#8A3E24}
+.tag-yours.match{background:#9fbdb7;color:#276749}
+.explanation{background:#f3faf9;border-radius:8px;padding:14px 16px;margin-top:12px;font-size:.88em;line-height:1.65;color:#4f6f69}
+.explanation strong{color:#1f2d2b}
+.option-review{font-size:.88em;padding:6px 0;color:#4f6f69;display:flex;gap:8px}
+.option-review .label{font-weight:600;min-width:22px;color:#4f6f69}
+.option-review.is-correct .label{color:#276749}
+.option-review.is-correct{color:#276749;font-weight:500}
+.option-review.is-wrong-pick{color:#B85C3C;text-decoration:line-through;opacity:.7}
+
+/* TIPS */
+.tips-section{margin-top:8px;margin-bottom:36px}
+.tips-title{font-size:1.1em;font-weight:700;color:#1f2d2b;padding:14px 0;border-bottom:2px solid #d6ebe6;margin-bottom:20px}
+.tip-card{background:#fff;border:1px solid #d6ebe6;border-radius:10px;padding:20px;margin-bottom:14px;box-shadow:0 1px 3px rgba(0,0,0,.04)}
+.tip-card-title{font-weight:700;font-size:.95em;margin-bottom:10px;display:flex;align-items:center;gap:8px}
+.tip-num{background:#0a3d3d;color:#fff;width:24px;height:24px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font-size:.75em;flex-shrink:0}
+.tip-card-body{font-size:.88em;line-height:1.65;color:#4f6f69}
+.tip-card-body strong{color:#1f2d2b}
+.tip-card-body code{background:#d6ebe6;padding:2px 6px;border-radius:3px;font-size:.9em;color:#00796b}
+.tip-example{background:#fffff0;border:1px solid #f3d98a;border-radius:6px;padding:10px 14px;margin-top:10px;font-size:.85em;color:#5c4400;line-height:1.5}
+.tip-warn{background:#FDF4F0;border:1px solid #feb2b2;border-radius:6px;padding:10px 14px;margin-top:10px;font-size:.85em;color:#8A3E24;line-height:1.5}
+.paraphrase-box{background:#f3faf9;border:1px solid #9ae6b4;border-radius:6px;padding:10px 14px;margin-top:10px;font-size:.85em;color:#276749;line-height:1.5}
+
+.nav-footer{position:fixed;bottom:0;left:0;right:0;background:#fff;border-top:1px solid #d6ebe6;padding:14px 24px;display:flex;justify-content:center;gap:12px;z-index:100}
+.btn-menu{display:inline-flex;align-items:center;gap:8px;padding:12px 32px;font-size:.95em;font-family:inherit;font-weight:600;border:none;border-radius:8px;cursor:pointer;color:#fff;background:#0a3d3d;transition:all .2s}
+.btn-menu:hover{background:#35433f}
+
+/* TCK top nav for answer pages (injected by rebrand script) */
+.top-nav{background:#f3faf9;border-bottom:1px solid #d6ebe6;padding:16px 28px;display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:50}
+.top-nav-left{display:flex;align-items:center;gap:14px}
+.logo-mark{display:inline-flex;align-items:center;gap:8px}
+.logo-dot{width:8px;height:8px;border-radius:50%;background:#00796b}
+.tn-logo{font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;font-size:.72em;font-weight:800;color:#00796b;letter-spacing:.14em;text-transform:uppercase}
+.tn-divider{width:1px;height:16px;background:#e3eceb}
+.tn-title{font-size:.88em;color:#4f6f69;font-weight:500}
+.top-nav-right{display:flex;align-items:center;gap:12px}
+.tck-lang-toggle{display:inline-flex;background:#fff;border:1px solid #d6ebe6;border-radius:999px;padding:3px;font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;font-size:.72em;font-weight:600}
+.tck-lang-toggle button{border:none;background:transparent;padding:5px 12px;border-radius:999px;cursor:pointer;color:#4f6f69;font-family:inherit;font-weight:inherit;letter-spacing:.04em}
+.tck-lang-toggle button.active{background:#00796b;color:#fff}
+.back-pill{display:inline-flex;align-items:center;gap:6px;padding:8px 16px;background:#fff;border:1.5px solid #00796b;border-radius:999px;font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;font-size:.8em;font-weight:600;color:#004d40;text-decoration:none;cursor:pointer;transition:all .15s}
+.back-pill:hover{background:#00796b;color:#fff}
+.page-head-answers{max-width:880px;margin:0 auto;padding:32px 28px 16px}
+.page-head-answers .kicker{font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;font-size:.72em;font-weight:700;color:#00796b;letter-spacing:.16em;text-transform:uppercase;margin-bottom:10px}
+.page-head-answers h1{font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;font-size:2.2em;font-weight:800;color:#0a3d3d;line-height:1.15;letter-spacing:-0.02em;margin-bottom:4px}
+.page-head-answers .sub{font-size:.95em;color:#4f6f69}
+.jp{font-family:Meiryo,Hiragino Sans,Yu Gothic,"Noto Sans JP",sans-serif}
+.en{font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;letter-spacing:-0.005em}
+body[data-lang="jp"] .en{display:none}
+body[data-lang="en"] .jp{display:none}
+
+</style>
+<!-- Start of HubSpot Embed Code --><script type="text/javascript" id="hs-script-loader" async defer src="//js-na2.hs-scripts.com/242729130.js"></script><!-- End of HubSpot Embed Code -->
+<link rel="stylesheet" href="../../css/reps-practice.css?v=20261231">
+</head>
+<body data-lang="jp">
+
+<div class="top-nav">
+  <div class="top-nav-left">
+    <img class="brand-logo" src="../../assets/tck-logo.png" alt="TCK Workshop" style="height:28px;width:auto;margin-right:12px"><div class="logo-mark"><span class="logo-dot"></span><span class="tn-logo">TCK Workshop</span></div>
+    <span class="tn-divider"></span>
+    <span class="tn-title jp">解答・解説</span><span class="tn-title en">Answers &amp; Explanations</span>
+  </div>
+  <div class="top-nav-right">
+    <div class="tck-lang-toggle">
+      <button type="button" data-lang-btn="jp" class="active">日本語</button>
+      <button type="button" data-lang-btn="en">EN</button>
+    </div>
+    <a class="back-pill" href="../menu.html"><span>←</span><span class="jp">メニュー</span><span class="en">Menu</span></a>
+  </div>
+</div>
+<div class="page-head-answers">
+  <div class="kicker">Read an Academic Passage · Practice 20</div>
+  <h1>Answers</h1>
+  <p class="sub"><span class="jp">正解と解説、戦略 Tips。</span><span class="en">Answer key, explanations, and strategy tips.</span></p>
+</div>
+
+<div class="score-banner">
+  <div class="score-big" id="scoreDisplay">&ndash;/10</div>
+  <div class="score-label"><span class="jp">あなたのスコア (Q1〜Q10)</span><span class="en">Your Score (Q1&ndash;Q10)</span></div>
+</div>
+
+<div class="answers-body">
+
+  <!-- TIPS -->
+  <div class="tips-section">
+    <div class="tips-title"><span class="jp">Academic Reading 攻略 Tips</span><span class="en">Academic Reading Strategy Tips</span></div>
+
+    <div class="tip-card">
+      <div class="tip-card-title"><span class="tip-num">1</span> <span class="jp">主旨は「主張」まで含むものを選ぶ</span><span class="en">Main idea: include the claim, not just the topic</span></div>
+      <div class="tip-card-body">
+        <span class="jp">出来事を並べた文章でも、最後に<strong>筆者が何を言いたいか</strong>がある。話題は合っていても、主張が逆の選択肢に注意。</span><span class="en">Even when a passage tells a story, it ends with <strong>a point the author wants to make</strong>. Beware of options with the right topic but the wrong claim.</span>
+        <div class="tip-example"><span class="jp"><strong>Q1:</strong> 最後の「not a finished model but a community」が主張。「完成した手本がなくても、交流があれば言語を作れる」が正解。</span><span class="en"><strong>Q1:</strong> The last sentence, "not a finished model but a community," gives the claim: contact is enough, even without a complete model.</span></div>
+      </div>
+    </div>
+
+    <div class="tip-card">
+      <div class="tip-card-title"><span class="tip-num">2</span> <span class="jp">Although の文は「失ったもの」と「得たもの」を分ける</span><span class="en">"Although": separate the loss from the gain</span></div>
+      <div class="tip-card-body">
+        <span class="jp">Although A, B の文は、<strong>A が欠点、B が利点</strong>（またはその逆）。設問は両方をまとめて言い換えることが多い。</span><span class="en">In "Although A, B," one half is <strong>a loss and the other a gain</strong>. Questions often restate both halves together.</span>
+        <div class="tip-warn"><span class="jp"><strong>Q2:</strong> 「less pictorial」が失ったもの、「recombined to express countless other events」が得たもの。C は逆で、動きと方向は分けられた。</span><span class="en"><strong>Q2:</strong> "Less pictorial" is the loss, and "recombined to express countless other events" is the gain. C reverses the experiment: movement and direction were separated.</span></div>
+      </div>
+    </div>
+
+    <div class="tip-card">
+      <div class="tip-card-title"><span class="tip-num">3</span> <span class="jp">文挿入は、次の文が何を前提にしているかを見る</span><span class="en">Insertion: ask what the next sentence takes for granted</span></div>
+      <div class="tip-card-body">
+        <span class="jp">挿入文の中の語だけでなく、<strong>次の文が「もう分かっていること」として扱っている情報</strong>も手がかりになる。</span><span class="en">Besides the words in the inserted sentence, look at <strong>what the next sentence treats as already known</strong>.</span>
+        <div class="tip-example"><span class="jp"><strong>Q8:</strong> 文2の「so durable a dye（これほど長持ちする染料）」は、色が落ちないと分かった後でないと言えない。</span><span class="en"><strong>Q8:</strong> "So durable a dye" in sentence 2 makes sense only after we learn that the color does not fade.</span></div>
+      </div>
+    </div>
+
+    <div class="tip-card">
+      <div class="tip-card-title"><span class="tip-num">4</span> <span class="jp">反論・譲歩の後に、筆者の本音が来る</span><span class="en">The author's view follows a concession</span></div>
+      <div class="tip-card-body">
+        <span class="jp">Even if 〜、Luck had not been eliminated, but 〜 のような文では、<strong>前半は認めるだけ、後半が言いたいこと</strong>。前半だけの選択肢も、前半を無視した選択肢も誤り。</span><span class="en">In sentences such as "Even if ..." or "Luck had not been eliminated, but ...," the <strong>first half is a concession and the second half is the point</strong>. An option that uses only one half is wrong.</span>
+        <div class="tip-example"><span class="jp"><strong>Q5・Q9:</strong> Q5 は反論を認めたうえで「neither source appears to account for the grammar」。Q9 は「運は残ったが、頼っていない」。</span><span class="en"><strong>Q5 and Q9:</strong> In Q5 the author allows the objection and then says that "neither source appears to account for the grammar." In Q9, luck remained, but firms did not rely on it.</span></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Passage 1 -->
+  <div class="passage-block">
+    <div class="passage-title"><span class="jp">パッセージ 1</span><span class="en">Passage 1</span>: A New Sign Language in Nicaragua</div>
+
+    <div class="q-card" id="card1">
+      <div class="q-num"><span class="jp">設問 1 — 主旨</span><span class="en">Question 1 — Main Idea</span></div>
+      <div class="q-text"><span class="jp">この文章の主旨を最もよく表しているのはどれか。</span><span class="en">Which statement best expresses the main idea of the passage?</span></div>
+      <div class="answer-row">
+        <span class="answer-tag tag-correct"><span class="jp">正解: A</span><span class="en">Correct: A</span></span>
+        <span class="answer-tag" id="yours1"><span class="jp">あなたの回答: &mdash;</span><span class="en">Your answer: &mdash;</span></span>
+      </div>
+      <div style="margin:10px 0">
+        <div class="option-review is-correct" id="opt1A"><span class="label">A</span> <span class="jp">日常的な関わり合いがあれば、子どもは、だれにも教わらない言語を作り上げることがある。 &#10003;</span><span class="en">Regular contact can lead children to build a language that nobody has taught them. &#10003;</span></div>
+        <div class="option-review" id="opt1B"><span class="label">B</span> <span class="jp">ニカラグアの学校が手本を与え、ろうの子どもたちはそこから言語を作った。</span><span class="en">Schools gave deaf children in Nicaragua the model from which they built a language.</span></div>
+        <div class="option-review" id="opt1C"><span class="label">C</span> <span class="jp">年上の人が言語の規則を決め、年下の子がそれを正確に覚えた。</span><span class="en">Older signers laid down a language's rules, which younger children then learned accurately.</span></div>
+        <div class="option-review" id="opt1D"><span class="label">D</span> <span class="jp">ニカラグアのろうの子どもたちは、スペイン語話者の身ぶりを少しずつ言語に変えた。</span><span class="en">Deaf children in Nicaragua gradually turned Spanish speakers' gestures into a language.</span></div>
+      </div>
+      <div class="explanation"><strong><span class="jp">解説:</span><span class="en">Explanation:</span></strong>
+        <span class="jp">第2・3段落は、生徒どうしの交流から共通の言語が生まれ、年下の子が発展させた経過を述べる。第4段落は「children impose structure on language」と主張し、「not a finished model but a community」でまとめている = A。<br><br>B は罠で、学校が与えたのは出会う場所。先生の教え方は「largely without success」だった。C は「did not merely imitate it」と矛盾。年下の子は、まねるだけでなく発展させた。D は「neither source appears to account for the grammar」と矛盾する。</span><span class="en">Paragraphs 2 and 3 show pupils building a shared language through contact, and younger ones developing it. Paragraph 4 claims that "children impose structure on language" and ends with "not a finished model but a community" = A.<br><br>B is a trap: the schools brought the children together, but the lessons were "largely without success." C contradicts "did not merely imitate it": the younger pupils developed the system. D contradicts "neither source appears to account for the grammar."</span>
+      </div>
+    </div>
+
+    <div class="q-card" id="card2">
+      <div class="q-num"><span class="jp">設問 2 — 推論</span><span class="en">Question 2 — Inference</span></div>
+      <div class="q-text"><span class="jp">実験は、年下の人たちの出来事の表し方について何を示しているか。</span><span class="en">What does the experiment suggest about the younger signers' way of describing events?</span></div>
+      <div class="answer-row">
+        <span class="answer-tag tag-correct"><span class="jp">正解: D</span><span class="en">Correct: D</span></span>
+        <span class="answer-tag" id="yours2"><span class="jp">あなたの回答: &mdash;</span><span class="en">Your answer: &mdash;</span></span>
+      </div>
+      <div style="margin:10px 0">
+        <div class="option-review" id="opt2A"><span class="label">A</span> <span class="jp">場面をよりくわしく描いたが、1つの説明が長くなった。</span><span class="en">It added detail to the picture but made each description longer.</span></div>
+        <div class="option-review" id="opt2B"><span class="label">B</span> <span class="jp">年上の人たちと同じ方法を、より速く行った。</span><span class="en">It kept the older signers' method but performed it more quickly.</span></div>
+        <div class="option-review" id="opt2C"><span class="label">C</span> <span class="jp">動きと方向を組み合わせて、必要な手話の数を減らした。</span><span class="en">It combined movement and direction so that fewer signs were needed.</span></div>
+        <div class="option-review is-correct" id="opt2D"><span class="label">D</span> <span class="jp">場面には似なくなったが、より広く応用できるようになった。 &#10003;</span><span class="en">It looked less like the scene but could be applied more widely. &#10003;</span></div>
+      </div>
+      <div class="explanation"><strong><span class="jp">解説:</span><span class="en">Explanation:</span></strong>
+        <span class="jp">「Although this division makes a description less pictorial, the separate elements can be recombined to express countless other events」が根拠。less pictorial（絵のようではなくなる）が失ったもの、recombined（組みかえられる）が得たもの = D。<br><br>A の「くわしく描いた」は less pictorial と合わない。B の速さは第2段落の「faster」を使った罠で、実験では方法そのものが違う。C は逆で、年下の人は動きと方向を「roll」と「down」の2つに分けた。</span><span class="en">The key is "Although this division makes a description less pictorial, the separate elements can be recombined to express countless other events." The signs look less like the scene, but they can be used in many ways = D.<br><br>A: "less pictorial" does not mean more detail. B borrows "faster" from paragraph 2, but in the experiment the method itself was different. C is reversed: the younger signers separated movement and direction into two signs.</span>
+      </div>
+    </div>
+
+    <div class="q-card" id="card3">
+      <div class="q-num"><span class="jp">設問 3 — 著者の意図</span><span class="en">Question 3 — Rhetorical Purpose</span></div>
+      <div class="q-text"><span class="jp">著者が校庭とスクールバスに触れているのはなぜか。</span><span class="en">Why does the author mention playgrounds and school buses?</span></div>
+      <div class="answer-row">
+        <span class="answer-tag tag-correct"><span class="jp">正解: B</span><span class="en">Correct: B</span></span>
+        <span class="answer-tag" id="yours3"><span class="jp">あなたの回答: &mdash;</span><span class="en">Your answer: &mdash;</span></span>
+      </div>
+      <div style="margin:10px 0">
+        <div class="option-review" id="opt3A"><span class="label">A</span> <span class="jp">先生が教室の外でも授業を続けたことを示すため</span><span class="en">To point out that instructors continued their lessons outside the classroom</span></div>
+        <div class="option-review is-correct" id="opt3B"><span class="label">B</span> <span class="jp">生徒が自分たちで行っていたやりとりを、授業で教わったことと対比するため &#10003;</span><span class="en">To contrast the pupils' own communication with what was taught in class &#10003;</span></div>
+        <div class="option-review" id="opt3C"><span class="label">C</span> <span class="jp">先生に教わった手話を、生徒がどこで練習したかを示すため</span><span class="en">To show where pupils practiced the signs that instructors had taught them</span></div>
+        <div class="option-review" id="opt3D"><span class="label">D</span> <span class="jp">読唇術の指導がほとんど進まなかった理由を説明するため</span><span class="en">To explain why instructors made so little progress with lip reading</span></div>
+      </div>
+      <div class="explanation"><strong><span class="jp">解説:</span><span class="en">Explanation:</span></strong>
+        <span class="jp">同じ文の前半に「Instructors emphasized spoken Spanish and lip reading, largely without success」とあり、meanwhile（その一方で）で校庭とバスの話が続く。教室で教えていたことと、教室の外で生まれたことの対比 = B。<br><br>A は、校庭とバスで動いていたのは先生ではなく生徒なので誤り。C は、先生が教えたのは手話ではなくスペイン語と読唇術なので誤り。D の指導がうまくいかなかったのは事実だが、校庭やバスがその原因だとは書かれていない。</span><span class="en">The first half of the sentence says "Instructors emphasized spoken Spanish and lip reading, largely without success." "Meanwhile" then contrasts the lessons with what pupils were creating outside them = B.<br><br>A: the pupils, not the instructors, were active on playgrounds and buses. C: the instructors taught Spanish and lip reading, not signs. D: the lessons did fail, but the author does not say that playgrounds and buses were the cause.</span>
+      </div>
+    </div>
+
+    <div class="q-card" id="card4">
+      <div class="q-num"><span class="jp">設問 4 — 語彙・表現</span><span class="en">Question 4 — Vocabulary in Context</span></div>
+      <div class="q-text"><span class="jp">第2段落の elaborate に最も近い意味の語はどれか。</span><span class="en">The word "elaborate" in paragraph 2 is closest in meaning to</span></div>
+      <div class="answer-row">
+        <span class="answer-tag tag-correct"><span class="jp">正解: C</span><span class="en">Correct: C</span></span>
+        <span class="answer-tag" id="yours4"><span class="jp">あなたの回答: &mdash;</span><span class="en">Your answer: &mdash;</span></span>
+      </div>
+      <div style="margin:10px 0">
+        <div class="option-review" id="opt4A"><span class="label">A</span> <span class="jp">広く行きわたった</span><span class="en">widespread</span></div>
+        <div class="option-review" id="opt4B"><span class="label">B</span> <span class="jp">正式な</span><span class="en">formal</span></div>
+        <div class="option-review is-correct" id="opt4C"><span class="label">C</span> <span class="jp">複雑な &#10003;</span><span class="en">complex &#10003;</span></div>
+        <div class="option-review" id="opt4D"><span class="label">D</span> <span class="jp">正確な</span><span class="en">accurate</span></div>
+      </div>
+      <div class="explanation"><strong><span class="jp">解説:</span><span class="en">Explanation:</span></strong>
+        <span class="jp">最初の仕組みは「rudimentary（初歩的な）」だった。年下の生徒はそれをまねるだけでなく、more elaborate にした。rudimentary の反対の「複雑で発達した」= C。<br><br>A の widespread（広まった）は使う人の数、B の formal（正式な）は使う場面、D の accurate（正確な）は誤りの少なさを表す。どれも rudimentary と対にならない。</span><span class="en">The first system was "rudimentary" (basic). The younger pupils did not just copy it but made it "more elaborate," so the word means the opposite of basic: "complex" = C.<br><br>"Widespread" is about how many people use something, "formal" is about the situation, and "accurate" is about mistakes. None is the opposite of "rudimentary."</span>
+      </div>
+    </div>
+
+    <div class="q-card" id="card5">
+      <div class="q-num"><span class="jp">設問 5 — 著者の意図</span><span class="en">Question 5 — Rhetorical Purpose</span></div>
+      <div class="q-text"><span class="jp">第4段落で、著者は懐疑的な人たちにどう答えているか。</span><span class="en">How does the author respond to the skeptics in paragraph 4?</span></div>
+      <div class="answer-row">
+        <span class="answer-tag tag-correct"><span class="jp">正解: D</span><span class="en">Correct: D</span></span>
+        <span class="answer-tag" id="yours5"><span class="jp">あなたの回答: &mdash;</span><span class="en">Your answer: &mdash;</span></span>
+      </div>
+      <div style="margin:10px 0">
+        <div class="option-review" id="opt5A"><span class="label">A</span> <span class="jp">生徒が本当にスペイン語話者と接したのかを疑っている</span><span class="en">By questioning whether the pupils really had contact with Spanish speakers</span></div>
+        <div class="option-review" id="opt5B"><span class="label">B</span> <span class="jp">生徒の文法の一部は、書かれたスペイン語から来たと認めている</span><span class="en">By conceding that the pupils' grammar came partly from written Spanish</span></div>
+        <div class="option-review" id="opt5C"><span class="label">C</span> <span class="jp">生徒が孤立していた証拠として、実験を挙げている</span><span class="en">By pointing to the experiment as evidence that the pupils were isolated</span></div>
+        <div class="option-review is-correct" id="opt5D"><span class="label">D</span> <span class="jp">彼らの言う接触だけでは、説明として不十分だと論じている &#10003;</span><span class="en">By maintaining that the contact they describe is an insufficient explanation &#10003;</span></div>
+      </div>
+      <div class="explanation"><strong><span class="jp">解説:</span><span class="en">Explanation:</span></strong>
+        <span class="jp">懐疑的な人たちは、スペイン語話者の身ぶりや文字に触れていたと指摘する。著者は「Even if that objection is justified」と一歩ゆずったうえで、「neither source appears to account for the grammar that eventually emerged」と答えている。account for は「説明する」なので D。<br><br>A は、接触があったことを疑ってはいないので誤り。B は「neither source（どちらも〜ない）」と矛盾し、文字も文法のもととは認めていない。C の実験は第3段落のもので、年上と年下の比較。</span><span class="en">Skeptics point to "Spanish speakers' gestures and written words." The author allows this ("Even if that objection is justified") but answers that "neither source appears to account for the grammar that eventually emerged." "Account for" means "explain" = D.<br><br>A: the author does not question the contact. B contradicts "neither source": written words do not explain the grammar, either. C: the experiment in paragraph 3 compares older and younger signers; it is not used here.</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Passage 2 -->
+  <div class="passage-block">
+    <div class="passage-title"><span class="jp">パッセージ 2</span><span class="en">Passage 2</span>: Synthetic Dyes and the Birth of an Industry</div>
+
+    <div class="q-card" id="card6">
+      <div class="q-num"><span class="jp">設問 6 — 語彙・表現</span><span class="en">Question 6 — Vocabulary in Context</span></div>
+      <div class="q-text"><span class="jp">第3段落の obscures に最も近い意味の語はどれか。</span><span class="en">The word "obscures" in paragraph 3 is closest in meaning to</span></div>
+      <div class="answer-row">
+        <span class="answer-tag tag-correct"><span class="jp">正解: A</span><span class="en">Correct: A</span></span>
+        <span class="answer-tag" id="yours6"><span class="jp">あなたの回答: &mdash;</span><span class="en">Your answer: &mdash;</span></span>
+      </div>
+      <div style="margin:10px 0">
+        <div class="option-review is-correct" id="opt6A"><span class="label">A</span> <span class="jp">見えなくする &#10003;</span><span class="en">conceals &#10003;</span></div>
+        <div class="option-review" id="opt6B"><span class="label">B</span> <span class="jp">矛盾する</span><span class="en">contradicts</span></div>
+        <div class="option-review" id="opt6C"><span class="label">C</span> <span class="jp">大げさに言う</span><span class="en">exaggerates</span></div>
+        <div class="option-review" id="opt6D"><span class="label">D</span> <span class="jp">予想する</span><span class="en">anticipates</span></div>
+      </div>
+      <div class="explanation"><strong><span class="jp">解説:</span><span class="en">Explanation:</span></strong>
+        <span class="jp">「偶然の勝利」という見方のせいで、「the more consequential innovation（もっと重要な新しさ）」、つまり研究の方法の方が目立たなくなる、という流れ。見えにくくする = conceals（A）。<br><br>B の contradicts：偶然の話は方法の話と矛盾するのではなく、かげに隠してしまう。C の exaggerates は「実際より大きく言う」で逆の方向。D の anticipates（予想する）では however の対比に合わない。</span><span class="en">Because people celebrate the "triumph of accident," they fail to notice "the more consequential innovation," the method. The popular view hides it = "conceals" (A).<br><br>"Contradicts": the accident does not disagree with the method; it draws attention away from it. "Exaggerates" would make the method seem bigger, not smaller. "Anticipates" (expects) does not fit the contrast with "however."</span>
+      </div>
+    </div>
+
+    <div class="q-card" id="card7">
+      <div class="q-num"><span class="jp">設問 7 — 事実問題（情報詳細）</span><span class="en">Question 7 — Factual Information</span></div>
+      <div class="q-text"><span class="jp">文章によれば、Perkin はなぜ学業をやめたのか。</span><span class="en">According to the passage, why did Perkin give up his studies?</span></div>
+      <div class="answer-row">
+        <span class="answer-tag tag-correct"><span class="jp">正解: C</span><span class="en">Correct: C</span></span>
+        <span class="answer-tag" id="yours7"><span class="jp">あなたの回答: &mdash;</span><span class="en">Your answer: &mdash;</span></span>
+      </div>
+      <div style="margin:10px 0">
+        <div class="option-review" id="opt7A"><span class="label">A</span> <span class="jp">マラリアの薬を作る望みを失ったから。</span><span class="en">He had lost hope of producing a treatment for malaria.</span></div>
+        <div class="option-review" id="opt7B"><span class="label">B</span> <span class="jp">競争相手が別の色を出す前に、染料を売りたかったから。</span><span class="en">He wanted to sell his dye before competitors offered alternatives.</span></div>
+        <div class="option-review is-correct" id="opt7C"><span class="label">C</span> <span class="jp">長持ちする色なら買い手がつくと考えたから。 &#10003;</span><span class="en">He expected a color that lasted to find commercial buyers. &#10003;</span></div>
+        <div class="option-review" id="opt7D"><span class="label">D</span> <span class="jp">特許を取る前に、色を改良する時間が必要だったから。</span><span class="en">He needed time to improve the color before patenting it.</span></div>
+      </div>
+      <div class="explanation"><strong><span class="jp">解説:</span><span class="en">Explanation:</span></strong>
+        <span class="jp">「Convinced that so durable a dye would attract manufacturers, he abandoned his studies」とある。durable を lasted、attract manufacturers を find commercial buyers と言い換えた C が正解。<br><br>A の失敗は事実だが、やめた理由としては書かれていない。B の競争相手は、工場ができて色が流行した後に出てくる。D の特許は、やめた後に取ったもので、色を改良した話はない。</span><span class="en">The passage says, "Convinced that so durable a dye would attract manufacturers, he abandoned his studies." C restates "durable" as "lasted" and "attract manufacturers" as "find commercial buyers."<br><br>A: the failure is true, but it is not given as the reason. B: competitors appear later, after the shade became fashionable. D: he obtained a patent after leaving, and improving the color is not mentioned.</span>
+      </div>
+    </div>
+
+    <div class="q-card" id="card8">
+      <div class="q-num"><span class="jp">設問 8 — 文挿入</span><span class="en">Question 8 — Sentence Insertion</span></div>
+      <div class="q-text"><span class="jp">次の文を入れるのに最も適した位置はどこか。</span><span class="en">Where would the following sentence best fit in the passage?</span><br><em>"When tested on silk, this accidental color neither washed out easily nor faded in sunlight."</em></div>
+      <div class="answer-row">
+        <span class="answer-tag tag-correct"><span class="jp">正解: A</span><span class="en">Correct: A</span></span>
+        <span class="answer-tag" id="yours8"><span class="jp">あなたの回答: &mdash;</span><span class="en">Your answer: &mdash;</span></span>
+      </div>
+      <div style="margin:10px 0">
+        <div class="option-review is-correct" id="opt8A"><span class="label">A</span> <span class="jp">文1の後（失敗したが、残りかすが鮮やかな紫になった） &#10003;</span><span class="en">After sentence 1 (he failed, but the residue turned a brilliant purple) &#10003;</span></div>
+        <div class="option-review" id="opt8B"><span class="label">B</span> <span class="jp">文2の後（学業をやめて工場を作った）</span><span class="en">After sentence 2 (he left his studies and set up a factory)</span></div>
+        <div class="option-review" id="opt8C"><span class="label">C</span> <span class="jp">文3の後（パリとロンドンで流行した）</span><span class="en">After sentence 3 (the shade became fashionable)</span></div>
+        <div class="option-review" id="opt8D"><span class="label">D</span> <span class="jp">文4の後（競争相手が別の色を開発した）</span><span class="en">After sentence 4 (competitors developed other colors)</span></div>
+      </div>
+      <div class="explanation"><strong><span class="jp">解説:</span><span class="en">Explanation:</span></strong>
+        <span class="jp">手がかりは2つ。① this accidental color（この偶然の色）は、直前に偶然できた色、つまり文1の終わりの「a brilliant purple」を指す。② 文2の「so durable a dye（これほど長持ちする染料）」は、洗っても日光でも色が落ちないと分かった後でないと言えない。両方を満たすのは A だけ。<br><br><strong>B：</strong>長持ちするかどうかを確かめる前に、文2で「これほど長持ちする」と言うことになる。<br><strong>C・D：</strong>工場ができて色が流行した後に、最初の布の試験へ戻ることになり、順序が合わない。</span><span class="en">There are two clues. (1) "This accidental color" needs a color that has just appeared by accident: "a brilliant purple" at the end of sentence 1. (2) "So durable a dye" in sentence 2 makes sense only after we learn that the color does not wash out or fade. Only A satisfies both.<br><br><strong>B:</strong> sentence 2 would call the dye "so durable" before anyone had tested it. <strong>C and D:</strong> testing the color on silk would come after the factory and the fashion, which reverses the order of events.</span>
+      </div>
+    </div>
+
+    <div class="q-card" id="card9">
+      <div class="q-num"><span class="jp">設問 9 — 推論</span><span class="en">Question 9 — Inference</span></div>
+      <div class="q-text"><span class="jp">後の化学産業における偶然について、著者は何を示唆しているか。</span><span class="en">What does the author imply about chance in the later chemical industry?</span></div>
+      <div class="answer-row">
+        <span class="answer-tag tag-correct"><span class="jp">正解: C</span><span class="en">Correct: C</span></span>
+        <span class="answer-tag" id="yours9"><span class="jp">あなたの回答: &mdash;</span><span class="en">Your answer: &mdash;</span></span>
+      </div>
+      <div style="margin:10px 0">
+        <div class="option-review" id="opt9A"><span class="label">A</span> <span class="jp">おもに、常設の研究所を持つ余裕のない会社にとって重要だった。</span><span class="en">It mattered mainly to firms that could not afford permanent laboratories.</span></div>
+        <div class="option-review" id="opt9B"><span class="label">B</span> <span class="jp">訓練を受けた科学者が計画的に働くようになると、意味を失った。</span><span class="en">It ceased to matter once trained scientists were working systematically.</span></div>
+        <div class="option-review is-correct" id="opt9C"><span class="label">C</span> <span class="jp">まだ役割を果たしていたが、進歩はそれに左右されなくなった。 &#10003;</span><span class="en">It still played a part, but progress no longer hinged on it. &#10003;</span></div>
+        <div class="option-review" id="opt9D"><span class="label">D</span> <span class="jp">調べる化合物が増えるにつれて、起こる回数も増えた。</span><span class="en">It became more frequent as more compounds were being investigated.</span></div>
+      </div>
+      <div class="explanation"><strong><span class="jp">解説:</span><span class="en">Explanation:</span></strong>
+        <span class="jp">「Luck had not been eliminated, but it no longer determined the pace of discovery」とある。前半は「運は残っていた」、後半は「発見の速さは運では決まらなくなった」。両方を満たす C が正解。<br><br>A のような、会社による違いは述べられていない。B は「had not been eliminated（なくなってはいない）」と矛盾。D は、多くの化合物を調べたのは事実だが、偶然が増えたとは書かれていない。</span><span class="en">The passage says, "Luck had not been eliminated, but it no longer determined the pace of discovery." Luck still existed, but progress did not depend on it = C.<br><br>A: the passage does not compare firms with and without laboratories. B contradicts "had not been eliminated." D: firms did investigate many compounds, but the author does not say that lucky discoveries increased.</span>
+      </div>
+    </div>
+
+    <div class="q-card" id="card10">
+      <div class="q-num"><span class="jp">設問 10 — 著者の意図</span><span class="en">Question 10 — Rhetorical Purpose</span></div>
+      <div class="q-text"><span class="jp">第4段落は、第3段落とどのような関係にあるか。</span><span class="en">How does paragraph 4 relate to paragraph 3?</span></div>
+      <div class="answer-row">
+        <span class="answer-tag tag-correct"><span class="jp">正解: B</span><span class="en">Correct: B</span></span>
+        <span class="answer-tag" id="yours10"><span class="jp">あなたの回答: &mdash;</span><span class="en">Your answer: &mdash;</span></span>
+      </div>
+      <div style="margin:10px 0">
+        <div class="option-review" id="opt10A"><span class="label">A</span> <span class="jp">そこで述べた方法をまねた産業の例を挙げている。</span><span class="en">It gives an example of an industry that imitated the method described there.</span></div>
+        <div class="option-review is-correct" id="opt10B"><span class="label">B</span> <span class="jp">そこで述べた進歩のかげで、他の人々が損失を受けたことを示している。 &#10003;</span><span class="en">It shows that the advance described there came at a cost to others. &#10003;</span></div>
+        <div class="option-review" id="opt10C"><span class="label">C</span> <span class="jp">偶然より方法の方が重要だったという、そこでの主張に反論している。</span><span class="en">It challenges the claim there that method mattered more than chance.</span></div>
+        <div class="option-review" id="opt10D"><span class="label">D</span> <span class="jp">そこに出てくる会社が、なぜ価格を下げられたのかを説明している。</span><span class="en">It explains why the firms described there were able to lower prices.</span></div>
+      </div>
+      <div class="explanation"><strong><span class="jp">解説:</span><span class="en">Explanation:</span></strong>
+        <span class="jp">第3段落は組織的な研究という進歩、第4段落は「The benefits, however, were not evenly distributed」で始まり、染料の作物に頼る地域が「forfeited a principal source of income」と述べる。進歩のかげの損失を示しているので B。<br><br>A は第3段落の「other industries subsequently imitated」を使った罠で、第4段落に他の産業の例はない。C は、第3段落の主張に反論してはいない。D は、天然の染料より安く売った（undercut）とあるだけで、その理由は説明されていない。</span><span class="en">Paragraph 3 describes an advance, organized research. Paragraph 4 opens with "The benefits, however, were not evenly distributed" and shows regions that "forfeited a principal source of income" = B.<br><br>A borrows "other industries subsequently imitated" from paragraph 3, but paragraph 4 gives no such example. C: paragraph 4 does not argue against paragraph 3. D: synthetic dyes "undercut" (sold for less than) natural ones, but the paragraph does not explain how.</span>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<div class="nav-footer">
+  <button class="btn-menu" onclick="location.href='../menu.html'">&larr; Back to Menu</button>
+</div>
+
+<script>
+var correctAnswers = {'1':'A','2':'D','3':'B','4':'C','5':'D','6':'A','7':'C','8':'A','9':'C','10':'B'};
+(function(){
+  var saved = sessionStorage.getItem('training_academic_p20_answers');
+  var answers = saved ? JSON.parse(saved) : {};
+  var score = 0;
+  for(var q in correctAnswers){
+    var userAns = answers[q] || '\u2014';
+    var isCorrect = (userAns === correctAnswers[q]);
+    if(isCorrect) score++;
+    var yoursEl = document.getElementById('yours'+q);
+    if(yoursEl){
+      yoursEl.innerHTML = '<span class="jp">あなたの回答: '+userAns+'</span><span class="en">Your answer: '+userAns+'</span>';
+      yoursEl.className = 'answer-tag tag-yours' + (userAns !== '\u2014' && isCorrect ? ' match' : '');
+    }
+    var card = document.getElementById('card'+q);
+    if(card) card.className = 'q-card ' + (userAns === '\u2014' ? '' : (isCorrect ? 'correct' : 'incorrect'));
+    if(userAns !== '\u2014' && !isCorrect){
+      var w = document.getElementById('opt'+q+userAns);
+      if(w) w.className = 'option-review is-wrong-pick';
+    }
+  }
+  document.getElementById('scoreDisplay').textContent = score+'/10';
+})();
+</script>
+<script src="../../js/auth.js?v=20261231"></script>
+<script>
+(function(){
+  var stored=localStorage.getItem('tck_lang')||'jp';
+  setLang(stored);
+  document.querySelectorAll('[data-lang-btn]').forEach(function(b){b.addEventListener('click',function(){setLang(b.getAttribute('data-lang-btn'));});});
+  function setLang(l){document.body.setAttribute('data-lang',l);document.documentElement.setAttribute('lang',l==='jp'?'ja':'en');localStorage.setItem('tck_lang',l);document.querySelectorAll('[data-lang-btn]').forEach(function(b){b.classList.toggle('active',b.getAttribute('data-lang-btn')===l);});}
+})();
+</script>
+<script defer src="../../js/tm-footer.js?v=20261231"></script>
+</body>
+</html>
