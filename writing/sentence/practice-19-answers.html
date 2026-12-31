@@ -123,10 +123,10 @@ body[data-lang="en"] .jp{display:none}
 <div class="patterns-card">
   <h2>📐 <span class="jp">今回の語順パターン</span><span class="en">Word-order patterns in this set</span></h2>
   <div class="pattern-grid">
-    <div class="pattern"><h5>🔹 <span class="jp">関係詞（whose / that）</span><span class="en">Relative words (whose / that)</span></h5><p><span class="jp">Q3「parents whose children play there」, Q8「boots that you do not mind getting dirty」</span><span class="en">Q3 'parents whose children play there', Q8 'boots that you do not mind getting dirty'</span></p></div>
-    <div class="pattern"><h5>🔹 <span class="jp">現実と違うことを表す形（wish / would have）</span><span class="en">Unreal situations (wish / would have)</span></h5><p><span class="jp">Q6「I wish I did not have to work」, Q7「would not have been possible without…」</span><span class="en">Q6 'I wish I did not have to work', Q7 'would not have been possible without ...'</span></p></div>
-    <div class="pattern"><h5>🔹 <span class="jp">名詞の働きをする how 〜</span><span class="en">'how ...' clauses used as nouns</span></h5><p><span class="jp">Q4「know how many hours it will take」, Q10「surprised by how much the residents wanted to talk」。どちらも S ＋ V の語順。</span><span class="en">Q4 'know how many hours it will take', Q10 'surprised by how much the residents wanted to talk'. Both use S + V order.</span></p></div>
-    <div class="pattern"><h5>🔹 <span class="jp">動詞 ＋ 人 ＋ 〜 の形（tell / let / ask）</span><span class="en">Verb + person + ... (tell / let / ask)</span></h5><p><span class="jp">Q1「told me they were…」, Q2「let you help」, Q9「ask the city to paint…」</span><span class="en">Q1 'told me they were ...', Q2 'let you help', Q9 'ask the city to paint ...'</span></p></div>
+    <div class="pattern"><h5>🔹 <span class="jp">名詞の働きをする how 〜 / what 〜</span><span class="en">'how ...' and 'what ...' clauses used as nouns</span></h5><p><span class="jp">Q1「how urgently they were looking」, Q4「how many evenings the practices will take up」, Q10「how eager the residents were」。how の直後に形容詞・副詞・名詞、その後は S ＋ V。</span><span class="en">Q1 'how urgently they were looking', Q4 'how many evenings the practices will take up', Q10 'how eager the residents were'. Put the adjective, adverb, or noun right after 'how', then S + V.</span></p></div>
+    <div class="pattern"><h5>🔹 <span class="jp">現実と違うことを表す形（would have ＋ 過去分詞）</span><span class="en">Unreal past (would have + past participle)</span></h5><p><span class="jp">Q6「would have said yes if I had not already agreed」, Q7「would not have run nearly as smoothly without…」</span><span class="en">Q6 'would have said yes if I had not already agreed', Q7 'would not have run nearly as smoothly without ...'</span></p></div>
+    <div class="pattern"><h5>🔹 <span class="jp">関係詞（whose / who / whichever）</span><span class="en">Relative words (whose / who / whichever)</span></h5><p><span class="jp">Q3「local parents whose children had complained」, Q7「the volunteers who directed traffic」, Q8「whichever pair you would be least upset about ruining」</span><span class="en">Q3 'local parents whose children had complained', Q7 'the volunteers who directed traffic', Q8 'whichever pair you would be least upset about ruining'</span></p></div>
+    <div class="pattern"><h5>🔹 <span class="jp">動詞 ＋ 人・物 ＋ 〜 の形（let / inform / ask / have）</span><span class="en">Verb + person or thing + ... (let / inform / ask / have)</span></h5><p><span class="jp">Q2「let you handle」, Q5「inform her that…」, Q9「ask the city to have it repainted」</span><span class="en">Q2 'let you handle', Q5 'inform her that ...', Q9 'ask the city to have it repainted'</span></p></div>
   </div>
 </div>
 
@@ -147,72 +147,72 @@ const answers=[
 {
 "id": 1,
 "prompt": "What made you start working at the food bank?",
-"sentence": "My neighbor told me they were looking for drivers.",
-"grammar": "tell ＋ 人 ＋（that）S ＋ V：「人に〜と言う」。that が省略されている。they were looking for 〜 は「〜を探していた」。they はフードバンクの人たちを指す。",
-"grammar_en": "'tell + person + (that) + S + V', with 'that' left out. 'look for' = 'try to find'. 'they' means the people at the food bank."
+"sentence": "My neighbor mentioned how urgently they were looking for reliable drivers.",
+"grammar": "mention ＋ how ＋ 副詞 ＋ S ＋ V：「どれほど〜かを話す」。how urgently の後は、were they looking ではなく they were looking と、ふつうの文の語順になる。",
+"grammar_en": "'mention + how + adverb + S + V' = 'talk about the degree'. After 'how urgently', use normal statement order: 'they were looking', not 'were they looking'."
 },
 {
 "id": 2,
 "prompt": "Can I start helping at the animal shelter right away?",
-"sentence": "You have to finish the training before they let you help.",
-"grammar": "before ＋ S ＋ V：「〜する前に」。let ＋ 人 ＋ 動詞の原形で「人に〜させてあげる」。let の後は to help ではなく help。",
-"grammar_en": "'before + S + V' gives the order of events. 'let + person + base verb' = 'allow someone to do something': 'let you help', not 'let you to help'."
+"sentence": "Not until you have completed the training course will they let you handle the animals.",
+"grammar": "Not until ＋ S ＋ V が文の最初に来ると、後ろの文は倒置になる。they will let ではなく will they let。let ＋ 人 ＋ 動詞の原形で「人に〜させてあげる」。",
+"grammar_en": "When 'Not until + S + V' begins a sentence, the main clause is inverted: 'will they let', not 'they will let'. 'let + person + base verb' = 'allow'."
 },
 {
 "id": 3,
-"prompt": "The playground looks amazing. Who painted it?",
-"sentence": "It was painted by a group of parents whose children play there.",
-"grammar": "受動態 was painted by 〜（〜によって塗られた）。whose children play there は parents を説明する関係代名詞節で、「その子どもたちがそこで遊ぶ親」。",
-"grammar_en": "Passive: 'was painted by ...'. 'whose children play there' describes 'parents': the children of these parents play there."
+"prompt": "The playground looks amazing. Who repainted it?",
+"sentence": "It was repainted by a group of local parents whose children had complained about its faded colors.",
+"grammar": "受動態 was repainted by 〜。whose children had complained は local parents を説明する関係代名詞節。塗り直す前の不満なので過去完了。",
+"grammar_en": "Passive: 'was repainted by ...'. 'whose children had complained' describes 'local parents'. The complaints came before the painting, so the past perfect is used."
 },
 {
 "id": 4,
 "prompt": "I just signed up to coach the kids' soccer team.",
-"sentence": "Do you know how many hours it will take each week?",
-"grammar": "間接疑問文：Do you know の後は how many hours ＋ S ＋ V の語順。will it take ではなく it will take。It takes ＋ 時間で「時間がかかる」。",
-"grammar_en": "Indirect question: after 'Do you know', use 'how many hours' + S + V, so 'it will take', not 'will it take'."
+"sentence": "Do you have any idea how many evenings the practices will take up each week?",
+"grammar": "間接疑問文：Do you have any idea の後は how many evenings ＋ S ＋ V。will the practices take up ではなく the practices will take up。take up は「（時間を）取る」。",
+"grammar_en": "Indirect question: after 'Do you have any idea', use 'how many evenings' + S + V, so 'the practices will take up', not 'will the practices take up'. 'take up' = 'use (time)'."
 },
 {
 "id": 5,
 "prompt": "Why did Wendy miss the planning meeting?",
-"sentence": "Nobody had told her that the time had been changed.",
-"grammar": "過去完了：会議より前のことなので had told。that 節の中は受動態の過去完了 had been changed（変更されていた）。",
-"grammar_en": "Past perfect: this happened before the meeting, so 'had told'. Inside the 'that' clause, 'had been changed' is the passive form."
+"sentence": "Nobody had thought to inform her that the location had been changed.",
+"grammar": "think to ＋ 動詞の原形で「〜することを思いつく」。Nobody had thought to inform her は「だれも知らせようと思わなかった」。that 節の中は受動態の過去完了 had been changed。",
+"grammar_en": "'think to + verb' = 'remember or have the idea to do something'. Inside the 'that' clause, 'had been changed' is a past perfect passive."
 },
 {
 "id": 6,
 "prompt": "Can you help us serve lunch at the shelter on Sunday?",
-"sentence": "I wish I did not have to work on that day.",
-"grammar": "I wish ＋ 過去形：現実と違う願いを表す。「その日に仕事がなければいいのに」＝実際は仕事があるので、手伝えないという断り。",
-"grammar_en": "'I wish + past tense' describes something that is not true. The speaker does have to work, so this is a polite refusal."
+"sentence": "I would have said yes if I had not already agreed to cover a shift.",
+"grammar": "過去の事実と違う仮定：would have said yes if I had not already agreed。実際にはもう引き受けていたので、断っている。cover a shift は「シフトに入る」。",
+"grammar_en": "An unreal past condition: 'would have said yes if I had not already agreed'. In fact, the speaker had agreed, so this is a polite refusal. 'cover a shift' = 'work a shift for someone'."
 },
 {
 "id": 7,
 "prompt": "The street festival was a huge success!",
-"sentence": "It would not have been possible without so many volunteers.",
-"grammar": "would not have been ＋ 形容詞 ＋ without 〜：「〜がなかったら…ではなかっただろう」。過去の事実と違うことを想像する言い方。",
-"grammar_en": "'would not have been + adjective + without ...' imagines a different past: the volunteers did help, and that made the festival possible."
+"sentence": "It would not have run nearly as smoothly without the volunteers who directed traffic.",
+"grammar": "would not have run without 〜：「〜がなかったら、…しなかっただろう」。without が if の代わりをする。not nearly as smoothly は「とてもこれほど順調には〜ない」。who directed traffic は the volunteers を説明する。",
+"grammar_en": "'would not have run ... without ...' imagines a different past; 'without' does the work of an 'if' clause. 'not nearly as smoothly' = 'much less smoothly'. 'who directed traffic' describes 'the volunteers'."
 },
 {
 "id": 8,
 "prompt": "What kind of shoes are best for the tree planting?",
-"sentence": "Wear boots that you do not mind getting dirty.",
-"grammar": "命令文 Wear 〜。that 以下は boots を説明する。do not mind ＋〜ing で「〜しても気にしない」、get ＋ 形容詞（dirty）で「〜になる」。",
-"grammar_en": "Imperative 'Wear ...'. The 'that' clause describes 'boots'. 'do not mind + -ing' = 'it is OK if', and 'get dirty' = 'become dirty'."
+"sentence": "Wear whichever pair you would be least upset about ruining.",
+"grammar": "whichever ＋ 名詞 ＋ S ＋ V：「S が〜するどの…でも」。least upset about ruining で「だめにしても一番ショックが少ない」。前置詞 about の後なので〜ing形。",
+"grammar_en": "'whichever + noun + S + V' = 'the one that ...'. 'least upset about ruining' means that you would care the least if they were damaged. After the preposition 'about', use '-ing'."
 },
 {
 "id": 9,
 "prompt": "That old crosswalk is really hard for drivers to see.",
-"sentence": "Why don't we ask the city to paint a brighter one here?",
-"grammar": "Why don't we 〜?：「〜しませんか」という提案。ask ＋ 人 ＋ to ＋ 動詞の原形で「人に〜するよう頼む」。one は crosswalk（横断歩道）を指す。",
-"grammar_en": "'Why don't we ...?' makes a suggestion. 'ask + person + to + verb' = 'request that someone do something'. 'one' = 'crosswalk'."
+"sentence": "Why don't we ask the city to have it repainted in brighter colors?",
+"grammar": "ask ＋ 人 ＋ to ＋ 動詞の原形と、have ＋ 物 ＋ 過去分詞（〜してもらう）の組み合わせ。have it repainted の it は crosswalk（横断歩道）を指す。",
+"grammar_en": "Two patterns together: 'ask + person + to + verb' and 'have + thing + past participle' (= arrange for someone to do it). 'it' = 'crosswalk'."
 },
 {
 "id": 10,
 "prompt": "How was your first visit to the nursing home?",
-"sentence": "I was surprised by how much the residents wanted to talk.",
-"grammar": "be surprised by 〜 の後に、how much ＋ S ＋ V の名詞節が続く。「入居者がどれほど話したがっていたか」に驚いた。",
-"grammar_en": "'surprised by' is followed by a noun clause: 'how much' + S + V, in normal statement order."
+"sentence": "What surprised me was how eager the residents were to share their stories.",
+"grammar": "What surprised me was 〜：「私が驚いたのは〜だ」。補語は how eager ＋ S ＋ V の名詞節で、were eager ではなく how eager the residents were の語順。",
+"grammar_en": "'What surprised me was ...' puts the focus on the surprise. The rest is a noun clause: 'how eager' + S + V, so 'how eager the residents were'."
 }
 ];
 
@@ -230,7 +230,7 @@ if(stored){
 let html='';
 answers.forEach((a,i)=>{
   html+='<div class="q-card"><div class="q-header"><div class="q-num default">'+(i+1)+'</div><div class="q-prompt">"'+a.prompt+'"</div></div>'
-    +'<div class="q-body"><div class="q-sentence">→ '+a.sentence+'</div>'
+    +'<div class="q-body"><div class="q-sentence">→ '+a.sentence+'</div>'+(a.alt?'<div class="q-sentence"><span class="jp">別の正解：</span><span class="en">Also correct: </span>'+a.alt+'</div>':'')
     +'<div class="q-grammar">📝 <span class="jp">'+a.grammar+'</span><span class="en">'+a.grammar_en+'</span></div></div></div>';
 });
 document.getElementById('qList').innerHTML=html;

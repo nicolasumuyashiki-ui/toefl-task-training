@@ -18,80 +18,80 @@ Words: 6
 Time Limit: 8s
 
 Script:
-This is our newest pottery wheel.
+Beginners practice on this pottery wheel.
 
 Chunks:
-  [This is] [our newest] [pottery wheel.]
+  [Beginners practice] [on this pottery wheel.]
 
 ========================================
 Sentence 2 (audio_2.mp3)
 ========================================
-Words: 7
+Words: 8
 Time Limit: 8s
 
 Script:
-Keep the wet clay under plastic sheets.
+Moist clay must stay covered with plastic sheets.
 
 Chunks:
-  [Keep the wet clay] [under plastic sheets.]
+  [Moist clay] [must stay covered] [with plastic sheets.]
 
 ========================================
 Sentence 3 (audio_3.mp3)
 ========================================
-Words: 9
+Words: 10
 Time Limit: 9s
 
 Script:
-The finished bowls go on the highest wooden shelf.
+The finished bowls are displayed on the highest wooden shelf.
 
 Chunks:
-  [The finished bowls] [go on] [the highest wooden shelf.]
+  [The finished bowls] [are displayed] [on the highest wooden shelf.]
 
 ========================================
 Sentence 4 (audio_4.mp3)
-========================================
-Words: 11
-Time Limit: 10s
-
-Script:
-Before you touch any paint, put on one of these aprons.
-
-Chunks:
-  [Before you touch any paint,] [put on] [one of these aprons.]
-
-========================================
-Sentence 5 (audio_5.mp3)
 ========================================
 Words: 14
 Time Limit: 10s
 
 Script:
-Can you rinse these brushes in the sink and dry them on a towel?
+Before handling any paint, borrow one of the gray aprons hanging on the hooks.
 
 Chunks:
-  [Can you rinse these brushes] [in the sink] [and dry them] [on a towel?]
+  [Before handling any paint,] [borrow one of the gray aprons] [hanging on the hooks.]
+
+========================================
+Sentence 5 (audio_5.mp3)
+========================================
+Words: 16
+Time Limit: 10s
+
+Script:
+Could you rinse these brushes thoroughly in the sink and leave them on the folded towel?
+
+Chunks:
+  [Could you rinse these brushes thoroughly] [in the sink] [and leave them] [on the folded towel?]
 
 ========================================
 Sentence 6 (audio_6.mp3)
 ========================================
-Words: 16
+Words: 18
 Time Limit: 11s
 
 Script:
-If the door of the oven feels warm, leave it closed and come and find me.
+If the oven door feels even slightly warm, keep it closed until I have checked the temperature inside.
 
 Chunks:
-  [If the door of the oven] [feels warm,] [leave it closed] [and come and find me.]
+  [If the oven door] [feels even slightly warm,] [keep it closed] [until I have checked] [the temperature inside.]
 
 ========================================
 Sentence 7 (audio_7.mp3)
 ========================================
-Words: 20
+Words: 21
 Time Limit: 12s
 
 Script:
-There are children working at the long table today, so walk slowly and help anyone whose clay animal falls apart.
+Children who are working at the long table often need assistance when the legs of their clay animals suddenly fall off.
 
 Chunks:
-  [There are children working] [at the long table today,] [so walk slowly] [and help anyone] [whose clay animal] [falls apart.]
+  [Children who are working] [at the long table] [often need assistance] [when the legs] [of their clay animals] [suddenly fall off.]
 

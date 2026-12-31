@@ -18,70 +18,70 @@ Words: 6
 Time Limit: 8s
 
 Script:
-Safety goggles hang by the door.
+Protective goggles hang beside the entrance.
 
 Chunks:
-  [Safety goggles] [hang by the door.]
+  [Protective goggles] [hang beside the entrance.]
 
 ========================================
 Sentence 2 (audio_2.mp3)
 ========================================
-Words: 7
+Words: 8
 Time Limit: 8s
 
 Script:
-Tie back long hair before you begin.
+Tie long hair back securely before handling chemicals.
 
 Chunks:
-  [Tie back long hair] [before you begin.]
+  [Tie long hair back securely] [before handling chemicals.]
 
 ========================================
 Sentence 3 (audio_3.mp3)
 ========================================
-Words: 9
+Words: 10
 Time Limit: 9s
 
 Script:
-Do you see the two sinks under the window?
+Did you notice the two stainless sinks beneath the window?
 
 Chunks:
-  [Do you see] [the two sinks] [under the window?]
+  [Did you notice] [the two stainless sinks] [beneath the window?]
 
 ========================================
 Sentence 4 (audio_4.mp3)
-========================================
-Words: 11
-Time Limit: 10s
-
-Script:
-Never leave a lit burner alone, even for a few seconds.
-
-Chunks:
-  [Never leave] [a lit burner alone,] [even for a few seconds.]
-
-========================================
-Sentence 5 (audio_5.mp3)
 ========================================
 Words: 13
 Time Limit: 10s
 
 Script:
-If a glass beaker breaks, use the brush and dustpan, not your fingers.
+Never leave a lit burner unattended, even if you step away only briefly.
 
 Chunks:
-  [If a glass beaker breaks,] [use the brush and dustpan,] [not your fingers.]
+  [Never leave] [a lit burner unattended,] [even if you step away] [only briefly.]
+
+========================================
+Sentence 5 (audio_5.mp3)
+========================================
+Words: 14
+Time Limit: 10s
+
+Script:
+If a glass beaker shatters, sweep up the fragments with the brush and dustpan.
+
+Chunks:
+  [If a glass beaker shatters,] [sweep up the fragments] [with the brush and dustpan.]
 
 ========================================
 Sentence 6 (audio_6.mp3)
 ========================================
-Words: 15
+Words: 18
 Time Limit: 11s
 
 Script:
-The yellow cabinet in the corner is for any liquid that can catch fire easily.
+The yellow cabinet in the corner is reserved for flammable liquids that must be kept away from heat.
 
 Chunks:
-  [The yellow cabinet] [in the corner] [is for any liquid] [that can catch fire easily.]
+  [The yellow cabinet] [in the corner] [is reserved for flammable liquids] [that must be kept away from heat.]
 
 ========================================
 Sentence 7 (audio_7.mp3)
@@ -90,8 +90,8 @@ Words: 20
 Time Limit: 12s
 
 Script:
-Once your experiment is finished, place the used test tubes in the blue tray so that we can clean them.
+Once your experiment is complete, place the contaminated test tubes in the blue tray, where they will be sterilized later.
 
 Chunks:
-  [Once your experiment is finished,] [place the used test tubes] [in the blue tray] [so that] [we can clean them.]
+  [Once your experiment is complete,] [place the contaminated test tubes] [in the blue tray,] [where they will be sterilized later.]
 

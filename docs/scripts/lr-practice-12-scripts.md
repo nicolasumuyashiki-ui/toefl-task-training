@@ -18,58 +18,58 @@ Words: 6
 Time Limit: 8s
 
 Script:
-Tie your apron nice and tight.
+Always fasten your apron strings securely.
 
 Chunks:
-  [Tie your apron] [nice and tight.]
+  [Always fasten] [your apron strings] [securely.]
 
 ========================================
 Sentence 2 (audio_2.mp3)
 ========================================
-Words: 7
+Words: 8
 Time Limit: 8s
 
 Script:
-The clean towels are beside the sink.
+Freshly laundered towels are stacked beside the sink.
 
 Chunks:
-  [The clean towels] [are beside the sink.]
+  [Freshly laundered towels] [are stacked] [beside the sink.]
 
 ========================================
 Sentence 3 (audio_3.mp3)
 ========================================
-Words: 9
+Words: 10
 Time Limit: 9s
 
 Script:
-Can you fill that big pot with cold water?
+Could you fill that enormous pot with cold water, please?
 
 Chunks:
-  [Can you fill] [that big pot] [with cold water?]
+  [Could you fill] [that enormous pot] [with cold water, please?]
 
 ========================================
 Sentence 4 (audio_4.mp3)
 ========================================
-Words: 11
+Words: 13
 Time Limit: 10s
 
 Script:
-There are enough cutting boards on the counter for every student.
+There are enough wooden cutting boards arranged on the counter for every student.
 
 Chunks:
-  [There are enough cutting boards] [on the counter] [for every student.]
+  [There are enough] [wooden cutting boards] [arranged on the counter] [for every student.]
 
 ========================================
 Sentence 5 (audio_5.mp3)
 ========================================
-Words: 14
+Words: 15
 Time Limit: 10s
 
 Script:
-Once the bread comes out of the oven, let it cool on the rack.
+Once the loaves come out of the oven, leave them cooling on the metal rack.
 
 Chunks:
-  [Once the bread] [comes out of the oven,] [let it cool] [on the rack.]
+  [Once the loaves] [come out of the oven,] [leave them cooling] [on the metal rack.]
 
 ========================================
 Sentence 6 (audio_6.mp3)
@@ -78,10 +78,10 @@ Words: 17
 Time Limit: 11s
 
 Script:
-If someone cuts a finger, get the first-aid box from the wall and call me right away.
+If anybody gets injured, grab the first-aid box that's hanging on the wall and notify me immediately.
 
 Chunks:
-  [If someone cuts a finger,] [get the first-aid box] [from the wall] [and call me right away.]
+  [If anybody gets injured,] [grab the first-aid box] [that's hanging on the wall] [and notify me immediately.]
 
 ========================================
 Sentence 7 (audio_7.mp3)
@@ -90,8 +90,8 @@ Words: 20
 Time Limit: 12s
 
 Script:
-At the end of class, students carry their plates to the long wooden table by the window and eat together.
+When the session ends, participants carry whatever they've prepared to the long wooden table by the window and eat together.
 
 Chunks:
-  [At the end of class,] [students carry their plates] [to the long wooden table] [by the window] [and eat together.]
+  [When the session ends,] [participants carry] [whatever they've prepared] [to the long wooden table] [by the window] [and eat together.]
 

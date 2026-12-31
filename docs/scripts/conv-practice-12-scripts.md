@@ -14,36 +14,36 @@ MAN: Frank (American) — CUSTOMER
 
 [NARRATOR] Listen to a conversation at a theater box office.
 
-[MAN] Hi there. I've got two tickets for Thursday's play, but my boss just moved a meeting to that evening. Can I trade them for another night?
+[MAN] Hi there. I've got two tickets for Thursday's play, but my boss has scheduled an emergency meeting that evening. Any chance I could exchange them?
 
-[WOMAN] Sure, it's free as long as you do it a day ahead. What night were you thinking of?
+[WOMAN] Certainly. There's no charge, provided you do it a day in advance. Which performance were you considering?
 
-[MAN] Saturday, if there's anything left.
+[MAN] Saturday evening, ideally, if there's anything left.
 
-[WOMAN] Let me see. Ooh, Saturday's packed. All I have are two single seats, one in row F and one up in the balcony.
+[WOMAN] Let me see. Ooh, Saturday's practically sold out. All I have are two individual seats, one in row F and the other up in the balcony.
 
-[MAN] Hmm. It's our anniversary, so I'd rather not wave at my wife from across the room.
+[MAN] Hmm. It's our anniversary, so I'd rather not wave at my wife from across the auditorium.
 
-[WOMAN] Ha, fair enough! How about Sunday afternoon? There are two together in the third row, and they're five dollars cheaper.
+[WOMAN] Fair enough! What about Sunday afternoon? There are two together in the third row, and they're actually five dollars cheaper.
 
-[MAN] Third row? Sold! So do I get the five dollars back?
+[MAN] Third row? We'll take them! And the difference, do I get that back?
 
-[WOMAN] I can put it on your card, or you can use it at the snack bar tonight or on Sunday.
+[WOMAN] I could refund it to your card, although that takes about a week. Otherwise, it's good for anything at the refreshment counter on the day.
 
-[MAN] Snack bar, please. She can't sit through a play without chocolate.
+[MAN] Well, my wife can't sit through a play without chocolate, so that's an easy decision.
 
-Q1. Why does the man decide not to take the seats on Saturday? [Inference]
-  A) He and his wife would sit apart.
-  B) He has to go to a meeting that day.
-  C) He would need to pay an extra fee.
-  D) His wife has already seen the play.
+Q1. Why does the man mention waving at his wife? [Purpose]
+  A) To turn down the seats that the clerk has found
+  B) To ask for seats that are closer to the stage
+  C) To explain why his wife cannot come on Thursday
+  D) To describe what happened at an earlier play
   Answer: A
 
-Q2. How will the man use the money he saves on the new tickets? [Detail]
-  A) He will put it toward seats in the front row.
-  B) He will have it returned to his credit card.
-  C) He will get something to eat at the theater.
-  D) He will buy his wife a gift at a store.
+Q2. What will the man probably do on Sunday? [Inference]
+  A) Collect five dollars in cash at the box office
+  B) Take his wife out to dinner after the play
+  C) Use his credit to buy something sweet
+  D) Ask to move down to the third row
   Answer: C
 
 ========================================
@@ -56,37 +56,37 @@ MAN: Benjamin (American) — TEACHING ASSISTANT
 
 [NARRATOR] Listen to a conversation between a student and a teaching assistant.
 
-[WOMAN] Daniel, are you still seeing students? I'm stuck on the statistics project.
+[WOMAN] Daniel, are you still seeing students? I'm completely stuck on the statistics project.
 
-[MAN] You've got me for fifteen more minutes. Stuck how?
+[MAN] You've got me for another fifteen minutes. Stuck in what sense?
 
-[WOMAN] I can't pick a set of data. I found one on earthquakes, but it's got two million rows. My poor laptop freezes every time I open it.
+[WOMAN] I can't settle on any data. I downloaded a file on earthquakes, but it's got two million rows, and my poor laptop freezes whenever I open it.
 
-[MAN] Yeah, that's a monster. What are you trying to find out?
+[MAN] I could show you how to extract a smaller sample. What are you hoping to find out, though?
 
-[WOMAN] Um, I don't really know yet. I figured something would jump out at me.
+[WOMAN] Honestly? I figured something interesting would jump out at me.
 
-[MAN] Ah, that's putting the cart before the horse. Start with something you wonder about. What do you do for fun?
+[MAN] Ah. Then a smaller file won't solve anything. You're putting the cart before the horse. What do you do when you're not studying?
 
-[WOMAN] I swim, mostly. And I complain about how crowded the pool gets.
+[WOMAN] I swim, mostly. And complain about how overcrowded the pool gets.
 
-[MAN] There you go! The pool counts its swimmers every hour and posts the numbers online. Is it busier when it rains? You could check that.
+[MAN] There you go! The pool records its attendance every hour and publishes the figures online. What might you ask about that?
 
-[WOMAN] Oh, I like that. And it won't kill my laptop.
+[WOMAN] Maybe whether it's busier on rainy days? Oh, I'd genuinely like to know that.
 
-[MAN] Exactly. Write your question down in one sentence, and show me before you touch any numbers.
+[MAN] Then write that down in one sentence, and run it by me before you touch any numbers.
 
-Q3. Why does the student go to see the teaching assistant? [Purpose]
-  A) To ask for more time to finish a project
-  B) To report a problem with a class website
-  C) To find out when the swimming pool is open
-  D) To get advice on choosing data for a project
+Q3. Why does the teaching assistant ask what the student does when she is not studying? [Purpose]
+  A) To find out how much time she can give the project
+  B) To suggest that she should spend less time on her hobbies
+  C) To arrange another time when they can both meet
+  D) To lead her to something she would like to investigate
   Answer: D
 
-Q4. What does the teaching assistant think the student did wrong? [Inference]
-  A) She asked for help too late in the semester.
-  B) She looked for data before deciding on a question.
-  C) She used numbers that were no longer correct.
-  D) She copied an idea from another student.
+Q4. What should the student do before she works with the pool's figures? [Inference]
+  A) Count the swimmers herself on a rainy day
+  B) Show the teaching assistant what she plans to ask
+  C) Get permission from the people who run the pool
+  D) Reduce the file to a size that her laptop can open
   Answer: B
 

@@ -7,92 +7,92 @@ Audio: Runway (voice names below are Runway preset voices)
 ========================================
 TALK 1 (talkAudio0.mp3) — How Woodpeckers Protect Their Brains—or Do They? (Life Science) / Standard
 ========================================
-Word count: 240
+Word count: 261
 Narrator: Leslie (American)
 Professor: WOMAN — Miriam (British)
 
 [NARRATOR] Listen to part of a talk in a biology class.
 
-[WOMAN] Picture a bird slamming its beak into a tree trunk, up to twenty times a second, thousands of times a day. That's an ordinary morning for a woodpecker. So why doesn't it end up with a brain injury?
+[WOMAN] Picture a bird slamming its beak into a tree trunk up to twenty times a second, thousands of times a day. That's an ordinary morning for a woodpecker. So why doesn't it suffer a concussion, the kind of brain injury that sends athletes to the hospital?
 
-For decades, the standard answer was shock absorption. That simply means soaking up the force of an impact before it reaches something fragile. A woodpecker has a patch of spongy bone, bone full of tiny holes, at the front of its skull. People assumed that it worked like the foam in a bicycle helmet, and some engineers even borrowed the idea for protective equipment.
+For decades, the standard explanation was shock absorption, meaning that something soaks up the force of an impact before it reaches anything fragile. A woodpecker has a patch of spongy bone at the front of its skull, and researchers assumed that it functioned like the foam in a bicycle helmet. The idea was so appealing that engineers borrowed it for protective equipment.
 
-But there's a problem. Imagine wrapping a hammer in a pillow and then trying to drive a nail. You'd waste most of your energy, wouldn't you? In the same way, a cushioned skull would make the bird a hopeless carpenter. And sure enough, when biologists filmed woodpeckers with high-speed cameras, they found that the skull stays stiff. It behaves like a solid hammer, with hardly any cushioning.
+But consider what cushioning would actually do. Wrap a hammer in a pillow, try to drive a nail, and most of your energy disappears into the pillow. A cushioned skull would create exactly the same dilemma: the better it protected the brain, the worse it would perform as a tool. And sure enough, when biologists analyzed high-speed footage, they discovered that the skull stays remarkably rigid, with hardly any cushioning.
 
-Then what protects the brain? Mostly its size. It's tiny and light, and a tiny, light object can survive a sudden stop that would seriously injure a human brain.
+Then what protects the brain? Primarily its size, because a tiny, lightweight object can tolerate an abrupt stop that would seriously injure a human brain. That doesn't mean woodpeckers are invulnerable; collisions with windows still kill them. It simply means that ordinary pecking never reaches the danger threshold.
 
-The lesson here is that an explanation can sound perfectly reasonable and still collapse once someone measures it. Now, let's look at some of that slow-motion footage. As you watch, compare the movement of the eye with the movement of the beak.
+What fascinates me is less the bird than the reasoning. An explanation can be intuitive, widely repeated, even commercially attractive, and still collapse once somebody measures it. Now, let's look at some of that footage.
 
 Q1. What is the talk mainly about? [Main Idea]
-  A) How engineers designed a safer bicycle helmet
-  B) Why woodpeckers make holes in certain kinds of trees
-  C) Whether a common belief about woodpeckers is correct
-  D) What woodpeckers do to recover from head injuries
+  A) How a bird's skull led engineers to improve protective equipment
+  B) How a bird's skull is adapted to absorb repeated impacts
+  C) Why a familiar account of a bird's safety turned out wrong
+  D) Why some birds recover quickly from injuries that would harm athletes
   Answer: C
 
-Q2. What did the high-speed recordings show about the woodpecker's skull? [Detail]
-  A) It bends slightly each time the beak hits the tree.
-  B) It does very little to soften the impact.
-  C) It grows thicker as the bird becomes older.
-  D) It moves more slowly than scientists had believed.
+Q2. What does the speaker imply about a woodpecker that flies into a window? [Inference]
+  A) Its spongy bone cannot cushion a blow from that angle.
+  B) The stop goes beyond the limit that its brain can tolerate.
+  C) Its beak is not rigid enough to take such a blow.
+  D) The bird is less prepared than when it strikes a tree.
   Answer: B
 
-Q3. Why does the speaker mention wrapping a hammer in a pillow? [Purpose]
-  A) To describe an experiment that biologists carried out
-  B) To explain how spongy bone protects the brain from injury
-  C) To suggest a quieter way of working with wood
-  D) To show that a softer skull would make pecking less effective
+Q3. Why does the speaker mention a hammer wrapped in a pillow? [Purpose]
+  A) To explain how much energy each peck requires
+  B) To compare spongy bone with the material in helmets
+  C) To show why a rigid skull could injure the brain
+  D) To show that softness would waste the force of a peck
   Answer: D
 
-Q4. What will the class probably do next? [Prediction]
-  A) Watch a recording of a woodpecker in action
-  B) Measure the size of several bird skulls
-  C) Discuss how to prevent injuries in sports
-  D) Build a model of a woodpecker's beak
+Q4. What does the speaker imply about the protective equipment inspired by woodpeckers? [Inference]
+  A) It was based on an idea that had not been properly tested.
+  B) It protected people less effectively than ordinary bicycle helmets did.
+  C) It copied the hard outer part of the skull too closely.
+  D) It was developed only after the footage had been analyzed.
   Answer: A
 
 ========================================
 TALK 2 (talkAudio1.mp3) — Cooling Without Power: Wind Towers (Art and Architecture) / Harder
 ========================================
-Word count: 248
+Word count: 262
 Narrator: Leslie (American)
 Professor: MAN — Elias (American)
 
 [NARRATOR] Listen to part of a talk in an architecture class.
 
-[MAN] Long before anyone could switch on an air conditioner, families in Yazd, a desert city in central Iran, were coping with summers of forty degrees Celsius. The evidence is still visible on the skyline: tall, slender towers that resemble chimneys but never carried any smoke. They're called wind towers, or, in Persian, badgirs, which means 'wind catchers.'
+[MAN] Long before anyone owned an air conditioner, families in Yazd, a desert city in central Iran, endured summers of forty degrees Celsius. The evidence still dominates the skyline: slender towers that resemble chimneys but never emitted any smoke, known as wind towers or, in Persian, badgirs, literally 'wind catchers.'
 
-Here's the principle. Air above the rooftops moves faster than air at street level. Vertical openings at the top of the tower capture that breeze and direct it down into the living quarters. Meanwhile, on the sheltered side of the tower, where the pressure is lower, stale, warm air is drawn upward and out. So a single structure functions as both an entrance and an exit for air.
+The conventional account is that vertical openings at the top capture the breeze, which moves faster above the rooftops than at street level, and direct it down into the living quarters. But that's only half the story. On the sheltered side of the tower, where the pressure is lower, stale air is drawn upward and out, and even when the wind drops, warm air tends to rise through the shaft. So what looks like an entrance for air is, just as importantly, an exit.
 
-Now, moving air feels pleasant, but it isn't necessarily cooler. That's why many builders positioned the tower above a pool or an underground water channel. As dry air passes over the water, some of the water evaporates, and evaporation absorbs heat. And that reveals the limitation, doesn't it? Where the atmosphere is already humid, very little evaporates, so that part of the benefit largely disappears.
+Now, circulating air feels pleasant, but it isn't necessarily cooler, which is why many builders positioned the tower above a pool or an underground water channel. As dry air passes over the water, some of it evaporates, and evaporation absorbs heat. That, incidentally, exposes the limitation: where the atmosphere is already humid, very little evaporates, so that part of the benefit largely vanishes.
 
-Still, the underlying concept travels surprisingly well. The visitor center at Zion National Park, in Utah, uses cooling towers based on comparable physics, and it consumes far less electricity than a conventional building of its size. So perhaps the first question for an architect isn't which machine to install, but what the local climate already offers for free.
+Yet the principle is hardly obsolete. The visitor center at Zion National Park, in Utah, relies on cooling towers based on comparable physics, and it consumes considerably less electricity than a conventional building of its size. I wouldn't claim that every city should imitate it; my point is that, before choosing a machine, an architect ought to ask what the local climate already offers for free.
 
-Q5. What is the main point of the talk? [Main Idea]
-  A) Desert cities should replace their old towers with modern machines
-  B) A traditional design cools buildings by making use of the local climate
-  C) Ancient builders in Iran understood physics better than architects today
-  D) Water is the most important material in the construction of towers
+Q5. What is the speaker's main point? [Main Idea]
+  A) In dry regions, traditional cooling methods are superior to modern machines
+  B) The natural conditions of a place deserve attention before equipment is chosen
+  C) Wind towers depend on evaporation and are therefore useless in damp regions
+  D) Architects can save electricity by copying the towers of Yazd more widely
   Answer: B
 
-Q6. According to the speaker, what happens on the sheltered side of a wind tower? [Detail]
-  A) Cool water flows down into a pool
-  B) Fresh air is stored until the evening
-  C) Dust is removed from the incoming breeze
-  D) Used air is pulled out of the building
+Q6. Why does the speaker say that the conventional account is "only half the story"? [Inference]
+  A) It ignores the water that many builders placed below the tower.
+  B) It assumes that wind is faster above the roofs than below.
+  C) It explains how air moves but not how it becomes cooler.
+  D) It describes how air comes in but not how it goes out.
   Answer: D
 
-Q7. What does the speaker imply about building a wind tower in a humid coastal city? [Inference]
-  A) It would need a much larger pool than towers in Yazd
-  B) It would cost more to build than an air conditioner
-  C) It would move the air without cooling it very much
-  D) It would push damp air out more quickly than dry air
+Q7. What does the speaker imply about a wind tower above a pool in a humid coastal city? [Inference]
+  A) It would work well, but only at times when the wind dropped.
+  B) It would need a larger pool to cool the rooms equally well.
+  C) It would still be useful, but mainly for moving the air.
+  D) It would take in damp air and then be unable to release it.
   Answer: C
 
 Q8. Why does the speaker mention the visitor center in Utah? [Purpose]
-  A) To show that the old principle is still useful today
-  B) To give an example of a building that wastes electricity
-  C) To compare the summer climates of two desert regions
-  D) To explain where the first wind towers were constructed
+  A) To answer the possible objection that such towers are outdated
+  B) To illustrate how modern equipment has improved the traditional towers
+  C) To show that a tower can overcome the problem of humid air
+  D) To propose a model that other cities would do well to copy
   Answer: A
 

@@ -7,92 +7,92 @@ Audio: Runway (voice names below are Runway preset voices)
 ========================================
 TALK 1 (talkAudio0.mp3) — A Short History of Salt (History) / Standard
 ========================================
-Word count: 246
+Word count: 261
 Narrator: Leslie (American)
 Professor: WOMAN — Marlene (British)
 
 [NARRATOR] Listen to part of a talk in a world history class.
 
-[WOMAN] How much did you pay for salt the last time you bought some? Probably so little that you can't even remember. Yet over the centuries, people have taxed salt, smuggled it, and even marched for it. So why would anyone go to such trouble over something so ordinary?
+[WOMAN] How much did you pay for salt last time? Probably so little that you can't remember. Yet for centuries, people taxed it, smuggled it, and even marched for it. So why would something so ordinary provoke such passion?
 
-The answer is preservation. Before refrigerators, meat and fish spoiled within days. Salt draws the moisture out of food, and without moisture, the bacteria that cause decay can't multiply. So with enough salt, a town could survive a harsh winter, and a ship could feed its crew for months.
+The obvious explanation is taste, but taste alone rarely shakes governments. A more convincing explanation is preservation. Salt draws moisture out of meat and fish, and without moisture, the bacteria responsible for decay can't multiply. Before refrigeration, then, salt determined whether a town endured the winter and how far a ship could sail.
 
-Now, when everybody needs something, it's very tempting to tax it. In ancient China, the government took control of salt production and used the profits to help pay for its army. In France, the salt tax, called the gabelle, varied enormously from region to region, so smugglers made a fortune carrying salt across regional borders. People resented the tax so bitterly that it was abolished during the French Revolution.
+Now, a substance that nobody can do without is irresistible to governments. In ancient China, the state seized control of salt production and used the profits to finance its army. In France, the salt tax, known as the gabelle, varied enormously from one province to the next, so smugglers prospered. I should be careful here: the tax didn't cause the French Revolution by itself, but it was so detested that the revolutionaries soon abolished it.
 
-Perhaps the most famous example comes from India. Under British rule, Indians were prohibited from making their own salt. In 1930, Mahatma Gandhi walked almost four hundred kilometers to the coast, picked up a small lump of salt, and deliberately broke the law. And because even the poorest families needed salt, millions of people understood the protest immediately.
+The most famous example comes from India, where British law prohibited Indians from producing their own salt. In 1930, Mahatma Gandhi walked almost four hundred kilometers to the coast, picked up a lump of salt, and deliberately broke that law. Some of his own colleagues had considered salt a trivial target. But that was precisely its strength: a complicated constitutional demand might have inspired lawyers, whereas the salt law touched every kitchen, rich or poor.
 
-So the next time you salt your soup, remember that this cheap white powder once paid for armies and shook an empire.
+So the next time you season your soup, remember that this humble powder once financed armies and embarrassed an empire.
 
 Q1. What is the talk mainly about? [Main Idea]
-  A) How refrigeration changed the way people eat
-  B) Why taxes on food are unfair to poor families
-  C) How salt is gathered from the sea and sold
-  D) Why a common substance was once so important
+  A) How people preserved food before refrigeration became available
+  B) How salt changed from a luxury into an everyday product
+  C) Why governments failed in their attempts to control salt
+  D) Why control of an ordinary product became a political matter
   Answer: D
 
-Q2. According to the speaker, how does salt keep food from spoiling? [Detail]
-  A) It forms a hard layer that keeps out air
-  B) It lowers the temperature inside meat and fish
-  C) It removes the water that bacteria need to grow
-  D) It adds minerals that make the bacteria harmless
+Q2. Why does the speaker mention ships? [Purpose]
+  A) To describe how salt was smuggled into some provinces
+  B) To show how the Chinese army received its supplies
+  C) To illustrate the value of preserving food
+  D) To explain why salt was cheaper near the coast
   Answer: C
 
-Q3. What can be inferred about salt in France before the Revolution? [Inference]
-  A) It cost much more in some areas than in others
-  B) It was usually brought in from China by ship
-  C) It was used by the army to pay its soldiers
-  D) It could be eaten only by wealthy families
+Q3. What can be inferred about salt smugglers in France? [Inference]
+  A) They relied on local differences in the tax.
+  B) They were supported by officials who opposed the tax.
+  C) They brought salt from abroad when supplies ran short.
+  D) They went out of business before the Revolution began.
   Answer: A
 
-Q4. Why does the speaker mention that even the poorest families needed salt? [Purpose]
-  A) To show that salt was sold cheaply across India
-  B) To explain why Gandhi's action had such wide appeal
-  C) To criticize people who ignored the salt law
-  D) To compare what people ate in India and France
+Q4. Why does the speaker mention lawyers? [Purpose]
+  A) To describe how Gandhi prepared to defend his actions
+  B) To contrast a narrow appeal with a much wider one
+  C) To identify the colleagues who had doubted Gandhi's plan
+  D) To show that the salt law was hard to interpret
   Answer: B
 
 ========================================
 TALK 2 (talkAudio1.mp3) — Network Effects: Why Everyone Uses the Same App (Business and Economics) / Harder
 ========================================
-Word count: 250
+Word count: 260
 Narrator: Leslie (American)
 Professor: MAN — Frank (American)
 
 [NARRATOR] Listen to part of a talk in an economics class.
 
-[MAN] Picture the first person who bought a telephone. Their shiny gadget was practically worthless, because there was nobody to call. But each time another household purchased one, that original telephone became more useful, even though the device itself remained unchanged.
+[MAN] Picture the first person who ever purchased a telephone. The gadget was practically worthless, because there was nobody to call; yet each time another household acquired one, that original telephone became more valuable, even though the device itself remained unaltered.
 
-Economists call this a network effect: a product becomes more valuable as the number of its users grows. Compare that with a sandwich. Yours doesn't taste any better because a million strangers happen to be eating the same one. A messaging app, in contrast, is only as useful as the people you can reach through it, so popularity tends to reinforce itself.
+Economists call this a network effect: a product becomes more valuable as its users multiply. Compare that with a sandwich, which tastes no better because a million strangers happen to be devouring the same one. A messaging app, in contrast, is only as useful as the acquaintances it enables you to contact, so popularity tends to reinforce itself.
 
-This has a striking consequence. Suppose a newcomer launches an app that's faster, safer, and more elegant than your current one. You might admire it, but you'll probably hesitate to switch, because your friends are still using the old one, and they're reluctant to leave because you're there. Economists refer to this dilemma as lock-in. So a dominant company may keep its position not because its rivals are inferior, but because departing individually is so inconvenient.
+This has a striking consequence. Suppose a newcomer launches an app that's faster, safer, and more elegant than your current one. You may admire it, but you'll hesitate to switch because your friends haven't, and they're hesitating for precisely the same reason, a predicament that economists call lock-in. So whenever one company dominates a market, there are two competing explanations: either its product is genuinely superior, or its customers are simply unable to coordinate their departure.
 
-Does that mean the pioneer always wins? Not necessarily. Some dominant platforms collapsed once a substantial group of users abandoned them almost simultaneously. And some networks are open: with email, you can write to anyone, whichever provider they've chosen, so no provider holds a monopoly. That's why some regulators want messaging services to be compatible with one another. Companies would then be compelled to compete on quality rather than on sheer size.
+Does that mean the pioneer inevitably triumphs? Not necessarily. Several dominant platforms have collapsed with astonishing speed, since the mechanism also operates in reverse: every defection makes the remaining users likelier to leave. Nor is lock-in unavoidable. With email, for instance, you can correspond with anyone, whichever provider they've chosen, so no provider can hold its customers hostage. That's why some regulators want messaging services to be compatible with one another, an arrangement that would compel companies to compete on quality rather than on sheer size.
 
 Q5. What is the talk mainly about? [Main Idea]
-  A) How telephone companies persuaded households to buy their products
-  B) How the number of users affects a product's value and competition
-  C) Why messaging apps are replacing older forms of communication
-  D) Why new companies often design better products than old ones
+  A) How established companies respond when better products appear
+  B) How the number of users affects a product's fortunes
+  C) How customers judge the quality of competing products
+  D) How regulators decide which companies have become too powerful
   Answer: B
 
 Q6. Why does the speaker mention a sandwich? [Purpose]
-  A) To give an example of something that has no network effect
-  B) To show that popular foods are often low in quality
-  C) To illustrate how companies set prices for everyday goods
-  D) To suggest that strangers influence what people decide to buy
+  A) To provide a contrast with products that depend on other users
+  B) To show that even simple products can become widely popular
+  C) To argue that people often imitate the choices of strangers
+  D) To illustrate how quickly customers can change their preferences
   Answer: A
 
-Q7. According to the speaker, why might people decide not to change to a better app? [Detail]
-  A) They doubt that the new app is really safe
-  B) They would have to purchase a new device
-  C) Their contacts have not changed to it either
-  D) They find an unfamiliar design hard to use
+Q7. What does the speaker suggest about users who stay with a dominant product? [Inference]
+  A) They tend to overestimate the quality of the product.
+  B) They are usually the first people who adopted it.
+  C) They may already know of a better alternative.
+  D) They would leave if its price were raised.
   Answer: C
 
-Q8. What does the speaker imply would happen if messaging services were compatible? [Inference]
-  A) Users would need to pay for several accounts at once
-  B) The largest service would attract even more users than before
-  C) Email would gradually disappear from most workplaces
-  D) Smaller companies would have a better chance against large ones
+Q8. What does the speaker use the example of email to show? [Purpose]
+  A) Dominant services can lose their users very suddenly.
+  B) Older technologies are rarely affected by new rivals.
+  C) Rules for messaging services have already produced results.
+  D) Staying in contact need not depend on sharing a provider.
   Answer: D
 

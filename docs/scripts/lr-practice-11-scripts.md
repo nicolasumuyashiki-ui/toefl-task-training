@@ -18,70 +18,70 @@ Words: 6
 Time Limit: 8s
 
 Script:
-Our garden gate opens at seven.
+Our garden gate opens at sunrise.
 
 Chunks:
-  [Our garden gate] [opens at seven.]
+  [Our garden gate] [opens at sunrise.]
 
 ========================================
 Sentence 2 (audio_2.mp3)
 ========================================
-Words: 6
+Words: 8
 Time Limit: 8s
 
 Script:
-Please wear gloves and sturdy shoes.
+Thick gloves and sturdy boots are essential here.
 
 Chunks:
-  [Please wear gloves] [and sturdy shoes.]
+  [Thick gloves and sturdy boots] [are essential here.]
 
 ========================================
 Sentence 3 (audio_3.mp3)
 ========================================
-Words: 10
+Words: 12
 Time Limit: 9s
 
 Script:
-The tools are in the wooden shed on your left.
+Every tool you borrow belongs in the wooden shed on your left.
 
 Chunks:
-  [The tools are] [in the wooden shed] [on your left.]
+  [Every tool you borrow] [belongs in the wooden shed] [on your left.]
 
 ========================================
 Sentence 4 (audio_4.mp3)
-========================================
-Words: 11
-Time Limit: 10s
-
-Script:
-Water the tomatoes early in the morning, before it gets hot.
-
-Chunks:
-  [Water the tomatoes] [early in the morning,] [before it gets hot.]
-
-========================================
-Sentence 5 (audio_5.mp3)
 ========================================
 Words: 12
 Time Limit: 10s
 
 Script:
-Put dead leaves in the green bin, and keep the path clear.
+Water the tomatoes thoroughly before the temperature starts to climb around midday.
 
 Chunks:
-  [Put dead leaves] [in the green bin,] [and keep the path clear.]
+  [Water the tomatoes thoroughly] [before the temperature] [starts to climb] [around midday.]
+
+========================================
+Sentence 5 (audio_5.mp3)
+========================================
+Words: 14
+Time Limit: 10s
+
+Script:
+Fallen leaves that clutter the path should be swept into the green compost bin.
+
+Chunks:
+  [Fallen leaves] [that clutter the path] [should be swept] [into the green compost bin.]
 
 ========================================
 Sentence 6 (audio_6.mp3)
 ========================================
-Words: 16
+Words: 18
 Time Limit: 11s
 
 Script:
-If you see insects on the beans, please tell a staff member before using any spray.
+If you spot insects on the climbing beans, consult a staff member before applying any kind of spray.
 
 Chunks:
-  [If you see insects on the beans,] [please tell a staff member] [before using any spray.]
+  [If you spot insects] [on the climbing beans,] [consult a staff member] [before applying] [any kind of spray.]
 
 ========================================
 Sentence 7 (audio_7.mp3)
@@ -90,8 +90,8 @@ Words: 20
 Time Limit: 12s
 
 Script:
-On Saturdays, we share the vegetables with our neighbors, so everyone is free to take home whatever is left over.
+Neighbors who drop by on Saturdays are encouraged to take home whatever vegetables remain on the table after the harvest.
 
 Chunks:
-  [On Saturdays,] [we share the vegetables] [with our neighbors,] [so everyone is free] [to take home] [whatever is left over.]
+  [Neighbors who drop by on Saturdays] [are encouraged] [to take home] [whatever vegetables remain] [on the table] [after the harvest.]
 

@@ -18,20 +18,20 @@ Speaker: MAN — Elias (American)
 
 [NARRATOR] Listen to an announcement in a classroom.
 
-[MAN] I have some news about our reading list. The novel we were supposed to start next week has gone out of print, and the bookstore could find only four copies. So we'll read a collection of short stories by the same author instead. You won't need to buy anything, because the publisher has kindly granted us permission to post the stories online. If you already own the novel, hang on to it. You can write about it for extra credit in November.
+[MAN] There's been a complication with our reading list. The novel scheduled for next week has gone out of print, and the bookstore managed to locate only four copies. Rather than asking thirty of you to share them, I've substituted a collection of short stories by the same author, which the publisher has generously allowed us to post online for the duration of the course. If you've already bought the novel, don't be too hasty about returning it. In the optional November essay, anyone who compares it with one of the stories can earn extra credit, and I'll explain the requirements after we've finished the second story.
 
-Q1. What is the announcement mainly about? [Purpose]
-  A) A delay in the start of a course
-  B) A sale of used books on campus
-  C) A new deadline for an essay
-  D) A replacement for a course text
+Q1. What problem does the instructor describe? [Detail]
+  A) The bookstore ordered another novel by the same author.
+  B) The publisher would not allow a novel to be posted online.
+  C) The price of a novel rose after it went out of print.
+  D) Most of the class would have been unable to obtain a novel.
   Answer: D
 
-Q2. What does the instructor suggest that students who own the novel do? [Detail]
-  A) Keep it for an optional piece of writing
-  B) Return it to the bookstore for a refund
-  C) Lend it to a classmate who needs one
-  D) Finish reading it before next week
+Q2. Why does the instructor advise students not to return the novel immediately? [Inference]
+  A) It could help them to raise their grades later in the course.
+  B) It will be discussed after the class finishes the short stories.
+  C) The bookstore has not yet agreed to refund the full price.
+  D) Classmates who have no copy may need to borrow it.
   Answer: A
 
 ========================================
@@ -43,19 +43,19 @@ Speaker: WOMAN — Katie (American)
 
 [NARRATOR] Listen to an announcement at a school event.
 
-[WOMAN] It's wonderful to see so many of our graduates back on campus for today's lunch. I do have one request before we eat. If you parked behind the gymnasium, please move your car to the lot on Cedar Avenue, since delivery trucks will be using the gym area from one o'clock. It's only a five-minute walk back, and student guides in yellow caps are stationed outside to show you the way. Don't worry about missing anything. We won't start serving until everyone has returned.
+[WOMAN] It's a pleasure to see so many graduates back on campus for this afternoon's lunch. Before we sit down, I have a favor to ask of anyone who parked behind the gymnasium. Delivery trucks will be unloading there from one o'clock, so please transfer your vehicle to the lot on Cedar Avenue. Guests displaying a disabled parking permit are exempt and may remain where they are. The walk back takes about five minutes, and student guides in yellow caps are stationed along the route. There's no need to rush, though, because the kitchen has agreed to hold the meal until everyone has returned.
 
-Q3. Why do some guests need to move their cars? [Detail]
-  A) The lot on Cedar Avenue is already full.
-  B) The space is needed for other vehicles.
-  C) The gymnasium will close at one o'clock.
-  D) The cars are blocking the main entrance.
+Q3. What does the speaker say about the cars behind the gymnasium? [Inference]
+  A) Some of them are already blocking the delivery trucks.
+  B) Some of them will not have to be moved.
+  C) Student guides will drive them to another lot.
+  D) Their owners may bring them back after one o'clock.
   Answer: B
 
-Q4. What can be inferred about the lunch? [Inference]
-  A) It has been moved to a place off campus.
-  B) It will be followed by a tour of the campus.
-  C) Its start depends on how soon the drivers return.
-  D) It is being prepared by student volunteers.
+Q4. Why does the speaker mention the kitchen? [Purpose]
+  A) To explain why deliveries must be made during the lunch
+  B) To let guests know that the food is not ready yet
+  C) To show that guests have time to move their cars
+  D) To point out where guests should go when they return
   Answer: C
 

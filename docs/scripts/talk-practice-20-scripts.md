@@ -7,94 +7,94 @@ Audio: Runway (voice names below are Runway preset voices)
 ========================================
 TALK 1 (talkAudio0.mp3) — Why Do Leaves Have Different Shapes? (Life Science) / Standard
 ========================================
-Word count: 238
+Word count: 262
 Narrator: Leslie (American)
 Professor: MAN — Vincent (Australian)
 
 [NARRATOR] Listen to part of a talk in a biology class.
 
-[MAN] Pick up two leaves from the same oak tree, one from the sunny top and one from a low, shady branch. You might expect them to be identical, but the top leaf is usually smaller, with deeper cuts along its edges. Both leaves have essentially the same genes, so what's going on?
+[MAN] Suppose you pick two leaves from the same oak, one from the sunny crown and one from a low, shaded branch. The upper leaf is typically smaller, with deeper indentations along its edges, even though the two are genetically almost identical. So what accounts for the difference?
 
-Well, a leaf has two jobs that pull in opposite directions. It has to capture sunlight, and a broad, flat surface does that most effectively. But it also has to avoid overheating. Here's the problem. A thin layer of still air clings to every leaf, almost like a blanket, and on a broad leaf that layer is thicker, so heat escapes slowly.
+The traditional explanation is temperature. A leaf needs a broad surface to capture sunlight, but a broad surface is vulnerable to overheating, because a thin layer of motionless air clings to it, like a blanket, and the wider the leaf, the thicker the layer. Divide the leaf into lobes, those finger-like sections, and heat escapes more readily. In the shade, where overheating is improbable and light is scarce, a wide leaf is the better bargain.
 
-Now, divide that leaf into narrow sections, which botanists call lobes, and the layer of air gets thinner. The leaf can cool down without losing so much water, which is an important advantage at the exposed top of the oak. Down in the shade, though, light is scarce, so a wider leaf is the better bargain.
+More recently, however, some botanists have emphasized water instead. The outermost tissue of a leaf is difficult to supply, because it lies far from the major veins, so indentations may simply eliminate the portions that would dehydrate first. The two explanations aren't incompatible, and the exposed crown of an oak is, after all, both hot and dry.
 
-Climate matters, too. In tropical rain forests, many leaves end in a long, narrow point called a drip tip, which helps rainwater run off. In dry or freezing places, slender pine needles lose very little moisture.
+A word of caution, though: not every shape is the solution to a problem. In tropical rain forests, many leaves taper to a slender point, called a drip tip, which presumably helps water run off, yet experiments haven't consistently demonstrated that such leaves stay healthier.
 
-So there's no perfect leaf, only a sensible compromise for a particular spot. For Wednesday, collect five leaves from a single tree, and write down how much sunlight each one was getting.
+So treat a leaf as a compromise, not a perfect design. For Wednesday, collect five leaves from a single tree, and record how much sunlight each one was receiving, so we can determine which explanation your samples support.
 
 Q1. What is the talk mainly about? [Main Idea]
-  A) How the form of a leaf suits its surroundings
-  B) Why oak trees grow best in direct sunlight
-  C) Which trees can survive in tropical climates
-  D) How leaves turn sunlight into food for a tree
+  A) Two accounts of why leaves differ in shape
+  B) The genes that cause leaves on one tree to differ
+  C) The ways in which trees protect their leaves from heat
+  D) A theory about leaf shape that was recently disproved
   Answer: A
 
 Q2. Why does the speaker mention a blanket? [Purpose]
-  A) To describe how some trees are protected in winter
-  B) To show how soft the surface of a leaf can be
-  C) To suggest that fallen leaves keep the soil warm
-  D) To explain how air holds heat close to a leaf
+  A) To show how some leaves survive cold nights
+  B) To suggest why shaded leaves grow so wide
+  C) To describe what keeps a leaf from losing water
+  D) To explain why a broad leaf stays hot
   Answer: D
 
-Q3. According to the speaker, how do deep cuts help the leaves at the top of an oak? [Detail]
-  A) They allow the leaves to catch more rainwater
-  B) They make it easier for the leaves to stay cool
-  C) They let more light reach the center of the tree
-  D) They stop insects from settling on the leaves
+Q3. What does the speaker imply about the temperature and water explanations? [Inference]
+  A) The newer one has largely replaced the older one.
+  B) They may both account for the same leaves.
+  C) They apply to trees in different climates.
+  D) Neither one has been supported by evidence.
   Answer: B
 
-Q4. What will the students probably do before Wednesday? [Prediction]
-  A) Read a chapter about tropical rain forests
-  B) Compare the leaves of five different trees
-  C) Gather samples and note the light they received
-  D) Measure how quickly various leaves lose water
+Q4. Why does the speaker bring up drip tips? [Purpose]
+  A) To illustrate how leaf shape prevents overheating in hot climates
+  B) To support the idea that water influences the shape of leaves
+  C) To show that a plausible explanation may lack convincing evidence
+  D) To introduce a third explanation that experiments have confirmed
   Answer: C
 
 ========================================
 TALK 2 (talkAudio1.mp3) — Making Time: How Societies Invented the Weekend (Social Science) / Harder
 ========================================
-Word count: 250
+Word count: 251
 Narrator: Leslie (American)
 Professor: WOMAN — Marlene (British)
 
 [NARRATOR] Listen to part of a talk in a sociology class.
 
-[WOMAN] A day, a month, and a year all have some basis in astronomy. But a weekend? Nothing in the sky tells us to stop working on Saturday. The weekend is a social invention, and a surprisingly recent one.
+[WOMAN] A day, a month, and a year all reflect astronomical cycles. The weekend does not. It is a social invention, and a surprisingly recent one.
 
-In eighteenth-century England, many artisans, or skilled craft workers, were paid by the piece, so they largely controlled their own hours and often skipped Mondays, a custom jokingly known as Saint Monday. Factory owners resented this unpredictability, because expensive machinery stood idle. So during the nineteenth century, a compromise gradually emerged: workers showed up reliably on Monday and, in exchange, had Saturday afternoon off. Leisure itself had become standardized. It began at roughly the same hour for everyone, and railways and football clubs promptly profited.
+In eighteenth-century England, many artisans, meaning skilled craft workers, were paid for each item they produced, so they regulated their own hours and frequently skipped Mondays, a custom jokingly called Saint Monday. Factory owners deplored this unpredictability, because expensive machinery stood idle. During the nineteenth century, a compromise gradually emerged: employees appeared reliably on Monday and, in exchange, received Saturday afternoon off.
 
-The full two-day weekend spread in the twentieth century, partly through pressure from labor unions, and partly because some employers recognized that workers with leisure were enthusiastic consumers.
+How should we interpret that bargain? One account presents it as a victory for workers, secured through persistent campaigning. Another stresses employers' self-interest: predictable leisure produced predictable labor, and, in the twentieth century, rested employees became enthusiastic consumers. The evidence supports both, although neither explains why the timing itself mattered.
 
-Now consider an experiment in the opposite direction. In 1929, the Soviet Union introduced a continuous working week. Factories rarely closed, and employees were assigned staggered days off, so different groups rested on different days. On paper, it was efficient. In practice, spouses often discovered that their rest days didn't coincide, and resentment grew. The system was eventually abandoned.
+For that, consider an experiment in the opposite direction. In 1929, the Soviet Union introduced a continuous working week, in which factories rarely closed and employees received staggered days off. On paper, nobody lost any rest; indeed, days off came slightly more often than before. In practice, spouses frequently discovered that their free days never coincided, resentment accumulated, and the system was eventually abandoned.
 
-What does this tell us? I'd argue that a weekend is valuable not simply because of the number of hours, but because other people are free as well. Keep that in mind next week, when we examine today's flexible schedules.
+What does this suggest? I'd argue that a weekend is valuable not primarily because of its length but because it is synchronized, meaning that other people are free simultaneously. Keep that distinction in mind next week, when we examine today's flexible schedules, which are usually advertised as an unqualified gain.
 
-Q5. What is the main point of the talk? [Main Idea]
-  A) The weekend is based on ancient ways of measuring the year
-  B) Factories become more efficient when they never close
-  C) The weekend was created by society and depends on shared time
-  D) Labor unions have often opposed changes to working hours
+Q5. Which statement best summarizes the speaker's argument? [Main Idea]
+  A) The weekend matters because regular rest makes workers more productive.
+  B) The weekend was a victory for workers rather than a gift from employers.
+  C) The weekend matters because it lets people be free together.
+  D) The weekend is becoming less valuable as schedules grow more flexible.
   Answer: C
 
-Q6. Why did factory owners object to the custom called Saint Monday? [Detail]
-  A) It left costly equipment standing unused
-  B) It caused workers to demand higher wages
-  C) It reduced the number of railway passengers
-  D) It interfered with an important religious service
+Q6. What did factory owners gain from the compromise reached in the nineteenth century? [Inference]
+  A) Dependable attendance at the beginning of the week
+  B) Workers who were willing to be paid by the item
+  C) A larger market for the goods they were producing
+  D) Time to repair machinery that had been standing idle
   Answer: A
 
-Q7. Why does the speaker discuss the Soviet Union's continuous week? [Purpose]
-  A) To explain how the two-day weekend first began
-  B) To prove that long working hours damage health
-  C) To compare the output of factories in two countries
-  D) To show what is lost when people rest on different days
+Q7. Why does the speaker say that days off came "slightly more often" under the Soviet system? [Purpose]
+  A) To show that the system had an advantage over the English compromise
+  B) To explain why the system was popular when it was introduced
+  C) To suggest that the complaints about the system were unfair
+  D) To show that a shortage of rest did not cause its failure
   Answer: D
 
 Q8. What does the speaker imply about today's flexible schedules? [Inference]
-  A) They will soon replace the two-day weekend everywhere
-  B) They could make it harder to spend free time together
-  C) They give workers less total time off than before
-  D) They are popular mainly with people who live alone
+  A) They give employees less rest than they promise.
+  B) They may make it harder for people to spend time together.
+  C) They are more efficient than a weekend shared by everyone.
+  D) They repeat the Soviet mistake of keeping factories open too long.
   Answer: B
 

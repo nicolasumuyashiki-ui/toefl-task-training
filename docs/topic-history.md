@@ -151,16 +151,16 @@
 | 8 | Printing account top-up, study abroad application deadline, broken washing machines, professor's office location, transfer student lost on campus, student bookstore discounts, weather alert / thunderstorm, photography club meeting |
 | 9 | Homecoming concert tickets, noisy roommate / sleep, library card renewal, recommendation letter request, campus shuttle pass, computer lab hours, student health insurance bill, graduation rehearsal change |
 | 10 | Meal plan balance, locked out of dorm, textbook return (highlighted), calculus homework help, financial aid application deadline, study abroad credit transfer, research assistant application / faculty reference, parking ticket dispute |
-| 11 | Science museum directions, coffee machine, outdoor concert moved, front desk shift, campus newspaper, documentary, hiking trip, tutoring schedule |
+| 11 | Getting to the science museum, coffee machine, outdoor concert moved, front desk shift, campus newspaper, documentary, hiking trip, tutoring schedule |
 | 12 | Phone charger, broken elevator, canceled guest speaker, farmers market, café closing early, muted group chat, lost glasses, creative writing class wait list |
-| 13 | Blood drive, recycling bins moved, flat tire before class, guitar lessons, surprise quiz, watering a plant, train strike, borrowed calculator |
-| 14 | Printer jam, borrowed ladder, bake sale, coffee spilled on notes, stuck window, chess club, freezing lecture hall, choir rehearsal |
-| 15 | Saved theater seats, allergic to cats, paint smell in hallway, swimming test, bus skipping a stop, photo ID for an exam, old phone number, team picture |
+| 13 | Forgotten blood drive, missing recycling bins, flat tire before a presentation, guitar progress, surprise quiz, watering plants, train strike, borrowed calculator |
+| 14 | Printer jam before a deadline, borrowed ladder, bake sale short of helpers, coffee spilled on notes, sealed window, chess club, cold lecture hall, choir solo |
+| 15 | Saved theater seats, allergic to cats, paint smell at the front door, swimming test, rerouted bus, expired photo ID, old phone number, team picture |
 | 16 | Salsa class, laundry soap, borrowed hiking boots, podcast recommendation, broken zipper, sunrise run, essay title, shared fridge |
-| 17 | Moving boxes, overdue DVD, ride after dentist appointment, quiz results posted, picnic blanket, flickering light, birthday card to sign, spare key |
+| 17 | Instructions for the movers, overdue DVD, ride after dentist appointment, quiz results posted, picnic blanket, flickering light, birthday card to sign, spare key |
 | 18 | Haircut, missing puzzle piece, carpool, speech practice, noisy construction, class reunion, salty soup, jacket left behind |
-| 19 | Museum volunteer shift, broken headphones, potluck dish, missed voicemail, ice skating, wrong classroom, snow boots, speech contest result |
-| 20 | Telescope night, borrowed camera, jar that will not open, price of art supplies, hallway mural, vending machine sold out, late pizza delivery, name badges |
+| 19 | Museum shift change, faulty headphones, potluck dish, unheard voicemail, ice rink invitation, relocated seminar, leaking boots, speech contest result |
+| 20 | Telescope night and clouds, borrowed camera, jar that will not open, price of paintbrushes, hallway mural, vending machine with only gum, late pizza delivery, name badges |
 
 #### LCR — Practice 11+ 作成時の禁止ルール（Practice 2-10 監査結果より）
 
@@ -224,11 +224,11 @@
 | 11 | One class moved to a computer lab (mapping software) | Student Art Show call for entries |
 | 12 | Guest engineer joining class by video (prepare questions) | Clothing swap in the gym lobby |
 | 13 | A week without lecture recordings (new video equipment) | Talent show order changed (magician delayed) |
-| 14 | Display of historic maps in the library (bags in lockers) | Trading drafts with a partner in a writing class |
+| 14 | Exhibition of historic maps in the library (lockers, viewing hours) | Exchanging drafts with a partner in a writing class |
 | 15 | City marathon road closures (campus radio) | Research projects combined into one file (lecture hall) |
 | 16 | Student judges needed for a children's science fair | Field notebook check before a wetlands trip |
 | 17 | Library book donation drive (no textbooks) | Debate team wins a championship |
-| 18 | Course novel out of print, replaced by short stories | Alumni lunch: moving parked cars |
+| 18 | Course novel out of print, replaced by short stories | Alumni lunch: moving parked cars and an exemption |
 | 19 | Format of an optional review session | Student orchestra looking for members |
 | 20 | New rules for borrowing library laptops | A classmate wins first prize for an essay |
 
@@ -295,16 +295,16 @@
 | 8 | Airline compensation request for delayed flight SB402 |
 | 9 | Apology to classmate for damaged textbook |
 | 10 | Friendly request to neighbor about nighttime noise |
-| 11 | Feedback to a community center about a photography workshop (classroom too small) |
-| 12 | Interview Request for a Class Assignment — Ask for an interview and suggest when and how you could talk |
-| 13 | Wrong Sweater Received — Ask for an exchange and find out what you need to do |
-| 14 | A Thank-You and an Invitation — Invite them to visit and suggest something you could do together |
-| 15 | Request to Change My Presentation Date — Ask how you can make up for the class you will miss |
+| 11 | Feedback on the Photography Workshop — Respond to her request for a review, and suggest what should change first |
+| 12 | Interview Request for a Class Assignment — Ask for an interview before your deadline, and suggest an arrangement that respects his busy schedule |
+| 13 | Wrong Sweater Received — Show that you are aware of the rule about sale items, and politely ask for an exchange anyway |
+| 14 | Your Kind Invitation for July — Invite them to visit you at another time, and suggest something you could do together |
+| 15 | Request Regarding My Presentation on March 20 — Ask how you can make up for the class you will miss |
 | 16 | New Destination for Saturday's Trip — Tell the members what they need to do before the trip |
-| 17 | Advice About Moving to Town — Offer to help with the search or the move |
-| 18 | Part-Time Position at the Lantern Café — Ask about the working hours and say when you are available |
-| 19 | Problem with My Bicycle Rental — Say what you would like the company to do |
-| 20 | Idea for a Summer Event in Hawthorn Square — Ask what is needed to make the event possible |
+| 17 | Advice About Moving to Town — Explain politely why Kiran cannot stay with you for long, and offer another kind of help |
+| 18 | Part-Time Position at the Lantern Café — Explain the difficulty with Friday evenings and propose a solution |
+| 19 | Penalty for My Bicycle Rental — Say what you would like the company to do |
+| 20 | Idea for a Summer Event in Hawthorn Square — Acknowledge last year's complaints and suggest how similar problems could be avoided |
 
 ### Academic Discussion
 | Practice | Topic | Field |

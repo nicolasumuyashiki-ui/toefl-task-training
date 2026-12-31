@@ -7,92 +7,90 @@ Audio: Runway (voice names below are Runway preset voices)
 ========================================
 TALK 1 (talkAudio0.mp3) — Foley: Making Sound for Films (Art and Music) / Standard
 ========================================
-Word count: 225
+Word count: 247
 Narrator: Leslie (American)
 Professor: MAN — Elias (American)
 
 [NARRATOR] Listen to part of a talk in a film studies class.
 
-[MAN] Think about the last movie you saw. When a character walked through the snow, you probably heard every step. But here's the surprising part: that sound almost certainly wasn't recorded when the scene was filmed. It was added later, by someone called a Foley artist.
+[MAN] Picture a film in which somebody trudges through deep snow. You undoubtedly hear every footstep. But here's the surprising part: that sound was almost certainly not recorded while the scene was being filmed. It was added afterward, by a specialist known as a Foley artist.
 
-Foley is the art of performing everyday sounds in time with the picture. It's named after Jack Foley, who helped pioneer the technique at a Hollywood studio in the late 1920s, when silent films were giving way to films with sound.
+Foley, named after the Hollywood sound pioneer Jack Foley, is the art of performing everyday noises in synchronization with the picture. So why not simply use the authentic sounds? The conventional explanation is practical. On a film set, microphones are aimed at the actors' mouths, because the priority is intelligible dialogue, so subtler noises, like the rustle of a coat, are inevitably lost.
 
-So why not just use the real sounds? Well, on a film set, the microphones are pointed at the actors' mouths. The goal is clear dialogue, so softer sounds, like footsteps or the rustle of a coat, are usually lost.
+Well, that's true, as far as it goes. But it can't be the whole story, because filmmakers frequently reject authentic recordings even when they're available. Take snow. Genuine footsteps can sound disappointingly muffled, whereas squeezing a leather pouch of cornstarch produces precisely the crisp crunch that audiences anticipate. In other words, viewers judge a sound not against reality but against their expectations, many of which they've absorbed from earlier films.
 
-And, you know, real sounds aren't always convincing. Take snow. If you record someone walking on real snow, it can sound surprisingly dull and muffled. So Foley artists often squeeze a leather bag filled with cornstarch instead. It makes the crisp, crunching noise that audiences expect. And for horses, the classic trick is to knock two halves of a coconut shell together.
-
-So a good Foley track is so seamless that you never notice it. Next, I'll play you the same scene twice, once with Foley and once without it, and I'd like you to write down what changes.
+Now, I don't want to exaggerate. Foley artists can't invent whatever they like; if the timing drifts by even a fraction of a second, the illusion collapses. And the ultimate compliment, paradoxically, is that nobody notices their work at all. In a moment, I'll play the same scene twice, first with the Foley track and then without it, and I'd like you to note which actions suddenly seem weightless.
 
 Q1. What is the talk mainly about? [Main Idea]
-  A) Why silent films lost their popularity
-  B) How actors learn to speak clearly on a set
-  C) How everyday sounds are created for films
-  D) What makes recorded music sound natural
+  A) Why quiet noises are difficult to record on a film set
+  B) How Jack Foley developed a new way of making sound
+  C) Why films often use sounds that are not the real ones
+  D) How sound specialists keep their work in time with the picture
   Answer: C
 
-Q2. According to the speaker, why are many soft sounds lost when a scene is filmed? [Detail]
-  A) The microphones are aimed at the actors' voices
-  B) The actors are told to move as quietly as possible
-  C) The sets are built from materials that absorb noise
-  D) The recordings are damaged when they are edited
+Q2. What would the speaker expect if microphones on the set could capture every quiet noise? [Inference]
+  A) Filmmakers would still replace many of those noises.
+  B) Films would sound more convincing to audiences.
+  C) The actors' words would become harder to follow.
+  D) Specialists would have to match sounds more precisely.
   Answer: A
 
-Q3. Why does the speaker mention cornstarch? [Purpose]
-  A) To explain how artificial snow is made for film sets
-  B) To describe an early mistake that Jack Foley made
-  C) To suggest that Foley work requires costly materials
-  D) To show that a substitute can sound better than the original
+Q3. Why does the speaker discuss cornstarch? [Purpose]
+  A) To show how much can be achieved with simple materials
+  B) To show why footsteps are especially difficult to record
+  C) To show that snow scenes require unusually careful timing
+  D) To show that a real sound may be less convincing
   Answer: D
 
-Q4. What will the students probably do next? [Prediction]
-  A) Record sounds outside the classroom
-  B) Compare two versions of a scene
-  C) Read about the history of a film studio
-  D) Discuss a movie they saw recently
+Q4. What will the students be asked to do next? [Prediction]
+  A) Create sounds for a scene that has none
+  B) Compare how actions look with and without added sounds
+  C) Listen to recordings of real and imitated footsteps
+  D) Identify the objects used to make certain sounds
   Answer: B
 
 ========================================
 TALK 2 (talkAudio1.mp3) — Sharing Resources: Ostrom and the Commons (Social Science) / Harder
 ========================================
-Word count: 245
+Word count: 256
 Narrator: Leslie (American)
 Professor: WOMAN — Serene (American)
 
 [NARRATOR] Listen to part of a talk in a political science class.
 
-[WOMAN] Last time, we looked at what Garrett Hardin called the tragedy of the commons. Let me recap. Imagine a pasture that's open to a whole village, where each herder gains the full profit from adding one more cow, but the damage to the grass is shared by all. So everyone keeps adding cows, until the pasture is depleted. Hardin concluded that there were really only two remedies: private ownership or government control.
+[WOMAN] Let's return to Garrett Hardin's parable, the tragedy of the commons. Imagine a pasture that's accessible to an entire village, where each herder captures the full profit from adding one more cow, while the damage to the grass is distributed among everybody. Restraint therefore seems irrational, and the pasture is inevitably depleted. Hardin's conclusion was stark: only private ownership or government coercion could avert catastrophe.
 
-It's an elegant argument. But does it describe what people actually do? The political scientist Elinor Ostrom was skeptical, so she studied communities that had been sharing forests, meadows, and irrigation canals for centuries.
+It's an elegant argument, but notice what it presupposes: that the herders never negotiate, and that the pasture is governed by nobody. The political scientist Elinor Ostrom suspected that these assumptions were unrealistic, so she examined communities that had been sharing forests, meadows, and irrigation canals for centuries.
 
-One of her cases is Törbel, a village in the Swiss Alps, where, in 1517, the villagers wrote down a rule: no one could send more cows to the summer pasture than they could feed through the winter. Now, notice how clever that is. Nobody has to quarrel about what's fair, because your own supply of hay sets your limit, and since neighbors can easily count cows, cheating is hard to hide.
+Consider Törbel, a village in the Swiss Alps, where a regulation dating from 1517 prohibited residents from sending more cows to the communal pasture than they could feed through the winter. What's ingenious here is that the rule practically enforces itself. Nobody has to quarrel about what's equitable, because your own supply of hay determines your limit, and since neighbors can readily count cows, cheating is conspicuous.
 
-Ostrom didn't claim that communities always succeed, and in fact, some that she studied failed badly. Her point was that success depends on certain conditions, such as rules devised by the users themselves, and penalties that are lenient at first. In 2009, that work earned her a Nobel Prize in economics. So what Hardin treated as unavoidable is, I think, better seen as one outcome among several.
+Now, Ostrom was hardly naive. Several of the communities she documented failed miserably, and she insisted that cooperation endures only under particular conditions, such as rules devised by the users themselves and penalties that are initially lenient. So her objection to Hardin wasn't that he had imagined something impossible. It was that he had mistaken one possible outcome for a universal law, and policies founded on that mistake can dismantle the very institutions that were working.
 
 Q5. What is the main point of the talk? [Main Idea]
-  A) Government control is the safest way to protect shared land
-  B) Shared resources can sometimes be managed well by their users
-  C) Alpine villages preferred private ownership to common land
-  D) Economic theories should not be applied to farming communities
+  A) Shared resources were managed better in the past than today
+  B) Shared resources can survive without private owners or officials
+  C) Shared resources should be divided among the people using them
+  D) Shared resources need strict penalties if they are to survive
   Answer: B
 
-Q6. What did the rule in Törbel require people to do? [Detail]
-  A) Share the profits from their cattle equally
-  B) Leave the pasture empty every other summer
-  C) Pay the village a fee for each additional cow
-  D) Limit their cows to the number they could feed in winter
+Q6. What determined how many cows a Törbel resident could send to the pasture? [Detail]
+  A) How many cows their neighbors were keeping
+  B) How much grass the pasture produced each summer
+  C) How much land their family owned in the village
+  D) How much food they had stored for their animals
   Answer: D
 
-Q7. Why does the speaker mention that neighbors can count cows? [Purpose]
-  A) To explain why the rule was easy to enforce
-  B) To show that the villagers distrusted outsiders
-  C) To suggest that the herds were unusually small
-  D) To describe how Ostrom collected her evidence
+Q7. Why does the speaker mention that several communities failed? [Purpose]
+  A) To show that Ostrom was realistic about cooperation
+  B) To admit that Hardin was right about most communities
+  C) To show what happens when penalties are too lenient
+  D) To explain why Törbel needed a written regulation
   Answer: A
 
-Q8. What does the speaker imply about Hardin's conclusion? [Inference]
-  A) It was based on a false report about one village
-  B) It has been confirmed by most later research
-  C) It treats one possible result as if it were certain
-  D) It applies only to communities with written rules
+Q8. What does the speaker suggest about policies based on Hardin's argument? [Inference]
+  A) They tend to favor large herders over small ones.
+  B) They cost more to enforce than local rules do.
+  C) They can harm communities that were managing well.
+  D) They work only where neighbors trust one another.
   Answer: C
 

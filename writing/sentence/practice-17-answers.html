@@ -123,10 +123,10 @@ body[data-lang="en"] .jp{display:none}
 <div class="patterns-card">
   <h2>📐 <span class="jp">今回の語順パターン</span><span class="en">Word-order patterns in this set</span></h2>
   <div class="pattern-grid">
-    <div class="pattern"><h5>🔹 <span class="jp">名詞を後ろから説明する節（who / that / where）</span><span class="en">Clauses that describe a noun (who / that / where)</span></h5><p><span class="jp">Q1「the man who was sitting here」, Q3「the coat that you wore」, Q6「the one that Marta has been looking for」, Q8「the office where lost items are kept」, Q9「a scratch that had not been there」</span><span class="en">Q1 'the man who was sitting here', Q3 'the coat that you wore', Q6 'the one that Marta has been looking for', Q8 'the office where lost items are kept', Q9 'a scratch that had not been there'</span></p></div>
-    <div class="pattern"><h5>🔹 <span class="jp">過去完了（had ＋ 過去分詞）</span><span class="en">Past perfect (had + past participle)</span></h5><p><span class="jp">Q2「it had been sent to Chicago」, Q9「had not been there before」。話の中の過去より、さらに前のことを表す。</span><span class="en">Q2 'it had been sent to Chicago', Q9 'had not been there before'. It shows something earlier than another past event.</span></p></div>
-    <div class="pattern"><h5>🔹 <span class="jp">be able / 動詞 ＋ to do</span><span class="en">Be able / verb + to do</span></h5><p><span class="jp">Q4「able to return it」, Q7「remembers to fill the tank」, Q10「taught me to be more careful」</span><span class="en">Q4 'able to return it', Q7 'remembers to fill the tank', Q10 'taught me to be more careful'</span></p></div>
-    <div class="pattern"><h5>🔹 <span class="jp">条件・疑問を表す節（as long as / if）</span><span class="en">Clauses of condition and doubt (as long as / if)</span></h5><p><span class="jp">Q4「as long as you're able…」, Q5「to know if anyone has turned in…」。どちらも後ろは S ＋ V の順。</span><span class="en">Q4 'as long as you're able ...', Q5 'to know if anyone has turned in ...'. Both are followed by subject + verb.</span></p></div>
+    <div class="pattern"><h5>🔹 <span class="jp">whether / how much の後は「S ＋ V」の順</span><span class="en">Statement order after 'whether' and 'how much'</span></h5><p><span class="jp">Q3「whether it fell out of the coat」, Q5「whether the scarf I left there has been turned in」, Q10「how much it meant to me」。疑問文の語順にしない。</span><span class="en">Q3 'whether it fell out of the coat', Q5 'whether the scarf I left there has been turned in', Q10 'how much it meant to me'. Do not use question order.</span></p></div>
+    <div class="pattern"><h5>🔹 <span class="jp">名詞を後ろから説明する節（who / that / where）</span><span class="en">Clauses that describe a noun (who / that / where)</span></h5><p><span class="jp">Q1「the man who was sitting here」, Q6「the very one that Marta has been frantically searching for」, Q8「the office where unclaimed belongings are kept」, Q9「a scratch that he claimed not to have noticed」</span><span class="en">Q1 'the man who was sitting here', Q6 'the very one that Marta has been frantically searching for', Q8 'the office where unclaimed belongings are kept', Q9 'a scratch that he claimed not to have noticed'</span></p></div>
+    <div class="pattern"><h5>🔹 <span class="jp">完了形の受け身（have / had been ＋ 過去分詞）</span><span class="en">Perfect passives (have / had been + past participle)</span></h5><p><span class="jp">Q1「must have been left behind」, Q2「had been sent to Chicago」, Q5「has been turned in」。been の前の形で、時と気持ちが決まる。</span><span class="en">Q1 'must have been left behind', Q2 'had been sent to Chicago', Q5 'has been turned in'. The word before 'been' shows the time or the degree of certainty.</span></p></div>
+    <div class="pattern"><h5>🔹 <span class="jp">条件・結果・強調の型</span><span class="en">Patterns for condition, result, and emphasis</span></h5><p><span class="jp">Q4「provided that you're able」, Q7「so careless with it that」, Q10「Not until it was gone did I realize」。型の後半を先に予想すると、並べやすい。</span><span class="en">Q4 'provided that you're able', Q7 'so careless with it that', Q10 'Not until it was gone did I realize'. Predict the second half of the pattern as soon as you see the first.</span></p></div>
   </div>
 </div>
 
@@ -147,72 +147,72 @@ const answers=[
 {
 "id": 1,
 "prompt": "Is this water bottle yours?",
-"sentence": "No, it must belong to the man who was sitting here earlier.",
-"grammar": "must belong to 〜：「〜のものに違いない」。must は強い推量を表す。who was sitting here earlier が the man を後ろから説明する。",
-"grammar_en": "'must belong to' = 'I am almost sure it is his'. 'who was sitting here earlier' describes 'the man'."
+"sentence": "No, it must have been left behind by the man who was sitting here earlier.",
+"grammar": "must have been ＋ 過去分詞：「〜されたにちがいない」。過去のことへの強い推量と受け身の組み合わせ。leave behind は「置き忘れる」。who was sitting here earlier が the man を説明する。",
+"grammar_en": "'must have been + past participle' = 'I am almost sure it was ...'. 'leave behind' = 'forget to take'. The 'who' clause describes 'the man'."
 },
 {
 "id": 2,
 "prompt": "Did the airline ever find your suitcase?",
-"sentence": "They told me that it had been sent to Chicago by mistake.",
-"grammar": "tell ＋ 人 ＋ that ＋ S ＋ V：「人に〜だと伝える」。伝えた時点より前の出来事で、荷物は「送られた」側なので had been sent（過去完了の受け身）。",
-"grammar_en": "'tell + person + that + S + V'. The suitcase was sent before they spoke, so the past perfect passive 'had been sent' is used."
+"sentence": "They informed me that it had been sent to Chicago instead of Boston.",
+"grammar": "inform ＋ 人 ＋ that ＋ S ＋ V：「人に〜だと知らせる」。知らせる前に送られていたので、過去完了の受け身 had been sent。instead of 〜 は「〜ではなく」。",
+"grammar_en": "'inform + person + that + S + V'. The suitcase was sent before they gave the news, so 'had been sent' is used. 'instead of' = 'in place of'."
 },
 {
 "id": 3,
 "prompt": "My wallet isn't in my bag.",
-"sentence": "Have you checked the pockets of the coat that you wore yesterday?",
-"grammar": "the pockets of the coat で「コートのポケット」。that you wore yesterday が the coat を説明する。that は wore の目的語の働き。",
-"grammar_en": "'the pockets of the coat' + a relative clause. 'that' stands for 'the coat', the object of 'wore'."
+"sentence": "Have you checked whether it fell out of the coat that you wore yesterday?",
+"grammar": "check whether ＋ S ＋ V：「〜かどうかを確かめる」。whether の後は疑問文の語順にしない。fall out of 〜 は「〜から落ちる」。that you wore yesterday が the coat を説明する。",
+"grammar_en": "'check whether + S + V': use statement order after 'whether'. 'fall out of' = 'drop from inside'. 'that you wore yesterday' describes 'the coat'."
 },
 {
 "id": 4,
 "prompt": "Could I use your bike this afternoon?",
-"sentence": "You can borrow it as long as you're able to return it before dinner.",
-"grammar": "as long as ＋ S ＋ V：「〜するなら、〜という条件で」。be able to ＋ 動詞の原形で「〜できる」。",
-"grammar_en": "'as long as + S + V' = 'only if'. 'be able to + verb' = 'can'."
+"sentence": "You can borrow it provided that you're able to return it before dinner.",
+"grammar": "provided that ＋ S ＋ V：「〜という条件で」。if より条件をはっきり示す言い方。be able to ＋ 動詞の原形で「〜できる」。",
+"grammar_en": "'provided that + S + V' = 'only if'. It states a condition more clearly than 'if'. 'be able to + verb' = 'can'."
 },
 {
 "id": 5,
 "prompt": "Why are you calling the restaurant?",
-"sentence": "I'd like to know if anyone has turned in a blue scarf.",
-"grammar": "know if ＋ S ＋ V：「〜かどうかを知る」。if の後は疑問文の語順にしない。turn in は「（拾った物を）届ける」。",
-"grammar_en": "'know if + S + V' = 'know whether'. Use statement order after 'if'. 'turn in' = 'hand over something you found'."
+"sentence": "I'm calling to find out whether the scarf I left there has been turned in yet.",
+"grammar": "find out whether ＋ S ＋ V：「〜かどうかを確かめる」。主語は the scarf I left there（そこに忘れたスカーフ）という長いかたまりで、I の前に that が省略されている。動詞は has been turned in（届けられた）。",
+"grammar_en": "'find out whether + S + V'. The subject is the whole phrase 'the scarf I left there', with 'that' left out before 'I'. The verb is 'has been turned in' (handed over)."
 },
 {
 "id": 6,
 "prompt": "Whose notebook is this on the table?",
-"sentence": "It's the one that Marta has been looking for all week.",
-"grammar": "the one that ＋ S ＋ V：one は notebook の代わり。look for の目的語が前に出ているので、for が後ろに残る。",
-"grammar_en": "'one' stands for 'notebook'. It is the object of 'looking for', so 'for' stays after the verb."
+"sentence": "It's the very one that Marta has been frantically searching for since Monday.",
+"grammar": "the very one that 〜：「まさに〜しているそのもの」。very は one を強める。one は search for の目的語なので、for が後ろに残る。frantically は「必死に」。",
+"grammar_en": "'the very one that ...' = 'exactly the one that ...'. 'one' is the object of 'searching for', so 'for' stays after the verb. 'frantically' = 'in a worried hurry'."
 },
 {
 "id": 7,
 "prompt": "Why won't you lend Paul your car anymore?",
-"sentence": "He never remembers to fill the tank before returning it.",
-"grammar": "remember to ＋ 動詞の原形：「忘れずに〜する」。never がつくので「忘れずに〜することがない」＝いつも忘れる。before ＋ 〜ing は「〜する前に」。",
-"grammar_en": "'remember to + verb' = 'not forget to do'. With 'never', it means he always forgets. 'before + -ing' = 'before he returns it'."
+"sentence": "He was so careless with it that the repairs cost me a fortune.",
+"grammar": "so ＋ 形容詞 ＋ that ＋ S ＋ V：「とても〜なので…」。cost ＋ 人 ＋ 金額で「人に〜の費用がかかる」。cost は過去形も同じ形。",
+"grammar_en": "'so + adjective + that + S + V' shows a result. 'cost + person + amount' takes two objects; the past form is also 'cost'."
 },
 {
 "id": 8,
 "prompt": "I found a silver bracelet in the locker room.",
-"sentence": "Could you take it to the office where lost items are kept?",
-"grammar": "take it to 〜：「それを〜へ持って行く」。関係副詞 where 以下が the office を説明する。lost items are kept は受け身で「落とし物が保管されている」。",
-"grammar_en": "'take it to' + place. The 'where' clause describes 'the office', and 'are kept' is passive."
+"sentence": "Could you take it to the office where unclaimed belongings are kept?",
+"grammar": "take it to 〜：「それを〜へ持って行く」。関係副詞 where 以下が the office を説明する。where の後は「主語＋動詞」の順なので、unclaimed belongings are kept（持ち主が現れない物が保管されている）。",
+"grammar_en": "'take it to' + place. The 'where' clause describes 'the office' and keeps statement order: 'unclaimed belongings are kept'. 'Unclaimed' = 'not yet asked for by the owner'."
 },
 {
 "id": 9,
 "prompt": "How was your guitar when your brother gave it back?",
-"sentence": "He returned it with a scratch that had not been there before.",
-"grammar": "with a scratch で「傷がついた状態で」。that 以下は a scratch を説明する。返した時より前のことなので had not been（過去完了の否定）。",
-"grammar_en": "'with a scratch' describes the guitar's condition. The time before the return is expressed with the past perfect, 'had not been'."
+"sentence": "He returned it with a scratch that he claimed not to have noticed.",
+"grammar": "claim not to have ＋ 過去分詞：「〜しなかったと言い張る」。不定詞の否定は not を to の前に置く。a scratch は notice の目的語で、that の前に出ている。",
+"grammar_en": "'claim not to have + past participle' = 'say that you did not ...'. 'not' goes before 'to'. 'a scratch' is the object of 'noticed'."
 },
 {
 "id": 10,
 "prompt": "You lost your grandmother's ring? That must have been awful.",
-"sentence": "Losing it taught me to be more careful with small things.",
-"grammar": "teach ＋ 人 ＋ to ＋ 動詞の原形：「人に〜することを教える」。主語は動名詞の Losing it（それをなくしたこと）。careful with 〜 で「〜の扱いに気をつける」。",
-"grammar_en": "'teach + person + to + verb'. The subject is the -ing phrase 'Losing it'. 'careful with' = 'handling something with care'."
+"sentence": "Not until it was gone did I realize how much it meant to me.",
+"grammar": "Not until 〜 did I ＋ 動詞の原形：「〜して初めて…した」。Not until が文頭に来ると、後ろの主節が疑問文の語順になる。realize の後は how much ＋ S ＋ V。",
+"grammar_en": "'Not until ... did I + verb' = 'only after ... did I'. When 'Not until' comes first, the main clause takes question order. After 'realize', use 'how much + S + V'."
 }
 ];
 
@@ -230,7 +230,7 @@ if(stored){
 let html='';
 answers.forEach((a,i)=>{
   html+='<div class="q-card"><div class="q-header"><div class="q-num default">'+(i+1)+'</div><div class="q-prompt">"'+a.prompt+'"</div></div>'
-    +'<div class="q-body"><div class="q-sentence">→ '+a.sentence+'</div>'
+    +'<div class="q-body"><div class="q-sentence">→ '+a.sentence+'</div>'+(a.alt?'<div class="q-sentence"><span class="jp">別の正解：</span><span class="en">Also correct: </span>'+a.alt+'</div>':'')
     +'<div class="q-grammar">📝 <span class="jp">'+a.grammar+'</span><span class="en">'+a.grammar_en+'</span></div></div></div>';
 });
 document.getElementById('qList').innerHTML=html;

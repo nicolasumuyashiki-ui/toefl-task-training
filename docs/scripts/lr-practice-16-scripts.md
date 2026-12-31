@@ -14,84 +14,84 @@ You are training to be a counselor at a summer camp. Listen to the camp director
 ========================================
 Sentence 1 (audio_1.mp3)
 ========================================
-Words: 6
-Time Limit: 8s
-
-Script:
-Everyone gathers at the flagpole first.
-
-Chunks:
-  [Everyone gathers] [at the flagpole first.]
-
-========================================
-Sentence 2 (audio_2.mp3)
-========================================
 Words: 7
 Time Limit: 8s
 
 Script:
-Can you hand out the water bottles?
+Campers assemble beside the flagpole every morning.
 
 Chunks:
-  [Can you hand out] [the water bottles?]
+  [Campers assemble] [beside the flagpole] [every morning.]
+
+========================================
+Sentence 2 (audio_2.mp3)
+========================================
+Words: 9
+Time Limit: 8s
+
+Script:
+Could you distribute the water bottles in that crate?
+
+Chunks:
+  [Could you distribute] [the water bottles] [in that crate?]
 
 ========================================
 Sentence 3 (audio_3.mp3)
 ========================================
-Words: 10
+Words: 11
 Time Limit: 9s
 
 Script:
-Hang the wet towels on the rope between the trees.
+Drape the damp towels over the rope stretched between the trees.
 
 Chunks:
-  [Hang the wet towels] [on the rope] [between the trees.]
+  [Drape the damp towels] [over the rope] [stretched between the trees.]
 
 ========================================
 Sentence 4 (audio_4.mp3)
 ========================================
-Words: 11
+Words: 14
 Time Limit: 10s
 
 Script:
-There are clean blankets on the bench outside the first cabin.
+Anyone feeling chilly can borrow a blanket from the bench outside the nearest cabin.
 
 Chunks:
-  [There are clean blankets] [on the bench] [outside the first cabin.]
+  [Anyone feeling chilly] [can borrow a blanket] [from the bench] [outside the nearest cabin.]
 
 ========================================
 Sentence 5 (audio_5.mp3)
 ========================================
-Words: 13
+Words: 16
 Time Limit: 10s
 
 Script:
-Before lunch, all campers line up at the sink to wash their hands.
+Before lunch is served, all campers must line up at the sink and scrub their hands.
 
 Chunks:
-  [Before lunch,] [all campers line up at the sink] [to wash their hands.]
+  [Before lunch is served,] [all campers must line up at the sink] [and scrub their hands.]
 
 ========================================
 Sentence 6 (audio_6.mp3)
 ========================================
-Words: 16
+Words: 19
 Time Limit: 11s
 
 Script:
-If a child gets a scratch, open the red first aid kit and call the nurse.
+If somebody gets injured, open the red first aid kit immediately and send an older camper for the nurse.
 
 Chunks:
-  [If a child gets a scratch,] [open the red first aid kit] [and call the nurse.]
+  [If somebody gets injured,] [open the red first aid kit immediately] [and send an older camper] [for the nurse.]
 
 ========================================
 Sentence 7 (audio_7.mp3)
 ========================================
-Words: 20
+Words: 22
 Time Limit: 12s
 
 Script:
-When the sun goes down, we sit on the logs around the campfire, and each group sings its favorite song.
+Once the sun has disappeared, we gather on the logs surrounding the campfire, where each group performs a song it has written.
 
 Chunks:
-  [When the sun goes down,] [we sit on the logs] [around the campfire,] [and each group sings] [its favorite song.]
+  [Once the sun has disappeared,] [we gather on the logs] [surrounding the campfire,] [where each group performs a song] [it has written.]
 

@@ -18,20 +18,20 @@ Speaker: MAN — Bernard (American)
 
 [NARRATOR] Listen to an announcement in a classroom.
 
-[MAN] On Thursday, we'll have a visitor, though not in person. Dr. Amara Nwosu, an engineer who designs suspension bridges in Nigeria, will join us by video at ten sharp. She only has thirty minutes, so instead of giving a lecture, she'll simply answer your questions. Please read her article beforehand, and then post two questions on the course page by Wednesday noon. I'll choose the most intriguing ones. If yours is selected, you'll come up to the microphone and ask it yourself.
+[MAN] On Thursday, we'll be joined by a visitor, though not in person. Dr. Amara Nwosu, who designs suspension bridges in Nigeria, will appear by video at ten sharp. Because she's available for only thirty minutes, she'll skip the lecture and devote the entire session to your questions. Please read her article beforehand and submit two questions on the course page by noon on Wednesday. I'll select the most intriguing ones, and if yours is among them, you'll ask it yourself at the microphone. Anyone who'd rather not speak publicly should mention that when submitting, and I'll read the question aloud instead.
 
 Q1. What is the main purpose of the announcement? [Purpose]
-  A) To introduce a new instructor for the course
-  B) To explain why Thursday's class was canceled
-  C) To invite students to see a famous bridge
-  D) To help students prepare for an online visit
+  A) To tell students that Thursday's class will move online
+  B) To invite students to a lecture on designing bridges
+  C) To find volunteers who will interview an engineer
+  D) To get students ready to question a visiting expert
   Answer: D
 
-Q2. What will students do if their question is chosen? [Detail]
-  A) Write a short summary of the article
-  B) Send the question to the guest by email
-  C) Speak to the guest in front of the class
-  D) Give a brief talk about the topic
+Q2. What is indicated about students who do not want to use the microphone? [Detail]
+  A) A classmate will read their questions for them.
+  B) The guest will reply to them later in writing.
+  C) They should let the instructor know in advance.
+  D) They should send one question instead of two.
   Answer: C
 
 ========================================
@@ -43,19 +43,19 @@ Speaker: WOMAN — Niki (American)
 
 [NARRATOR] Listen to an announcement on a campus radio station.
 
-[WOMAN] Is your closet overflowing with clothes you never wear? Then don't miss the clothing swap in the gym lobby this Sunday, from eleven to three. Here's how it works. For every clean item you donate, you'll receive one ticket, or two tickets for a winter coat. Each ticket lets you take home any item you like. Bring your clothes to the gym by six on Saturday, because volunteers need the evening to sort everything by size. Nothing will be accepted on Sunday.
+[WOMAN] If your closet is overflowing with clothes you never wear, don't miss the clothing swap in the gymnasium lobby this Sunday, from eleven to three. For every item you donate, you'll receive one ticket, or two for a winter coat, and each ticket entitles you to one item of your choice. There's one complication: because volunteers need Saturday evening to organize everything by size, donations must arrive by six on Saturday, and nothing will be accepted on Sunday. Even if you have nothing to donate, come anyway. After two o'clock, whatever remains is available to everybody, no ticket required.
 
-Q3. What can a student who donates two shirts and one winter coat do? [Detail]
-  A) Take home two items from the swap
-  B) Take home four items from the swap
-  C) Take home three items from the swap
-  D) Take home any number of items
+Q3. A student donates two shirts and one winter coat on Friday. What can the student do at noon on Sunday? [Detail]
+  A) Take up to two items
+  B) Take up to four items
+  C) Take up to three items
+  D) Take up to six items
   Answer: B
 
-Q4. What is implied about people who bring clothes to the gym on Sunday? [Inference]
-  A) They will be too late to donate them.
-  B) They will receive fewer tickets than others.
-  C) They will be asked to sort them by size.
-  D) They will have to wash them at the gym.
+Q4. What is implied about a student who first arrives at 2:30 on Sunday with a bag of clothes? [Inference]
+  A) The student can take some items but cannot leave any.
+  B) The student can leave some items but cannot take any.
+  C) The student can trade the clothes for half as many tickets.
+  D) The student can trade the clothes only for the same size.
   Answer: A
 

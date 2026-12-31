@@ -14,62 +14,62 @@ You are training to work at a boat rental shop beside a lake. Listen to the mana
 ========================================
 Sentence 1 (audio_1.mp3)
 ========================================
-Words: 5
+Words: 6
 Time Limit: 8s
 
 Script:
-Choose whichever rowboat you prefer.
+Select whichever rowboat suits your group.
 
 Chunks:
-  [Choose whichever rowboat] [you prefer.]
+  [Select whichever rowboat] [suits your group.]
 
 ========================================
 Sentence 2 (audio_2.mp3)
 ========================================
-Words: 7
+Words: 10
 Time Limit: 8s
 
 Script:
-Life jackets hang on the wooden rack.
+Life jackets are arranged by size on the wooden rack.
 
 Chunks:
-  [Life jackets hang] [on the wooden rack.]
+  [Life jackets are arranged] [by size] [on the wooden rack.]
 
 ========================================
 Sentence 3 (audio_3.mp3)
 ========================================
-Words: 9
+Words: 10
 Time Limit: 9s
 
 Script:
-Could you take two paddles from the blue barrel?
+Could you fetch two lightweight paddles from the blue barrel?
 
 Chunks:
-  [Could you take] [two paddles] [from the blue barrel?]
+  [Could you fetch] [two lightweight paddles] [from the blue barrel?]
 
 ========================================
 Sentence 4 (audio_4.mp3)
-========================================
-Words: 10
-Time Limit: 10s
-
-Script:
-There are dry towels on the bench for wet passengers.
-
-Chunks:
-  [There are dry towels] [on the bench] [for wet passengers.]
-
-========================================
-Sentence 5 (audio_5.mp3)
 ========================================
 Words: 12
 Time Limit: 10s
 
 Script:
-When the yellow flag goes up, every boat has to come back.
+There are folded towels on the bench for passengers who get soaked.
 
 Chunks:
-  [When the yellow flag goes up,] [every boat] [has to come back.]
+  [There are folded towels] [on the bench] [for passengers who get soaked.]
+
+========================================
+Sentence 5 (audio_5.mp3)
+========================================
+Words: 14
+Time Limit: 10s
+
+Script:
+When the yellow flag is raised, every boat must return to the dock immediately.
+
+Chunks:
+  [When the yellow flag is raised,] [every boat must return] [to the dock immediately.]
 
 ========================================
 Sentence 6 (audio_6.mp3)
@@ -78,20 +78,20 @@ Words: 17
 Time Limit: 11s
 
 Script:
-If your dog is coming along, it needs to sit quietly in the middle of the boat.
+If your dog is accompanying you, keep it calm and seated in the middle of the boat.
 
 Chunks:
-  [If your dog is coming along,] [it needs to sit quietly] [in the middle of the boat.]
+  [If your dog is accompanying you,] [keep it calm and seated] [in the middle of the boat.]
 
 ========================================
 Sentence 7 (audio_7.mp3)
 ========================================
-Words: 19
+Words: 21
 Time Limit: 12s
 
 Script:
-Stay on this side of the small island, because the water behind it gets rough when the wind rises.
+Avoid paddling behind the small island, because the current there becomes surprisingly strong whenever the wind picks up in the afternoon.
 
 Chunks:
-  [Stay on this side] [of the small island,] [because the water behind it] [gets rough] [when the wind rises.]
+  [Avoid paddling] [behind the small island,] [because the current there] [becomes surprisingly strong] [whenever the wind picks up] [in the afternoon.]
 

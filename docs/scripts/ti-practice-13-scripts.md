@@ -15,22 +15,22 @@ You have agreed to take part in a research study about music in everyday life. Y
 ========================================
 Question 1 (audio_1.mp3)
 ========================================
-Hi, I'm glad you could join me. We'll start with something easy.
+Hi, I'm glad you could join me. We'll begin with your own habits.
 [2-SECOND PAUSE]
-When do you usually listen to music, and what kind do you usually choose?
+When are you most likely to listen to music, and how does your choice change depending on what you're doing?
 
 ========================================
 Question 2 (audio_2.mp3)
 ========================================
-Great, that's a helpful start. Let's go back in time a little. Can you tell me about a song or a piece of music that brings back a strong memory? What does it remind you of?
+That's a helpful start. Now, think of a song or a piece of music that you associate with a particular person or period of your life. What memories does it bring back, and why do you suppose they've lasted?
 
 ========================================
 Question 3 (audio_3.mp3)
 ========================================
-Music and memory really do go together. Now let's turn to schools. Many parents want every child to learn a musical instrument in class. Others feel that this time would be better spent on subjects like math or science. Where do you stand, and why?
+Let's turn to education. When school budgets are tight, music classes are often eliminated so that more resources can go to subjects such as mathematics and science. Do you consider that a reasonable compromise, or does it cost students something essential? Please explain.
 
 ========================================
 Question 4 (audio_4.mp3)
 ========================================
-Okay, I've made a note of that. Here's my final question. Shops, cafés, and even elevators now play music all day long. Supporters say it makes these places more pleasant, but critics say people need quiet and should not be forced to listen. Whose side are you on, and what makes you think so?
+Here's my final question. Shops, cafés, and even elevators now play music continuously. Businesses claim that it creates a welcoming atmosphere, yet some people regard it as an intrusion they never agreed to. How should a shared space balance those competing preferences, and what principle would guide your decision?
 

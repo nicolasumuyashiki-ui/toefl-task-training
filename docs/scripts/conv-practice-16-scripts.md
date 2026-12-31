@@ -14,36 +14,36 @@ MAN: Brodie (American) — STUDENT
 
 [NARRATOR] Listen to a conversation in a music department office.
 
-[MAN] Can I book a practice room here? I'm not a music major, by the way.
+[MAN] Is this where I'd reserve a practice room? I'm not a music major, by the way.
 
-[WOMAN] That's fine. You just can't book the ones with the grand pianos. Those are for majors only.
+[WOMAN] That's not a problem, unless you're hoping for a room with a grand piano. Those are strictly for majors.
 
-[MAN] No problem. I play the cello. Well, I used to. Mine's at my parents' house, three hundred miles away.
+[MAN] Actually, I'm a cellist. Or I was, before I left my instrument at my parents' house, three hundred miles away.
 
-[WOMAN] We do lend instruments, you know. There's a cello in the back that nobody's touched since spring.
+[WOMAN] You know, we do lend instruments. There's a cello in storage that nobody's touched since spring, and it wouldn't cost you anything.
 
-[MAN] Seriously? How much would that cost me?
+[MAN] Seriously? I was about to ask my parents to ship mine!
 
-[WOMAN] Nothing. But someone on the teaching staff has to sign this form for you. It doesn't have to be a musician.
+[WOMAN] Hold off on that. There's one catch. A faculty member has to sign for it, and whoever signs is responsible for any damage.
 
-[MAN] Oh, I'll ask my chemistry professor. She plays in a jazz band, so she'll love this.
+[MAN] Hmm. My adviser gets nervous lending me a pencil. My chemistry professor plays in a jazz band, though, so she might sympathize.
 
-[WOMAN] Perfect. It probably needs new strings, so give me until Tuesday to get it ready.
+[WOMAN] Any department's fine. Just return the form by Thursday, because the strings need replacing before I can hand it over.
 
-[MAN] Tuesday's great. That gives me time to remember which end to hold!
+[MAN] Thursday it is. That leaves me the weekend to remember which end to hold!
 
-Q1. What does the man have to do before he can borrow the instrument? [Detail]
-  A) Pay a small fee at the office.
-  B) Show that he is studying music.
-  C) Get a signature from one of his teachers.
-  D) Buy new strings for the cello.
+Q1. Why does the man think of asking his chemistry professor instead of his adviser? [Inference]
+  A) The form requires the signature of a science teacher.
+  B) His adviser has already refused to sign the form.
+  C) She may be less worried about possible damage.
+  D) She is able to check the condition of the cello.
   Answer: C
 
-Q2. What can be inferred about the man? [Inference]
-  A) He is thinking of changing his major.
-  B) He prefers the piano to the cello.
-  C) He takes music lessons from his professor.
-  D) He has not played for quite a while.
+Q2. What does the man imply at the end of the conversation? [Inference]
+  A) He hopes to receive the cello before Thursday.
+  B) He is nervous about damaging the borrowed cello.
+  C) He will be able to practice only on weekends.
+  D) He expects his playing to be rather rusty.
   Answer: D
 
 ========================================
@@ -56,35 +56,37 @@ MAN: Elias (American) — PROFESSOR
 
 [NARRATOR] Listen to a conversation between a student and a biology professor.
 
-[WOMAN] Professor Sorensen? My group's watching the heron nests on Saturday, and I want to be sure we've got everything.
+[WOMAN] Professor Sorensen, could I run something by you? My group's observing the heron nests on Saturday.
 
-[MAN] Good idea. What have you packed so far?
+[MAN] By all means. What equipment are you taking?
 
-[WOMAN] Binoculars, notebooks, snacks, and my roommate's drone. We could get some great shots from above.
+[WOMAN] Binoculars, notebooks, and my roommate's drone. We thought some aerial footage would liven up our presentation.
 
-[MAN] Ah. I'm afraid the drone has to stay home. If something buzzes over them, herons may fly off, and then the eggs get cold.
+[MAN] I can certainly see the appeal. The trouble is, herons may abandon their nests when something's buzzing overhead, and eggs cool down remarkably quickly.
 
-[WOMAN] Oh, I hadn't even thought of that. How close can we go on foot?
+[WOMAN] Oh. Then I guess the presentation will have to survive without it. Could we at least creep up to the edge of the pond?
 
-[MAN] Stay behind the rope by the pond. And get there before six. By eight, the joggers show up, and you won't see much.
+[MAN] There's a rope well before that, but with decent binoculars, you won't feel you're missing anything. When were you planning to arrive?
 
-[WOMAN] Six in the morning? Wow, my group's going to love me.
+[WOMAN] Around nine? Nobody in my group's exactly an early bird.
 
-[MAN] Bring coffee, and they'll forgive you. Oh, and if it's windy, don't bother going. We'll pick another day.
+[MAN] The herons are. By eight, the joggers have appeared, and the most interesting activity's over.
 
-[WOMAN] Got it. I'll check the weather on Friday night.
+[WOMAN] So, six o'clock. My group's going to adore me.
 
-Q3. Why does the professor tell the student not to bring the drone? [Detail]
-  A) It takes pictures of poor quality.
-  B) It might scare the birds off their nests.
-  C) It belongs to someone outside the class.
-  D) It is hard to control in windy weather.
+[MAN] Bring coffee, and all will be forgiven. If the forecast's windy, though, postpone it until the following weekend.
+
+Q3. What concern does the professor raise about the drone? [Detail]
+  A) The wind could blow it into one of the nests.
+  B) It could prevent some of the eggs from hatching.
+  C) It could fly into the adult birds by accident.
+  D) The noise could annoy people around the pond.
   Answer: B
 
-Q4. What does the student imply when she says, "my group's going to love me"? [Inference]
-  A) Her classmates will not enjoy getting up early.
-  B) Her classmates will like her photographs.
-  C) Her classmates have asked her to be the leader.
-  D) Her classmates would rather go another day.
+Q4. How does the student expect her classmates to react to the new plan? [Inference]
+  A) They will be unhappy about the early start.
+  B) They will be grateful for the professor's advice.
+  C) They will be disappointed about losing the drone.
+  D) They will be relieved to avoid the joggers.
   Answer: A
 

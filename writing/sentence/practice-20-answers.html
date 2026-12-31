@@ -123,10 +123,10 @@ body[data-lang="en"] .jp{display:none}
 <div class="patterns-card">
   <h2>📐 <span class="jp">今回の語順パターン</span><span class="en">Word-order patterns in this set</span></h2>
   <div class="pattern-grid">
-    <div class="pattern"><h5>🔹 <span class="jp">間接疑問（疑問詞 ＋ S ＋ V）</span><span class="en">Indirect questions (question word + S + V)</span></h5><p><span class="jp">Q2「where it ended up」, Q7「how long it will stay closed」。疑問文の語順にしない。</span><span class="en">Q2 'where it ended up', Q7 'how long it will stay closed'. Do not use question word order.</span></p></div>
-    <div class="pattern"><h5>🔹 <span class="jp">過去完了（had ＋ 過去分詞）</span><span class="en">Past perfect (had + past participle)</span></h5><p><span class="jp">Q1「had already left」, Q4「had been changed」, Q6「had seen online」, Q10「if the first flight had left on time」</span><span class="en">Q1 'had already left', Q4 'had been changed', Q6 'had seen online', Q10 'if the first flight had left on time'</span></p></div>
-    <div class="pattern"><h5>🔹 <span class="jp">offer to ＋ 動詞の原形</span><span class="en">offer to + verb</span></h5><p><span class="jp">Q5「offer to find you a room」, Q8「offered to refund half of what we had paid」</span><span class="en">Q5 'offer to find you a room', Q8 'offered to refund half of what we had paid'</span></p></div>
-    <div class="pattern"><h5>🔹 <span class="jp">動詞 ＋ 人 ＋ 物・こと</span><span class="en">Verb + person + thing</span></h5><p><span class="jp">Q2「tell me where …」, Q4「told us that …」, Q5「find you a room」, Q9「give us a ride」</span><span class="en">Q2 'tell me where ...', Q4 'told us that ...', Q5 'find you a room', Q9 'give us a ride'</span></p></div>
+    <div class="pattern"><h5>🔹 <span class="jp">後ろから名詞を説明する形（関係代名詞・過去分詞）</span><span class="en">Describing a noun from behind (relative clause / participle)</span></h5><p><span class="jp">Q2「a suitcase labeled with my address」, Q3「an alternative route that would …」, Q6「the photographs that had persuaded us」, Q8「the tickets we had booked」</span><span class="en">Q2 'a suitcase labeled with my address', Q3 'an alternative route that would ...', Q6 'the photographs that had persuaded us', Q8 'the tickets we had booked'</span></p></div>
+    <div class="pattern"><h5>🔹 <span class="jp">間接疑問（疑問詞 ＋ S ＋ V）</span><span class="en">Indirect questions (question word + S + V)</span></h5><p><span class="jp">Q2「how a suitcase … ended up」, Q7「how long the restoration is expected to take」。疑問文の語順にしない。</span><span class="en">Q2 'how a suitcase ... ended up', Q7 'how long the restoration is expected to take'. Do not use question word order.</span></p></div>
+    <div class="pattern"><h5>🔹 <span class="jp">過去完了・受け身（had ＋ 過去分詞 / had been ＋ 過去分詞）</span><span class="en">Past perfect, active and passive</span></h5><p><span class="jp">Q4「had been reassigned」, Q6「had persuaded」, Q8「had booked」, Q10「had not been delayed」</span><span class="en">Q4 'had been reassigned', Q6 'had persuaded', Q8 'had booked', Q10 'had not been delayed'</span></p></div>
+    <div class="pattern"><h5>🔹 <span class="jp">程度・時を表す決まった形</span><span class="en">Fixed patterns for degree and time</span></h5><p><span class="jp">Q1「not until Sunday that …」, Q5「so full that nobody could …」, Q9「generous enough to drive us」</span><span class="en">Q1 'not until Sunday that ...', Q5 'so full that nobody could ...', Q9 'generous enough to drive us'</span></p></div>
   </div>
 </div>
 
@@ -147,72 +147,73 @@ const answers=[
 {
 "id": 1,
 "prompt": "Did you make it to the island on Friday?",
-"sentence": "Unfortunately, the last ferry had already left by the time we got to the dock.",
-"grammar": "過去完了 had already left：「着いた」という過去より前に「もう出ていた」ことを表す。by the time ＋ S ＋ V は「〜したときにはもう」。",
-"grammar_en": "Past perfect 'had already left' shows that the ferry departed before 'we got' there. 'by the time + S + V' = 'before the moment when'."
+"sentence": "No, it was not until Sunday that the ferries resumed normal service.",
+"grammar": "It is not until A that S V：「A になって初めて〜する」。that の後ろは普通の語順（the ferries resumed）で、倒置はしない。「金曜には行けなかった。日曜まで船が動かなかった」という答え。",
+"grammar_en": "'It was not until A that S + V' = 'it happened only at A'. After 'that', use normal word order: 'the ferries resumed'. The speaker could not go on Friday because the boats started again on Sunday."
 },
 {
 "id": 2,
 "prompt": "Have they found your suitcase?",
-"sentence": "The airline still cannot tell me where it ended up.",
-"grammar": "tell ＋ 人 ＋ where S V：「人に〜がどこか教える」。間接疑問なので where it ended up の語順になり、did it は使わない。end up は「最終的に〜に行き着く」。",
-"grammar_en": "'tell + person + where S V'. In an indirect question the order is 'where it ended up', not 'where did it end up'. 'end up' = 'finally be in a place'."
+"sentence": "The airline still cannot explain how a suitcase labeled with my address ended up overseas.",
+"grammar": "explain ＋ how S V（間接疑問）。how の中の主語は a suitcase labeled with my address という長いかたまりで、過去分詞 labeled が後ろから suitcase を説明する。動詞は ended up（最終的に〜に行き着いた）。",
+"grammar_en": "'explain how S + V'. The subject inside the 'how' clause is long: 'a suitcase labeled with my address'. The participle 'labeled' describes 'suitcase', and the verb is 'ended up'."
 },
 {
 "id": 3,
 "prompt": "Our train has been canceled because of the storm.",
-"sentence": "Is there another one that would get us home tonight?",
-"grammar": "Is there ＋ 名詞 ＋ that 節の疑問文。that would 〜 は another one（別の列車）を説明する。get us home は「私たちを家に着かせる」で、home の前に to は付けない。",
-"grammar_en": "'Is there + noun + that ...?' The 'that' clause describes 'another one'. 'get us home' = 'take us home', with no 'to' before 'home'."
+"sentence": "Is there an alternative route that would still get us home tonight?",
+"grammar": "Is there ＋ 名詞 ＋ that 節の疑問文。関係代名詞 that が an alternative route を説明し、that の後ろは would still get と助動詞・副詞・動詞の順。get us home は「私たちを家に着かせる」。home の前に to は付けない。",
+"grammar_en": "'Is there + noun + that ...?' The relative 'that' describes 'an alternative route'. The order is 'would still get'. 'get us home' = 'take us home', with no 'to' before 'home'."
 },
 {
 "id": 4,
 "prompt": "Why were you waiting at the wrong end of the airport?",
-"sentence": "Nobody told us that our gate had been changed.",
-"grammar": "Nobody が主語の否定文。told us that ＋ S ＋ V で「〜だと私たちに教えた」。had been changed は過去完了の受け身。Nobody だけで否定になるので、didn't は使わない。",
-"grammar_en": "A negative with 'Nobody' as the subject, so no 'didn't' is needed. 'told us that + S + V', with the past perfect passive 'had been changed'."
+"sentence": "Nobody bothered to inform us that our departure gate had been reassigned.",
+"grammar": "Nobody が主語の否定文。bother to do は「わざわざ〜する」、inform ＋ 人 ＋ that S V は「人に〜と知らせる」。had been reassigned は過去完了の受け身。Nobody だけで否定になるので、didn't は使わない。",
+"grammar_en": "A negative with 'Nobody', so no 'didn't'. 'bother to do' = 'take the trouble to do'; 'inform + person + that S + V'. 'had been reassigned' is a past perfect passive."
 },
 {
 "id": 5,
 "prompt": "I spent the whole night on a bench in the terminal.",
-"sentence": "Didn't the airline offer to find you a room at a nearby hotel?",
-"grammar": "Didn't 〜? は「〜しなかったの？」と驚きを込めた否定疑問文。offer to ＋ 動詞の原形は「〜すると申し出る」。find ＋ 人 ＋ 物は「人に物を見つけてあげる」。",
-"grammar_en": "A negative question that shows surprise. 'offer to + verb' = 'say you are willing to'. 'find + person + thing' = 'find something for someone'."
+"sentence": "Were the nearby hotels so full that nobody could find you a room?",
+"alt": "Were the hotels nearby so full that nobody could find you a room?",
+"grammar": "so ＋ 形容詞 ＋ that S V：「とても〜なので…」。疑問文なので Were が主語 the nearby hotels の前に出る。find ＋ 人 ＋ 物は「人に物を見つけてあげる」。nearby は名詞の後ろにも置けるので、the hotels nearby の順も正解。",
+"grammar_en": "'so + adjective + that S + V'. It is a question, so 'Were' comes before the subject 'the nearby hotels'. 'find + person + thing' = 'find something for someone'. 'Nearby' can also follow the noun, so 'the hotels nearby' is correct, too."
 },
 {
 "id": 6,
 "prompt": "How was the beach house you rented?",
-"sentence": "It looked nothing like the photos we had seen online.",
-"grammar": "look nothing like 〜 は「〜とはまったく違って見える」。the photos の後ろに関係代名詞が省略されていて、we had seen online が photos を説明する。",
-"grammar_en": "'look nothing like ~' = 'look completely different from'. 'we had seen online' describes 'the photos'; the word 'that' has been left out."
+"sentence": "It looked nothing like the photographs that had persuaded us to book it.",
+"grammar": "look nothing like 〜 は「〜とはまったく違って見える」。that had persuaded us … が the photographs を説明する関係代名詞の節。persuade ＋ 人 ＋ to do は「人を説得して〜させる」。",
+"grammar_en": "'look nothing like ~' = 'look completely different from'. The relative clause 'that had persuaded us ...' describes 'the photographs'. 'persuade + person + to do' = 'make someone decide to do'."
 },
 {
 "id": 7,
 "prompt": "The sign says the castle is under repair.",
-"sentence": "Do you know how long it will stay closed?",
-"grammar": "Do you know ＋ 間接疑問。how long の後ろは it will stay の語順で、will it にはしない。stay ＋ 形容詞は「〜のままでいる」。",
-"grammar_en": "'Do you know' + an indirect question. After 'how long', the order is 'it will stay', not 'will it stay'. 'stay + adjective' = 'remain'."
+"sentence": "Do you happen to know how long the restoration is expected to take?",
+"grammar": "happen to know は「もしかして知っている」という、やわらかいたずね方。know の後ろは間接疑問なので、how long the restoration is の語順。be expected to do（〜すると見込まれている）の受け身も入っている。",
+"grammar_en": "'happen to know' makes the question softer. After 'know', use the order of an indirect question: 'how long the restoration is ...'. 'be expected to do' is a passive + infinitive."
 },
 {
 "id": 8,
 "prompt": "Did the guide apologize for taking you to the wrong village?",
-"sentence": "Yes, and she offered to refund half of what we had paid.",
-"grammar": "offer to ＋ 動詞の原形：「〜すると申し出る」。half of の後ろに、what we had paid（私たちが払った額）という名詞のかたまりが来る。",
-"grammar_en": "'offer to + verb' = 'say you will do something'. The noun clause 'what we had paid' (the amount we paid) follows 'half of'."
+"sentence": "Yes, and she even offered to reimburse us for the tickets we had booked.",
+"grammar": "offer to ＋ 動詞の原形：「〜すると申し出る」。even は「さらに〜までした」と強める。reimburse ＋ 人 ＋ for 物は「人に物の代金を払い戻す」。最後の we had booked は the tickets を説明する（関係代名詞は省略）。",
+"grammar_en": "'offer to + verb' = 'say you will do something', and 'even' adds emphasis. 'reimburse + person + for + thing' = 'pay back the cost'. 'we had booked' describes 'the tickets'; 'that' has been left out."
 },
 {
 "id": 9,
 "prompt": "The bus broke down? So how did you reach the coast?",
-"sentence": "A farmer was kind enough to give us a ride.",
-"grammar": "形容詞 ＋ enough ＋ to do：「〜してくれるほど親切だ」。enough は kind の後ろに置く。give ＋ 人 ＋ a ride は「人を車に乗せる」。",
-"grammar_en": "'adjective + enough + to do': 'enough' comes after 'kind'. 'give + person + a ride' = 'take someone in a car'."
+"sentence": "A farmer was generous enough to drive us the remaining distance.",
+"grammar": "形容詞 ＋ enough ＋ to do：「〜してくれるほど親切だ」。enough は generous の後ろに置く。drive ＋ 人 ＋ 距離で「人を車で〜の距離だけ送る」。the remaining distance は「残りの道のり」。",
+"grammar_en": "'adjective + enough + to do': 'enough' comes after 'generous'. 'drive + person + distance' = 'take someone that far by car'. 'the remaining distance' = 'the rest of the way'."
 },
 {
 "id": 10,
 "prompt": "So you missed your connection in Denver?",
-"sentence": "We would have made it if the first flight had left on time.",
-"grammar": "仮定法過去完了：would have ＋ 過去分詞, if S had ＋ 過去分詞。「（実際は遅れたが）時間どおりに出ていたら、間に合っていたのに」。make it は「間に合う」。",
-"grammar_en": "Third conditional: 'would have + past participle ... if S had + past participle'. The flight actually left late. 'make it' = 'arrive in time'."
+"sentence": "We would have caught it if the first flight had not been delayed.",
+"grammar": "仮定法過去完了：would have ＋ 過去分詞, if S had ＋ 過去分詞。if の中は受け身の had not been delayed。「（実際は遅れたが）最初の便が遅れなかったら、間に合っていたのに」。",
+"grammar_en": "Third conditional: 'would have + past participle ... if S had + past participle'. The 'if' clause is a negative passive: 'had not been delayed'. The first flight actually was late."
 }
 ];
 
@@ -230,7 +231,7 @@ if(stored){
 let html='';
 answers.forEach((a,i)=>{
   html+='<div class="q-card"><div class="q-header"><div class="q-num default">'+(i+1)+'</div><div class="q-prompt">"'+a.prompt+'"</div></div>'
-    +'<div class="q-body"><div class="q-sentence">→ '+a.sentence+'</div>'
+    +'<div class="q-body"><div class="q-sentence">→ '+a.sentence+'</div>'+(a.alt?'<div class="q-sentence"><span class="jp">別の正解：</span><span class="en">Also correct: </span>'+a.alt+'</div>':'')
     +'<div class="q-grammar">📝 <span class="jp">'+a.grammar+'</span><span class="en">'+a.grammar_en+'</span></div></div></div>';
 });
 document.getElementById('qList').innerHTML=html;

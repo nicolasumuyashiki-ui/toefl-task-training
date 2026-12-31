@@ -18,20 +18,20 @@ Speaker: WOMAN — Paula (British)
 
 [NARRATOR] Listen to an announcement on a campus radio station.
 
-[WOMAN] Runners will take over our streets this Sunday, so here's what the city marathon means for anyone coming to campus. College Avenue and the main entrance will be closed to cars from six in the morning until two in the afternoon. Drivers can still get in through the north gate on Canal Road, but expect delays. The gym and the pool will keep their normal hours. And if you'd rather cheer than drive, volunteers will be handing out free bells along College Avenue.
+[WOMAN] If you're planning to drive to campus this Sunday, the city marathon may complicate your morning. College Avenue and the main entrance will be closed to vehicles from six a.m. until two p.m. Ordinarily, we would direct you to the north gate on Canal Road, but runners will be crossing there until approximately nine, so before then, the only way in is on foot. After nine, that gate will be accessible, although considerable delays are inevitable. The gym and the pool will operate as usual. And if you'd rather cheer than drive, volunteers will be distributing free bells along College Avenue.
 
-Q1. What is the announcement mainly about? [Purpose]
-  A) How students can sign up for a race
-  B) Why a campus gate is being repaired
-  C) When the gym will change its opening hours
-  D) How an event will affect travel to campus
+Q1. What is the main purpose of the announcement? [Purpose]
+  A) To persuade drivers to leave their cars at home on Sunday
+  B) To recruit volunteers who can guide drivers during a race
+  C) To announce which campus facilities will close during a race
+  D) To explain when and how drivers can reach the campus
   Answer: D
 
-Q2. What should someone do to drive to the pool at ten o'clock on Sunday? [Inference]
-  A) Wait until the main entrance opens
-  B) Enter the campus from Canal Road
-  C) Park for free along College Avenue
-  D) Ask a volunteer to open the gate
+Q2. What is the best advice for someone who wants to drive to the pool at ten o'clock on Sunday? [Inference]
+  A) Park outside the campus and walk the rest of the way
+  B) Use Canal Road and leave home earlier than usual
+  C) Use the main entrance once the runners have passed
+  D) Take College Avenue and follow the directions of volunteers
   Answer: B
 
 ========================================
@@ -43,19 +43,19 @@ Speaker: MAN — Chad (American)
 
 [NARRATOR] Listen to an announcement in a lecture hall.
 
-[MAN] One quick thing about your research projects, which are due Friday at midnight. On the previous assignment, several people uploaded four or five separate documents, and I couldn't tell which version was final. So this time, please combine everything, including your charts and your list of sources, into a single file. The website will accept only one upload per student. Never merged documents before? Don't panic. Farah, our teaching assistant, will demonstrate it at the front of the room right after class. It takes about two minutes.
+[MAN] A quick reminder about your research projects, which are due Friday at midnight. On the previous assignment, several people uploaded four or five separate documents, leaving me to guess which version was final. This time, please combine everything, including charts and sources, into a single file, because the website will accept only one upload per student, and it cannot be replaced afterward. The one exception is video: rather than inserting a recording, provide a link to it. If merging documents is unfamiliar territory, Farah, our teaching assistant, will demonstrate the procedure immediately after class. It takes about two minutes.
 
-Q3. What was the problem with the previous assignment? [Detail]
-  A) Many students handed in their work after the deadline.
-  B) Some of the documents could not be opened.
-  C) It was unclear which document was complete.
-  D) Several reports did not list their sources.
+Q3. Why has the instructor changed the rules for handing in work? [Detail]
+  A) Some students kept changing their work after the deadline.
+  B) Some recordings were too large for the website to open.
+  C) It was unclear which of a student's files should be graded.
+  D) Charts and sources were often missing from the reports.
   Answer: C
 
-Q4. Which students will most likely stay after class? [Inference]
-  A) Those who do not know how to join files
-  B) Those who have not finished their charts
-  C) Those who uploaded their projects early
-  D) Those who want to become teaching assistants
+Q4. What can be inferred about a student who uploads a file on Friday morning and then notices that a chart is missing? [Inference]
+  A) The website will not let the student correct the mistake.
+  B) The student can still replace the file until midnight.
+  C) The student can have the chart added by Farah after class.
+  D) The student may send a link to the chart instead.
   Answer: A
 

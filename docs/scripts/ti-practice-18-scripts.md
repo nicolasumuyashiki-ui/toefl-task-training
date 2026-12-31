@@ -15,22 +15,22 @@ You have agreed to take part in a research study about public transportation and
 ========================================
 Question 1 (audio_1.mp3)
 ========================================
-Good to meet you, and I appreciate your help with this project. My first question is about getting from place to place.
+Good to meet you, and I appreciate your help with this project. My first question concerns your daily travel.
 [2-SECOND PAUSE]
-How do you usually travel around the area where you live, and what do you like or dislike about it?
+How do you usually get around the area where you live, and which aspect of that journey would you most like to improve?
 
 ========================================
 Question 2 (audio_2.mp3)
 ========================================
-Good, that gives me a clear picture. Now, please tell me about a bus or train ride that you still remember. What happened, and why has it stayed with you?
+That gives me a clear picture. Now, could you describe a particular bus or train journey that turned out very differently from what you had expected? What happened, and did it change the way you travel?
 
 ========================================
 Question 3 (audio_3.mp3)
 ========================================
-Thanks for describing that. Let's move on to a wider issue. A few cities have made their buses and trains free for everyone. Supporters argue that this gets more people out of their cars, while critics would rather see the money spent on faster and more frequent service. Whose argument do you find stronger, and why?
+Thanks for describing that. Several cities have eliminated bus and train fares, hoping to discourage driving. Critics contend that passengers care more about frequent, reliable service than about price. If a city could afford only one of these improvements, which should it choose, and why?
 
 ========================================
 Question 4 (audio_4.mp3)
 ========================================
-You've given me something to think about. Here's my last question. Imagine that your city wants to close its main shopping street to private cars. Some residents are excited about having more space to walk, but others worry that stores will lose customers. What would you advise the city to do, and why?
+I can see your reasoning. Finally, suppose a city is considering banning private cars from its main shopping street. Pedestrians would gain space, but certain businesses and residents with limited mobility might suffer. What would you advise the city to do, and what compromise, if any, would you accept?
 

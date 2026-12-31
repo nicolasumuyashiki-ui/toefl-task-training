@@ -14,38 +14,38 @@ MAN: Chad (American) — STAFF
 
 [NARRATOR] Listen to a conversation between a student and a staff member at a gym.
 
-[WOMAN] Hey, how does the climbing wall work? Can anyone use it?
+[WOMAN] Hey, is this where I register to use the climbing wall? My friends are already halfway up it.
 
-[MAN] Pretty much. Have you climbed here before?
+[MAN] It is. Have you ever climbed with ropes, or is this your first time?
 
-[WOMAN] Nope. To be honest, the highest thing I've ever climbed is a kitchen ladder.
+[WOMAN] Well, I go hiking in the mountains most weekends, so I figured I could skip the introductory class.
 
-[MAN] Ha! Then you'll need our intro class. It's an hour long, and we go over the ropes and all the safety equipment.
+[MAN] Hiking doesn't teach you how to handle a rope, unfortunately, and your friends would be depending on you for their safety.
 
-[WOMAN] Oh, I was hoping to jump right in tonight, because my friends are already up there.
+[WOMAN] Fair enough. When's the next one? Please don't say tomorrow.
 
-[MAN] Well, you're in luck. There's a class at six, and somebody just canceled, so you could catch up with your friends by seven.
+[MAN] Tonight at six, but it's been full since Monday. Then again, somebody just called to say she's stuck at work, so...
 
-[WOMAN] That works. Do I have to buy special shoes?
+[WOMAN] Seriously? I'll take it! Do I need to purchase any special equipment?
 
-[MAN] No, we lend those out for free, but I'd trade the jeans for something stretchy. You'll thank me later.
+[MAN] No, we lend out shoes for nothing, although those jeans could be a problem.
 
-[WOMAN] I've got gym shorts in my bag. Where can I change?
+[WOMAN] I've got gym shorts in my backpack, so I'll run and change right now.
 
-[MAN] Down the hall, past the lockers. Just fill this out first, and I'll save your spot.
+[MAN] I'd hold off on that. There's a safety form to read and sign, and I can't reserve the space without it.
 
-Q1. Why can't the woman start climbing right away? [Detail]
-  A) She has not taken the required class.
-  B) All of the rental shoes are being used.
-  C) The climbing wall is closed until seven.
-  D) Her friends have not arrived at the gym.
+Q1. Why is the woman able to join the class tonight? [Inference]
+  A) Someone who had registered is unable to come.
+  B) Her outdoor experience is accepted in its place.
+  C) Her friends signed her up for it on Monday.
+  D) The staff member agrees to add an extra place.
   Answer: A
 
-Q2. What will the woman most likely do first? [Inference]
-  A) Go home to get different clothes.
-  B) Look for her friends near the lockers.
-  C) Try on several pairs of climbing shoes.
-  D) Complete some paperwork for the man.
+Q2. What will the woman most likely do next? [Inference]
+  A) Get her shorts and change her clothes.
+  B) Try on some of the climbing shoes.
+  C) Explain the situation to her friends.
+  D) Look over a document and sign it.
   Answer: D
 
 ========================================
@@ -58,37 +58,37 @@ MAN: Vincent (Australian) — PROFESSOR
 
 [NARRATOR] Listen to a conversation between a student and a professor.
 
-[WOMAN] Professor Whitlock, could you take a quick look at my slides? My presentation's on Thursday, and I've already got butterflies.
+[WOMAN] Professor Whitlock, could I get your opinion on my slides? My presentation's on Thursday, and I've already got butterflies.
 
-[MAN] Let's see. It's a great topic, but this slide has, what, twelve lines of text?
+[MAN] Let's have a look. It's a fascinating topic, but this one has, what, twelve lines of text?
 
-[WOMAN] I know. I put everything on there in case my mind goes blank.
+[WOMAN] I put everything on there in case my mind goes blank.
 
-[MAN] The trouble is, people can't read and listen at the same time. You'd be talking to yourself.
+[MAN] I understand the temptation, but imagine you're sitting in the back row. Are you listening, or are you reading?
 
-[WOMAN] So should I get rid of the slides altogether?
+[WOMAN] Reading, probably. So should I get rid of the slides altogether?
 
-[MAN] No, no. This chart is lovely. Keep the pictures, and put the words on note cards. You can peek at those.
+[MAN] Oh, please don't. That chart explains more in ten seconds than I could in an hour. Just put the sentences on note cards instead.
 
-[WOMAN] That makes sense. And, um, I timed it last night. It came to fourteen minutes.
+[WOMAN] That's a relief. I also rehearsed last night, though, and it came to fourteen minutes.
 
-[MAN] Ouch. You've only got ten. I'd drop the history part. We covered all that in week two.
+[MAN] And you've only got ten. Remind me, how much of the historical background did we already cover in week two?
 
-[WOMAN] Aw, that's my favorite part. But okay. I'll save it in case somebody asks.
+[WOMAN] Um, practically all of it. But that's my favorite part!
 
-[MAN] Now you're thinking like a speaker.
+[MAN] Then keep it up your sleeve. Somebody's bound to ask.
 
-Q3. What problem does the professor see with the slides? [Detail]
-  A) They include a chart that is hard to understand.
-  B) They would draw attention away from her talk.
-  C) They leave out an important part of the topic.
-  D) They use pictures that do not match the words.
+Q3. What does the professor imply about the slides? [Inference]
+  A) They leave out facts that the listeners will need.
+  B) They would draw attention away from what she says.
+  C) They rely too much on a complicated chart.
+  D) They should all be replaced with note cards.
   Answer: B
 
-Q4. How will the student probably make her presentation shorter? [Inference]
-  A) By speaking faster than she did last night.
-  B) By showing fewer charts and pictures.
-  C) By skipping background that the class already knows.
-  D) By refusing to answer any questions.
+Q4. What does the professor suggest the student do with the historical background? [Inference]
+  A) Put it on note cards and read it aloud.
+  B) Shorten it so that she finishes on time.
+  C) Save it in case the audience brings it up.
+  D) Link it to what the class did in week two.
   Answer: C
 

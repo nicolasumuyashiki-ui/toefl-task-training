@@ -123,10 +123,10 @@ body[data-lang="en"] .jp{display:none}
 <div class="patterns-card">
   <h2>📐 <span class="jp">今回の語順パターン</span><span class="en">Word-order patterns in this set</span></h2>
   <div class="pattern-grid">
-    <div class="pattern"><h5>🔹 <span class="jp">文の中に入る疑問詞（how / what / where / whether）</span><span class="en">Question words inside a sentence (how / what / where / whether)</span></h5><p><span class="jp">Q1「how to open」, Q3「what might help him」, Q7「whether she is old enough」, Q8「where all of them went」。how to の後は動詞の原形、ほかは「主語 ＋ 動詞」の語順。</span><span class="en">Q1 'how to open', Q3 'what might help him', Q7 'whether she is old enough', Q8 'where all of them went'. Use a base verb after 'how to', and the order subject + verb in the others.</span></p></div>
-    <div class="pattern"><h5>🔹 <span class="jp">目的・確認を表す節（so that / make sure）</span><span class="en">Clauses of purpose and checking (so that / make sure)</span></h5><p><span class="jp">Q5「make sure it is cut into small pieces」, Q9「so that she would not scratch her ear」</span><span class="en">Q5 'make sure it is cut into small pieces', Q9 'so that she would not scratch her ear'</span></p></div>
-    <div class="pattern"><h5>🔹 <span class="jp">完了形と副詞の位置</span><span class="en">Perfect tenses and adverb position</span></h5><p><span class="jp">Q1「has already learned」, Q2「has offered to feed」, Q6「had already taken」。already は has / had のすぐ後。</span><span class="en">Q1 'has already learned', Q2 'has offered to feed', Q6 'had already taken'. 'already' comes right after 'has' or 'had'.</span></p></div>
-    <div class="pattern"><h5>🔹 <span class="jp">名詞を説明する・比べる形（whose / than）</span><span class="en">Describing and comparing (whose / than)</span></h5><p><span class="jp">Q4「more time than most people expect」, Q10「the one whose left ear never stands up」</span><span class="en">Q4 'more time than most people expect', Q10 'the one whose left ear never stands up'</span></p></div>
+    <div class="pattern"><h5>🔹 <span class="jp">文の中に入る疑問の節（how to / whether / where）</span><span class="en">Questions inside a sentence (how to / whether / where)</span></h5><p><span class="jp">Q1「how to open every cabinet」, Q3「whether anything might help him」, Q7「whether volunteers are required」, Q8「where they went」。how to の後は動詞の原形、ほかは「主語 ＋ 動詞」の語順。</span><span class="en">Q1 'how to open every cabinet', Q3 'whether anything might help him', Q7 'whether volunteers are required', Q8 'where they went'. Use a base verb after 'how to', and the order subject + verb in the others.</span></p></div>
+    <div class="pattern"><h5>🔹 <span class="jp">条件・期限を表す節（provided that / until / by the time / whenever）</span><span class="en">Clauses of condition and time (provided that / until / by the time / whenever)</span></h5><p><span class="jp">Q2「whenever we travel」, Q5「provided that it has been cut」, Q6「by the time I returned」, Q9「until the wound on her ear has fully healed」</span><span class="en">Q2 'whenever we travel', Q5 'provided that it has been cut', Q6 'by the time I returned', Q9 'until the wound on her ear has fully healed'</span></p></div>
+    <div class="pattern"><h5>🔹 <span class="jp">受け身の形（be ＋ 過去分詞）</span><span class="en">Passive forms (be + past participle)</span></h5><p><span class="jp">Q5「has been cut into」, Q6「had already been adopted」, Q7「are required to have」, Q8「was drained」, Q9「can't be removed」。already は had のすぐ後。</span><span class="en">Q5 'has been cut into', Q6 'had already been adopted', Q7 'are required to have', Q8 'was drained', Q9 'can't be removed'. 'Already' comes right after 'had'.</span></p></div>
+    <div class="pattern"><h5>🔹 <span class="jp">程度・比較（enough to / so … that / more … than）</span><span class="en">Degree and comparison (enough to / so ... that / more ... than)</span></h5><p><span class="jp">Q2「generous enough to feed」, Q4「considerably more attention than」, Q5「small enough to swallow」, Q10「so affectionate that I couldn't resist」</span><span class="en">Q2 'generous enough to feed', Q4 'considerably more attention than', Q5 'small enough to swallow', Q10 'so affectionate that I couldn't resist'</span></p></div>
   </div>
 </div>
 
@@ -146,73 +146,73 @@ if(typeof Auth!=='undefined'){Auth.require();Auth.showBadge('userBadge');}
 const answers=[
 {
 "id": 1,
-"prompt": "How is your new puppy doing?",
-"sentence": "He has already learned how to open the kitchen door.",
-"grammar": "learn how to ＋ 動詞の原形：「〜の仕方を覚える」。already は has と過去分詞 learned の間に入る。",
-"grammar_en": "'learn how to + base verb' = 'find out the way to do something'. 'already' goes between 'has' and 'learned'."
+"prompt": "Why did you move all the dog food to the top shelf?",
+"sentence": "My puppy has figured out how to open every cabinet that isn't locked.",
+"grammar": "figure out how to ＋ 動詞の原形：「〜する方法を見つけ出す」。that isn't locked は every cabinet を後ろから説明する関係代名詞の節。",
+"grammar_en": "'figure out how to + base verb' = 'discover the way to do something'. The relative clause 'that isn't locked' describes 'every cabinet' and must come right after it."
 },
 {
 "id": 2,
 "prompt": "Who is taking care of your cat while you're away?",
-"sentence": "My neighbor has offered to feed her every morning.",
-"grammar": "offer to ＋ 動詞の原形：「〜しようと申し出る」。feed（えさをやる）の目的語が代名詞 her（猫）。",
-"grammar_en": "'offer to + base verb' = 'say that you will do something for someone'. 'her' (the cat) is the object of 'feed'."
+"sentence": "Our neighbor has been generous enough to feed her whenever we travel.",
+"grammar": "形容詞 ＋ enough to ＋ 動詞の原形：「〜してくれるほど親切だ」。enough は形容詞の後ろ。whenever ＋ S ＋ V は「〜するときはいつも」。",
+"grammar_en": "'adjective + enough to + base verb': 'enough' comes after 'generous'. 'whenever + S + V' = 'every time that'."
 },
 {
 "id": 3,
 "prompt": "My dog gets really nervous during thunderstorms.",
-"sentence": "Why don't you ask the vet what might help him relax?",
-"grammar": "Why don't you 〜? は「〜してはどうですか」という提案。ask ＋ 人 ＋ what 〜 の what は might help の主語なので、語順は what might help him のまま。",
-"grammar_en": "'Why don't you ...?' makes a suggestion. In 'ask the vet what might help him', 'what' is the subject of 'might help', so the order does not change."
+"sentence": "Why don't you ask the vet whether anything might help him relax?",
+"grammar": "ask ＋ 人 ＋ whether ＋ S ＋ V：「〜かどうかを人に尋ねる」。whether の後の主語は anything。Why don't you 〜? は提案。",
+"grammar_en": "'ask + person + whether + S + V'. The subject after 'whether' is 'anything', followed by 'might help'. 'Why don't you ...?' makes a suggestion."
 },
 {
 "id": 4,
 "prompt": "Is it hard to look after a parrot?",
-"sentence": "It takes more time than most people expect.",
-"grammar": "more ＋ 名詞 ＋ than ＋ S ＋ V：「思っているよりも多くの〜」。expect の後ろの it to take は省略されている。",
-"grammar_en": "'more + noun + than + S + V' compares the real time with what people expect. The rest ('it to take') is left out after 'expect'."
+"sentence": "Parrots demand considerably more attention than most first-time owners ever anticipate.",
+"grammar": "比較級を強める considerably：「はるかに多くの」。than の後は「主語 ＋ 動詞」で、ever は動詞の直前に置く。most は first-time owners 全体にかかる。",
+"grammar_en": "'considerably' makes 'more' stronger. After 'than' comes subject + verb, with 'ever' just before the verb. 'Most' goes before the whole phrase 'first-time owners'."
 },
 {
 "id": 5,
 "prompt": "Can I give your horse an apple?",
-"sentence": "Yes, but make sure it is cut into small pieces.",
-"grammar": "make sure ＋ S ＋ V：「必ず〜するように確認する」。りんごは「切られる」側なので受け身 is cut into 〜（〜に切り分けられる）。",
-"grammar_en": "'make sure + S + V' = 'check that something is true'. The apple does not cut itself, so the passive 'is cut into' is used."
+"sentence": "Yes, provided that it has been cut into pieces small enough to swallow safely.",
+"grammar": "provided that ＋ S ＋ V：「〜という条件で」。りんごは「切られる」側なので完了形の受け身 has been cut into 〜。small enough to swallow は pieces を後ろから説明する。",
+"grammar_en": "'provided that + S + V' = 'only if'. The apple does not cut itself, so the passive 'has been cut into' is used. 'small enough to swallow' describes 'pieces' from behind."
 },
 {
 "id": 6,
 "prompt": "Did you go back and adopt the gray kitten?",
-"sentence": "Unfortunately, someone else had already taken her home by then.",
-"grammar": "過去完了 had already taken：by then（その時までに）より前に終わっていたことを表す。someone else は「だれか別の人」。take her home の代名詞は home の前に置く。",
-"grammar_en": "Past perfect 'had already taken' for something finished before 'then'. 'someone else' = 'another person'. The pronoun goes before 'home': 'taken her home'."
+"sentence": "Unfortunately, she had already been adopted by the time I returned to the shelter.",
+"grammar": "過去完了の受け身 had already been adopted：私が戻った時より前に、もう引き取られていた。by the time ＋ S ＋ V は「〜した時までには」。",
+"grammar_en": "The past perfect passive 'had already been adopted' shows that this happened before 'I returned'. 'by the time + S + V' = 'before the moment when'."
 },
 {
 "id": 7,
 "prompt": "My sister wants to volunteer at the animal hospital.",
-"sentence": "Do you know whether she is old enough to apply?",
-"grammar": "know whether ＋ S ＋ V：「〜かどうかを知っている」。whether の後は she is の語順。enough は形容詞の後ろに置く：old enough to 〜「〜できる年齢」。",
-"grammar_en": "'know whether + S + V' keeps statement order: 'she is'. 'enough' follows the adjective: 'old enough to apply'."
+"sentence": "Do you know whether volunteers are required to have any previous experience?",
+"grammar": "know whether ＋ S ＋ V：「〜かどうかを知っている」。whether の後は普通の語順。be required to ＋ 動詞の原形は「〜することを求められる」。",
+"grammar_en": "'know whether + S + V' keeps statement order. 'be required to + base verb' is a passive with an infinitive: someone else makes the rule."
 },
 {
 "id": 8,
 "prompt": "Are the ducks still living in the park?",
-"sentence": "I'm not sure where all of them went after the storm.",
-"grammar": "I'm not sure where ＋ S ＋ V：間接疑問なので did they go ではなく them went の語順になる。主語は all of them（そのすべて）。",
-"grammar_en": "An indirect question after 'I'm not sure' uses statement order: subject 'all of them' + verb 'went', not 'did they go'."
+"sentence": "Nobody seems to know where they went after the pond was drained.",
+"grammar": "know where ＋ S ＋ V：間接疑問なので did they go ではなく they went の語順。after ＋ S ＋ 受け身 was drained は「水が抜かれた後で」。",
+"grammar_en": "An indirect question uses statement order: 'where they went', not 'where did they go'. 'after + S + was drained' uses the passive because people emptied the pond."
 },
 {
 "id": 9,
-"prompt": "Why is your dog wearing that plastic cone?",
-"sentence": "The vet put it on so that she would not scratch her ear.",
-"grammar": "so that ＋ S ＋ would not 〜：「〜しないように」と目的を述べる。過去の話なので will ではなく would。put ＋ 代名詞 ＋ on の語順にも注意。",
-"grammar_en": "'so that + S + would not' gives a purpose: 'in order to prevent this'. 'would' is used because the action is in the past. The pronoun goes inside 'put it on'."
+"prompt": "Why is your dog still wearing that plastic cone?",
+"sentence": "It can't be removed until the wound on her ear has fully healed.",
+"grammar": "can't be ＋ 過去分詞 ＋ until 〜：「〜するまで外せない」。on her ear は the wound を後ろから説明する。until の中は、完了を表す has fully healed。",
+"grammar_en": "'can't be + past participle + until ...' = 'only after this happens'. 'on her ear' describes 'the wound'. The present perfect 'has fully healed' shows that the healing must be complete."
 },
 {
 "id": 10,
-"prompt": "Which of the rabbits did you end up choosing?",
-"sentence": "I chose the one whose left ear never stands up.",
-"grammar": "所有を表す関係代名詞 whose：the one whose left ear 〜「左の耳が〜するうさぎ」。whose の直後には名詞が来る。頻度を表す never は動詞の前。",
-"grammar_en": "The relative word 'whose' shows possession and is followed by a noun: 'whose left ear'. The adverb 'never' goes before the verb 'stands up'."
+"prompt": "How did you end up choosing that rabbit?",
+"sentence": "The brown one was so affectionate that I couldn't resist.",
+"grammar": "so ＋ 形容詞 ＋ that ＋ S ＋ V：「とても〜なので…」。one は rabbit の代わり。couldn't resist は「誘惑に勝てなかった」。",
+"grammar_en": "'so + adjective + that + S + V' shows a result. 'One' stands for 'rabbit'. 'couldn't resist' = 'could not say no'."
 }
 ];
 
@@ -230,7 +230,7 @@ if(stored){
 let html='';
 answers.forEach((a,i)=>{
   html+='<div class="q-card"><div class="q-header"><div class="q-num default">'+(i+1)+'</div><div class="q-prompt">"'+a.prompt+'"</div></div>'
-    +'<div class="q-body"><div class="q-sentence">→ '+a.sentence+'</div>'
+    +'<div class="q-body"><div class="q-sentence">→ '+a.sentence+'</div>'+(a.alt?'<div class="q-sentence"><span class="jp">別の正解：</span><span class="en">Also correct: </span>'+a.alt+'</div>':'')
     +'<div class="q-grammar">📝 <span class="jp">'+a.grammar+'</span><span class="en">'+a.grammar_en+'</span></div></div></div>';
 });
 document.getElementById('qList').innerHTML=html;

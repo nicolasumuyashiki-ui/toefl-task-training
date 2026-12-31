@@ -18,20 +18,20 @@ Speaker: WOMAN — Serene (American)
 
 [NARRATOR] Listen to an announcement in a lecture hall.
 
-[WOMAN] Some of you like to watch these lectures from home, so listen carefully. There won't be any recordings next week. The university is installing new video equipment, and the cameras in this building will be off from Monday through Friday. That means you'll need to come in person or borrow notes from a classmate. I'll still post my slides, but they're mostly pictures, so please don't count on them alone. Recordings will be available again the following Monday.
+[WOMAN] If you usually follow this course from home, please listen closely. Because the university is replacing the video equipment in this building, no lectures will be recorded from Monday through Friday of next week. The one exception is Wednesday's guest lecture, which will be filmed with a portable camera and posted the following morning. For the other sessions, you'll need to attend in person or arrange to borrow a classmate's notes. My slides will still appear online, but they consist mainly of photographs, so anyone relying on them alone will struggle with the assignment. Normal recording resumes the week after.
 
-Q1. What is the announcement mainly about? [Purpose]
-  A) A service that will stop for several days
-  B) A change in the time of next week's lectures
-  C) A building that is closing for repairs
-  D) A new way for students to submit videos
+Q1. What is the main purpose of the announcement? [Purpose]
+  A) To let students know that recordings will be unavailable
+  B) To explain how students can use the new video equipment
+  C) To announce that a guest lecture has been moved
+  D) To remind students that attending lectures is required
   Answer: A
 
-Q2. What does the speaker imply about the slides? [Inference]
-  A) They will be posted later than usual.
-  B) They were made with the new equipment.
-  C) They are too large to open at home.
-  D) They leave out much of the lecture content.
+Q2. What can a student who misses Wednesday's session do? [Inference]
+  A) Rely on a classmate's notes, since no video will exist
+  B) Study the photographs, which cover the whole talk
+  C) Wait for normal recording to resume the following week
+  D) Watch the session online starting on Thursday
   Answer: D
 
 ========================================
@@ -43,19 +43,19 @@ Speaker: MAN — Benjamin (American)
 
 [NARRATOR] Listen to an announcement at a school event.
 
-[MAN] Thanks for all that applause, folks! Now, a quick update on tonight's program. Our magician, Leo, is stuck in traffic, so instead of performing third, he'll go last. That means the dance team is up next. Dancers, please head backstage right away. The singers will go on just before the break, and everyone else keeps the same place. Remember, you can vote on your phone until ten minutes after the final act, so don't pick a winner too early!
+[MAN] Thank you for that generous applause! There's a slight adjustment to tonight's program. Leo, our magician, was supposed to appear third, but he's stuck in traffic, so he'll now close the show instead. The dance team will therefore perform immediately after this announcement, and its members should report backstage without delay. The remaining acts, including the choir just before the intermission, will follow in their original order. As for the audience award, you can vote by phone until ten minutes after the final performance, so resist the temptation to choose a winner before you've seen everybody.
 
-Q3. Why has the order of the acts been changed? [Detail]
-  A) The dancers need more time to get ready.
-  B) Many people in the audience came late.
-  C) One of the performers has not arrived yet.
-  D) The singers asked to perform before the break.
+Q3. What can be inferred about the dance team? [Inference]
+  A) Its performance will be shorter than planned.
+  B) Its performance will bring the show to an end.
+  C) Its performance was originally scheduled for later.
+  D) Its performance will come right after the intermission.
   Answer: C
 
-Q4. What can be inferred about the magician? [Inference]
-  A) He will appear together with the dance team.
-  B) The audience will still be able to vote for him.
-  C) He won the contest in an earlier year.
-  D) His act will be shorter than he had planned.
+Q4. What does the speaker want the audience to do? [Inference]
+  A) Send their votes during the intermission
+  B) Wait to vote until the magician has performed
+  C) Vote again if a later act changes their minds
+  D) Vote before the last performance comes to an end
   Answer: B
 

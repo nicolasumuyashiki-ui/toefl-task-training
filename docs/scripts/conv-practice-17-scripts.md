@@ -14,38 +14,38 @@ MAN: Bernard (American) — CLERK
 
 [NARRATOR] Listen to a conversation at a campus post office.
 
-[WOMAN] I need to send this box to my grandparents in Brazil. What are my options?
+[WOMAN] I'd like to send this to my grandparents in Brazil, and I'm worried it won't make it in time for their anniversary.
 
-[MAN] Let's put it on the scale. Okay, three kilos. Express gets there in about five days, but it's eighty-two dollars. Regular air mail takes up to three weeks, and that's thirty-nine.
+[MAN] When's the big day?
 
-[WOMAN] Yikes. It's for their anniversary, but that isn't until the end of next month.
+[WOMAN] The twenty-eighth of next month.
 
-[MAN] Then I'd save your money. What's inside?
+[MAN] Oh, you've got nearly seven weeks, then. Express takes five days, but it'd run you eighty-two dollars. Regular airmail is thirty-nine, and it rarely takes more than three weeks.
+
+[WOMAN] Hmm. I was all set to pay for express, but I'd be spending more on postage than on the presents themselves.
+
+[MAN] I can't argue with that. What's inside?
 
 [WOMAN] A picture frame, some chocolate, and a bottle of perfume.
 
-[MAN] Ah, I'm afraid the perfume can't go. It's got alcohol in it, so it isn't allowed on the plane.
+[MAN] Ah. Perfume contains alcohol, so it's considered flammable. Neither service will accept it, I'm afraid.
 
-[WOMAN] Oh, I had no idea! Good thing you asked. I guess it's my roommate's lucky day.
+[WOMAN] Seriously? And I've already taped this thing shut! Well, it looks as if my roommate's getting an early birthday present.
 
-[MAN] Here's the customs form. List each item and what it's worth, and don't leave anything out, or the box could sit at the border for weeks.
+[MAN] There's a pair of scissors at the end of the counter. And here's the customs form. List whatever's left and what it's worth, or the box could sit at the border indefinitely.
 
-[WOMAN] Got it. Can I borrow some tape? I'll have to open this thing up.
-
-[MAN] Help yourself. It's at the end of the counter.
-
-Q1. Which service will the woman most likely choose? [Inference]
-  A) The cheaper one, because there is enough time.
-  B) The faster one, because the gift is urgent.
-  C) The faster one, because the box is light.
-  D) The cheaper one, because the gift is small.
+Q1. What will the woman most likely do next? [Inference]
+  A) Take something out of the box
+  B) Ask for a quicker delivery service
+  C) Go home to get a different gift
+  D) Put a second present in the box
   Answer: A
 
-Q2. Why does the woman have to open her box? [Detail]
-  A) To put in an item that she forgot.
-  B) To take out something that cannot be mailed.
-  C) To show the clerk the price of a gift.
-  D) To add more paper around the picture frame.
+Q2. Why does the man say, "I can't argue with that"? [Purpose]
+  A) He has no power to lower the price of express delivery.
+  B) He thinks that the woman is being sensible.
+  C) He is not allowed to recommend one service over another.
+  D) He agrees that the package might not arrive in time.
   Answer: B
 
 ========================================
@@ -58,37 +58,37 @@ MAN: Vincent (Australian) — PROFESSOR
 
 [NARRATOR] Listen to a conversation between a student and a professor.
 
-[WOMAN] Professor Varga, is it too late to get into your course on ancient Greek theater?
+[WOMAN] Professor Varga, I know registration closed on Friday, but is there any chance of getting into your course on Greek theater?
 
-[MAN] For credit, yes. Registration closed on Friday. Did you just hear about it?
+[MAN] For credit, I'm afraid that ship has sailed. Aren't you one of our engineering students?
 
-[WOMAN] Sort of. My schedule's packed with engineering classes, so I don't really need the credits. I just want to learn something different for a change.
+[WOMAN] Guilty as charged. Honestly, credits are the last thing I need. After three years of equations, I'm just dying to read something that doesn't have a right answer.
 
-[MAN] In that case, why not audit it? You'd come to the lectures and do the reading, but you wouldn't get a grade.
+[MAN] Then consider auditing it. You'd attend the lectures and do the reading, but there'd be no grade.
 
-[WOMAN] Really? That sounds too good to be true!
+[WOMAN] That's perfect! And I could still hand in the essays, couldn't I?
 
-[MAN] Well, there's a catch. I won't be able to mark your essays. I've got sixty students as it is.
+[MAN] You could, but I've got sixty students as it is. Yours would sit on my desk until spring.
 
-[WOMAN] That's fair. What about the discussion groups on Thursdays?
+[WOMAN] Fair enough. What about the Thursday discussion groups?
 
-[MAN] Those are for registered students only, I'm afraid. The rooms are tiny. But my door's open on Mondays if a play leaves you scratching your head.
+[MAN] Those rooms barely accommodate the registered students. My office, on the other hand, is usually deserted on Mondays, and I never tire of arguing about tragedies.
 
-[WOMAN] I might take you up on that. Is there some kind of form?
+[WOMAN] Be careful. I might take you up on that.
 
-[MAN] Yes, it's on the registrar's page. Print it out, and I'll sign it after class tomorrow.
+[MAN] I hope you will. Print out the audit form, and I'll sign it tomorrow.
 
-Q3. Why does the student want to take the course? [Detail]
-  A) She needs more credits in order to graduate.
-  B) She hopes to raise her average grade.
-  C) She plans to change her major to theater.
-  D) She is curious about something outside her field.
+Q3. What does the student suggest about her engineering courses? [Inference]
+  A) They have left her with too few credits to graduate.
+  B) They require her to write more essays than she expected.
+  C) They have become too difficult for her to enjoy.
+  D) They rarely leave room for more than one interpretation.
   Answer: D
 
-Q4. What will the student be able to do if she audits the course? [Inference]
-  A) Join a weekly discussion group with classmates.
-  B) Get written comments on her essays.
-  C) Talk with the professor about a difficult play.
-  D) Add the course to her engineering credits.
+Q4. Why does the professor mention his office? [Purpose]
+  A) To explain where she can hand in her essays
+  B) To point out that the discussion rooms are small
+  C) To invite her to discuss the plays
+  D) To tell her where to find the audit form
   Answer: C
 

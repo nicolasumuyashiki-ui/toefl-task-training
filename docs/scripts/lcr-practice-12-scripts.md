@@ -7,97 +7,97 @@ Audio: Runway (voice names below are Runway preset voices)
 ========================================
 Question 1 (q1.mp3) — WOMAN
 ========================================
-CEFR: B1
+CEFR: B1-B2
 Voice: Ella (American)
 Response Type: Type 8 気づき・思い出し
 
 Script:
-Do you still have the phone charger I lent you?
+I don't suppose you've still got that phone charger I lent you last month.
 
 Choices:
-A) The phone rang twice this morning.
-B) Oh, right. It's in my backpack.
-C) She charged me ten dollars.
-D) I'd rather call than text.
+A) Thanks, but I already charged mine this morning.
+B) Oh, so that's whose it is. I'll bring it tomorrow.
+C) No, I've never lent it to anybody.
+D) Yes, you can give it back whenever you like.
 
 Answer: B
-Note: Do you still have 〜? → 持っているか、どこにあるかを答える。Oh, right. は、言われて思い出したときの表現。(A) は phone の音のひっかけ、(C) は charge を「請求する」の意味で使ったもの、(D) は連絡方法の好みで、充電器の話になっていない。
+Note: I don't suppose 〜 は「ひょっとして〜ではないかな」という控えめな聞き方で、返してほしいという頼みにもなる。借りたのは聞き手。(D) は貸した人と借りた人が逆、(C) も「自分が貸したことはない」と、だれが貸したかがずれている。(A) は充電器を貸そうと言われたときの断り方。
 
 ========================================
 Question 2 (q2.mp3) — MAN
 ========================================
-CEFR: B1
+CEFR: B1-B2
 Voice: Noah (American)
 Response Type: Type 3 共感・同調
 
 Script:
-The elevator in this building is broken again.
+They've put the out-of-order sign back on the elevator, and it was only fixed on Monday.
 
 Choices:
-A) The cup broke in my hand.
-B) She paints on weekends.
-C) I'll have the tomato soup.
-D) Oh no. I've got six boxes.
+A) Great, then we won't need the stairs after all.
+B) Yes, they're planning to install one next year.
+C) Sorry, I'll put the books back in order.
+D) Don't tell me. I've got six boxes to take up.
 
 Answer: D
-Note: 困った知らせ → 同じ気持ちや、自分への影響を言うのが自然。(A) は broken と broke の音のひっかけ、(B) は別の人の趣味、(C) は店での注文で、エレベーターに反応していない。
+Note: Don't tell me. は、聞きたくなかった知らせへの反応で「まさか」という意味。(A) は使えるようになったときの返事で、内容が逆。(B) はエレベーターがまだない建物の話になってしまう。(C) は out of order を「順番が乱れている」の意味に取ったひっかけ。
 
 ========================================
 Question 3 (q3.mp3) — WOMAN
 ========================================
-CEFR: B1-B2
+CEFR: B2
 Voice: Eleanor (Canadian)
 Response Type: Type 6 訂正・補足
 
 Script:
-Wasn't there supposed to be a guest speaker in our seminar today?
+Weren't we supposed to have a guest speaker in today's seminar?
 
 Choices:
-A) There was, but her flight got canceled.
-B) He speaks three languages.
-C) The guest room is upstairs.
-D) These speakers are too loud.
+A) We were, until her flight got canceled.
+B) No, I've never been asked to speak there.
+C) Right, the seminar room seats about forty.
+D) Sure, I'd be glad to talk to your class.
 
 Answer: A
-Note: Wasn't there supposed to be 〜? は「〜のはずでは？」と確かめる言い方。予定が変わった理由を答える。(B) は speak、(C) は guest room（客間）、(D) は音を出すスピーカーのひっかけ。
+Note: Weren't we supposed to 〜? は「〜のはずでは？」。We were, until 〜 で「そのはずだったが、〜で変わった」と伝えている。(B) は自分が講演を頼まれたかどうか、(C) は部屋の定員、(D) は講演を頼まれたときの承諾で、どれも来るはずだったゲストがどうなったかを答えていない。
 
 ========================================
 Question 4 (q4.mp3) — MAN
 ========================================
-CEFR: B1-B2
+CEFR: B2
 Voice: Tom (British)
 Response Type: Type 7 代替案の提示
 
 Script:
-Want to check out the farmers market with me on Saturday morning?
+How about checking out the new farmers market with me first thing Saturday morning?
 
 Choices:
-A) The stock market fell again last week.
-B) I checked out of the hotel at ten.
-C) Could we make it Sunday? I work Saturdays.
-D) The marketing class had forty students.
+A) He checks the stock market every single morning.
+B) Yes, I've been selling there for years.
+C) I work Saturdays, but I hear it's open Sundays too.
+D) You're welcome. I'm glad you liked the tomatoes.
 
 Answer: C
-Note: Want to 〜 with me? → 行く・行かない・別の案のどれかで答える。(A) は market を「株式市場」、(B) は check out を「チェックアウトする」の意味で使ったひっかけ。(D) は marketing の音が似ているだけ。
+Note: 断りの理由の後の but I hear 〜 が、遠回しな代わりの提案になっている。(B) は出店する側の人の話で、「new（新しい）」市場に何年も出しているのも合わない。(D) はお礼を言われたときの返事。(A) は check と market を別の意味で使ったひっかけで、he がだれかも分からない。
 
 ========================================
 Question 5 (q5.mp3) — WOMAN
 ========================================
-CEFR: B1-B2
+CEFR: B2
 Voice: Paula (British)
 Response Type: Type 9 意図・計画の表明
 
 Script:
-The café downstairs is closing at three today instead of seven.
+The café downstairs is closing at three today, so don't count on a late lunch.
 
 Choices:
-A) I've known her for seven years.
-B) Then I'd better grab a sandwich now.
-C) The closet is at the end of the hall.
-D) My train was three minutes late.
+A) Good, so I can still grab something at five.
+B) Then I'd better run down there before my meeting.
+C) No, I counted three of them myself.
+D) I did, and the soup was excellent, thanks.
 
 Answer: B
-Note: 予定変更の知らせ → それを受けてどうするかを言う。Then I'd better 〜 は「それなら〜したほうがいいな」。(A) は seven、(C) は closing と closet、(D) は three の音のひっかけで、カフェの話ではない。
+Note: count on 〜 は「〜を当てにする」。Then I'd better 〜 は「それなら〜したほうがいいな」。(A) は、3時に閉まるのに5時に買えることになり矛盾する。(D) は「お昼は食べた？」と聞かれたときの返事。(C) は count を「数える」の意味に取ったひっかけ。
 
 ========================================
 Question 6 (q6.mp3) — MAN
@@ -107,16 +107,16 @@ Voice: James (Australian)
 Response Type: Type 1 間接的な回答
 
 Script:
-Didn't you see in the group chat that we changed the meeting time?
+Didn't you see in the group chat that the meeting had been pushed back to eleven?
 
 Choices:
-A) The whole group looked great in the photo you took.
-B) I need some change for the vending machine.
-C) We first met at a concert in May.
-D) To be honest, I muted that chat a week ago.
+A) Yes, that's why I got here at ten.
+B) No, nobody pushed me. I just slipped.
+C) Sure, I'll add you to the group right now.
+D) To be honest, I muted that chat weeks ago.
 
 Answer: D
-Note: Didn't you see 〜? → 見たかどうか、見なかった理由を答える。mute は「通知を止める」。(A) は group、(B) は change（小銭）、(C) は meeting と met の音や意味をずらしたひっかけ。
+Note: push back は「（予定を）遅らせる」。mute は「通知を止める」。(A) は、11時に変わったと知っていて10時に来たことになり、that's why（だから）が成り立たない。(C) はグループに入れてほしいと頼まれたときの返事。(B) は push を「押す」の意味に取ったひっかけ。
 
 ========================================
 Question 7 (q7.mp3) — WOMAN
@@ -126,16 +126,16 @@ Voice: Maggie (American)
 Response Type: Type 2 情報提供・助言
 
 Script:
-Have you seen my glasses? I've looked absolutely everywhere.
+I've turned the whole apartment upside down, and I still can't find my glasses.
 
 Choices:
-A) Everyone looked so happy when the team won.
-B) Two glasses of water, please.
-C) Um, have you checked the top of your head?
-D) The glass in that window is cracked.
+A) Great, I knew they'd turn up in the end.
+B) Yes, the apartment looks much bigger now.
+C) Have you checked the top of your head?
+D) Two is plenty. We're only having water.
 
 Answer: C
-Note: Have you seen my 〜? → 見たかどうかや、探す場所を伝える。質問の形でも助言になる。(A) は looked、(B) は glasses（コップ）、(D) は glass（ガラス）のひっかけで、眼鏡の場所を答えていない。
+Note: turn 〜 upside down は「〜をひっくり返すように探す」。質問の形でも助言になる。(A) の turn up は「見つかる」で、まだ見つかっていないことと矛盾する。(B) は部屋の広さの感想で、困っていることに答えていない。(D) は glasses を「コップ」の意味に取ったひっかけ。
 
 ========================================
 Question 8 (q8.mp3) — MAN
@@ -145,14 +145,14 @@ Voice: Chad (American)
 Response Type: Type 11 不確実性の表明
 
 Script:
-Any chance you'll get into the creative writing class this semester?
+Do you think you'll actually get into that creative writing class this semester?
 
 Choices:
-A) Hard to say. I'm ninth on the wait list.
-B) The class broke for lunch at noon.
-C) I changed my backpack for a bigger one.
-D) She writes to her grandmother every week.
+A) It's anyone's guess. I'm ninth on the wait list.
+B) I did, and I wrote six stories for it.
+C) I first got into writing when I was ten.
+D) Definitely. They turned me down last week.
 
 Answer: A
-Note: Any chance 〜? は「〜の見込みはある？」。Hard to say. は「はっきり言えない」という決まり文句。(B) は class、(C) は chance と changed の音のひっかけ、(D) は別の人が書く手紙の話で、入れるかどうかが分からない。
+Note: It's anyone's guess. は「だれにも予想できない」という決まり文句。(B) はもう受け終わった授業の話で、これから入れるかどうかの答えにならない。(C) の get into は「夢中になる」の意味で、書くことを始めた時期を答えている。(D) の turn down は「断る」なので、Definitely（必ず入れる）と矛盾する。
 

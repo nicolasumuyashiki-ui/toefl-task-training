@@ -14,36 +14,38 @@ MAN: Benjamin (American) — STUDENT
 
 [NARRATOR] Listen to a conversation between a student and a clerk at a campus print shop.
 
-[MAN] Hi there. I picked up this poster an hour ago, and something's off. It's way too small.
+[MAN] Hi. I collected this poster an hour ago, and it's roughly half the size I paid for.
 
-[WOMAN] Let's have a look. Hmm, the order says ninety centimeters wide, and this is about half that.
+[WOMAN] That's peculiar. The order form definitely says ninety centimeters. Let me pull up your document. Ah. The printer did precisely what it was told.
 
-[MAN] Right. And I'm presenting it at the research fair at nine tomorrow morning.
+[MAN] Meaning what, exactly?
 
-[WOMAN] Ah, I see what happened. Your file was set up for a smaller page, so that's what the machine gave you.
+[WOMAN] The page was set up at forty-five centimeters, and we print whatever dimensions the document specifies, regardless of the form.
 
-[MAN] Oh, so I'm the one who messed up. Can't you just stretch it?
+[MAN] So this one's on me. Could you enlarge it, then? I'm presenting at nine tomorrow morning.
 
-[WOMAN] I could, but your photos would come out blurry. You'd be better off fixing the page size and sending it to me again.
+[WOMAN] I could, if you don't mind your photographs looking as though they were taken underwater.
 
-[MAN] That'll take me ten minutes, tops. Could you print it tonight?
+[MAN] Point taken. Maybe the place downtown could squeeze me in this evening.
 
-[WOMAN] Well, we close at six, and there's a line. But get it to me by four, and I'll squeeze you in.
+[WOMAN] They'd be working from the same document, you know. Resetting the page takes ten minutes, and anything I receive by four goes out today.
 
-[MAN] That's really kind of you. I'd better run back to my laptop.
+[MAN] And it's barely two-thirty. All right, forget downtown. My laptop's over in the library.
 
-Q1. Why did the poster come out in the wrong size? [Detail]
-  A) The clerk made a mistake on the order form.
-  B) The shop had run out of large paper.
-  C) The machine had not been repaired properly.
-  D) The file was prepared for a different size.
+[WOMAN] Then I'd get moving. There are already three people ahead of you.
+
+Q1. Why is the poster smaller than the student expected? [Detail]
+  A) The form and the document gave different sizes, and the form was used.
+  B) The shop reduced the image because the photographs were not clear enough.
+  C) The student changed the size after he had already placed the order.
+  D) The form and the document gave different sizes, and the document was used.
   Answer: D
 
-Q2. What will the man most likely do next? [Inference]
-  A) Correct his file and send it again.
-  B) Take his poster to a different shop.
-  C) Choose sharper photos for his poster.
-  D) Ask to present at a later time.
+Q2. Where will the man most likely go next, and for what purpose? [Inference]
+  A) To the library, to change the settings of his document
+  B) To the downtown shop, to have a larger copy made
+  C) To the library, to print the poster on another machine
+  D) To the downtown shop, to get better copies of his photographs
   Answer: A
 
 ========================================
@@ -56,35 +58,41 @@ MAN: Elias (American) — PROFESSOR
 
 [NARRATOR] Listen to a conversation between a student and a professor.
 
-[WOMAN] Professor Adler, can I run an idea by you? It's about the final paper.
+[WOMAN] Professor Adler, could I run something by you? It's about my final paper on the coastal fishing families.
 
-[MAN] Sure, pull up a chair. What's on your mind?
+[MAN] You're not abandoning the topic, I hope.
 
-[WOMAN] I'd love to make a podcast episode instead. I'm working on the old fishing families along the coast, and if I only write their stories down, you'd lose the voices.
+[WOMAN] No, just the format. I'd like to submit a podcast episode instead. On paper, you'd lose the accents, the hesitations, all of it.
 
-[MAN] Hmm, I like it. My one worry is the sources. In a paper, I can check where every fact comes from, but a podcast can easily hide that.
+[MAN] It's appealing, I'll admit. But in a paper, I can trace every claim to a footnote. A podcast can sound utterly convincing and still leave me wondering who said so.
 
-[WOMAN] What if I handed in a list of sources with it?
+[WOMAN] What if I attached a list of sources?
 
-[MAN] That'd help. But I'd also want two pages on why you picked the clips you did. Choosing what to leave out is half the work.
+[MAN] A list tells me where you shopped, not how you cooked.
 
-[WOMAN] That's fair. And how long should it be?
+[WOMAN] So you'd want some kind of commentary? Why I kept certain clips and discarded others?
 
-[MAN] Fifteen minutes or so. Any longer, and people tune out. And be sure to get everyone's written permission before you start recording.
+[MAN] Two pages would do it. And keep the episode under fifteen minutes, or people tune out.
 
-[WOMAN] Will do. I'll call the families tonight.
+[WOMAN] Honestly, that sounds like more work than the paper.
 
-Q3. What worries the professor about the student's idea? [Detail]
-  A) The families may not want to be recorded.
-  B) The project may take longer than a paper.
-  C) The origin of her information may be unclear.
-  D) The topic may not interest most listeners.
+[MAN] Well, the paper's still an option.
+
+[WOMAN] No, no. I'll start contacting the families tonight.
+
+[MAN] Get their permission in writing before you record anybody.
+
+Q3. What does the professor see as a weakness of podcasts? [Detail]
+  A) Speakers may change their stories when they are recorded.
+  B) Authors may rely on emotion more than careful analysis.
+  C) Listeners may not find out where a claim comes from.
+  D) Episodes may be too short to include enough evidence.
   Answer: C
 
-Q4. Why does the professor say, "Choosing what to leave out is half the work"? [Purpose]
-  A) To warn the student that her recording is already too long
-  B) To explain why he wants a written account of her choices
-  C) To advise the student to interview a smaller number of families
-  D) To suggest that a podcast is easier to make than a paper
+Q4. What does the professor imply when he says, "Well, the paper's still an option"? [Inference]
+  A) He has decided that a podcast is not suitable.
+  B) He will not make the podcast requirements any lighter.
+  C) He doubts that she can reach the families in time.
+  D) He thinks that both formats involve the same effort.
   Answer: B
 

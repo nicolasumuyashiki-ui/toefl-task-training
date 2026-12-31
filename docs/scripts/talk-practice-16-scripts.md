@@ -7,94 +7,94 @@ Audio: Runway (voice names below are Runway preset voices)
 ========================================
 TALK 1 (talkAudio0.mp3) — The Moon Illusion (Psychology) / Standard
 ========================================
-Word count: 241
+Word count: 260
 Narrator: Leslie (American)
 Professor: MAN — Bernard (American)
 
 [NARRATOR] Listen to part of a talk in a psychology class.
 
-[MAN] Picture this. You step outside on a summer evening, and an enormous full moon is hanging just above the treetops. You grab your phone and take a photo, but instead of a glowing giant, the picture shows a tiny white dot. So what went wrong?
+[MAN] Picture this. You step outside on a summer evening, and an enormous moon is hanging just above the treetops. You take a photograph, but instead of a glowing giant, the picture shows an insignificant white dot. So what went wrong?
 
-Actually, your camera is telling the truth. The moon illusion is our tendency to perceive the moon as larger when it's near the horizon than when it's high overhead. Its real size in the sky hardly changes overnight. You can test this. Hold a pencil at arm's length and compare its eraser with the rising moon. Repeat the comparison a few hours later, and you'll get the same result.
+Actually, your camera is telling the truth. The moon illusion is our tendency to perceive the moon as larger near the horizon than high overhead, although its measurable size barely changes overnight. You can verify this by comparing it with a pencil eraser held at arm's length, and then repeating the comparison a few hours later.
 
-So the change happens in your brain, not in the sky. One popular explanation involves distance. Near the horizon, we see trees and rooftops stretching away from us, so the brain assumes that the moon must be extremely distant. And if a distant object still looks that wide, the brain concludes that it must be gigantic.
+One traditional explanation involves apparent distance. Near the horizon, trees and rooftops stretch away from us, so the brain presumably assumes that the moon lies far beyond them. And if something so remote still looks that wide, the brain concludes that it must be gigantic. It's an elegant theory, but when researchers actually question people, many of them describe the low moon as closer, not farther away.
 
-It's a sensible theory, but there's a problem. When researchers ask about the low moon, most people say that it looks closer, not farther away. So psychologists still disagree about the complete explanation.
+A rival explanation emphasizes comparison. Beside tiny, distant houses, the moon seems immense; surrounded by empty sky, it seems modest. That sounds convincing, until you learn that airline pilots occasionally report the same illusion with no buildings in view whatsoever. So, for now, many psychologists suspect that several mechanisms operate together.
 
-Before our next class, try looking at a low moon through a cardboard tube, so that you can't see the landscape. Many people say that it shrinks instantly. Write down what you notice, and we'll compare our results.
+Before our next class, observe a low moon through a cardboard tube, which conceals the surrounding landscape. Many people say that it shrinks instantly. Record your observations, and then consider which of our two explanations it supports, or whether it might actually be compatible with both.
 
 Q1. What is the talk mainly about? [Main Idea]
-  A) How to take better photographs of the night sky
-  B) How the moon affects people's sleep and mood
-  C) Why the moon moves closer to the Earth
-  D) Why the moon seems to change in size
+  A) Why cameras fail to capture the real size of the moon
+  B) How the distance of the moon affects its measurable size
+  C) How pilots helped to settle a debate about the moon
+  D) Why the moon seems to change in size during the night
   Answer: D
 
-Q2. What does the test with the pencil show? [Detail]
-  A) The moon's size in the sky stays about the same
-  B) The moon is smaller than most people believe
-  C) The moon looks brighter against a dark background
-  D) The human eye cannot judge very long distances
+Q2. What can listeners confirm by using a pencil eraser? [Detail]
+  A) The moon stays about the same size through the night.
+  B) The low moon is farther away than the high moon.
+  C) The low moon shrinks when the landscape is hidden.
+  D) The moon looks smaller in a photograph than it is.
   Answer: A
 
-Q3. Why does the speaker mention that the low moon looks closer to most people? [Purpose]
-  A) To correct a mistake that he made earlier
-  B) To point out a weakness in one explanation
-  C) To show that people rarely look at the sky
-  D) To introduce a new way to measure distance
+Q3. Why does the speaker mention airline pilots? [Purpose]
+  A) To show that the illusion is stronger at great heights
+  B) To cast doubt on the explanation based on comparison
+  C) To cast doubt on the explanation based on distance
+  D) To support the explanation based on comparison
   Answer: B
 
-Q4. What will the students probably do before the next class? [Prediction]
-  A) Read about several theories of vision
-  B) Interview people about the size of the moon
-  C) Look at the moon with the scenery hidden
-  D) Take photos of the moon at different hours
+Q4. What does the speaker imply about the activity with the cardboard tube? [Inference]
+  A) It is meant to show that distance plays no part.
+  B) It tends to make the low moon look even larger.
+  C) It may leave the cause of the illusion undecided.
+  D) It works better than the test with the eraser.
   Answer: C
 
 ========================================
 TALK 2 (talkAudio1.mp3) — Spacing and Forgetting: Why Cramming Fails (Social Science) / Harder
 ========================================
-Word count: 240
+Word count: 256
 Narrator: Leslie (American)
 Professor: WOMAN — Miriam (British)
 
 [NARRATOR] Listen to part of a talk in an education class.
 
-[WOMAN] Here's an uncomfortable fact about studying: the method that feels most productive is often the one that fails you a month later. I'm referring to cramming, squeezing all of your practice into a single session.
+[WOMAN] Here's an uncomfortable fact about studying: the method that feels most productive is frequently the one that abandons you a month later. I'm referring to cramming, the habit of squeezing all of your practice into a single session.
 
-The evidence goes back to the 1880s, when the German psychologist Hermann Ebbinghaus memorized lists of meaningless syllables and tested himself at various intervals. He documented two patterns. First, forgetting is steepest immediately after learning, and then it gradually levels off. Second, the same amount of repetition produces more durable memories when it's distributed over several days. Psychologists call this second pattern the spacing effect.
+The evidence goes back to the 1880s, when the German psychologist Hermann Ebbinghaus memorized lists of meaningless syllables and tested himself at various intervals. He discovered that an identical amount of repetition produces more durable memories when it's distributed over several days, a phenomenon now known as the spacing effect.
 
-Why would a delay help? One influential explanation is that recalling something you've partially forgotten requires effort, and the effort itself strengthens the memory. If you reread a chapter three times in one evening, everything is still fresh, so there's hardly anything to retrieve.
+Why would a delay be beneficial? One explanation emphasizes difficulty: retrieving something partially forgotten demands effort, and that effort itself reinforces the memory. An alternative account emphasizes variety. Because our surroundings and our mood differ from one session to the next, spaced practice attaches the material to a richer collection of cues, any of which may subsequently help us recover it. There is a limit, however: if the interval is so long that nothing can be retrieved, much of the advantage disappears.
 
-Unfortunately, our intuitions mislead us. In one experiment, participants studied paintings by unfamiliar artists. Some artists' works were shown consecutively, while others were scattered throughout the session. Most participants were better at recognizing the styles they'd encountered at intervals, and yet most insisted that seeing an artist's works together had been just as effective or better. In other words, they confused ease with learning.
+Unfortunately, our intuitions mislead us. In one experiment, participants studied paintings by unfamiliar artists, some presented consecutively and others scattered throughout the session. Most participants were better at recognizing the styles they'd encountered at intervals, yet the majority insisted that consecutive viewing had been equally effective, or even superior. In other words, they'd mistaken fluency for learning.
 
-Now, to be fair, cramming may well get you through tomorrow's quiz. But think of it as a loan: you get what you need tonight, and you pay it back surprisingly quickly.
+Now, to be fair, cramming may well get you through tomorrow's quiz. But think of it as a loan: the money is perfectly real, and repayment begins almost immediately.
 
 Q5. What is the main point of the talk? [Main Idea]
-  A) Students should avoid testing themselves too soon after a lesson
-  B) Memory gradually becomes weaker as people grow older
-  C) Learning lasts longer when practice is spread over time
-  D) People learn best from materials that they find enjoyable
+  A) How often people practice matters more than when they practice.
+  B) How confident people feel shows how much they have learned.
+  C) How practice is scheduled affects how long memories last.
+  D) How long people wait between sessions should keep increasing.
   Answer: C
 
-Q6. According to the speaker, what did Ebbinghaus observe about forgetting? [Detail]
-  A) It occurs at a steady rate over several days
-  B) It happens fastest soon after something is learned
-  C) It mostly affects words that have no meaning
-  D) It can be stopped completely by enough repetition
+Q6. How does the second explanation of the spacing effect differ from the first? [Detail]
+  A) It stresses the number of repetitions, not their timing.
+  B) It stresses changes in context, not mental effort.
+  C) It stresses mental effort, not changes in context.
+  D) It stresses the act of forgetting, not remembering.
   Answer: B
 
 Q7. Why does the speaker describe the experiment with paintings? [Purpose]
-  A) To explain how art students train their memories
-  B) To show that images are easier to remember than words
-  C) To question the results of the earlier research
-  D) To show that people misjudge which method works better
+  A) To show that spacing works better for images than for words
+  B) To provide evidence for the explanation based on variety
+  C) To correct a conclusion that Ebbinghaus had reached
+  D) To show how poorly people judge their own learning
   Answer: D
 
 Q8. What does the speaker imply when she compares cramming to a loan? [Inference]
-  A) Its benefits are real but disappear before long
-  B) It costs students more time than other methods
-  C) It should be used only by experienced learners
-  D) Its effects become stronger after a test
+  A) It is useful at first, but the gains are soon lost.
+  B) It is quick, but it causes stress before a test.
+  C) It is tiring, but the results are worth the effort.
+  D) It is risky, but it is sometimes the only choice.
   Answer: A
 

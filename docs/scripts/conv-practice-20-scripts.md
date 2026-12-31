@@ -14,36 +14,40 @@ MAN: Brodie (American) — STUDENT
 
 [NARRATOR] Listen to a conversation at a student media center.
 
-[MAN] The website said I could sign out a couple of microphones here for Thursday.
+[MAN] The website says I can sign out two microphones for Thursday, preferably the big professional ones.
 
-[WOMAN] That's right. What are you planning to record?
+[WOMAN] You can, but what exactly are you recording?
 
-[MAN] My grandmother, actually. She's got all these stories about growing up on a fishing boat, and I want to save them before they're forgotten.
+[MAN] My grandmother. She grew up on a fishing boat, and I want to preserve her stories before they're forgotten.
 
-[WOMAN] Oh, that's lovely. Then forget the big microphones, because people tense up when they see them. Take two of the little clip-on ones instead.
+[WOMAN] Then I'd steer you toward the little clip-on ones. People tend to tense up when something enormous is pointed at them.
 
-[MAN] Good thinking. She freezes if you so much as point a phone at her. And is there any chance of booking a studio?
+[MAN] That's her, all right. She freezes if I so much as hold up my phone. Is there a studio available, too?
 
-[WOMAN] Well, Studio B's available from two to four on Thursday, but it's right next to the music rooms, so you might get a drum or two in the background.
+[WOMAN] Studio B's free on Thursday afternoon, although I should warn you, it shares a wall with the percussion room.
 
-[MAN] Hmm. Drums and Grandma don't mix. What about Friday morning?
+[MAN] Hmm, drums and Grandma don't mix. What about Friday?
 
-[WOMAN] It's all yours. Just be here by ten, or we'll have to give the room to whoever's waiting.
+[WOMAN] Friday morning's wide open. Then again, with the clip-ons, you don't strictly need a studio. An ordinary kitchen works surprisingly well.
 
-[MAN] Ten it is. I'd better go tell her to save her voice.
+[MAN] Well, she does tell her best stories over a pot of soup.
 
-Q1. Why does the woman recommend the small microphones? [Inference]
-  A) They are simple to carry onto a fishing boat.
-  B) They are less likely to make a speaker nervous.
-  C) They are the only ones available on Thursday.
-  D) They are better at recording musical instruments.
+[WOMAN] So, shall I still put you down for Friday?
+
+[MAN] Just the microphones, thanks. I'd better go find out what she's cooking.
+
+Q1. Why does the woman recommend the clip-on microphones? [Inference]
+  A) They are better at blocking out noise from the next room.
+  B) They are less likely to make the person speaking nervous.
+  C) They are the only ones available on the day he needs them.
+  D) They are simpler to use for someone without experience.
   Answer: B
 
-Q2. Why does the man choose Friday instead of Thursday? [Inference]
-  A) His grandmother is busy on Thursday afternoon.
-  B) The staff can show him the equipment on Friday.
-  C) Every studio has already been booked for Thursday.
-  D) He wants to keep outside sounds off his recording.
+Q2. What has the man decided by the end of the conversation? [Inference]
+  A) To take the studio that is free on Friday morning
+  B) To use the studio next to the percussion room on Thursday
+  C) To ask his grandmother before he reserves a studio
+  D) To make the recording where his grandmother cooks
   Answer: D
 
 ========================================
@@ -56,37 +60,41 @@ MAN: Malachi (American) — STUDENT 2
 
 [NARRATOR] Listen to a conversation between two friends.
 
-[WOMAN] You look like you haven't slept in days. What's up?
+[WOMAN] You look as if you haven't slept in days.
 
-[MAN] I've got two job offers for the summer, and I have to give an answer by tomorrow.
+[MAN] I've got two summer job offers, and both of them want an answer by tomorrow.
 
-[WOMAN] Two? Poor you. So what are they?
+[WOMAN] What a terrible problem to have. So what are the options?
 
-[MAN] One's with a moving company. The pay's excellent, but I'd be carrying sofas upstairs all day. The other's at a wildlife center, feeding injured birds, and it pays about half as much.
+[MAN] A moving company that pays generously, or the wildlife center, feeding injured birds for roughly half as much. My heart says birds, but my wallet says sofas.
 
-[WOMAN] And you're hoping to become a vet. That doesn't sound like a difficult decision to me.
+[WOMAN] Mind you, the wildlife center's way out past the lake, so you'd spend a fortune on gas.
 
-[MAN] I know. My heart says birds, but my wallet says sofas.
+[MAN] That's the odd part. They put the summer employees up in a cabin, free of charge.
 
-[WOMAN] Well, do the math first. Isn't the wildlife center way out past the lake? You'd spend a fortune on gas.
+[WOMAN] And how much are you paying for your apartment here?
 
-[MAN] Actually, I wouldn't have to drive at all. They've got a cabin for the summer staff, and it's completely free.
+[MAN] Six hundred a month, and my lease runs out in May. Huh, that never even crossed my mind.
 
-[WOMAN] Hold on. Free? Then you could stop paying rent here until September!
+[WOMAN] So the birds might not be the expensive choice after all.
 
-[MAN] Huh. That never even crossed my mind. Okay, where's my phone?
+[MAN] Still, the moving company promised me a generous bonus if I last until September.
+
+[WOMAN] If your back lasts until September, you mean.
+
+[MAN] Fair point. Somebody else can carry the sofas. Where's my phone?
 
 Q3. What does the man mean when he says, "my wallet says sofas"? [Inference]
-  A) He needs to buy furniture for his apartment.
-  B) He has already spent his savings for the summer.
-  C) The moving job would bring in more money.
-  D) The moving job would cost him more in gas.
+  A) The job he prefers would be too expensive to get to.
+  B) The moving company has offered to raise his pay.
+  C) The job he finds less appealing would pay him more.
+  D) He needs to save money for furniture this summer.
   Answer: C
 
-Q4. What will the man probably do next? [Inference]
-  A) Accept the position that involves caring for animals.
-  B) Ask the moving company to raise his pay.
-  C) Search online for an apartment near the lake.
-  D) Offer to drive the woman to the wildlife center.
+Q4. What makes the wildlife center a better choice than the man first thought? [Inference]
+  A) He would not have to spend money on rent.
+  B) He would receive a bonus for staying until September.
+  C) He would have his travel costs covered by the center.
+  D) He would earn as much there as at the other job.
   Answer: A
 

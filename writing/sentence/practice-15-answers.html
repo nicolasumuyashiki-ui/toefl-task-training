@@ -123,10 +123,10 @@ body[data-lang="en"] .jp{display:none}
 <div class="patterns-card">
   <h2>📐 <span class="jp">今回の語順パターン</span><span class="en">Word-order patterns in this set</span></h2>
   <div class="pattern-grid">
-    <div class="pattern"><h5>🔹 <span class="jp">間接疑問文（why / how long）</span><span class="en">Indirect questions (why / how long)</span></h5><p><span class="jp">Q3「told you why he can't get time off」, Q10「no idea how long we had been planning it」。疑問詞の後は S ＋ V の順。</span><span class="en">Q3 'told you why he can't get time off', Q10 'no idea how long we had been planning it'. Use S + V order after the question word.</span></p></div>
-    <div class="pattern"><h5>🔹 <span class="jp">時・条件の節では will を使わない</span><span class="en">No 'will' after time and condition words</span></h5><p><span class="jp">Q5「if she gets off work early enough」, Q8「until she wakes up」。未来のことでも現在形。</span><span class="en">Q5 'if she gets off work early enough', Q8 'until she wakes up'. Use the present tense for the future.</span></p></div>
-    <div class="pattern"><h5>🔹 <span class="jp">比較・程度（more than / so ... that）</span><span class="en">Comparison and degree (more than / so ... that)</span></h5><p><span class="jp">Q6「more guests coming than we had planned for」, Q9「so crowded that we could hardly see anything」</span><span class="en">Q6 'more guests coming than we had planned for', Q9 'so crowded that we could hardly see anything'</span></p></div>
-    <div class="pattern"><h5>🔹 <span class="jp">動詞の後ろの形（to do / -ing）</span><span class="en">Verb patterns (to do / -ing)</span></h5><p><span class="jp">Q1「supposed to land」, Q2「mind sleeping」, Q8「ask the others to play」。動詞ごとに形を覚える。</span><span class="en">Q1 'supposed to land', Q2 'mind sleeping', Q8 'ask the others to play'. Learn the pattern with each verb.</span></p></div>
+    <div class="pattern"><h5>🔹 <span class="jp">間接疑問文（what time / why / how）</span><span class="en">Indirect questions (what time / why / how)</span></h5><p><span class="jp">Q1「what time the delayed plane is expected to land」, Q3「why his supervisor refused」, Q10「how we managed」。疑問詞の後は S ＋ V の順。</span><span class="en">Q1 'what time the delayed plane is expected to land', Q3 'why his supervisor refused', Q10 'how we managed'. Use S + V order after the question word.</span></p></div>
+    <div class="pattern"><h5>🔹 <span class="jp">名詞を後ろから説明する語句</span><span class="en">Phrases that describe the noun before them</span></h5><p><span class="jp">Q2「the apartment that our landlord rents out」, Q6「guests staying for dinner」, Q8「the children playing outside」, Q9「The banners waved in front of us」。どこまでが主語・目的語かを先に決める。</span><span class="en">Q2 'the apartment that our landlord rents out', Q6 'guests staying for dinner', Q8 'the children playing outside', Q9 'The banners waved in front of us'. Decide where the noun phrase ends first.</span></p></div>
+    <div class="pattern"><h5>🔹 <span class="jp">2つの部分で1組になる形</span><span class="en">Structures in two parts</span></h5><p><span class="jp">Q4「It wasn't until ... that」, Q6「more ... than」, Q9「so enormous that」。片方を見つけたら、もう片方を探す。</span><span class="en">Q4 'It wasn't until ... that', Q6 'more ... than', Q9 'so enormous that'. When you find one part, look for the other.</span></p></div>
+    <div class="pattern"><h5>🔹 <span class="jp">動詞 ＋ to do</span><span class="en">Verb + to do</span></h5><p><span class="jp">Q1「is expected to land」, Q3「refused to give」, Q5「promised to meet」, Q10「managed to keep」。to の前に来る動詞をまとめて覚える。</span><span class="en">Q1 'is expected to land', Q3 'refused to give', Q5 'promised to meet', Q10 'managed to keep'. Learn these verbs as a group.</span></p></div>
   </div>
 </div>
 
@@ -146,73 +146,73 @@ if(typeof Auth!=='undefined'){Auth.require();Auth.showBadge('userBadge');}
 const answers=[
 {
 "id": 1,
-"prompt": "What time does your grandmother's flight get in?",
-"sentence": "She is supposed to land a little before noon.",
-"grammar": "be supposed to ＋ 動詞の原形：「〜する予定だ」。a little before noon は「正午の少し前」で、a little が「どのくらい前か」を表している。",
-"grammar_en": "'be supposed to + base verb' = 'be expected to'. In 'a little before noon', 'a little' shows how long before."
+"prompt": "Any news about your grandmother's flight?",
+"sentence": "We haven't been told what time the delayed plane is expected to land tonight.",
+"grammar": "haven't been told ＋ 間接疑問文：「〜かまだ知らされていない」（現在完了の受け身）。what time の後は the plane is の語順。delayed は plane を説明する過去分詞、be expected to 〜 は「〜する見込みだ」。",
+"grammar_en": "Present perfect passive + indirect question. After 'what time', use statement order: 'the plane is'. 'delayed' describes 'plane', and 'be expected to' = 'will probably'."
 },
 {
 "id": 2,
 "prompt": "Where will your cousins sleep when they visit?",
-"sentence": "They don't mind sleeping on the floor as long as they have enough blankets.",
-"grammar": "mind ＋ 動名詞：「〜するのを嫌がる」。mind の後は to sleep ではなく sleeping。as long as ＋ S ＋ V は「〜でありさえすれば」。",
-"grammar_en": "'mind' is followed by the -ing form, not 'to' + verb. 'as long as + S + V' = 'provided that', giving the one condition that matters."
+"sentence": "They'll be staying in the apartment that our landlord rents out to tourists.",
+"grammar": "関係代名詞 that の節が apartment を説明している。that は rent out の目的語なので、rents out の後に it を入れない。rent A out to B は「A を B に貸す」。",
+"grammar_en": "The 'that' clause describes 'apartment'. 'that' is the object of 'rents out', so do not add 'it'. 'rent something out to someone' = 'let them use it for money'."
 },
 {
 "id": 3,
 "prompt": "My brother can't come home for the holidays this year.",
-"sentence": "Has he told you why he can't get time off?",
-"grammar": "tell ＋ 人 ＋ why S ＋ V の間接疑問文。why の後は he can't の順で、can't he とはしない。get time off は「休みを取る」。",
-"grammar_en": "Indirect question: 'tell + person + why + S + V'. The order after 'why' is 'he can't', not 'can't he'. 'get time off' = 'be allowed a holiday from work'."
+"sentence": "Has he explained why his supervisor refused to give him time off?",
+"grammar": "explain の後の間接疑問文。why の後は his supervisor refused の順で、did は使わない。refuse to do は「〜するのを断る」、give ＋ 人 ＋ 物 の順にも注意。",
+"grammar_en": "Indirect question after 'explain': 'why + S + V', without 'did'. 'refuse to do' = 'say no to doing'; note the order 'give + person + thing'."
 },
 {
 "id": 4,
-"prompt": "When did you last see your uncle?",
-"sentence": "I haven't seen him since he moved back to Chile.",
-"grammar": "現在完了 ＋ since ＋ 過去形：「〜して以来ずっと…していない」。move back to 〜 は「〜に戻って暮らす」。",
-"grammar_en": "Present perfect + 'since' + past simple. 'move back to' = 'return to live in'."
+"prompt": "Did you see your uncle as soon as you moved to Chile?",
+"sentence": "It wasn't until last spring that I finally got to visit him.",
+"grammar": "It wasn't until 〜 that S ＋ V：「〜になって初めて…した」。until の後に時、that の後にやっと起きたことが来る。get to do は「〜する機会を得る」。",
+"grammar_en": "'It wasn't until + time + that + S + V' = 'it finally happened only then'. 'get to do' = 'have the chance to do'."
 },
 {
 "id": 5,
 "prompt": "Who's going to pick up your parents from the station?",
-"sentence": "My sister will if she gets off work early enough.",
-"grammar": "will の後の pick them up を省略した文。if の中では、未来のことでも現在形の gets を使う。get off work は「仕事が終わる」。",
-"grammar_en": "After 'will', the words 'pick them up' are left out. Use the present ('gets') after 'if', even for the future. 'get off work' = 'finish work for the day'."
+"sentence": "My sister promised to meet them provided that she isn't working overtime.",
+"grammar": "promise to do ＋ provided that S ＋ V：「〜という条件で…すると約束する」。provided that は if より条件をはっきり示す。条件の節では未来のことも現在形なので isn't working。",
+"grammar_en": "'promise to do' + 'provided that + S + V' (= 'only if'). Use the present, 'isn't working', for the future in a condition."
 },
 {
 "id": 6,
 "prompt": "Why are you making so much food tonight?",
-"sentence": "There are more guests coming than we had planned for.",
-"grammar": "There are ＋ 比較級 ＋ 名詞 ＋ coming。coming は guests を説明する現在分詞。plan for は「〜に備える」。予想したのは過去より前なので had planned。",
-"grammar_en": "'There are' + comparative + noun; 'coming' describes 'guests'. 'plan for' = 'prepare for', and the past perfect 'had planned' refers to the earlier plan."
+"sentence": "There are more guests staying for dinner than we had been told to expect.",
+"grammar": "比較級 ＋ than ＋ 過去完了の受け身。staying は guests を説明する現在分詞。人数を知らされたのは過去のある時点より前なので had been told。",
+"grammar_en": "Comparative + 'than' + past perfect passive. 'staying' describes 'guests'. They were told the number earlier, so use 'had been told'."
 },
 {
 "id": 7,
 "prompt": "Should I bring a gift when I visit your family?",
-"sentence": "What my mother would like is some help with the dishes.",
-"grammar": "What S would like is 〜：「〜が欲しいのは…だ」。What my mother would like 全体が主語なので、動詞は単数の is。help with 〜 は「〜の手伝い」。",
-"grammar_en": "'What + S + would like' is the whole subject, so the verb is singular: 'is'. 'help with' = 'assistance in doing'."
+"sentence": "What my mother would appreciate even more is some help preparing the meal.",
+"grammar": "What S would appreciate is 〜：「〜がありがたいと思うのは…だ」。What から even more までが主語なので、動詞は単数の is。help doing は「〜する手伝い」。",
+"grammar_en": "The whole 'What ... even more' part is the subject, so the verb is singular: 'is'. 'some help preparing' = 'some help with preparing'."
 },
 {
 "id": 8,
 "prompt": "The baby finally fell asleep in the living room.",
-"sentence": "Could you ask the others to play somewhere else until she wakes up?",
-"grammar": "ask ＋ 人 ＋ to do の依頼文。until の中では未来のことも現在形 wakes。somewhere else は「どこか別の場所で」で、else は somewhere の後に置く。",
-"grammar_en": "A request with 'ask + person + to do'. Use the present ('wakes') after 'until'. 'else' always follows 'somewhere'."
+"sentence": "Could you ask the children playing outside to keep their voices down?",
+"grammar": "ask ＋ 人 ＋ to do の依頼文。playing outside は children を後ろから説明する現在分詞。keep ＋ 物 ＋ down で「（声などを）低く保つ」。",
+"grammar_en": "A request with 'ask + person + to do'. 'playing outside' describes 'the children'. 'keep your voice down' = 'speak quietly'."
 },
 {
 "id": 9,
 "prompt": "Could you see the parade from where you were standing?",
-"sentence": "It was so crowded that we could hardly see anything.",
-"grammar": "so ＋ 形容詞 ＋ that ＋ S ＋ V：「とても〜なので…」。hardly は「ほとんど〜ない」という否定の意味なので、not を付けず anything と組み合わせる。",
-"grammar_en": "'so + adjective + that + S + V' shows a result. 'hardly' is already negative, so it goes with 'anything' and without 'not'."
+"sentence": "The banners waved in front of us were so enormous that we saw almost nothing.",
+"grammar": "so ＋ 形容詞 ＋ that ＋ S ＋ V：「とても〜なので…」。waved in front of us は banners を説明する過去分詞の句（振られている旗）で、文の動詞は were。",
+"grammar_en": "'so + adjective + that + S + V' shows a result. 'waved in front of us' is a past participle phrase describing 'banners'; the main verb is 'were'."
 },
 {
 "id": 10,
 "prompt": "How did your dad react to the surprise party?",
-"sentence": "He had no idea how long we had been planning it.",
-"grammar": "have no idea ＋ 間接疑問文：「〜か全く知らない」。how long の後は we had been の順。父が驚いた時より前から続いていた準備なので、過去完了進行形を使う。",
-"grammar_en": "'have no idea' + indirect question. After 'how long', use the order 'we had been'. The past perfect continuous shows an action that had been going on before the party."
+"sentence": "He still can't figure out how we managed to keep it a secret.",
+"grammar": "can't figure out ＋ 間接疑問文：「〜かどうしても分からない」。how の後は we managed の順。manage to do は「どうにか〜する」、keep it a secret は「秘密にしておく」。",
+"grammar_en": "'can't figure out' + indirect question. After 'how', use the order 'we managed'. 'manage to do' = 'succeed in doing something difficult'."
 }
 ];
 
@@ -230,7 +230,7 @@ if(stored){
 let html='';
 answers.forEach((a,i)=>{
   html+='<div class="q-card"><div class="q-header"><div class="q-num default">'+(i+1)+'</div><div class="q-prompt">"'+a.prompt+'"</div></div>'
-    +'<div class="q-body"><div class="q-sentence">→ '+a.sentence+'</div>'
+    +'<div class="q-body"><div class="q-sentence">→ '+a.sentence+'</div>'+(a.alt?'<div class="q-sentence"><span class="jp">別の正解：</span><span class="en">Also correct: </span>'+a.alt+'</div>':'')
     +'<div class="q-grammar">📝 <span class="jp">'+a.grammar+'</span><span class="en">'+a.grammar_en+'</span></div></div></div>';
 });
 document.getElementById('qList').innerHTML=html;

@@ -18,20 +18,20 @@ Speaker: MAN — Bernard (American)
 
 [NARRATOR] Listen to an announcement in a campus library.
 
-[MAN] Borrowing a laptop here works a little differently from this week on. Until now, you could keep one for the whole day. Because so many people have been going away empty-handed, the limit is now four hours, and you can renew once if nobody is waiting. Laptops also have to stay inside the building, so please don't pack one in your bag by mistake. And before you hand yours in, save your files somewhere else. Everything on the machine is erased as soon as it's returned.
+[MAN] Beginning this week, the procedure for borrowing laptops is changing. Because so many students have been leaving empty-handed, the all-day loan has been reduced to four hours, with a single renewal permitted if nobody is waiting. Students registered with the accessibility office are exempt and may keep a device until closing time. Laptops must remain inside the building. Finally, transfer your documents to your own drive before you return the machine, since everything stored on it is automatically erased, and our technicians have no means of retrieving it afterward.
 
-Q1. Why has the borrowing time been shortened? [Detail]
-  A) Too many people were unable to get a laptop.
-  B) Several laptops were damaged in students' bags.
-  C) The batteries last for only about four hours.
-  D) Some students were saving too many files.
+Q1. What problem is the four-hour limit intended to solve? [Inference]
+  A) Many people who wanted a laptop could not get one.
+  B) Laptops were being taken out of the library building.
+  C) Borrowers were renewing their loans too many times.
+  D) Laptops were being returned with files still on them.
   Answer: A
 
-Q2. What should students do before they return a laptop? [Detail]
-  A) Check whether anyone is waiting for it
-  B) Delete everything they have saved on it
-  C) Copy their work to another place
-  D) Ask a staff member to renew the loan
+Q2. What does the speaker imply about students who forget to transfer their documents? [Inference]
+  A) They should contact the technicians as soon as possible.
+  B) They must borrow the same laptop again to find them.
+  C) They will have to do without the files they saved.
+  D) They can recover them until the library closes.
   Answer: C
 
 ========================================
@@ -43,19 +43,19 @@ Speaker: WOMAN — Miriam (British)
 
 [NARRATOR] Listen to an announcement in a classroom.
 
-[WOMAN] I have some happy news to share while you get out your notebooks. You may remember Daniela's essay about her father's night job at a bakery. Well, I persuaded her to send it to the regional writing contest, and yesterday we learned that it had won first prize. It'll be printed in the city magazine next month. Daniela has kindly agreed to read it to us on Friday, so we'll keep the last fifteen minutes free for that. The quiz planned for then moves to Monday.
+[WOMAN] While you're getting settled, I have some gratifying news. Several of you will remember Daniela's essay about her father's night shifts at a bakery. With considerable reluctance, she allowed me to submit it to the regional writing contest, and yesterday we learned that it had been awarded first prize. She has generously agreed to read it aloud on Friday, so the quiz scheduled for the final fifteen minutes is postponed until Monday. If you'd like feedback on your own essay before the contest reopens in autumn, leave a printed copy in my mailbox by Thursday rather than emailing it.
 
-Q3. What is the announcement mainly about? [Purpose]
-  A) The rules for entering a writing contest
-  B) The success of a classmate's piece of writing
-  C) A visit from the editor of a city magazine
-  D) A new deadline for the students' essays
+Q3. What does the speaker imply about Daniela? [Inference]
+  A) She wrote the essay with the contest in mind.
+  B) She had doubts about entering the competition.
+  C) She offered to share her essay with the class.
+  D) She entered the contest without telling her instructor.
   Answer: B
 
-Q4. What will happen at the end of Friday's class? [Detail]
-  A) The students will take a short quiz.
-  B) The students will vote for the best essay.
-  C) The instructor will hand back some essays.
-  D) A student will share her work aloud.
+Q4. What should students do if they want comments on their own essays? [Detail]
+  A) Email them to the speaker before the day of the reading
+  B) Hand them to the speaker when the quiz is given
+  C) Leave printed copies once the contest has reopened
+  D) Turn in paper copies before the day of the reading
   Answer: D
 

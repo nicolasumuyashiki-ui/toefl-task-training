@@ -7,116 +7,116 @@ Audio: Runway (voice names below are Runway preset voices)
 ========================================
 Question 1 (q1.mp3) — WOMAN
 ========================================
-CEFR: B1
+CEFR: B1-B2
 Voice: Ella (American)
-Response Type: Type 2 情報提供・助言
+Response Type: Type 6 訂正・補足
 
 Script:
-When does your shift at the museum start tomorrow?
+Aren't you usually at the museum by ten on Tuesdays?
 
 Choices:
-A) It has three floors of paintings.
-B) I started working there in March.
-C) Tickets cost eight dollars.
-D) At ten, right when the doors open.
+A) No, admission is free until ten o'clock.
+B) The museum has ten galleries in total.
+C) She usually finishes her shift around ten.
+D) They've pushed my shift back to noon.
 
 Answer: D
-Note: When does 〜 start? → 時刻を答える。(A) は建物の説明、(B) は働き始めた月で、start を使ったひっかけ、(C) は入場料。どれも明日の時刻が分からない。
+Note: Aren't you usually 〜? は「ふだんは〜では？」という確認。いつもと違う理由を説明すれば答えになる。push back は「（時間を）遅らせる」。(A) は入館料、(B) は展示室の数で、どちらも博物館の話だが、本人の予定に答えていない。(C) は She（別の人）の、終わる時刻の話。
 
 ========================================
 Question 2 (q2.mp3) — MAN
 ========================================
-CEFR: B1
+CEFR: B1-B2
 Voice: Noah (American)
 Response Type: Type 7 代替案の提示
 
 Script:
-My headphones only work on one side now.
+These headphones cut out whenever I turn my head, and I've got a video interview at three.
 
 Choices:
-A) We crossed to the other side of the street.
-B) You can use my old pair if you like.
-C) The phone number is on the door.
-D) She works downtown on Fridays.
+A) Yes, the sound was perfectly clear to me.
+B) Mine are in my bag if you want them.
+C) The interview went better than I expected.
+D) You should hear back from them within a week.
 
 Answer: B
-Note: 困っているという報告 → 助けの申し出や助言が自然。a pair は「1組」で、ここではヘッドホンのこと。(A) は side を道の「側」、(D) は work を「働く」の意味で使ったひっかけ。(C) は headphones と phone の音が似ているだけ。
+Note: 困りごと＋時間の制約 → 「貸してほしい」という気持ちがかくれている。cut out は「（音が）急に途切れる」。(A) は音がはっきり聞こえたという内容で、相手の話と合わない。(C) は面接がもう終わった人の感想。(D) は面接の結果を待つ人への言葉で、時間が合わない。
 
 ========================================
 Question 3 (q3.mp3) — WOMAN
 ========================================
-CEFR: B1-B2
+CEFR: B2
 Voice: Paula (British)
 Response Type: Type 11 不確実性の表明
 
 Script:
-What are you making for the potluck on Friday?
+You still haven't told me what you're bringing to the potluck on Friday.
 
 Choices:
-A) I haven't decided between soup and salad.
-B) The pots are on the top shelf.
-C) Friday's class was canceled again.
-D) They really enjoyed their dinner.
+A) That depends on whether my oven gets fixed.
+B) It was delicious, but a little too spicy.
+C) They're bringing a salad and some bread.
+D) Friday would suit me better than Thursday.
 
 Answer: A
-Note: What are you making? → 料理名のほかに、「まだ決めていない」も自然な答え。(B) は potluck と pots の音、(C) は Friday をくり返したひっかけ。(D) は別の人たちの、もう終わった食事の感想。
+Note: You still haven't told me 〜 は文の形は報告だが、「教えて」という催促。料理名のほかに、「〜による」も自然な答え。(B) は食べ終わった料理の感想で、金曜はまだ来ていない。(C) は They（別の人たち）の持ち物。(D) は「何曜日がいいか」への答え。
 
 ========================================
 Question 4 (q4.mp3) — MAN
 ========================================
-CEFR: B1-B2
+CEFR: B2
 Voice: James (Australian)
 Response Type: Type 8 気づき・思い出し
 
 Script:
-Did you get the message I left you about the concert tickets?
+I take it you never listened to the message I left about the concert tickets.
 
 Choices:
-A) Turn left after the second traffic light.
-B) He left early because of the rain.
-C) Oh, so that's what the voicemail was about!
-D) Our tickets were checked at the entrance.
+A) He left the concert before the last song.
+B) Yes, I listen to that band all the time.
+C) So that's why my phone's been blinking all day!
+D) The best seats are usually near the front.
 
 Answer: C
-Note: Did you get the message 〜? → はい・いいえのほかに、「それだったのか」という反応もある。leave a message は「伝言を残す」。(A) の left は「左」、(B) の left は「帰った」で、どちらも意味が違う。(D) は入場のときの話。
+Note: I take it 〜 は「〜ということだね」と、推測を確かめる言い方。(A) の left は「帰った」の意味で、しかも別の人の話。(B) は listen to の相手が伝言ではなくバンドになっている。(D) は席の選び方で、伝言を聞いたかどうかに触れていない。
 
 ========================================
 Question 5 (q5.mp3) — WOMAN
 ========================================
-CEFR: B1-B2
+CEFR: B2
 Voice: Eleanor (Canadian)
 Response Type: Type 12 暗示的な断り
 
 Script:
-Want to go ice skating with us after class?
+A few of us are heading to the ice rink after class. You're coming, aren't you?
 
 Choices:
-A) The ice in my drink has melted.
-B) My wrist is still sore from volleyball.
-C) They sell skates on the second floor.
-D) That class was about volcanic rock.
+A) Yes, they had a wonderful time on the ice.
+B) My wrist still hasn't recovered from volleyball.
+C) No, this class is full until next term.
+D) Only a few of them passed the class.
 
 Answer: B
-Note: Want to 〜?（Do you want to の省略）→ 誘いへの返事。体の調子を答えるのは、遠回しに断るときの定番。(A) は ice、(C) は skate、(D) は class に関係する語をくり返しただけで、行くかどうかが分からない。
+Note: You're coming, aren't you? は「来るよね」という、期待のこもった誘い。体の調子を答えるのは、遠回しに断るときの定番。(A) は Yes で始まるが、they の、もう終わった話。(C) は No で始まるが、授業に空きがあるかという別の質問への答え。(D) は a few と class をくり返しただけで、返事になっていない。
 
 ========================================
 Question 6 (q6.mp3) — MAN
 ========================================
 CEFR: B2
 Voice: Tom (British)
-Response Type: Type 6 訂正・補足
+Response Type: Type 2 情報提供・助言
 
 Script:
-Isn't this where the marketing seminar meets?
+Shouldn't the marketing seminar have started by now? There's hardly anybody here.
 
 Choices:
-A) The market closes at six tonight.
-B) We've never met in person.
-C) Both seminars were quite useful.
-D) That's next door; this is Introduction to Law.
+A) The market is hardly ever this crowded.
+B) I started working in marketing two years ago.
+C) The seminar taught me a lot about advertising.
+D) It's been moved next door; didn't you get the email?
 
 Answer: D
-Note: Isn't this 〜? は「〜ですよね」という確認。合っているか違うかを答える。(A) は marketing と market の音、(B) は meets と met のひっかけ。(C) は授業の感想で、場所の答えになっていない。
+Note: Shouldn't 〜 have started? は「もう始まっているはずでは？」という疑問。人がいない理由を答えるのが自然。(A) は marketing と market の音のひっかけで、「混んでいる」も逆。(B) は仕事を始めた時期で、started の使い方が違う。(C) はもう終わった授業の感想。
 
 ========================================
 Question 7 (q7.mp3) — WOMAN
@@ -126,16 +126,16 @@ Voice: Kylie (Australian)
 Response Type: Type 3 共感・同調
 
 Script:
-These boots were supposed to be waterproof, and my socks are soaked.
+The label swore these boots were waterproof, yet my socks are soaked after one puddle.
 
 Choices:
-A) The boat leaves from the east dock.
-B) Soak the beans overnight first.
-C) How annoying! You'd expect better at that price.
-D) She's supposed to call me tonight.
+A) The label says they were made in Italy.
+B) Yes, it hasn't rained here for weeks.
+C) At that price, you'd think they'd hold up better.
+D) Then a larger size should fit you better.
 
 Answer: C
-Note: were supposed to 〜 は「〜のはずだったのに（違った）」という不満のサイン。不満には共感が自然。(A) は boots と boat の音、(B) は soaked と soak、(D) は supposed to をくり返したひっかけ。
+Note: yet（それなのに）が、期待外れの合図。不満には共感が自然。you'd think 〜 は「〜だと思うのに（実際は違う）」。(A) は label をくり返しているが、どこで作られたかという話で、不満に答えていない。(B) は雨の話で、水たまりでぬれたことと合わない。(D) はサイズの悩みへの助言で、水がしみる問題は解決しない。
 
 ========================================
 Question 8 (q8.mp3) — MAN
@@ -145,14 +145,14 @@ Voice: Bernard (American)
 Response Type: Type 1 間接的な回答
 
 Script:
-So how did you do in the speech contest?
+You've kept awfully quiet about that speech contest. How did it turn out?
 
 Choices:
-A) There's a trophy on my desk now.
-B) He gives speeches for a living.
-C) The contest rules are posted online.
-D) Speech therapy takes a lot of patience.
+A) Let's just say there's a trophy on my desk.
+B) Speak up so that the judges can hear you.
+C) My speech was about protecting the oceans.
+D) They've been quiet since the contest was announced.
 
 Answer: A
-Note: How did you do? → 結果を答える（How do you do? とは別の表現）。(B) は別の人の仕事、(C) は規則が見られる場所、(D) は話し方の治療の話で、どれも結果が分からない。
+Note: How did it turn out? は「結果はどうだった？」。Let's just say 〜 は、遠回しに伝えるときの前置き。(B) はこれから話す人への助言で、コンテストは終わっている。(C) はスピーチの題材で、結果ではない。(D) は quiet をくり返しただけで、They が別の人を指す。
 

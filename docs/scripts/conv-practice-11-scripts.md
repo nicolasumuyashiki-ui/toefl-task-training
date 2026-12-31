@@ -14,36 +14,40 @@ MAN: Brodie (American) — STUDENT 2
 
 [NARRATOR] Listen to a conversation between two students.
 
-[WOMAN] Hey, how's the planning going for the outdoor film night?
+[WOMAN] How's the planning going for the outdoor film night?
 
-[MAN] Pretty well, except that the projector we were going to borrow from the media office is broken.
+[MAN] Smoothly, until this morning. The media office can still lend us a projector, but apparently it's far too dim to use before the sky is completely dark.
 
-[WOMAN] Oh no. Will it be repaired by Friday?
+[WOMAN] And sunset isn't until nearly nine. Couldn't we just postpone the start?
 
-[MAN] They said it would take at least two weeks. I was about to rent one from a store downtown, but it's a hundred and fifty dollars a day.
+[MAN] That was my first thought, but our permit says everybody has to be off the lawn by ten thirty.
 
-[WOMAN] That's most of our budget. Have you asked the engineering department? They lent us a projector for the science fair last spring.
+[WOMAN] What about renting a brighter one downtown?
 
-[MAN] I didn't even know they had one. Who should I talk to?
+[MAN] A hundred and fifty dollars a day. That would swallow most of our budget.
 
-[WOMAN] Ms. Grant, in their main office. But go in person. She hardly ever answers email.
+[WOMAN] The engineering department lent us a really powerful one for the science fair, so I could give you their email address.
 
-[MAN] Okay. I have a class in that building this afternoon anyway, so I'll go right after it.
+[MAN] Perfect, I'll write to them tonight.
 
-[WOMAN] Great. And if that works out, we can spend the money on snacks instead.
+[WOMAN] Actually, on second thought, don't. Last time, we waited two weeks for an answer. Ms. Grant handles the equipment, and she's in the main office until five.
 
-Q1. What problem does the man have? [Detail]
-  A) The film he wanted to show is no longer available.
-  B) The equipment he planned to use is not working.
-  C) The event has to be moved to a different day.
-  D) The media office wants to charge him a fee.
+[MAN] Well, I do have a lab in that building this afternoon.
+
+[WOMAN] There you go. And if she agrees, we can spend the money on snacks instead.
+
+Q1. Why would the media office's projector not work for the event? [Inference]
+  A) It is not powerful enough for a large screen.
+  B) It would leave too little time for the film.
+  C) It would use up most of the group's budget.
+  D) It may have been reserved for another event.
   Answer: B
 
-Q2. What does the woman suggest that the man do? [Detail]
-  A) Rent a projector from a store downtown.
-  B) Send an email to the engineering office.
-  C) Ask for a larger budget for the event.
-  D) Visit an office in another department.
+Q2. What will the man most likely do this afternoon? [Inference]
+  A) Send an email to the engineering department
+  B) Go downtown to look at rental projectors
+  C) Ask for permission to stay out later
+  D) Speak to a staff member about equipment
   Answer: D
 
 ========================================
@@ -56,37 +60,37 @@ MAN: Vincent (Australian) — PROFESSOR
 
 [NARRATOR] Listen to a conversation between a student and a professor.
 
-[WOMAN] Professor Hale, do you have a minute? It's about the summer dig you mentioned in class.
+[WOMAN] Professor Hale, do you have a minute? It's about the summer dig.
 
-[MAN] Of course, come in. Are you thinking of applying?
+[MAN] Of course, but don't tell me you've talked yourself out of applying.
 
-[WOMAN] I'd love to. The thing is, the notice says that students need some field experience, and I've only taken your introductory course.
+[WOMAN] Almost. The notice asks for field experience, and all I've taken is your introductory course.
 
-[MAN] Ah, that line is mostly there so people know that the work is physical. Half the students I took last year had never held a shovel.
+[MAN] Half the students I took last year had never held a shovel. That line is mostly there to scare off people who are expecting a holiday.
 
-[WOMAN] Really? That's good to hear. And the dates are June first to the thirtieth?
+[WOMAN] That's a relief. The other complication is that my sister's getting married on June tenth, six hours from the site.
 
-[MAN] That's right. Is that a problem?
+[MAN] The first week is training, and I can't be flexible about that. Afterward, nobody's indispensable for a day or two.
 
-[WOMAN] Well, my sister's getting married on the tenth, and it's a six-hour drive from the site.
+[WOMAN] Great, I was going to bring it up once I'd been accepted.
 
-[MAN] I see. Everyone has to be there for the first week, because that's when we do the training. But a couple of days away after that shouldn't hurt.
+[MAN] I'd get it in writing now, if I were you. It's easier to plan around an absence than to explain one.
 
-[WOMAN] That's a relief. So I should just fill out the form online?
+[WOMAN] Then I'll add a sentence to the application tonight. It isn't due until Thursday, is it?
 
-[MAN] Yes, and mention the wedding in it, so we have it in writing. The deadline's this Thursday.
+[MAN] Thursday at noon. Don't apologize for your inexperience; just say you're willing to dig.
 
 Q3. What does the professor imply about the field experience requirement? [Inference]
-  A) It should not stop the student from applying.
-  B) It was added because of an accident last year.
-  C) It can be met by taking one more course.
-  D) It applies only to students who lead a team.
+  A) It is intended to discourage people who are not serious.
+  B) It can be met by taking his introductory course.
+  C) It can be replaced by the week of training.
+  D) It has become stricter since last summer's dig.
   Answer: A
 
-Q4. What will the student most likely do by Thursday? [Inference]
-  A) Ask her sister to choose another date.
-  B) Complete the training for the dig.
-  C) Send in a form that notes her absence.
-  D) Decide whether to take an advanced course.
+Q4. What does the professor advise the student to do about the wedding? [Detail]
+  A) Discuss it with him once she has been chosen
+  B) Take her days off during the first week
+  C) Give notice of it before she is chosen
+  D) Find someone who can do her work
   Answer: C
 

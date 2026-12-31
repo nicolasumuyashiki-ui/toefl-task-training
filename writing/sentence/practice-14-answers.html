@@ -123,10 +123,10 @@ body[data-lang="en"] .jp{display:none}
 <div class="patterns-card">
   <h2>📐 <span class="jp">今回の語順パターン</span><span class="en">Word-order patterns in this set</span></h2>
   <div class="pattern-grid">
-    <div class="pattern"><h5>🔹 <span class="jp">間接疑問文（whether / how often）</span><span class="en">Indirect questions (whether / how often)</span></h5><p><span class="jp">Q2「find out whether there are any seats left」, Q6「know how often they rehearse」。疑問詞の後は「主語＋動詞」の順。</span><span class="en">Q2 'find out whether there are any seats left', Q6 'know how often they rehearse'. After the question word, the order is subject + verb.</span></p></div>
-    <div class="pattern"><h5>🔹 <span class="jp">so that と so 〜 that</span><span class="en">so that / so ... that</span></h5><p><span class="jp">Q3「so that I could practice」は目的、Q7「so small that every note sounded…」は結果。so と that の間に形容詞があるかどうかで見分ける。</span><span class="en">Q3 'so that I could practice' shows a purpose; Q7 'so small that every note sounded ...' shows a result. Check whether an adjective stands between 'so' and 'that'.</span></p></div>
-    <div class="pattern"><h5>🔹 <span class="jp">助動詞で気持ちや推測を表す</span><span class="en">Modals for guesses and wishes</span></h5><p><span class="jp">Q4「must not have gotten」, Q5「I would learn」, Q9「might hit」</span><span class="en">Q4 'must not have gotten', Q5 'I would learn', Q9 'might hit'</span></p></div>
-    <div class="pattern"><h5>🔹 <span class="jp">名詞を後ろから説明する that</span><span class="en">'that' clauses after a noun</span></h5><p><span class="jp">Q1「several songs that are not on any of their albums」, Q10「a shop that my uncle used to run」。that がすでに名詞の代わりをしているので、they や it を重ねない。</span><span class="en">Q1 'several songs that are not on any of their albums', Q10 'a shop that my uncle used to run'. 'That' already stands for the noun, so do not add 'they' or 'it'.</span></p></div>
+    <div class="pattern"><h5>🔹 <span class="jp">間接疑問文（how many / how often）</span><span class="en">Indirect questions (how many / how often)</span></h5><p><span class="jp">Q2「how many seats remain unsold」, Q6「how often the members are expected to rehearse」。疑問詞の後は「主語＋動詞」の順。Q2 は how many seats 全体が主語。</span><span class="en">Q2 'how many seats remain unsold', Q6 'how often the members are expected to rehearse'. After the question word, the order is subject + verb. In Q2, 'how many seats' is itself the subject.</span></p></div>
+    <div class="pattern"><h5>🔹 <span class="jp">受け身の広がり（完了形・助動詞・to 不定詞）</span><span class="en">The passive in longer verb phrases</span></h5><p><span class="jp">Q1「had never been released」, Q4「must not have been given」, Q8「was permitted to record」, Q10「used to be managed」。be の形が、前の語に合わせて been や be に変わる。</span><span class="en">Q1 'had never been released', Q4 'must not have been given', Q8 'was permitted to record', Q10 'used to be managed'. The form of 'be' changes to fit the word before it.</span></p></div>
+    <div class="pattern"><h5>🔹 <span class="jp">名詞を後ろから説明する that / who / from</span><span class="en">Describing a noun from behind (that / who / from)</span></h5><p><span class="jp">Q1「several songs that …」, Q3「a cousin who has asked me …」, Q9「lightning from the approaching storm」, Q10「a shop that used to …」。説明の部分が終わる所を見つけてから、次の語を置く。</span><span class="en">Q1 'several songs that ...', Q3 'a cousin who has asked me ...', Q9 'lightning from the approaching storm', Q10 'a shop that used to ...'. Find where the description ends before you place the next piece.</span></p></div>
+    <div class="pattern"><h5>🔹 <span class="jp">so 〜 that と until</span><span class="en">so ... that / until</span></h5><p><span class="jp">Q7「so carefully designed that even the quietest notes sounded…」は結果、Q8「Nobody was permitted … until …」は「〜して初めて」。どちらも後ろに「主語＋動詞」が来る。</span><span class="en">Q7 'so carefully designed that even the quietest notes sounded ...' gives a result. Q8 'Nobody was permitted ... until ...' means 'only after'. Both are followed by a subject and a verb.</span></p></div>
   </div>
 </div>
 
@@ -147,72 +147,73 @@ const answers=[
 {
 "id": 1,
 "prompt": "Why didn't you recognize the music last night?",
-"sentence": "The band played several songs that are not on any of their albums.",
-"grammar": "関係代名詞 that が several songs を説明する。songs が複数なので動詞は are。not on any of 〜 は「〜のどれにも入っていない」。否定文なので some ではなく any を使う。",
-"grammar_en": "The 'that' clause describes 'several songs', which is plural, so the verb is 'are'. 'not on any of ~' = 'on none of ~'. Use 'any', not 'some', in a negative clause."
+"sentence": "The band performed several songs that had never been released on any of their albums.",
+"grammar": "関係代名詞 that が several songs を説明する。バンドの演奏（過去）より前のことなので had ＋ 過去分詞。曲は「発売される」側なので受け身の had never been released。否定の never があるので some ではなく any を使う。",
+"grammar_en": "The 'that' clause describes 'several songs'. It refers to a time before the performance, so use 'had + past participle'. Songs are released by someone, so the passive 'had never been released' is needed. Use 'any' after 'never'."
 },
 {
 "id": 2,
 "prompt": "Tickets for the jazz festival are selling fast.",
-"sentence": "Could you find out whether there are any seats left?",
-"grammar": "find out whether ＋ S ＋ V：「〜かどうかを調べる」。whether の後は普通の語順なので are there ではなく there are。any seats left の left は「残っている」。",
-"grammar_en": "'find out whether + S + V' = 'learn if something is true'. After 'whether', use normal word order: 'there are', not 'are there'. 'left' = 'remaining'."
+"sentence": "Could you ask the box office how many seats remain unsold in the balcony?",
+"alt": "Could you ask the box office how many unsold seats remain in the balcony?",
+"grammar": "ask ＋ 人 ＋ 間接疑問文。how many の後には名詞 seats がすぐ続き、それが主語になるので do は入らない。remain ＋ 形容詞で「〜のままである」。remain unsold は「売れ残っている」。unsold を seats の前に置いた how many unsold seats remain も正解。",
+"grammar_en": "'ask + person + indirect question'. The noun 'seats' follows 'how many' directly and is the subject, so there is no 'do'. 'remain + adjective' = 'stay in that state'. 'how many unsold seats remain' is also correct."
 },
 {
 "id": 3,
 "prompt": "I didn't know you owned a guitar.",
-"sentence": "My roommate lent me hers so that I could practice at home.",
-"grammar": "lend ＋ 人 ＋ 物。hers は her guitar の代わりに使う所有代名詞。so that ＋ S ＋ could 〜 は「〜できるように」と目的を表す。",
-"grammar_en": "'lend + person + thing'. 'hers' stands for 'her guitar'. 'so that + S + could' shows the purpose."
+"sentence": "It actually belongs to a cousin who has asked me to look after it until summer.",
+"grammar": "関係代名詞 who が a cousin を説明する。ask ＋ 人 ＋ to ＋ 動詞の原形で「人に〜するよう頼む」。look after は「世話をする、預かる」。has asked の主語は It ではなく who（＝いとこ）。",
+"grammar_en": "The 'who' clause describes 'a cousin'. 'ask + person + to + verb' = 'request that someone do something'. 'look after' = 'take care of'. The subject of 'has asked' is 'who' (the cousin), not 'It'."
 },
 {
 "id": 4,
 "prompt": "The singer looked exhausted on Saturday night.",
-"sentence": "She must not have gotten much sleep before the show.",
-"grammar": "must not have ＋ 過去分詞：「〜しなかったに違いない」。見た様子から過去のことを推測する言い方。much は、否定文で数えられない名詞 sleep の前に置く。",
-"grammar_en": "'must not have + past participle' = 'I'm fairly sure that it did not happen'. 'much' goes with the uncountable noun 'sleep' in a negative sentence."
+"sentence": "She must not have been given enough time to recover from the previous performance.",
+"grammar": "must not have ＋ 過去分詞：「〜しなかったに違いない」。時間を「与えられる」側なので受け身の been given。enough time to 〜 で「〜するのに十分な時間」。recover from 〜 は「〜から回復する」。",
+"grammar_en": "'must not have + past participle' = 'I'm fairly sure that it did not happen'. She receives the time, so the passive 'been given' is used. 'enough time to + verb'; 'recover from + noun'."
 },
 {
 "id": 5,
 "prompt": "Have you ever thought about taking music lessons?",
-"sentence": "If I had more time, I would learn to play the drums.",
-"grammar": "仮定法過去：If ＋ S ＋ 過去形, S ＋ would ＋ 動詞の原形。「今は時間がないけれど、もしあれば」という意味。楽器には the を付けて play the drums と言う。",
-"grammar_en": "Second conditional: 'If + past, would + base verb'. The speaker does not have the time now. Use 'the' with instruments: 'play the drums'."
+"sentence": "If I had more free time, I would seriously consider learning to play the drums.",
+"grammar": "仮定法過去：If ＋ S ＋ 過去形, S ＋ would ＋ 動詞の原形。consider の後は to ではなく 〜ing。learn to ＋ 動詞の原形は「〜できるようになる」。would seriously consider のように、副詞は助動詞と動詞の間に入る。",
+"grammar_en": "Second conditional: 'If + past, would + base verb'. 'consider' takes '-ing', not 'to'. 'learn to + verb' = 'gain the skill'. The adverb 'seriously' stands between 'would' and the verb."
 },
 {
 "id": 6,
 "prompt": "I'm going to try out for the student orchestra.",
-"sentence": "Do you know how often they rehearse during the semester?",
-"grammar": "Do you know の後の間接疑問文。how often の後は、do they rehearse ではなく they rehearse と普通の語順にする。during ＋ 期間で「〜の間」。",
-"grammar_en": "An indirect question after 'Do you know'. After 'how often', use normal word order: 'they rehearse', not 'do they rehearse'. 'during' + a period of time."
+"sentence": "Do you know how often the members are expected to rehearse during the semester?",
+"grammar": "Do you know の後の間接疑問文。how often の後は are the members ではなく the members are と普通の語順にする。be expected to 〜 は「〜することになっている」。during ＋ 期間で「〜の間」。",
+"grammar_en": "An indirect question after 'Do you know'. After 'how often', use normal word order: 'the members are', not 'are the members'. 'be expected to + verb' = 'be required to'. 'during' + a period of time."
 },
 {
 "id": 7,
 "prompt": "Could you hear the pianist from the back row?",
-"sentence": "The hall is so small that every note sounded perfectly clear.",
-"grammar": "so ＋ 形容詞 ＋ that ＋ S ＋ V：「とても〜なので…」。every note は単数扱い。sound ＋ 形容詞で「〜に聞こえる」。clear は形容詞なので clearly にしない。",
-"grammar_en": "'so + adjective + that' shows a result. 'sound + adjective' = 'be heard in a certain way', so the last word is 'clear', not 'clearly'."
+"sentence": "The hall was so carefully designed that even the quietest notes sounded perfectly clear.",
+"grammar": "so ＋ 副詞 ＋ 過去分詞 ＋ that ＋ S ＋ V：「とても〜なので…」。even は the quietest notes を強めて「いちばん静かな音でさえ」。sound ＋ 形容詞で「〜に聞こえる」。",
+"grammar_en": "'so + adverb + past participle + that' shows a result. 'even' emphasizes 'the quietest notes'. 'sound + adjective' = 'be heard in a certain way', so the last word is 'clear', not 'clearly'."
 },
 {
 "id": 8,
 "prompt": "I'd love to see a video of the performance.",
-"sentence": "Nobody was allowed to use a phone once the show had started.",
-"grammar": "be allowed to ＋ 動詞の原形：「〜してよい」。Nobody が主語なので「誰も〜してはいけなかった」。once は接続詞で「いったん〜すると」。",
-"grammar_en": "'be allowed to + verb' = 'have permission to'. With 'Nobody' as the subject, it was forbidden for everyone. 'once' is a conjunction here: 'after the moment when'."
+"sentence": "Nobody was permitted to record anything until the musicians had begun their final encore.",
+"grammar": "be permitted to ＋ 動詞の原形：「〜してよい」。Nobody 〜 until … は「…まで誰も〜できなかった」、つまり「…して初めてできた」。許可が出る前に演奏が始まっているので had begun（過去完了）。",
+"grammar_en": "'be permitted to + verb' = 'be allowed to'. 'Nobody ... until ...' means that it became possible only at that moment. The encore had started first, so the past perfect 'had begun' is used."
 },
 {
 "id": 9,
 "prompt": "Why did the outdoor concert end so early?",
-"sentence": "The organizers were worried that lightning might hit the stage.",
-"grammar": "be worried that ＋ S ＋ might ＋ 動詞の原形：「〜するかもしれないと心配する」。過去の話なので may ではなく might を使う。",
-"grammar_en": "'be worried that + S + might + verb' describes a fear about what could happen. The story is in the past, so 'might' is used rather than 'may'."
+"sentence": "The organizers were concerned that lightning from the approaching storm might strike the stage.",
+"grammar": "be concerned that ＋ S ＋ might ＋ 動詞の原形：「〜するかもしれないと心配する」。that の後の主語は lightning from the approaching storm（近づく嵐の雷）で、from 以下が lightning を説明する。approaching は「近づいてくる」。",
+"grammar_en": "'be concerned that + S + might + verb' describes a fear. The subject after 'that' is the long phrase 'lightning from the approaching storm', in which 'from ...' describes 'lightning'. 'approaching' = 'coming nearer'."
 },
 {
 "id": 10,
 "prompt": "Where did you find such an old record?",
-"sentence": "I found it at a shop that my uncle used to run.",
-"grammar": "関係代名詞 that は a shop を説明し、run（経営する）の目的語になっている。used to run は「以前は経営していた（今はしていない）」。at a shop は found it の場所を表す。",
-"grammar_en": "The 'that' clause describes 'a shop', which is the object of 'run' (= manage). 'used to run' means that the uncle no longer runs it. 'at a shop' tells where the record was found."
+"sentence": "I came across it in a shop that used to be managed by my uncle.",
+"grammar": "come across は「偶然見つける」。関係代名詞 that は a shop を説明し、used to の主語になっている。used to be managed by 〜 は「以前は〜が経営していた（今はしていない）」という受け身。",
+"grammar_en": "'come across' = 'find by chance'. The 'that' clause describes 'a shop', and 'that' is the subject of 'used to'. 'used to be managed by' is a passive: the uncle ran the shop in the past but not now."
 }
 ];
 
@@ -230,7 +231,7 @@ if(stored){
 let html='';
 answers.forEach((a,i)=>{
   html+='<div class="q-card"><div class="q-header"><div class="q-num default">'+(i+1)+'</div><div class="q-prompt">"'+a.prompt+'"</div></div>'
-    +'<div class="q-body"><div class="q-sentence">→ '+a.sentence+'</div>'
+    +'<div class="q-body"><div class="q-sentence">→ '+a.sentence+'</div>'+(a.alt?'<div class="q-sentence"><span class="jp">別の正解：</span><span class="en">Also correct: </span>'+a.alt+'</div>':'')
     +'<div class="q-grammar">📝 <span class="jp">'+a.grammar+'</span><span class="en">'+a.grammar_en+'</span></div></div></div>';
 });
 document.getElementById('qList').innerHTML=html;

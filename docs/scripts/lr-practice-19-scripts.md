@@ -14,84 +14,84 @@ You are training to join the backstage crew at a theater. Listen to the crew lea
 ========================================
 Sentence 1 (audio_1.mp3)
 ========================================
-Words: 5
+Words: 6
 Time Limit: 8s
 
 Script:
-The curtain rises at eight.
+The velvet curtain rises at eight.
 
 Chunks:
-  [The curtain rises] [at eight.]
+  [The velvet curtain] [rises at eight.]
 
 ========================================
 Sentence 2 (audio_2.mp3)
 ========================================
-Words: 7
+Words: 8
 Time Limit: 8s
 
 Script:
-Keep your flashlight pointed at the floor.
+Keep your flashlight pointed downward during every performance.
 
 Chunks:
-  [Keep your flashlight] [pointed at the floor.]
+  [Keep your flashlight] [pointed downward] [during every performance.]
 
 ========================================
 Sentence 3 (audio_3.mp3)
 ========================================
-Words: 9
+Words: 10
 Time Limit: 9s
 
 Script:
-There are extra costumes hanging on the metal rack.
+Costumes hanging on the metal rack are arranged by character.
 
 Chunks:
-  [There are extra costumes] [hanging on] [the metal rack.]
+  [Costumes hanging on] [the metal rack] [are arranged by character.]
 
 ========================================
 Sentence 4 (audio_4.mp3)
-========================================
-Words: 12
-Time Limit: 10s
-
-Script:
-Can you carry this wooden chair to the center of the stage?
-
-Chunks:
-  [Can you carry] [this wooden chair] [to the center of the stage?]
-
-========================================
-Sentence 5 (audio_5.mp3)
 ========================================
 Words: 13
 Time Limit: 10s
 
 Script:
-After each scene, put the hats and masks back on the long table.
+Could you position that wooden chair in the center before the rehearsal begins?
 
 Chunks:
-  [After each scene,] [put the hats and masks back] [on the long table.]
+  [Could you position] [that wooden chair] [in the center] [before the rehearsal begins?]
+
+========================================
+Sentence 5 (audio_5.mp3)
+========================================
+Words: 15
+Time Limit: 10s
+
+Script:
+Hats and masks that have been repaired should be returned to the long table immediately.
+
+Chunks:
+  [Hats and masks] [that have been repaired] [should be returned] [to the long table immediately.]
 
 ========================================
 Sentence 6 (audio_6.mp3)
 ========================================
-Words: 17
+Words: 18
 Time Limit: 11s
 
 Script:
-If a rope looks loose or worn, don't touch it, and call the stage manager right away.
+If any of the ropes appear loose or damaged, notify the stage manager rather than adjusting them yourself.
 
 Chunks:
-  [If a rope looks loose or worn,] [don't touch it,] [and call the stage manager] [right away.]
+  [If any of the ropes] [appear loose or damaged,] [notify the stage manager] [rather than adjusting them yourself.]
 
 ========================================
 Sentence 7 (audio_7.mp3)
 ========================================
-Words: 20
+Words: 21
 Time Limit: 12s
 
 Script:
-When the actors are waiting by the stairs, speak quietly, because the audience can hear everything we say back here.
+While the actors are waiting beside the staircase, whisper if you must speak, because the audience can hear surprisingly quiet conversations.
 
 Chunks:
-  [When the actors] [are waiting by the stairs,] [speak quietly,] [because the audience] [can hear everything we say] [back here.]
+  [While the actors] [are waiting beside the staircase,] [whisper if you must speak,] [because the audience can hear] [surprisingly quiet conversations.]
 

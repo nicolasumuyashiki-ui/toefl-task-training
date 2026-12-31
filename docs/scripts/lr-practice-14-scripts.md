@@ -18,80 +18,80 @@ Words: 6
 Time Limit: 8s
 
 Script:
-Could you show me your ticket?
+Could I inspect your ticket, please?
 
 Chunks:
-  [Could you show me] [your ticket?]
+  [Could I inspect] [your ticket, please?]
 
 ========================================
 Sentence 2 (audio_2.mp3)
 ========================================
-Words: 7
+Words: 9
 Time Limit: 8s
 
 Script:
-The red train goes to the coast.
+The red train departs for the coast every hour.
 
 Chunks:
-  [The red train] [goes to the coast.]
+  [The red train departs] [for the coast] [every hour.]
 
 ========================================
 Sentence 3 (audio_3.mp3)
 ========================================
-Words: 10
+Words: 11
 Time Limit: 9s
 
 Script:
-Keep your suitcase behind the yellow line at all times.
+Keep your suitcase behind the yellow line until boarding is announced.
 
 Chunks:
-  [Keep your suitcase] [behind the yellow line] [at all times.]
+  [Keep your suitcase] [behind the yellow line] [until boarding is announced.]
 
 ========================================
 Sentence 4 (audio_4.mp3)
 ========================================
-Words: 10
+Words: 14
 Time Limit: 10s
 
 Script:
-The small café is right next to the flower stall.
+Right beside the flower stall, there's a small café that serves breakfast until noon.
 
 Chunks:
-  [The small café is] [right next to] [the flower stall.]
+  [Right beside the flower stall,] [there's a small café] [that serves breakfast] [until noon.]
 
 ========================================
 Sentence 5 (audio_5.mp3)
 ========================================
-Words: 12
+Words: 15
 Time Limit: 10s
 
 Script:
-If your train is late, take a seat on the green benches.
+Anyone whose train is delayed is invited to wait on the green benches over there.
 
 Chunks:
-  [If your train is late,] [take a seat] [on the green benches.]
+  [Anyone whose train is delayed] [is invited to wait] [on the green benches] [over there.]
 
 ========================================
 Sentence 6 (audio_6.mp3)
 ========================================
-Words: 16
+Words: 18
 Time Limit: 11s
 
 Script:
-Passengers with bicycles should use the elevator at the end of the hall, not the stairs.
+Passengers traveling with bicycles should take the elevator at the end of the hall rather than the stairs.
 
 Chunks:
-  [Passengers with bicycles] [should use the elevator] [at the end of the hall,] [not the stairs.]
+  [Passengers traveling with bicycles] [should take the elevator] [at the end of the hall] [rather than the stairs.]
 
 ========================================
 Sentence 7 (audio_7.mp3)
 ========================================
-Words: 19
+Words: 21
 Time Limit: 12s
 
 Script:
-Once you walk through the glass doors under the big clock, you will see yellow taxis lined up outside.
+Once you pass through the glass doors beneath the large clock, you will find yellow taxis waiting to take you downtown.
 
 Chunks:
-  [Once you walk through] [the glass doors] [under the big clock,] [you will see yellow taxis] [lined up outside.]
+  [Once you pass through] [the glass doors] [beneath the large clock,] [you will find yellow taxis] [waiting to take you downtown.]
 

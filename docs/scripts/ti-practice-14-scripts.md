@@ -15,22 +15,22 @@ You have agreed to take part in a research study about neighborhoods and communi
 ========================================
 Question 1 (audio_1.mp3)
 ========================================
-Hello there, and thanks for making time today. Let's start with the area where you live.
+Hello there, and thanks for making time today. I'd like to begin with the area where you live.
 [2-SECOND PAUSE]
-What do you like most about your neighborhood, and what would you change if you could?
+Which place in your neighborhood do you consider most valuable to local residents, and what would be lost if it disappeared?
 
 ========================================
 Question 2 (audio_2.mp3)
 ========================================
-That gives me a clear picture. How well do you know the people who live near you? Tell me about one time when you helped a neighbor or a neighbor helped you.
+That gives me a vivid picture. Now, neighbors often depend on one another in unexpected ways. Could you describe a specific occasion when you assisted a neighbor or received assistance yourself, and explain how it affected your relationship?
 
 ========================================
 Question 3 (audio_3.mp3)
 ========================================
-What a good example. Now for a broader issue. In some towns, residents are expected to spend a few hours a month cleaning streets or caring for parks. Supporters feel that this brings people together, while critics feel that such work should be left to paid staff. Which side are you closer to, and why?
+What an interesting example. Now for a broader issue. In certain towns, residents are obliged to spend several hours a month maintaining parks and streets. Advocates say this creates a sense of responsibility, while critics argue that compulsory service isn't genuine community spirit. Where do you stand, and why?
 
 ========================================
 Question 4 (audio_4.mp3)
 ========================================
-I can see your reasoning. Finally, let's look ahead. Some experts predict that online groups will largely replace friendships between neighbors. Others expect local ties to become even more important. Which future seems more likely to you, and why?
+I can follow your reasoning. Finally, online groups allow people to form communities based on shared interests rather than location. Do you expect this to weaken local relationships or ultimately strengthen them, and what might neighborhoods lose or gain as a result?
 

@@ -7,97 +7,97 @@ Audio: Runway (voice names below are Runway preset voices)
 ========================================
 Question 1 (q1.mp3) — WOMAN
 ========================================
-CEFR: B1
+CEFR: B1-B2
 Voice: Rina (American)
 Response Type: Type 2 情報提供・助言
 
 Script:
-Where did you get your hair cut?
+Whoever cut your hair did a great job. Do they take people without an appointment?
 
 Choices:
-A) About every six weeks.
-B) At that place on Grove Street.
-C) No, it was a short film.
-D) She cut the cake in half.
+A) About every six weeks, or whenever it gets in my eyes.
+B) On weekdays, sure, but weekends are booked solid for months.
+C) No, I've never had the patience to cut my own.
+D) They were appointed to the job earlier this spring.
 
 Answer: B
-Note: Where 〜? → 場所を答える。(A) は How often 〜? への答え、(C) は「短い」から連想させる映画の話、(D) は cut を「ケーキを切る」の意味で使ったひっかけ。
+Note: 質問は後半の Do they 〜? で、they は美容師のこと。(A) は How often 〜?（どのくらいの間隔で切るか）への答え。(C) は「自分で切ったのか」と聞かれたときの答えで、No から始まるため迷いやすい。(D) は appointment と appointed の音のひっかけ。
 
 ========================================
 Question 2 (q2.mp3) — MAN
 ========================================
-CEFR: B1
+CEFR: B1-B2
 Voice: Chad (American)
 Response Type: Type 8 気づき・思い出し
 
 Script:
-We're missing one piece of this puzzle.
+Don't tell me we've spent all evening on this puzzle and the last piece is missing.
 
 Choices:
-A) That was a beautiful piece of music.
-B) Yes, I really miss my family too.
-C) Just a small piece for me, please.
-D) Oh, I think I saw it under the sofa.
+A) I'd start with the corner pieces and sort the rest by color.
+B) I've missed you too. We should get together more often.
+C) There's no hurry. We've still got dozens of pieces to go.
+D) Hang on, wasn't the cat playing with something under the sofa?
 
 Answer: D
-Note: We're missing 〜 は「〜が見つからない・足りない」。物を探している発言 → 見た場所を伝えるのが自然。(A) は piece of music（1曲）、(B) は miss（会えなくて寂しい）、(C) は食べ物の1切れで、どれも別の意味を使ったひっかけ。
+Note: Don't tell me 〜 は「まさか〜じゃないよね」という落胆の表現で、「言わないで」という意味ではない。(A) は始める前の助言で、時期が合わない。(B) は miss（会えなくて寂しい）を使ったひっかけ。(C) は「あと何十片もある」と言っていて、the last piece と矛盾する。
 
 ========================================
 Question 3 (q3.mp3) — WOMAN
 ========================================
-CEFR: B1-B2
+CEFR: B2
 Voice: Paula (British)
 Response Type: Type 4 条件付き承諾
 
 Script:
-Could I ride to work with you while my car is being fixed?
+My car won't be out of the shop till Friday, so I've got no way of getting to work.
 
 Choices:
-A) As long as you don't mind leaving at seven.
-B) I fixed the office printer by myself.
-C) My first car was dark green.
-D) He rides his bicycle for exercise.
+A) I leave at seven sharp, if that's not too early for you.
+B) Then you'd better drive in before the traffic builds up.
+C) You should have a mechanic look at it before Friday.
+D) The shop on the corner has some good deals this Friday.
 
 Answer: A
-Note: Could I 〜? → 引き受けるか断るかを答える。as long as 〜（〜という条件なら）は、Sure と言わなくても承諾を表す。(B) は fix、(C) は car、(D) は ride をくり返しただけで、頼みに答えていない。
+Note: 困っている状況だけを述べる → 頼み事が隠れている。(B) は車が使えない人に運転を勧めている。(C) は、車がもう修理工場にあるので順番が逆。(D) は shop を「お店」の意味で使ったひっかけ。ここでは out of the shop ＝ 修理が終わって。
 
 ========================================
 Question 4 (q4.mp3) — MAN
 ========================================
-CEFR: B1-B2
+CEFR: B2
 Voice: Tom (British)
 Response Type: Type 9 意図・計画の表明
 
 Script:
-Would you listen to my speech and tell me if it's too long?
+You wouldn't have ten minutes to hear my speech and tell me if it drags, would you?
 
 Choices:
-A) She speaks three languages.
-B) It's a very long river.
-C) Let me just finish this email first.
-D) The speakers are by the screen.
+A) It dragged a little, but the ending was strong.
+B) She spoke for ten minutes without looking at her notes.
+C) Let me get this email off, and then I'm all yours.
+D) Thanks, I'm relieved you thought it was the right length.
 
 Answer: C
-Note: Would you 〜? への返事は Yes / No とは限らない。Let me just 〜 first は「〜したらすぐに」という前向きな答え。(A) は speech と speaks、(B) は long を川の長さの意味で使ったひっかけ、(D) は speech と speakers（音響機器）の音のひっかけ。
+Note: You wouldn't 〜, would you? は断られてもよいように聞く、遠慮がちな頼み方。(A) は聞いた後の感想で、まだ聞いていないので時間が合わない。(B) は別の人のスピーチの話。(D) は、感想をもらった本人（頼んだ側）が言うせりふで、立場が逆。
 
 ========================================
 Question 5 (q5.mp3) — WOMAN
 ========================================
-CEFR: B1-B2
+CEFR: B2
 Voice: Kylie (Australian)
 Response Type: Type 3 共感・同調
 
 Script:
-The construction next door started at six this morning!
+They've started drilling next door again, and it wasn't even six this morning!
 
 Choices:
-A) The instructions were easy to follow.
-B) They stop serving breakfast at ten.
-C) My neighbor grew up on a farm.
-D) Tell me about it. I've been up since then.
+A) You could have warned me before you started drilling.
+B) My dentist says the drilling won't hurt a bit.
+C) That's a relief. At least they've finally finished.
+D) Tell me about it. I haven't slept past dawn all week.
 
 Answer: D
-Note: 不満 → 共感が自然。Tell me about it. は「話して」ではなく「まったくそのとおり」という口語表現。(A) は construction と instructions の音のひっかけ、(B) は別の時刻の話、(C) は next door から neighbor を連想させるひっかけ。
+Note: Tell me about it. は「話して」ではなく「まったくそのとおり」。(A) は工事をしている人への苦情だが、相手は音に困っている側なので、向ける相手が違う。(B) は歯医者の drilling。(C) は「終わってよかった」と言っていて、started again と矛盾する。
 
 ========================================
 Question 6 (q6.mp3) — MAN
@@ -107,16 +107,16 @@ Voice: James (Australian)
 Response Type: Type 12 暗示的な断り
 
 Script:
-Aren't you going to the class reunion on Friday?
+Aren't you coming to the class reunion with the rest of us this Saturday?
 
 Choices:
-A) The union represents most of the drivers.
-B) That's the night my brother gets back from Peru.
-C) Each class begins with a short quiz.
-D) He usually wears jeans on Fridays.
+A) Yes, it was wonderful to see everybody again.
+B) My brother's flight lands that night, after two years abroad.
+C) No, our class only meets on Mondays and Wednesdays.
+D) She couldn't make it, so she sent us a card.
 
 Answer: B
-Note: Aren't you going 〜? → 行くかどうかを答える。That's the night 〜 のように、同じ日の別の予定を出すのは遠回しな断り方。(A) は reunion と union、(C) は class（授業）、(D) は Friday のひっかけ。
+Note: 同じ日の大事な予定を出すのは、遠回しな断り方。(A) は it was と過去形で、同窓会はまだこれから。(C) は No で始まるが、class を「授業」の意味で使っている。(D) は she の話で、しかも終わったこと。聞かれているのは本人が行くかどうか。
 
 ========================================
 Question 7 (q7.mp3) — WOMAN
@@ -126,16 +126,16 @@ Voice: Niki (American)
 Response Type: Type 11 不確実性の表明
 
 Script:
-Does this soup taste too salty to you?
+Is it just me, or did somebody get carried away with the salt in this soup?
 
 Choices:
-A) Hard to say. I haven't tasted mine yet.
-B) This soap smells like fresh lemons.
-C) Salt melts the ice on the roads.
-D) The taxi was too small for us.
+A) I couldn't tell you. Mine's still too hot to try.
+B) I'm glad you like it. Would you care for seconds?
+C) You're right. It needs at least another pinch.
+D) Somebody carried it out to the table a minute ago.
 
 Answer: A
-Note: Does 〜 taste too … to you? → 自分の感想を答える。Hard to say. は「何とも言えない」という、判断を避ける言い方。(B) は soup と soap の音のひっかけ、(C) は道にまく塩の話、(D) は too をくり返しただけで、味に触れていない。
+Note: Is it just me, or 〜? は「〜と思うのは私だけ？」と同意を求める表現。get carried away with 〜 は「調子に乗って〜しすぎる」。(B) は文句をほめ言葉と取り違えた返事。(C) は You're right と言いながら塩を足そうとしていて矛盾。(D) は carry を文字どおり「運ぶ」の意味で使ったひっかけ。
 
 ========================================
 Question 8 (q8.mp3) — MAN
@@ -145,14 +145,14 @@ Voice: Noah (American)
 Response Type: Type 5 驚き・意外性
 
 Script:
-Someone left a gray jacket on the back of my chair.
+Someone's gray jacket has been hanging on my chair since yesterday's meeting.
 
 Choices:
-A) My back feels much better now.
-B) Turn left at the gray building.
-C) So that's where it ended up!
-D) The chairperson arrived a bit early.
+A) What a shame. Where did you last see it?
+B) I'm glad you remembered to take it home last night.
+C) So that's where it ended up! I've looked everywhere.
+D) The chair says the meeting may be moved to Monday.
 
 Answer: C
-Note: 忘れ物の知らせ → 持ち主が驚く反応が自然。So that's where 〜! は、探していた物の場所が分かったときの表現で、end up は「最後に〜にたどり着く」。(A) は back（背中）、(B) は left（左）と gray、(D) は chair と chairperson のひっかけ。
+Note: 忘れ物の知らせ → 持ち主が名乗り出るのが自然。end up は「最後に〜にたどり着く」。(A) は上着をなくした人にかける言葉。相手は上着を見つけた側なので、立場が逆。(B) は「持ち帰った」と言っていて、まだ椅子に掛かっているという発言と矛盾。(D) は chair を「議長」の意味で使ったひっかけ。
 

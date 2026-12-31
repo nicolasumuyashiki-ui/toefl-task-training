@@ -18,20 +18,20 @@ Speaker: MAN — Malachi (American)
 
 [NARRATOR] Listen to an announcement in a classroom.
 
-[MAN] Before we start, there's a change for next Tuesday. Instead of meeting here, we'll meet in the computer lab in Dawson Hall. You'll familiarize yourselves with the mapping software required for your final projects. Now, the lab has twenty computers, and there are twenty-six of you, so if you own a laptop, please bring it. Install the software beforehand using the link on the course page, because the download takes almost an hour. On Thursday, we'll be back in this room as usual.
+[MAN] Next Tuesday, we won't be meeting here. Instead, come straight to the computer lab in Dawson Hall, where I'll familiarize you with the mapping software required for your final projects. The lab has only twenty workstations for twenty-six of you, so anyone who owns a laptop should bring it, preferably with the software already installed, since the download can take almost an hour. If your laptop is more than five years old, however, don't bother: the program is notoriously demanding, so notify me by Friday, and I'll reserve a workstation for you. On Thursday, we'll be back in this room as usual.
 
 Q1. What is the main purpose of the announcement? [Purpose]
-  A) To explain how the final projects will be graded
-  B) To recommend a new course on making maps
-  C) To give students the details of a change to one class
-  D) To remind students that a computer lab is closing
+  A) To show students how to use the software for their projects
+  B) To ask students to install a program on the lab's computers
+  C) To give instructions for a class held in another room
+  D) To inform students that their classroom has changed permanently
   Answer: C
 
-Q2. Why are some students asked to bring a laptop? [Detail]
-  A) The lab does not have enough computers.
-  B) The lab computers lack the right software.
-  C) The class will take a test on the course page.
-  D) The students will continue working at home.
+Q2. Which students are asked to contact the instructor by Friday? [Detail]
+  A) Those who own an old laptop
+  B) Those who do not own a laptop
+  C) Those who cannot install the software in advance
+  D) Those who cannot come to the lab on Tuesday
   Answer: A
 
 ========================================
@@ -43,19 +43,19 @@ Speaker: WOMAN — Marlene (British)
 
 [NARRATOR] Listen to an announcement on a campus radio station.
 
-[WOMAN] If you paint, draw, or take photographs, the Student Art Show needs your work. This year's theme is "Home," and any student can enter up to three pieces, whatever your major. Just drop off your submissions at the Weaver Gallery between Monday and Wednesday next week. Please note that nothing wider than one meter can be accepted, because the gallery is sharing its space with the design department this spring. The show opens on the twentieth, and visitors will vote for their favorite.
+[WOMAN] Painters, sculptors, and photographers of every major: submissions for the Student Art Show open on Monday. The theme is "Home," and each of you may enter up to three pieces. Because the Weaver Gallery is sharing its premises with the design department this spring, nothing wider than one meter can be accepted, unless it can be displayed in separate sections that each respect the limit. Deliver your work in person by Wednesday afternoon, labeled with your name and a title. Anything that arrives unlabeled will be returned rather than displayed. The show opens on the twentieth, when visitors will vote for their favorite.
 
-Q3. Which of the following could NOT be entered in the show? [Detail]
-  A) A drawing by a chemistry major
-  B) A photograph of a family kitchen
-  C) A third piece by the same student
-  D) A painting that is two meters wide
+Q3. Which of the following would NOT be displayed in the show? [Detail]
+  A) A narrow painting that is two meters tall
+  B) A two-meter painting made up of three equal panels
+  C) A third sculpture by a student of chemistry
+  D) A small drawing labeled only with its title
   Answer: D
 
-Q4. What can be inferred about the Weaver Gallery this spring? [Inference]
-  A) It will stay closed until the twentieth.
-  B) It has less room for the show than usual.
-  C) It is charging visitors an entrance fee.
-  D) It has moved into the design department.
+Q4. What can be inferred about the Weaver Gallery? [Inference]
+  A) It belongs to the design department for most of the year.
+  B) It normally has more space available for the show.
+  C) It has had trouble with oversized works before.
+  D) It will move to other premises after the show.
   Answer: B
 

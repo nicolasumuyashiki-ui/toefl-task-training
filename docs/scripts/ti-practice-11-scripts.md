@@ -15,22 +15,22 @@ You have agreed to take part in a research study about shopping and spending hab
 ========================================
 Question 1 (audio_1.mp3)
 ========================================
-Hello, and thank you for speaking with me today. I'd like to begin with your own habits.
+Hello, and thank you for speaking with me today. First, I'm curious about your own habits.
 [2-SECOND PAUSE]
-What is something you bought recently, and how did you decide to buy it?
+Describe a purchase that you thought about carefully before making it, and explain what finally persuaded you.
 
 ========================================
 Question 2 (audio_2.mp3)
 ========================================
-Thanks, that's helpful. Now, when you need something new, do you usually buy it online or go to a store? Please explain why you prefer to shop that way.
+Thanks, that's helpful. Now, suppose an item you need is slightly cheaper online than in a neighborhood shop. Which would you normally choose, and what matters to you besides the price?
 
 ========================================
 Question 3 (audio_3.mp3)
 ========================================
-I see. My next question is about children and money. Some people believe that children should manage their own money from an early age. Others think that this should wait until they are teenagers. Which view do you agree with, and why?
+I see. My next question concerns children and money. Some parents let young children make their own spending decisions, even foolish ones, because mistakes can be instructive. Others supervise every purchase until adolescence. Which approach is more beneficial in the long run, and why?
 
 ========================================
 Question 4 (audio_4.mp3)
 ========================================
-That's an interesting way to look at it. For my last question, some people say that advertising makes us buy things we don't need, so it should be limited in public places. Others say that it gives people useful information. What is your opinion, and why?
+That's an interesting way to look at it. Finally, critics argue that advertising in public spaces persuades people to want things they don't need, whereas supporters point out that it pays for services such as public transportation. Should cities restrict it, even if they lose revenue? Why or why not?
 

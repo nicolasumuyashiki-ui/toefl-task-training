@@ -15,22 +15,22 @@ You have agreed to take part in a research study about celebrations and traditio
 ========================================
 Question 1 (audio_1.mp3)
 ========================================
-It's nice to meet you. I'm collecting stories about the special days in people's lives, so let's begin with yours.
+It's nice to meet you. I'm collecting stories about the occasions that matter most in people's lives, so let's begin with yours.
 [2-SECOND PAUSE]
-Which celebration do you enjoy most, and what do you usually do on that day?
+Which annual celebration means the most to you, and what do you do on that day that an outsider might find surprising?
 
 ========================================
 Question 2 (audio_2.mp3)
 ========================================
-That sounds lovely. Let's talk about the number of guests. Would you rather celebrate a special occasion with a large group or with just a few people? Please tell me why you feel that way.
+What a vivid description. Now, think about a celebration that you helped to organize or prepare. What was your responsibility, and what would you do differently if you had the chance to do it again?
 
 ========================================
 Question 3 (audio_3.mp3)
 ========================================
-Okay, that makes sense. Here is a question about old and new customs. Some families want to keep their traditions exactly as they were in the past. Others feel that each generation should be free to change them. Which side are you on, and why?
+That's an honest answer. Let's consider how customs change. Some families insist on preserving traditions exactly as they inherited them, while others adapt them so that younger members will actually participate. Which approach do you think keeps a tradition alive more effectively, and why?
 
 ========================================
 Question 4 (audio_4.mp3)
 ========================================
-You've given me a lot to think about. Finally, many holidays have become closely connected with shopping. One view is that expensive gifts take away the true meaning of a holiday. The opposite view is that giving presents is a good way to show that we care. What do you think, and why?
+I hadn't considered that. Finally, many holidays have become inseparable from shopping. Critics argue that commercial pressure empties these days of their meaning, whereas others claim that shopping supports local businesses and brings relatives together. Should communities try to limit how commercial their holidays become? Why or why not?
 

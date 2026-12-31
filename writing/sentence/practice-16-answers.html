@@ -123,10 +123,10 @@ body[data-lang="en"] .jp{display:none}
 <div class="patterns-card">
   <h2>📐 <span class="jp">今回の語順パターン</span><span class="en">Word-order patterns in this set</span></h2>
   <div class="pattern-grid">
-    <div class="pattern"><h5>🔹 <span class="jp">過去についての推量（must have / may have）</span><span class="en">Guesses about the past (must have / may have)</span></h5><p><span class="jp">Q5「must have turned the heat up」（確信が強い）, Q8「may have been too old」（可能性がある）</span><span class="en">Q5 'must have turned the heat up' (almost certain), Q8 'may have been too old' (possible)</span></p></div>
-    <div class="pattern"><h5>🔹 <span class="jp">動詞の目的語になる節（whatever / how many）</span><span class="en">Clauses as objects (whatever / how many)</span></h5><p><span class="jp">Q4「bake whatever our guests like best」, Q7「find out how many of our friends do not eat meat」。どちらも疑問文の語順にしない。</span><span class="en">Q4 'bake whatever our guests like best', Q7 'find out how many of our friends do not eat meat'. Use normal word order in both.</span></p></div>
-    <div class="pattern"><h5>🔹 <span class="jp">時を表す接続詞（while / as soon as / before / until）</span><span class="en">Time connectors (while / as soon as / before / until)</span></h5><p><span class="jp">Q5「while I was setting the table」, Q6「as soon as all the water has been absorbed」, Q9「before anyone shows up」, Q10「until we had washed our hands」</span><span class="en">Q5 'while I was setting the table', Q6 'as soon as all the water has been absorbed', Q9 'before anyone shows up', Q10 'until we had washed our hands'</span></p></div>
-    <div class="pattern"><h5>🔹 <span class="jp">名詞を後ろから説明する節（that あり・なし）</span><span class="en">Clauses after a noun (with or without 'that')</span></h5><p><span class="jp">Q1「the soup that your grandmother taught us how to make」, Q8「The yeast you used」。目的格の that は省略できる。</span><span class="en">Q1 'the soup that your grandmother taught us how to make', Q8 'The yeast you used'. 'that' can be left out when it is the object.</span></p></div>
+    <div class="pattern"><h5>🔹 <span class="jp">過去についての推量と仮定（must have / may have / wouldn't have）</span><span class="en">Guesses and conditions about the past (must have / may have / wouldn't have)</span></h5><p><span class="jp">Q5「must have walked away」（確信が強い）, Q8「may have been past its expiration date」（可能性がある）, Q9「wouldn't have agreed to this if I had known」（事実と逆の仮定）</span><span class="en">Q5 'must have walked away' (almost certain), Q8 'may have been past its expiration date' (possible), Q9 'wouldn't have agreed to this if I had known' (the opposite of what happened)</span></p></div>
+    <div class="pattern"><h5>🔹 <span class="jp">動詞の目的語になる節（whatever / whether / how much）</span><span class="en">Clauses as objects (whatever / whether / how much)</span></h5><p><span class="jp">Q4「bake whatever our guests are most likely to enjoy」, Q7「find out whether any of our guests happen to be allergic」, Q9「known how much work it would involve」。どれも疑問文の語順にしない。</span><span class="en">Q4 'bake whatever our guests are most likely to enjoy', Q7 'find out whether any of our guests happen to be allergic', Q9 'known how much work it would involve'. Use normal word order in all three.</span></p></div>
+    <div class="pattern"><h5>🔹 <span class="jp">語順が変わる強調の形（Not until）と結果の形（so 〜 that）</span><span class="en">Emphasis with inversion (Not until) and result (so ... that)</span></h5><p><span class="jp">Q6「Not until all the liquid has been absorbed should you lift the lid」では、後ろの文だけが疑問文の順になる。Q10「so strict that nobody dared to ask a question」</span><span class="en">Q6 'Not until all the liquid has been absorbed should you lift the lid': only the main clause changes its order. Q10 'so strict that nobody dared to ask a question'</span></p></div>
+    <div class="pattern"><h5>🔹 <span class="jp">名詞を後ろから説明する節（that あり・なし）</span><span class="en">Clauses after a noun (with or without 'that')</span></h5><p><span class="jp">Q1「the stew that your grandmother was famous for」, Q3「the sugar that it called for」, Q8「The yeast you used」。前置詞 for が文の終わりに残る形に注意。</span><span class="en">Q1 'the stew that your grandmother was famous for', Q3 'the sugar that it called for', Q8 'The yeast you used'. Notice how 'for' stays at the end.</span></p></div>
   </div>
 </div>
 
@@ -147,72 +147,72 @@ const answers=[
 {
 "id": 1,
 "prompt": "What should we make for dinner tonight?",
-"sentence": "How about the soup that your grandmother taught us how to make?",
-"grammar": "関係代名詞 that が the soup を説明する。teach ＋ 人 ＋ how to do で「人に〜のしかたを教える」。make の目的語は the soup なので、最後に it は付けない。",
-"grammar_en": "The 'that' clause describes 'the soup'. 'teach + person + how to do' = 'show someone the way to do something'. 'the soup' is already the object of 'make', so do not add 'it'."
+"sentence": "How about trying to recreate the stew that your grandmother was famous for?",
+"grammar": "How about ＋ 〜ing：「〜するのはどう？」。that 以下は the stew の説明で、be famous for（〜で有名）の for の目的語が the stew。最後に it は付けない。",
+"grammar_en": "'How about + -ing' makes a suggestion. The 'that' clause describes 'the stew', which is the object of 'for' in 'be famous for', so do not add 'it'."
 },
 {
 "id": 2,
 "prompt": "The sauce tastes a little plain to me.",
-"sentence": "Do you think adding some lemon juice would bring out its flavor?",
-"grammar": "Do you think ＋ 文。think の後は、主語が動名詞 adding some lemon juice、動詞が would bring out。bring out the flavor で「味を引き出す」。",
-"grammar_en": "'Do you think' + a full clause. The subject is the -ing phrase 'adding some lemon juice', and the verb is 'would bring out' ('make something easier to notice')."
+"sentence": "Do you suppose adding a splash of lemon juice would bring out its flavor?",
+"grammar": "Do you suppose ＋ 文。主語は動名詞 adding a splash of lemon juice、動詞は would bring out。a splash of は「少量の（液体）」、bring out は「引き出す」。",
+"grammar_en": "'Do you suppose' + a full clause. The subject is the -ing phrase 'adding a splash of lemon juice', and the verb is 'would bring out' ('make something easier to notice')."
 },
 {
 "id": 3,
 "prompt": "Did you follow the cookie recipe exactly?",
-"sentence": "No, I used half as much sugar as it called for.",
-"grammar": "half as 〜 as で「…の半分の〜」。half は最初の as の前に置く。call for は「（レシピなどが）〜を必要とする」。it は recipe を指す。",
-"grammar_en": "'half as much ~ as' = '50 percent of the amount'. 'half' goes before the first 'as'. 'call for' = 'require'; 'it' refers to the recipe."
+"sentence": "No, I substituted honey for roughly half of the sugar that it called for.",
+"grammar": "substitute A for B：「B の代わりに A を使う」。A は honey、B は the sugar。that it called for は sugar の説明で、it は recipe を指す。call for は「〜を必要とする」。",
+"grammar_en": "'substitute A for B' = 'use A instead of B'. The clause 'that it called for' describes 'the sugar'; 'it' is the recipe, and 'call for' = 'require'."
 },
 {
 "id": 4,
 "prompt": "Who is in charge of dessert on Saturday?",
-"sentence": "My cousin has offered to bake whatever our guests like best.",
-"grammar": "offer to do（〜すると申し出る）の現在完了。whatever 以下は bake の目的語で「〜するものは何でも」。like は疑問文の語順にしない。",
-"grammar_en": "Present perfect of 'offer to do'. The 'whatever' clause is the object of 'bake' and means 'anything that'. Keep normal word order: 'our guests like best'."
+"sentence": "My cousin has volunteered to bake whatever our guests are most likely to enjoy.",
+"grammar": "volunteer to do（〜すると自分から申し出る）の現在完了。whatever 以下は bake の目的語。be most likely to do は「〜する可能性が最も高い」。",
+"grammar_en": "Present perfect of 'volunteer to do'. The 'whatever' clause is the object of 'bake' and means 'anything that'. 'be most likely to' = 'will probably'."
 },
 {
 "id": 5,
 "prompt": "Why is there so much smoke in the kitchen?",
-"sentence": "Somebody must have turned the heat up too high while I was setting the table.",
-"grammar": "must have ＋ 過去分詞：「〜したにちがいない」。turn the heat up は「火を強くする」。while ＋ 過去進行形で「〜している間に」。",
-"grammar_en": "'must have + past participle' = a strong guess about the past. 'turn the heat up' = 'make it hotter'. 'while + past continuous' gives the background."
+"sentence": "Somebody must have walked away without realizing that the burner was still on.",
+"grammar": "must have ＋ 過去分詞：「〜したにちがいない」。without ＋ 〜ing で「〜せずに」、realize の後に that 節が続く。",
+"grammar_en": "'must have + past participle' = a strong guess about the past. 'without + -ing' shows what did not happen, and a 'that' clause follows 'realizing'."
 },
 {
 "id": 6,
-"prompt": "How can you tell when the rice is done?",
-"sentence": "It's ready as soon as all the water has been absorbed.",
-"grammar": "as soon as ＋ 現在完了：「〜したらすぐに」。水は吸収「される」側なので、has been absorbed と受け身にする。",
-"grammar_en": "'as soon as' + present perfect = 'right after something is complete'. The water receives the action, so use the passive: 'has been absorbed'."
+"prompt": "When can I finally check on the rice?",
+"sentence": "Not until all the liquid has been absorbed should you lift the lid.",
+"grammar": "Not until 〜 が文の頭に来ると、後ろの主語と助動詞が疑問文の順になる（should you lift）。「水分が全部吸収されて初めて〜してよい」という意味。",
+"grammar_en": "When 'Not until ...' begins a sentence, the main clause uses question order: 'should you lift'. The meaning is 'only after all the liquid has been absorbed'."
 },
 {
 "id": 7,
 "prompt": "Is there anything I can do for the barbecue?",
-"sentence": "Could you find out how many of our friends do not eat meat?",
-"grammar": "Could you 〜? は「〜してくれますか」。how many 以下は find out の目的語。how many of our friends 自体が主語なので、すぐ後に do not eat と続ける。",
-"grammar_en": "'Could you ~?' is a request. The 'how many' clause is the object of 'find out'. 'how many of our friends' is the subject, so 'do not eat' follows directly."
+"sentence": "Could you find out whether any of our guests happen to be allergic to nuts?",
+"grammar": "whether 以下は find out の目的語で、普通の語順。happen to be は「たまたま〜である」、be allergic to は「〜のアレルギーがある」。",
+"grammar_en": "The 'whether' clause is the object of 'find out' and keeps normal word order. 'happen to be' = 'be by chance'; 'be allergic to' takes a noun."
 },
 {
 "id": 8,
 "prompt": "My bread didn't rise at all this time.",
-"sentence": "The yeast you used may have been too old.",
-"grammar": "The yeast (that) you used：目的格の関係代名詞が省略され、you used が yeast を説明する。may have ＋ 過去分詞は「〜だったのかもしれない」。",
-"grammar_en": "'The yeast (that) you used': the relative pronoun is left out. 'may have been' = a possible explanation for something in the past."
+"sentence": "The yeast you used may have been past its expiration date.",
+"grammar": "The yeast (that) you used：目的格の関係代名詞が省略され、you used が yeast を説明する。may have been は「〜だったのかもしれない」。past 〜 は「〜を過ぎて」。",
+"grammar_en": "'The yeast (that) you used': the relative pronoun is left out. 'may have been' = a possible explanation for the past. 'past' here means 'later than'."
 },
 {
 "id": 9,
 "prompt": "Are you preparing all eight dishes by yourself?",
-"sentence": "I'd never be able to cook everything before anyone shows up.",
-"grammar": "be able to ＋ 原形：「〜できる」。I'd never は I would never の短縮。before ＋ S ＋ V で「〜する前に」。show up は「現れる」。",
-"grammar_en": "'be able to + base verb' = 'can'. 'I'd never' = 'I would never'. 'before + S + V' gives the time limit, and 'show up' = 'arrive'."
+"sentence": "I wouldn't have agreed to this if I had known how much work it would involve.",
+"grammar": "仮定法過去完了：wouldn't have ＋ 過去分詞, if ＋ had ＋ 過去分詞。「知っていたら引き受けなかった」。how much work 以下は known の目的語で、疑問文の語順にしない。",
+"grammar_en": "Third conditional: 'wouldn't have + past participle ... if + had + past participle'. 'how much work it would involve' is the object of 'known', so use normal word order."
 },
 {
 "id": 10,
 "prompt": "Did you enjoy your first day at cooking school?",
-"sentence": "The chef would not let us touch the knives until we had washed our hands.",
-"grammar": "let ＋ 人 ＋ 動詞の原形：「人に〜させる（許す）」。to は付けない。until ＋ 過去完了（had washed）で「洗い終わるまで」。",
-"grammar_en": "'let + person + base verb' = 'allow' (no 'to'). 'until' + past perfect 'had washed' = 'before we finished washing'."
+"sentence": "The chef was so strict that nobody dared to ask a question.",
+"grammar": "so ＋ 形容詞 ＋ that 〜：「とても…なので〜」。dare to do は「〜する勇気がある」。主語が nobody なので、動詞に not は付けない。",
+"grammar_en": "'so + adjective + that' gives a result. 'dare to do' = 'be brave enough to do'. 'nobody' is already negative, so do not add 'not'."
 }
 ];
 
@@ -230,7 +230,7 @@ if(stored){
 let html='';
 answers.forEach((a,i)=>{
   html+='<div class="q-card"><div class="q-header"><div class="q-num default">'+(i+1)+'</div><div class="q-prompt">"'+a.prompt+'"</div></div>'
-    +'<div class="q-body"><div class="q-sentence">→ '+a.sentence+'</div>'
+    +'<div class="q-body"><div class="q-sentence">→ '+a.sentence+'</div>'+(a.alt?'<div class="q-sentence"><span class="jp">別の正解：</span><span class="en">Also correct: </span>'+a.alt+'</div>':'')
     +'<div class="q-grammar">📝 <span class="jp">'+a.grammar+'</span><span class="en">'+a.grammar_en+'</span></div></div></div>';
 });
 document.getElementById('qList').innerHTML=html;

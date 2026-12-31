@@ -7,92 +7,94 @@ Audio: Runway (voice names below are Runway preset voices)
 ========================================
 TALK 1 (talkAudio0.mp3) — The Secret Life of Icebergs (Physical Science) / Standard
 ========================================
-Word count: 233
+Word count: 247
 Narrator: Leslie (American)
 Professor: MAN — Malachi (American)
 
 [NARRATOR] Listen to part of a talk in an earth science class.
 
-[MAN] Picture an iceberg. You're probably imagining something silent and lifeless, just a block of ice drifting along. In fact, icebergs are noisy, and a surprising number of living things depend on them.
+[MAN] Picture an iceberg, and you probably imagine something silent and lifeless, a block of ice drifting aimlessly through empty water. In fact, icebergs are surprisingly noisy, and under the right circumstances, they can turn the surrounding sea into a remarkably fertile place.
 
-Let's start with where they come from. An iceberg isn't frozen seawater. It's a fragment of a glacier, and a glacier is built from snow that has been compressed for thousands of years. When the front edge of the glacier reaches the ocean, huge chunks snap off. Scientists call this calving, the same word farmers use when a cow gives birth.
+Let's begin with their origin. An iceberg isn't frozen seawater; it's a fragment of a glacier, built from snow that has been compressed for thousands of years. As that snow turned to ice, it trapped countless bubbles of ancient air. When the ice melts, those bubbles burst, producing a fizzing sound that underwater microphones pick up clearly.
 
-Now, about the noise. As the snow turns to ice, tiny bubbles of ancient air get trapped inside. When the ice melts, those bubbles burst, and the water fizzes like a glass of soda. Put a microphone under the surface, and you can hear it clearly.
+The biological side is more complicated. When researchers noticed that microscopic plants often multiply around icebergs, one explanation was essentially mechanical: as the ice melts, the fresh water rises and carries nutrients up from the depths. The alternative emphasizes iron. A glacier scrapes up dust and rock as it slides over land, so its icebergs release iron as they melt, much as a farmer spreads fertilizer over a field. And across much of the Southern Ocean, iron is precisely what those plants lack.
 
-But what fascinates biologists is what the ice carries. While a glacier slides over land, it scrapes up dust and rock, and that material contains iron. In some parts of the ocean, iron is scarce, and microscopic plants can't flourish without it. As an iceberg melts, it releases iron, almost like fertilizer. The plants multiply, tiny animals arrive to eat them, and fish and seabirds follow.
+Now, these explanations aren't mutually exclusive, and the balance probably varies from one iceberg to another. But notice the limitation. Fertilizer helps only where something is missing. So an iceberg isn't automatically a floating garden; it depends on what the surrounding water already contains.
 
-So the next time you see a photograph of an iceberg, think of a slowly drifting garden. On Wednesday, we'll see how researchers follow these giants from space.
+On Wednesday, we'll consider how researchers monitor these giants from space, since approaching one by ship is both expensive and hazardous.
 
 Q1. What is the talk mainly about? [Main Idea]
-  A) The hidden activity in and around icebergs
-  B) The dangers that drifting icebergs create for ships
-  C) The reasons why glaciers are becoming smaller
-  D) The methods scientists use to measure ocean noise
+  A) How icebergs may enrich the ocean around them
+  B) How icebergs form and why they drift so far
+  C) How scientists listen to icebergs as they melt
+  D) How iron from the land reaches the open ocean
   Answer: A
 
-Q2. According to the speaker, what causes the fizzing sound? [Detail]
-  A) Large pieces of ice breaking away from a glacier
-  B) Rocks scraping against the bottom of the ocean
-  C) Old air escaping from the ice as it melts
-  D) Groups of tiny animals feeding under the ice
+Q2. How does the second explanation differ from the first? [Detail]
+  A) It applies to large icebergs rather than small ones.
+  B) It concerns the growth of sea animals rather than plants.
+  C) It traces the benefit to the land rather than the deep sea.
+  D) It depends on bursting bubbles rather than on rising water.
   Answer: C
 
-Q3. Why does the speaker mention fertilizer? [Purpose]
-  A) To explain how farms pollute the ocean with iron
-  B) To propose a way to grow more plants near glaciers
-  C) To describe a product that is made from glacier dust
-  D) To compare the effect of iron to something familiar
+Q3. Why does the speaker mention the Southern Ocean? [Purpose]
+  A) To explain why its ice contains especially old bubbles of air
+  B) To identify the place where melting ice was first recorded
+  C) To give an example of a sea where rising water matters most
+  D) To name an area where extra iron would make a difference
   Answer: D
 
-Q4. What will the class probably learn about on Wednesday? [Prediction]
-  A) How seabirds find food in cold regions
-  B) How icebergs are tracked from far above
-  C) What life was like in the ancient ocean
-  D) Which plants contain the most iron
+Q4. What does the speaker mean when he says that an iceberg "isn't automatically a floating garden"? [Inference]
+  A) Some icebergs melt before the plants around them can multiply.
+  B) The same iceberg might have little effect in another sea.
+  C) Some glaciers pick up too little iron to feed any plants.
+  D) The plants live in the water and not on the ice itself.
   Answer: B
 
 ========================================
 TALK 2 (talkAudio1.mp3) — Built to Fail? The Light Bulb Agreement (Business and Economics) / Harder
 ========================================
-Word count: 250
+Word count: 244
 Narrator: Leslie (American)
 Professor: WOMAN — Miriam (British)
 
 [NARRATOR] Listen to part of a talk in a business class.
 
-[WOMAN] Why would a company deliberately make a product that wears out sooner? To answer that, let's go back to 1924, when the leading manufacturers of light bulbs negotiated an agreement in Geneva, later known as the Phoebus cartel. A cartel is a group of firms that cooperate instead of competing, usually to keep prices artificially high.
+[WOMAN] Why would a manufacturer deliberately shorten the life of its own product? The standard illustration takes us back to 1924, when the leading producers of light bulbs negotiated an agreement in Geneva, subsequently known as the Phoebus cartel. A cartel is a group of firms that cooperate instead of competing.
 
-Among other things, the members decided that an ordinary household bulb should last about a thousand hours, even though many bulbs at the time lasted considerably longer. And they were serious about it. Factories had to submit samples for testing, and a company whose bulbs proved too durable had to pay a fine.
+Among other provisions, the members committed themselves to household bulbs that would last approximately a thousand hours, although many existing bulbs lasted considerably longer. Factories submitted samples for inspection, and a firm whose bulbs proved excessively durable was fined.
 
-This is often presented as the classic case of planned obsolescence, which means designing products so that customers will have to replace them prematurely. Now, notice that a single firm can't easily do this, because dissatisfied customers would simply switch to a competitor. That's precisely why the manufacturers had to act together.
+Commentators have interpreted this in two ways. According to the first, it was planned obsolescence in its purest form, which means designing products to fail prematurely so that customers must replace them. Notice, incidentally, why the companies had to act collectively: a single firm attempting this would simply have surrendered its customers to a more honest competitor.
 
-There's a complication, though. In a traditional bulb, extra durability comes at a price: the light is dimmer, and more electricity is wasted. So the manufacturers could plausibly claim that a thousand hours was a sensible compromise. What's harder to defend is the fines. If shorter life were genuinely better for consumers, why penalize anyone for offering an alternative? So when you hear that a phone or a printer was built to fail, ask two questions. What did the customer gain in exchange? And was there any real competition?
+The second interpretation is more charitable. In a traditional bulb, extending the life of the filament makes the light dimmer and wastes electricity, so a thousand hours could plausibly be defended as a sensible engineering compromise.
 
-Q5. What is the main point of the talk? [Main Idea]
-  A) Most electronic products today are designed to break quickly
-  B) Cooperation between manufacturers usually leads to better products
-  C) A famous case of planned obsolescence is less simple than it seems
-  D) Customers in the past cared little about the life of a bulb
+I find that argument persuasive up to a point. What it cannot easily explain is the fines. If shorter life had genuinely benefited consumers, durable bulbs would presumably have disappeared without any punishment. So before you conclude that your phone was built to fail, ask two questions: what did you gain in exchange for durability, and did you have a genuine alternative?
+
+Q5. What is the speaker's opinion of the two interpretations? [Main Idea]
+  A) Both of them are weakened by the lack of reliable records.
+  B) The first is out of date, while the second fits the evidence.
+  C) The second has some merit, but one fact counts against it.
+  D) The first has some merit, but it ignores the firms' own losses.
   Answer: C
 
-Q6. What happened to a company if its bulbs lasted too long? [Detail]
-  A) It was forced to leave the group.
-  B) It was charged money as a penalty.
-  C) It had to lower the price of its bulbs.
-  D) It had to share its designs with others.
+Q6. What does the second interpretation emphasize? [Detail]
+  A) Shorter-lived bulbs could be offered at a lower price.
+  B) Longer-lived bulbs gave less light for the power they used.
+  C) Longer-lived bulbs were more likely to break during transport.
+  D) Shorter-lived bulbs were simpler for inspectors to test.
   Answer: B
 
-Q7. According to the speaker, why would it be difficult for one firm to shorten the life of its products? [Detail]
-  A) Its buyers would turn to other companies.
-  B) Its engineers would refuse to do the work.
-  C) Its factories would need costly new machines.
-  D) Its samples would not pass the safety tests.
+Q7. Why does the speaker mention "a more honest competitor"? [Purpose]
+  A) To account for the need for a joint agreement
+  B) To describe a firm that reported the others
+  C) To explain how the agreement finally came to an end
+  D) To contrast the firms of 1924 with modern manufacturers
   Answer: A
 
-Q8. What does the speaker imply about the fines? [Inference]
-  A) They were too small to change what the factories did
-  B) They were necessary to keep the light bright enough
-  C) They have been exaggerated by writers in recent years
-  D) They suggest that helping customers was not the real goal
+Q8. Why does the speaker consider the fines significant? [Inference]
+  A) They were paid by firms that had never joined the agreement.
+  B) They were aimed at firms whose bulbs burned out too early.
+  C) They made bulbs more expensive for ordinary customers.
+  D) They suggest that long-lasting bulbs were still in demand.
   Answer: D
 

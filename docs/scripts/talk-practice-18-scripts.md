@@ -7,92 +7,94 @@ Audio: Runway (voice names below are Runway preset voices)
 ========================================
 TALK 1 (talkAudio0.mp3) — Quilts as Family Records (Art) / Standard
 ========================================
-Word count: 238
+Word count: 262
 Narrator: Leslie (American)
 Professor: WOMAN — Marlene (British)
 
 [NARRATOR] Listen to part of a talk in an art history class.
 
-[WOMAN] What would you take if you were leaving home for good and had room for only one trunk? For many American women in the eighteen forties, the answer included a quilt. And not simply because it was warm.
+[WOMAN] What would you take if you were leaving home for good and had room for a single trunk? For many American women in the eighteen forties, the answer included a quilt. So why did these objects matter so much?
 
-A quilt, remember, is like a sandwich made of fabric. There's a decorated top, a soft filling, and a plain backing, all stitched together. The top was often assembled from scraps, and those scraps came from somewhere. A blue square might be a father's worn-out shirt. A bit of lace might come from a wedding dress. So the cloth itself preserved pieces of family life.
+The traditional explanation is thrift. A quilt is a kind of fabric sandwich: a decorated top, a soft filling, and a plain backing, stitched together. Since the top was often assembled from scraps, it's tempting to conclude that quilts were merely a way of not wasting cloth. That's partly true, but by the middle of the century, factory-printed cotton had become affordable, and many women deliberately purchased new material for their finest quilts. Something besides economy was motivating them.
 
-Some quilts went further and recorded names. In a friendship quilt, each person sewed one block and signed it, in ink or in thread. It was often a farewell gift for someone moving far away.
+The other explanation is remembrance. In a friendship quilt, each participant sewed one block and signed it, in ink or in thread, frequently as a farewell to somebody moving far away. You don't need signatures to keep warm.
 
-My favorite example is the work of Harriet Powers, who was born into slavery in Georgia. In the late eighteen hundreds, she stitched Bible stories, and even a famous meteor shower, into her picture quilts. When she sold one of them, she explained every panel to the buyer, who wrote down what she said. Without those notes, we'd be guessing at much of its meaning today.
+Harriet Powers, born into slavery in Georgia, went further still, stitching Bible stories, and even a famous meteor shower, into her quilts in the late eighteen hundreds. When she reluctantly sold one, she explained every panel to the buyer, who wrote down her descriptions. Without those notes, we'd be guessing at much of its meaning, which is a useful warning: a quilt may preserve a memory, but not necessarily the key to interpreting it.
 
-So historians now treat quilts as documents, not merely decoration. For Thursday, bring in a photo of an object that your own family has kept, and be ready to tell us what it records.
+So historians treat quilts as documents, though incomplete ones. For Thursday, photograph an object that your family has kept, and come prepared to explain what it records and what it leaves out.
 
-Q1. What is the talk mainly about? [Main Idea]
-  A) Why sewing became a popular hobby in America
-  B) How quilts preserve information about people's lives
-  C) How quilts were made warmer over the years
-  D) What travelers packed for long journeys
+Q1. What is the speaker's main point about quilts? [Main Idea]
+  A) They began as practical objects but gradually became works of art.
+  B) They hold memories that later generations cannot always read.
+  C) They were made for friends more often than for the family.
+  D) They are a more reliable source than most written records.
   Answer: B
 
-Q2. What was special about a friendship quilt? [Detail]
-  A) It was sewn from the clothes of a single person.
-  B) It showed scenes from the history of a town.
-  C) It carried the names of the people who made it.
-  D) It was given to couples on their wedding day.
+Q2. Why does the speaker mention that many women bought new material? [Purpose]
+  A) To show how factories changed the appearance of quilts
+  B) To explain why scraps were no longer used for quilts
+  C) To question whether quilting was chiefly a way to economize
+  D) To distinguish quilts made for friends from quilts for the home
   Answer: C
 
-Q3. Why does the speaker mention the buyer's notes? [Purpose]
-  A) To explain how the quilt's meaning is known today
-  B) To show that the quilt was sold at a high price
-  C) To suggest that the buyer changed the design
-  D) To describe how other people learned to make quilts
+Q3. Why does the speaker say, "You don't need signatures to keep warm"? [Purpose]
+  A) To suggest that usefulness cannot fully explain these quilts
+  B) To admit that friendship quilts were less practical than others
+  C) To explain why a large number of quilts were left unsigned
+  D) To joke that some people signed quilts without sewing them
   Answer: A
 
-Q4. What will the students probably do on Thursday? [Prediction]
-  A) Visit a museum that displays old quilts
-  B) Sew one block for a quilt made by the class
-  C) Write about an event from the eighteen forties
-  D) Talk about something kept by their relatives
+Q4. What does the speaker imply about the quilt that Harriet Powers sold? [Inference]
+  A) It was made as a farewell gift for a close friend.
+  B) It was sold soon after she had finished making it.
+  C) It has written explanations stitched beside each scene.
+  D) Much of what is known about it comes from its buyer.
   Answer: D
 
 ========================================
 TALK 2 (talkAudio1.mp3) — Warning Colors and Clever Copies: Mimicry (Life Science) / Harder
 ========================================
-Word count: 243
+Word count: 261
 Narrator: Leslie (American)
 Professor: MAN — Vincent (Australian)
 
 [NARRATOR] Listen to part of a talk in an ecology class.
 
-[MAN] Here's a puzzle. Most insects survive by being difficult to see. So why would a butterfly advertise itself in brilliant orange and black? It looks like an invitation to be eaten.
+[MAN] Here's a puzzle. Many insects survive by being difficult to detect. So why would a butterfly advertise itself in brilliant orange and black, as though it were inviting predators to dinner?
 
-In fact, it's the opposite. Many brightly colored insects contain bitter or poisonous chemicals. A young bird that swallows one feels sick, associates the pattern with that experience, and avoids it afterward. Biologists call this warning coloration, and it benefits both sides: the bird is spared another unpleasant meal, and the insect is left in peace.
+Typically, the answer is that brightly colored insects contain bitter or poisonous chemicals. A young bird that swallows one becomes ill, associates the pattern with the experience, and subsequently avoids it. Biologists call this warning coloration, and it benefits both parties: the bird is spared another unpleasant meal, and the insect is left in peace.
 
-But any signal can be copied. In the eighteen sixties, the naturalist Henry Walter Bates, who had spent years in the Amazon, reported that certain harmless butterflies closely resembled distasteful ones. These imitators enjoy the protection without producing any poison themselves. There's a catch, though. If the imitators become too numerous, birds discover that the pattern frequently means a tasty snack, and the warning loses its value.
+But when two species share a warning pattern, there are two rather different explanations. The first, proposed in the eighteen sixties by the naturalist Henry Walter Bates, is essentially deception: a harmless species imitates a distasteful one and enjoys the protection without producing any poison itself. The arrangement is fragile, though, because if imitators become too numerous, birds discover that the pattern frequently signals a tasty snack, and the warning loses its credibility.
 
-Then came a further twist. Fritz Müller realized that two species that are both poisonous may also evolve the same appearance. Why bother? Because predators then have only one pattern to learn, so each species loses fewer individuals while the lesson is being taught. Consider the viceroy butterfly. For decades, textbooks presented it as a harmless copy of the monarch. Then experiments published in the early nineteen nineties indicated that birds find the viceroy unpleasant as well. So the classic example of deception may actually be closer to cooperation.
+The second explanation, developed by Fritz Müller, resembles cooperation. When both species are genuinely poisonous, predators have only one pattern to learn, so each species sacrifices fewer individuals while the lesson is being taught.
+
+Deciding which explanation applies isn't always straightforward. For decades, textbooks presented the viceroy butterfly as a harmless imitator of the monarch, until experiments published in the early nineteen nineties indicated that birds find the viceroy unpleasant as well. That doesn't mean Bates was mistaken about mimicry in general. It means that resemblance alone can't tell us who is deceiving whom, or whether anybody is being deceived at all.
 
 Q5. What is the talk mainly about? [Main Idea]
-  A) Why most insects are difficult for birds to see
-  B) How butterflies in the Amazon developed new poisons
-  C) Why young birds learn faster than adult birds
-  D) How shared color patterns help insects avoid being eaten
+  A) How young birds learn which insects are safe to eat
+  B) Why brightly colored insects gave up hiding from predators
+  C) How experiments changed scientists' view of warning colors
+  D) How to account for insects that share a warning pattern
   Answer: D
 
-Q6. According to the speaker, what happens when harmless imitators become too common? [Detail]
-  A) The poisonous species begins to change its colors.
-  B) The pattern no longer keeps birds away effectively.
-  C) The birds move to areas with more insects.
-  D) The imitators start to produce their own poison.
+Q6. What does the speaker imply about harmless imitators? [Inference]
+  A) They do best in places where poisonous species are rare.
+  B) They are better protected when few of them are present.
+  C) They gradually develop a mild poison of their own.
+  D) They are eaten mostly by older, more experienced birds.
   Answer: B
 
-Q7. What can be inferred about two poisonous species that look alike? [Inference]
-  A) An attack on one of them can help protect the other.
-  B) One of them must have lost its poison over time.
-  C) They usually compete for the same type of food.
-  D) They are more visible to predators than other pairs.
+Q7. According to Müller's explanation, why do two poisonous species benefit from looking alike? [Inference]
+  A) Predators need fewer lessons before they avoid them both.
+  B) Predators become ill more quickly after eating either one.
+  C) Predators are unsure which of the two is more dangerous.
+  D) Each one can produce a smaller amount of poison than before.
   Answer: A
 
 Q8. Why does the speaker discuss the viceroy butterfly? [Purpose]
-  A) To give an example of an insect that hides well
-  B) To prove that Bates misunderstood butterflies in the Amazon
-  C) To show how new evidence changed the view of a known case
-  D) To explain why monarchs are becoming less common
+  A) To suggest that the monarch was the real imitator
+  B) To show that Müller's explanation has replaced Bates's
+  C) To warn against judging a relationship by looks alone
+  D) To describe how a harmless species copies a poisonous one
   Answer: C
 

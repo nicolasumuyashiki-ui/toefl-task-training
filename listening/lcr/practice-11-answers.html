@@ -153,124 +153,124 @@ body[data-lang="en"] .jp{display:none}
 <script>
 const QS = [
   {
-    "q": "What's the best way to get to the science museum from campus?",
+    "q": "What's the quickest way to get to the science museum now that the bridge is closed?",
     "type": "detail",
     "opts": [
-      "The museum has a dinosaur exhibit.",
-      "I studied science in high school.",
-      "Take the number twelve bus downtown.",
-      "It closes early on Sundays."
+      "It took me an hour to see every exhibit.",
+      "The bridge was closed for most of last winter.",
+      "You'd be better off taking the ferry across.",
+      "That's the quickest tour I've ever been on."
     ],
     "correct": 2,
-    "explain": "行き方を聞かれているので、乗るバスを具体的に教えている (C) が正解。",
-    "hint": "What's the best way to get to 〜? → 行き方・交通手段を答える。(A) は展示の説明、(B) は自分の学歴、(D) は閉館時間で、どれも行き方を答えていない。",
-    "explain_en": "The speaker asks how to get there, and (C) names the bus to take.",
-    "hint_en": "What's the best way to get to ...? → answer with a route or transport. (A) describes an exhibit, (B) is about the speaker's schooling, and (D) gives closing times. None says how to get there."
+    "explain": "橋が使えないときの行き方を聞かれて、「フェリーで渡った方がいい」と勧めている (C) が正解。",
+    "hint": "now that 〜 は「今は〜なので」。橋以外の行き方を答える必要がある。(A) は展示を見るのにかかった時間、(B) は去年の冬の話で、今どう行けばよいかを答えていない。(D) は quickest をくり返しただけで、見学ツアーの感想。better off 〜ing は「〜する方がよい」。",
+    "explain_en": "The bridge is closed, so the speaker needs another route, and (C) recommends the ferry.",
+    "hint_en": "'Now that ...' gives the current situation: the answer must avoid the bridge. (A) says how long the visit took, and (B) is about last winter; neither tells the speaker how to get there now. (D) only repeats 'quickest' and describes a tour. 'Be better off ...ing' means 'it would be wiser to do'."
   },
   {
-    "q": "This coffee machine took my money but didn't give me anything.",
+    "q": "This coffee machine just swallowed my money. Isn't there anyone we can report it to?",
     "type": "detail",
     "opts": [
-      "The same thing happened to me.",
-      "Coffee keeps me awake at night.",
-      "I'd like a small one, please.",
-      "Most students drink coffee here."
+      "I tried that last week, and nobody ever called back.",
+      "Nobody told me that the coffee was free today.",
+      "I'd like mine with milk, if there's any left.",
+      "The weather report comes on right after the news."
     ],
     "correct": 0,
-    "explain": "機械にお金を取られたという不満に対して、「私にも同じことが起きた」と自分の体験で共感している (A) が正解。",
-    "hint": "困りごとの報告 → 共感・体験の共有・助言が自然。(B) はコーヒーの効果、(C) は店員への注文、(D) は一般論で、「お金だけ取られた」という話に反応していない。",
-    "explain_en": "The speaker complains about the machine, and (A) responds by sharing the same experience.",
-    "hint_en": "A complaint → sympathy, a similar experience, or advice. (B) is about the effect of coffee, (C) is an order to a server, and (D) is a general fact. None reacts to the lost money."
+    "explain": "だれかに報告できないのかと聞かれ、「先週やってみたけれど、折り返しの電話は来なかった」と自分の体験を話している (A) が正解。報告先はあるが、あまり当てにならない、という含みがある。",
+    "hint": "Isn't there 〜? は、いら立ちのこもった確認。that は「報告すること」を指す。(B) はお金を取られたという話と矛盾する。(C) はコーヒーを注文するときの返事。(D) は report を「天気予報」の意味で使ったひっかけ。",
+    "explain_en": "Asked whether they can report the machine, the speaker in (A) shares an experience: reporting it last week led to nothing. This suggests that there is someone to contact, but it may not help.",
+    "hint_en": "'Isn't there anyone ...?' shows frustration. 'That' in (A) means 'reporting it'. (B) contradicts the prompt, because the machine took money. (C) is how you order a coffee. (D) uses 'report' in another sense."
   },
   {
-    "q": "Someone told me the outdoor concert is still on tonight.",
-    "type": "detail",
+    "q": "Someone told me they're still holding the concert outdoors tonight, rain or shine.",
+    "type": "inference",
     "opts": [
-      "I left the light on all night.",
-      "She plays the violin in an orchestra.",
-      "The tickets were printed on blue paper.",
-      "Actually, they moved it indoors this morning."
+      "Yes, it was easily the best concert of the summer.",
+      "About two hours, including a short break in the middle.",
+      "I'd love to, but I've never sung in front of an audience.",
+      "That was the plan until they checked the forecast this morning."
     ],
     "correct": 3,
-    "explain": "「屋外コンサートは予定どおり」という相手の情報を、Actually で訂正し、屋内に変わったと伝えている (D) が正解。",
-    "hint": "Someone told me 〜 → 聞いた話が正しいかどうかに反応する。(A) は on / night の音のひっかけ、(B) は別の人の話、(C) はチケットの見た目で、今夜の予定に触れていない。",
-    "explain_en": "The speaker has old information, and (D) corrects it with 'Actually': the concert is now indoors.",
-    "hint_en": "Someone told me ... → react to whether the information is right. (A) only repeats the sounds 'on' and 'night', (B) is about another person, and (C) is about how the tickets look."
+    "explain": "「今朝、天気予報を確かめるまではそういう計画だった」と答えている (D) が正解。今は予定が変わった、と遠回しに訂正している。",
+    "hint": "That was the plan until 〜 は「〜まではそうだった（今は違う）」という訂正の言い方。rain or shine は「雨でも晴れでも」。(A) は終わったコンサートの感想で、今夜の話と時間が合わない。(B) は長さを聞かれたとき、(C) は歌ってほしいと頼まれたときの返事。",
+    "explain_en": "'That was the plan until ...' implies that the plan has changed, so (D) corrects the speaker's information indirectly.",
+    "hint_en": "'That was the plan until ...' = 'it is no longer true'. 'Rain or shine' means 'whatever the weather'. (A) talks about a concert that is already over, but this one is tonight. (B) answers 'How long is it?', and (C) answers an invitation to sing."
   },
   {
-    "q": "Would you mind covering my shift at the front desk on Saturday?",
-    "type": "detail",
+    "q": "You couldn't possibly cover my shift at the front desk on Saturday, could you?",
+    "type": "inference",
     "opts": [
-      "The desk is covered with papers.",
-      "Sure, if it's before noon.",
-      "The shift key is stuck.",
-      "Saturday was colder than expected."
+      "Thanks, but I've already found somebody to take mine.",
+      "As long as I can be out of there by noon.",
+      "Yes, you handled it very well last Saturday.",
+      "I left the cover on the desk by the door."
     ],
     "correct": 1,
-    "explain": "勤務を代わってほしいという依頼に、「午前中なら」と条件をつけて引き受けている (B) が正解。",
-    "hint": "Would you mind 〜ing? → 引き受けるか断るかを答える。cover my shift は「勤務を代わる」。(A) は cover を「覆う」、(C) は shift を「シフトキー」の意味で使ったひっかけ。(D) は過去の天気の話。",
-    "explain_en": "The speaker asks for a favor, and (B) agrees with a condition: only before noon.",
-    "hint_en": "Would you mind ...ing? → accept or refuse. 'Cover my shift' means 'work in my place'. (A) uses 'cover' in another sense, (C) uses 'shift' for a keyboard key, and (D) is about past weather."
+    "explain": "勤務を代わってほしいという控えめな依頼に、「正午までに出られるなら」と条件をつけて引き受けている (B) が正解。Yes と言わなくても承諾になる。",
+    "hint": "You couldn't possibly 〜, could you? は、とても遠慮がちな依頼。as long as 〜 は「〜という条件なら」。(A) は代わりを頼む側と頼まれる側が逆。(C) は先週の土曜日に相手が働いたという話で、だれがいつ働くのかが合わない。(D) は cover を「カバー（覆い）」の意味で使ったひっかけ。",
+    "explain_en": "The speaker asks for a favor very politely, and (B) agrees on one condition: finishing by noon. The 'yes' is not said, only implied.",
+    "hint_en": "'You couldn't possibly ..., could you?' is a careful request, and 'as long as' means 'on the condition that'. (A) reverses the roles: the listener is the one being asked for help. (C) praises the speaker for working last Saturday, so both the person and the time are wrong. (D) uses 'cover' as a noun for an object."
   },
   {
-    "q": "Have you noticed that the campus newspaper stopped printing paper copies?",
-    "type": "detail",
+    "q": "Hasn't anyone told you that the campus newspaper is giving up its print edition?",
+    "type": "inference",
     "opts": [
-      "Really? I thought plenty of people still read them.",
-      "The printer on this floor is out of paper.",
-      "I wrote my paper in two days.",
-      "News travels quickly in a small town."
+      "You're kidding. I picked up a copy just this morning.",
+      "That's right. They'll be handing out more copies than ever.",
+      "No, I told them to print it on both sides.",
+      "The editor is usually chosen by the students."
     ],
     "correct": 0,
-    "explain": "紙の新聞がなくなったという知らせに、「まだ読む人が多いと思っていた」と意外に感じている (A) が正解。them は paper copies を指す。",
-    "hint": "Have you noticed that 〜? → 知らせへの反応が続く。(B) は printing と printer、(C) は paper（新聞の紙とレポート）の音のひっかけ、(D) はうわさについての一般論。",
-    "explain_en": "The speaker shares news, and (A) shows surprise. 'Them' refers to the paper copies.",
-    "hint_en": "Have you noticed that ...? → react to the news. (B) echoes 'printing', (C) uses 'paper' to mean an essay, and (D) is a general saying about gossip."
+    "explain": "紙の新聞がなくなると知らされて、「うそでしょう。今朝も1部もらったばかりなのに」と驚いている (A) が正解。",
+    "hint": "Hasn't anyone told you that 〜? は「〜だと聞いていないの？」という知らせ。give up は「やめる」。(B) は That's right と言いながら、部数が増えるという反対の内容になっている。(C) は書類の印刷を頼んだ話で、print の音のひっかけ。(D) は編集長の決め方で、知らせへの反応になっていない。",
+    "explain_en": "The news is that the printed paper will end, and (A) shows surprise: the speaker got a copy only this morning.",
+    "hint_en": "'Hasn't anyone told you that ...?' introduces news, and 'give up' means 'stop'. (B) begins with 'That's right' but then says the opposite: more printed copies. (C) is about printing a document. (D) says how the editor is chosen and does not react to the news."
   },
   {
-    "q": "How was the documentary you saw last night?",
+    "q": "So, was that documentary last night worth staying up for?",
     "type": "inference",
     "opts": [
-      "Documents must be signed by both students.",
-      "It starts at eight in the main hall.",
-      "The director also teaches a film class.",
-      "Let's just say I checked my watch a lot."
+      "No, it was so gripping that I couldn't look away.",
+      "About ten minutes longer than the one before it.",
+      "Yes, so I'm planning to stay up for it tonight.",
+      "Let's just say I caught up on my sleep."
     ],
     "correct": 3,
-    "explain": "感想を聞かれて、「何度も時計を見た」と答えている (D) が正解。退屈だった、という意味を遠回しに伝えている。",
-    "hint": "How was 〜? → 感想を答える。Let's just say 〜 は、はっきり言わずにほのめかす言い方。(A) は documentary と documents の音のひっかけ、(B) はこれから始まる上映の時間、(C) は監督の情報で、感想になっていない。",
-    "explain_en": "Asked for an opinion, the speaker in (D) hints that the film was boring: they kept looking at their watch.",
-    "hint_en": "How was ...? → give an opinion. 'Let's just say ...' hints at something without saying it directly. (A) echoes 'documentary', (B) gives the time of a future showing, and (C) is a fact about the director."
+    "explain": "夜更かしする価値があったかを聞かれて、「睡眠不足を取り戻せたとだけ言っておくよ」と答えている (D) が正解。途中で寝てしまうほど退屈だった、という意味になる。",
+    "hint": "worth 〜ing は「〜する価値がある」。Let's just say 〜 は、はっきり言わずにほのめかす言い方。(A) は No（価値がなかった）と言いながら、目が離せないほど面白かったと続けていて、つじつまが合わない。(B) は長さで、価値があったかどうかは分からない。(C) は昨夜の話なのに、これから見ることになっていて時間が合わない。",
+    "explain_en": "Asked whether the film was worth staying up for, the speaker in (D) hints that it was dull enough to sleep through.",
+    "hint_en": "'Worth ...ing' asks for a judgment, and 'Let's just say ...' hints at one without stating it. (A) contradicts itself: it says 'No' and then calls the film too exciting to stop watching. (B) gives the length, not an opinion. (C) has the wrong time: the film was shown last night."
   },
   {
-    "q": "Are you coming on the hiking trip with us this weekend?",
+    "q": "Why don't you join us on the hiking trip this weekend? There's still a seat in the van.",
     "type": "inference",
     "opts": [
-      "The trail got its name from a river.",
-      "My history paper is due first thing Monday.",
-      "He took a great picture of the lake.",
-      "The club was started ten years ago."
+      "Because the trail was too muddy for us to climb.",
+      "My history paper isn't going to write itself, unfortunately.",
+      "It seats twelve people, not counting the driver.",
+      "They did, and they brought back some great photos."
     ],
     "correct": 1,
-    "explain": "週末のハイキングに誘われて、「月曜の朝いちばんにレポートの締め切りがある」と理由だけを述べている (B) が正解。行けない、という意味になる。",
-    "hint": "Are you coming 〜? → 行くかどうかを答える。No と言わずに理由だけで断る形は頻出。(A) はコースの名前の由来、(C) は別の人の写真、(D) はクラブの歴史で、行くかどうかが分からない。",
-    "explain_en": "Invited on a weekend trip, the speaker in (B) gives a reason for not going: a paper due early Monday.",
-    "hint_en": "Are you coming ...? → say whether you will go. Giving only a reason is a common way to refuse without saying 'no'. (A) is about how the trail got its name, (C) is about someone else's photo, and (D) is the club's history."
+    "explain": "ハイキングに誘われて、「残念ながら、歴史のレポートはひとりでに書き上がってはくれないからね」と答えている (B) が正解。レポートがあるので行けない、という断り。",
+    "hint": "Why don't you 〜? は理由を聞く質問ではなく、「〜しない？」という誘い。(A) は理由を聞かれたと取り違えた返事で、しかも過去の話。(C) は車の定員、(D) は行った人たちの話で、自分が行くかどうかを答えていない。",
+    "explain_en": "Invited on the trip, the speaker in (B) refuses indirectly: there is a paper to write this weekend.",
+    "hint_en": "'Why don't you ...?' is an invitation, not a question about reasons. (A) treats it as a real 'why' question and talks about a past trip. (C) gives the size of the van, and (D) is about other people who already went. '... isn't going to write itself' means 'I have to do it'."
   },
   {
-    "q": "Do you think the new tutoring schedule will work for evening students?",
+    "q": "Is moving the tutoring hours to six really going to help anyone who has evening classes?",
     "type": "inference",
     "opts": [
-      "Evening gowns are on the second floor.",
-      "My tutor explained the problem twice.",
-      "That depends on how late it runs, I guess.",
-      "The train schedule is beside the elevator."
+      "Yes, my tutor helped me move last weekend.",
+      "At six, in the same room as the morning sessions.",
+      "Your guess is as good as mine at this point.",
+      "I'd be glad to help you with your evening classes."
     ],
     "correct": 2,
-    "explain": "意見を聞かれて、「何時まで行われるかによる」と条件をつけ、断定を避けている (C) が正解。",
-    "hint": "Do you think 〜? → 意見や見通しを答える。depends on と I guess が「確信はない」というサイン。(A) は evening の音のひっかけ、(B) は自分の体験、(D) は電車の時刻表の場所で、どれも夜の学生に合うかどうかを答えていない。",
-    "explain_en": "Asked for an opinion, the speaker in (C) is unsure: it depends on how late the tutoring runs.",
-    "hint_en": "Do you think ...? → give an opinion or a guess. 'Depends on' and 'I guess' signal uncertainty. (A) echoes 'evening', (B) is about one tutoring session, and (D) is about a train schedule."
+    "explain": "時間の変更が役に立つのかと聞かれて、「今のところ、私にも分からない」と答えている (C) が正解。",
+    "hint": "really going to 〜? に、うまくいくか疑う気持ちが出ている。Your guess is as good as mine は「私にも分からない」という決まり文句。(A) は move を「引っ越す」の意味で使ったひっかけ。(B) は時間と場所の案内で、役に立つかどうかを答えていない。(D) は、相手が勉強の手伝いを頼んだと取り違えている。",
+    "explain_en": "Asked whether the change will help, the speaker in (C) says they do not know either.",
+    "hint_en": "'Really going to ...?' shows doubt about the plan. 'Your guess is as good as mine' is an idiom for 'I don't know either'. (A) uses 'move' to mean changing homes. (B) gives the time and place, not an opinion. (D) offers help with classes, but the speaker did not ask for any."
   }
 ];
 

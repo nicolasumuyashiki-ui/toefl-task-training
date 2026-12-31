@@ -15,22 +15,22 @@ You have agreed to take part in a research study about reading habits. You will 
 ========================================
 Question 1 (audio_1.mp3)
 ========================================
-Thanks for joining me. This study looks at what people read and why, so let's start with you.
+Thanks for joining me. This study examines what people read and why, so let's begin with your own habits.
 [2-SECOND PAUSE]
-What did you read most recently, and was it for school, for work, or for fun?
+Could you tell me about something you've read recently that held your attention, and explain what made it so absorbing?
 
 ========================================
 Question 2 (audio_2.mp3)
 ========================================
-That gives me a good picture. Now, imagine you have a long article to read. Would you rather read it on paper or on a screen? What makes that better for you?
+That gives me a clear picture. When you have to read something long and demanding, do you prefer paper or a screen? Please describe a specific situation that shows how the format affects your concentration.
 
 ========================================
 Question 3 (audio_3.mp3)
 ========================================
-Good to know. Let's turn to children. Some parents let their children read anything they enjoy, including comic books. Other parents choose the books themselves because they want their children to learn more. Which approach is better, in your opinion, and why?
+Good to know. Let's turn to children. Some parents let their children read whatever they enjoy, including comic books, because enthusiasm matters most. Others select the books themselves, arguing that children rarely choose challenging material. Which approach is more likely to produce capable readers, and why?
 
 ========================================
 Question 4 (audio_4.mp3)
 ========================================
-Interesting, thank you. Here's my final question. A number of schools now set aside twenty minutes every day for silent reading. Supporters say this builds a lifelong habit, but critics feel the time should go to regular lessons. Where do you stand on this, and why?
+Thank you. Here's my final question. Many schools now set aside twenty minutes a day for silent reading. Supporters say this builds a lifelong habit, whereas critics argue that making reading compulsory destroys the very pleasure it is meant to create. To what extent do you agree with the critics?
 

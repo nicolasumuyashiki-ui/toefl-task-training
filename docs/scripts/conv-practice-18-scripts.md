@@ -14,38 +14,38 @@ MAN: Frank (American) — STUDENT 2
 
 [NARRATOR] Listen to a conversation between two students.
 
-[MAN] You were treasurer of the film society last year, right? How bad was it?
+[MAN] You were treasurer of the film society last year, weren't you? Would you do it again?
 
-[WOMAN] Ha! Why, are you thinking of doing it for the baking club?
+[WOMAN] That depends on who's asking. Is the baking club finally running out of volunteers?
 
-[MAN] Sort of. The vote's on Thursday, and nobody else has put their name down. But I'm hopeless with numbers.
+[MAN] Pretty much. The election's on Thursday, and nobody's come forward. My only hesitation is that I'm hopeless with numbers.
 
-[WOMAN] Oh, the math is nothing. A spreadsheet does it all for you. What drove me crazy was chasing people for receipts.
+[WOMAN] The spreadsheet takes care of those. What nearly finished me was getting receipts out of people who swore they'd already handed them in.
 
-[MAN] I can live with that. How much time did it take?
+[MAN] Nagging people I can handle. How much of your week did it swallow up?
 
-[WOMAN] Maybe an hour a week. Except in April, when the yearly report's due. That ate up a whole weekend.
+[WOMAN] An hour, tops, until the annual report came due in April. Then I could kiss an entire weekend goodbye.
 
-[MAN] April? Ugh. That's when I've got my piano exam.
+[MAN] April? That's out of the question. My piano exam's that month, and I'm barely keeping up as it is.
 
-[WOMAN] So split the job with someone. Two people can run together, you know.
+[WOMAN] Well, there's nothing in the rules that says the job has to belong to one person.
 
-[MAN] Seriously? My roommate's an accounting major. I'll catch her at dinner tonight.
+[MAN] Huh. My roommate's majoring in accounting, and she's always complaining that the club wastes money.
 
-[WOMAN] There you go. Just get both names on the form by Wednesday.
+[WOMAN] Then catch her before Wednesday, because that's when the nomination forms are due.
 
-Q1. What bothered the woman most about being treasurer? [Detail]
-  A) Learning how to use a spreadsheet
-  B) Adding up numbers without mistakes
-  C) Attending a long meeting every week
-  D) Getting members to hand in receipts
+Q1. What does the woman suggest about the treasurer's job? [Inference]
+  A) It suits someone who is confident with figures.
+  B) It takes up most of a weekend every month.
+  C) It involves more weekly work than she had expected.
+  D) Its greatest challenge has little to do with numbers.
   Answer: D
 
-Q2. What will the man most likely do this evening? [Inference]
-  A) Start preparing for his piano exam
-  B) Ask his roommate to share a position
-  C) Turn in a form with only his name
-  D) Help the woman finish a yearly report
+Q2. What will the man most likely do next? [Inference]
+  A) Abandon the idea so that he can prepare for his exam
+  B) Ask his roommate to take on part of the treasurer's work
+  C) Persuade the woman to be treasurer for another year
+  D) Check the club's rules before the forms are due on Wednesday
   Answer: B
 
 ========================================
@@ -58,37 +58,39 @@ MAN: Bernard (American) — COORDINATOR
 
 [NARRATOR] Listen to a conversation in a campus sustainability office.
 
-[WOMAN] Is this the right place to ask about the food scrap bins? A flyer came to our house on Ashby Lane.
+[WOMAN] Is this where I'd ask about the food scrap bins? A flyer came round to our house on Ashby Lane saying we'd been selected.
 
-[MAN] It sure is. We're trying the bins out in three student houses this term, and yours is one of them.
+[MAN] Lucky you! Only three student houses are in the trial this term.
 
-[WOMAN] Lovely. My housemates like the idea, but they're a bit worried about the smell.
+[WOMAN] About that. Is it compulsory? My housemates are already picturing flies and a dreadful smell.
 
-[MAN] Everybody is! That's why we empty them twice a week. And the lids shut tight.
+[MAN] Nobody's going to force you, but the lids seal tight, and we empty the bins every Tuesday and Friday.
 
-[WOMAN] Okay. So what can't go in?
+[WOMAN] Twice a week? The flyer made it sound like twice a month.
 
-[MAN] Plastic, and that includes the bags that say they're green. One of those can spoil a whole load.
+[MAN] That was a misprint, I'm afraid. We've had several worried calls about it.
 
-[WOMAN] Got it. And what happens to it all in the end?
+[WOMAN] Well, that does put things in a different light. And those green bags that supposedly break down, are they allowed?
 
-[MAN] It turns into soil for the campus flower beds. If we fill enough bins by December, the university will pay for them in every building.
+[MAN] Please, no. A single one can contaminate an entire load.
 
-[WOMAN] So no pressure, then! I'd better put up a sign in our kitchen.
+[WOMAN] Understood. Will other houses be getting these eventually?
 
-[MAN] Take one of ours. It's got pictures, so nobody has an excuse.
+[MAN] The university's only agreed to pay for the rest if participants like you fill enough bins by December.
 
-Q3. Why does the woman visit the office? [Purpose]
-  A) To learn more about a new trial program
-  B) To complain about a smell in her house
-  C) To apply for a part-time job on campus
-  D) To request some plants for her garden
+[WOMAN] No pressure, then! Have you got a poster I could put up in the kitchen?
+
+Q3. Why did the woman most likely come to the office? [Purpose]
+  A) To ask whether her house was obliged to participate
+  B) To check how often the bins would be emptied
+  C) To find out why her house had been chosen
+  D) To report a printing error on a flyer
   Answer: A
 
-Q4. What does the man imply about the food scrap bins? [Inference]
-  A) They will be replaced with larger ones soon
-  B) They are too costly for the university to keep
-  C) They may spread across campus if this term goes well
-  D) They were less popular than the staff had hoped
+Q4. What can be inferred from the woman's final request? [Inference]
+  A) She doubts that the university will keep its promise.
+  B) She expects the bins to be removed before December.
+  C) She has decided that her house should join the trial.
+  D) She wants to advertise the program to other houses.
   Answer: C
 

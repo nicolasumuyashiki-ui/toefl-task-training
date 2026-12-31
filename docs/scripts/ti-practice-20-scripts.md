@@ -15,22 +15,22 @@ You have agreed to take part in a research study about art and creativity. You w
 ========================================
 Question 1 (audio_1.mp3)
 ========================================
-Hi there, it's a pleasure to have you with me. We'll begin with a simple topic.
+Hi there, it's a pleasure to have you with me. We'll begin with something familiar.
 [2-SECOND PAUSE]
-Which creative activity do you enjoy most, and when do you usually do it?
+Which creative activity do you find most satisfying, and what usually prompts you to set aside time for it?
 
 ========================================
 Question 2 (audio_2.mp3)
 ========================================
-That sounds like a pleasant way to spend some time. Now, think back to your school days. Can you describe something that you made or performed? What did you like or dislike about the experience?
+That's an interesting choice. Now, think back to something you created or performed at school that didn't turn out quite as you had imagined. What happened, and how did you feel about the result?
 
 ========================================
 Question 3 (audio_3.mp3)
 ========================================
-I appreciate the detail. Schools often have to choose where their money goes. One view is that art and music classes are just as important as math and science. The opposite view is that they should be optional. Where do you stand, and why?
+I appreciate the detail. When budgets shrink, schools often reduce art and music lessons in order to protect subjects like mathematics. Is that a sensible priority, or does it sacrifice something that other subjects cannot replace? Please explain your reasoning.
 
 ========================================
 Question 4 (audio_4.mp3)
 ========================================
-I've saved the biggest question for last. Computer programs can now produce pictures and songs within seconds. Supporters say this lets more people be creative, while critics worry that human artists will be valued less. What is your own view of these programs, and why?
+I've saved the most complicated question for last. Computer programs can now generate convincing pictures and songs within seconds. Admirers say this allows more people to express themselves, while critics fear that it devalues years of patient practice. Which argument seems stronger to you, and why?
 
