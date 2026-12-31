@@ -372,7 +372,10 @@
      ============================================================ */
   function start() {
     renderChip();
-    practiceStartWarn();
+    // CTW の Set 1 → Set 2 のように、完了してすぐ次のページへ移ると、前のページの保存がまだ
+    // 通信中なだけでも「未送信」に見える。少し待っても残っているときだけ知らせる
+    // （すぐ出すと、問題が無いのに警告が出て、下の Next ボタンも隠れてしまう）。
+    setTimeout(practiceStartWarn, 8000);
     // Nudge pending items out (api.js also auto-flushes on its own load).
     if (pending() > 0) flush().then(function () { setTimeout(renderChip, 4000); });
     // Real-transport preflight, once per session — slight delay so login /
@@ -380,7 +383,12 @@
     setTimeout(runPreflight, 2500);
     // Keep the chip honest during the session (a mid-practice failed save
     // shows up within seconds).
-    setInterval(renderChip, 8000);
+    setInterval(function () {
+      renderChip();
+      // 送信が済んだら、注意のバーは自動で消す。
+      var w = document.getElementById('tckStartWarnBar');
+      if (w && pending() <= 0 && w.parentNode) w.parentNode.removeChild(w);
+    }, 8000);
     window.addEventListener('online', function () {
       if (pending() > 0) flush();
       // A connection change invalidates a failed preflight — re-test.
