@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- Favicon -->
+<link rel="icon" type="image/png" sizes="32x32" href="../../practice-test/assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="../../practice-test/assets/favicon-16.png">
+<link rel="shortcut icon" href="../../practice-test/assets/favicon.ico">
+<link rel="apple-touch-icon" sizes="180x180" href="../../practice-test/assets/favicon-180.png">
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="TOEFL iBT® - Read an Academic Passage 2 (Module 2)">
+<meta property="og:description" content="Complete TOEFL iBT® Practice Test covering Reading, Listening, Writing, and Speaking — by TCK Workshop.">
+<meta property="og:image" content="https://apps.tckworkshop.co.jp/toefl-practice/assets/ogp-card.jpg">
+<meta property="og:site_name" content="TCK Workshop">
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="TOEFL iBT® - Read an Academic Passage 2 (Module 2)">
+<meta name="twitter:description" content="Complete TOEFL iBT® Practice Test covering Reading, Listening, Writing, and Speaking — by TCK Workshop.">
+<meta name="twitter:image" content="https://apps.tckworkshop.co.jp/toefl-practice/assets/ogp-card.jpg">
+
+<title>TOEFL iBT® - Read an Academic Passage 2 (Module 2)</title>
+<link rel="stylesheet" href="../../practice-test/css/common.css?v=20261230">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,system-ui,sans-serif;background:#fff;min-height:100vh;display:flex;flex-direction:column;color:#0a3d3d;line-height:1.7}
+.top-nav{background:#fff;border-bottom:1px solid #d6ebe6;padding:10px 24px;display:flex;align-items:center;justify-content:space-between}
+.top-nav-left{display:flex;align-items:center;gap:16px;font-size:.9em;color:#4f6f69}
+.top-nav-left strong{color:#0a3d3d}
+.top-nav-right{display:flex;align-items:center;gap:12px}
+.timer-btn{background:none;border:1px solid #e3eceb;border-radius:6px;padding:6px 14px;font-size:.85em;color:#4f6f69;cursor:pointer;font-family:inherit;transition:all .2s}
+.timer-btn:hover{background:#f3faf9}
+.timer-display{font-family:Meiryo,Hiragino Sans,Yu Gothic,Noto Sans JP,sans-serif;font-variant-numeric:tabular-nums;font-size:.9em;color:#0a3d3d;font-weight:600;min-width:60px;text-align:center}
+.review-btn{background:#00796b;color:#fff;border:none;border-radius:14px;padding:6px 18px;font-size:.85em;cursor:pointer;font-family:inherit;font-weight:500;transition:all .2s}
+.review-btn:hover{background:#004d40}
+.user-badge{font-size:.8em;color:#4f6f69}
+.progress-bar{height:4px;background:#d6ebe6;width:100%}
+.progress-fill{height:100%;background:#00796b;border-radius:2px;transition:width .3s}
+.split-main{flex:1;display:flex;padding:0 0 80px 0;overflow:hidden;max-width:1100px;margin:0 auto}
+.passage-panel{flex:1;padding:32px 28px;overflow-y:auto;border-right:1px solid #d6ebe6;background:#f3faf9}
+.question-panel{flex:1;padding:32px 28px;overflow-y:auto}
+.instruction{font-weight:600;font-size:.9em;color:#00796b;margin-bottom:16px}
+.passage-title{font-size:1.1em;font-weight:700;color:#0a3d3d;margin-bottom:16px}
+.passage-content{font-size:.93em;line-height:1.8;color:#0a3d3d}
+.passage-content p{margin-bottom:14px}
+.question-page{display:none}
+.question-page.active{display:block}
+.question-text{font-weight:600;font-size:.95em;margin-bottom:20px;line-height:1.5}
+.question-number{color:#00796b;font-weight:700;margin-right:4px}
+.options{display:flex;flex-direction:column;gap:12px}
+.option{display:flex;align-items:flex-start;gap:10px;padding:12px 16px;border:1px solid #d6ebe6;border-radius:8px;cursor:pointer;transition:all .15s;font-size:.93em;line-height:1.5}
+.option:hover{background:#d6ebe6;border-color:#009688}
+.option.selected{background:#d6ebe6;border-color:#00796b}
+.option input{display:none}
+.option-label{font-weight:600;color:#00796b;flex-shrink:0}
+.option-text{color:#0a3d3d}
+.bottom-nav{position:fixed;bottom:0;left:0;width:100%;background:#fff;border-top:1px solid #d6ebe6;padding:14px 32px;display:flex;align-items:center;justify-content:flex-end;gap:12px;z-index:50}
+.btn-nav{display:inline-flex;align-items:center;gap:8px;padding:12px 28px;font-size:.95em;font-family:inherit;font-weight:600;border:none;border-radius:8px;cursor:pointer;transition:all .2s}
+.btn-back{background:#fff;color:#4f6f69;border:1px solid #e3eceb}.btn-back:hover{background:#f3faf9}
+.btn-next{background:#0a3d3d;color:#fff}.btn-next:hover{background:#004d40;box-shadow:0 6px 18px rgba(0,121,107,.22)}
+/* Completion overlay */
+.complete-overlay{display:none;position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,.45);z-index:100;align-items:center;justify-content:center}
+.complete-overlay.active{display:flex}
+.complete-box{background:#fff;border-radius:12px;box-shadow:0 20px 60px rgba(0,0,0,.25);width:90%;max-width:500px;padding:40px;text-align:center}
+.complete-icon{font-size:3em;margin-bottom:16px}
+.complete-title{font-size:1.3em;font-weight:700;color:#0a3d3d;margin-bottom:12px}
+.complete-desc{font-size:.95em;color:#4f6f69;line-height:1.7;margin-bottom:24px}
+.btn-finish{display:inline-flex;align-items:center;gap:8px;padding:14px 36px;font-size:1em;font-family:inherit;font-weight:600;color:#fff;background:#00796b;border:none;border-radius:8px;cursor:pointer;transition:all .2s}
+.btn-finish:hover{background:#004d40}
+/* Review */
+.review-overlay{display:none;position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,.45);z-index:100;align-items:center;justify-content:center}
+.review-overlay.active{display:flex}
+.review-box{background:#fff;border-radius:12px;box-shadow:0 20px 60px rgba(0,0,0,.25);width:90%;max-width:700px;max-height:80vh;overflow-y:auto;padding:28px}
+.review-close{float:right;background:none;border:none;font-size:1.5em;cursor:pointer;color:#4f6f69}.review-close:hover{color:#0a3d3d}
+.review-row{display:flex;align-items:center;gap:10px;padding:10px 12px;border-radius:6px;margin-bottom:6px;font-size:.9em}
+.review-no{font-weight:600;color:#4f6f69;min-width:36px}
+.review-q{flex:1;color:#0a3d3d}
+.review-status{font-size:.8em;padding:3px 10px;border-radius:10px;font-weight:500}
+.review-status.answered{background:#E6F3EC;color:#276749}
+.review-status.current{background:#d6ebe6;color:#004d40}
+.review-panel{background:#fff;border-radius:12px;width:90%;max-width:820px;max-height:80vh;display:flex;overflow:hidden;box-shadow:0 20px 60px rgba(0,0,0,.2)}.review-left{flex:55%;border-right:1px solid #d6ebe6;overflow-y:auto;padding:0}.review-right{flex:45%;padding:28px;overflow-y:auto;background:#f3faf9}.review-header{display:flex;justify-content:space-between;align-items:center;padding:18px 20px;border-bottom:1px solid #d6ebe6;position:sticky;top:0;background:#fff;z-index:1}.review-header h3{font-size:1em;color:#0a3d3d}.review-close{background:none;border:none;font-size:1.3em;cursor:pointer;color:#4f6f69;padding:4px 8px;border-radius:4px}.review-close:hover{background:#f3faf9}.review-row{display:flex;padding:12px 20px;border-bottom:1px solid #d6ebe6;cursor:pointer;align-items:center;font-size:.88em;transition:background .15s}.review-row:hover,.review-row.active{background:#d6ebe6}.review-no{width:36px;color:#4f6f69;font-weight:500}.review-q{flex:1;color:#0a3d3d}.review-status{font-size:.8em;padding:3px 10px;border-radius:10px;white-space:nowrap}.review-status.answered{background:#E6F3EC;color:#0a3d3d}.review-status.not-answered{background:#FDF4F0;color:#B85C3C}.review-status.coming{background:#d6ebe6;color:#4f6f69}.detail-label{display:inline-block;background:#d6ebe6;color:#00796b;font-size:.75em;font-weight:600;padding:3px 10px;border-radius:10px;margin-bottom:12px}.detail-title{font-size:1.05em;font-weight:700;color:#0a3d3d;margin-bottom:12px}.detail-desc{font-size:.88em;color:#4f6f69;line-height:1.65;margin-bottom:20px}.btn-goto{display:inline-flex;align-items:center;gap:6px;padding:8px 18px;font-size:.85em;font-family:inherit;font-weight:600;color:#fff;background:#00796b;border:none;border-radius:14px;cursor:pointer;transition:all .2s}.btn-goto:hover{background:#004d40}.btn-goto.disabled{background:#e3eceb;cursor:not-allowed}
+</style>
+<!-- Start of HubSpot Embed Code --><script type="text/javascript" id="hs-script-loader" async defer src="//js-na2.hs-scripts.com/242729130.js"></script><!-- End of HubSpot Embed Code -->
+</head>
+<body data-difficulty="harder">
+
+<div class="top-nav">
+  <div class="top-nav-left"><img class="brand-logo" src="../../practice-test/assets/tck-logo.png" alt="TCK Workshop" style="height:28px;width:auto;margin-right:12px"><span>Question <strong id="qLabel">16</strong> of 20</span>
+    <span style="color:#e3eceb">|</span>
+    <span>Reading &mdash; Module 2</span>
+  </div>
+  <div class="top-nav-right">
+    <span class="user-badge" id="userBadge"></span>
+    <span class="timer-display" id="timerDisplay">7:00</span>
+    <button class="timer-btn" id="timerToggle" onclick="toggleTimer()">Hide Time</button>
+    <button class="review-btn" onclick="openReview()">Review</button>
+  </div>
+</div>
+<div class="progress-bar"><div class="progress-fill" id="progressFill" style="width:75%"></div></div>
+
+<div class="split-main">
+
+<div class="passage-panel">
+  <p class="instruction">Read the passage.</p>
+  <h2 class="passage-title">Rogue Waves</h2>
+  <div class="passage-content">
+    <p>For centuries, sailors returned with accounts of solitary walls of water rising abruptly from otherwise moderate seas. Oceanographers habitually regarded such testimony with skepticism, partly because terrified witnesses are notoriously unreliable and partly because prevailing statistical models implied that a wave of that magnitude should occur perhaps once in ten thousand years.</p>
+    <p>That confidence evaporated on January 1, 1995, when a laser instrument mounted on a gas platform in the North Sea registered a wave nearly twenty-six meters high, more than twice the average height of the larger waves surrounding it. Because the measurement came from a device rather than a frightened observer, it could not easily be dismissed, and researchers who subsequently reexamined records from elsewhere ascertained that comparable waves, though infrequent, were far from unprecedented.</p>
+    <p>Explaining them has proved more contentious. Waves traveling in different directions may simply coincide, briefly stacking their heights, whereas elsewhere a powerful current opposing the waves appears to compress and steepen them, which could account for the sinister reputation of the waters off southeastern Africa. A third proposal holds that an unstable wave can <span class="highlight-word">siphon</span> energy from its neighbors. These mechanisms are not mutually exclusive, and forecasters can currently identify only the conditions in which the danger is elevated, not the moment at which a particular wave will strike.</p>
+  </div>
+</div>
+
+<div class="question-panel">
+
+<!-- Q16: Factual -->
+<div class="question-page active" id="page1">
+  <p class="question-text"><span class="question-number">16.</span> According to the passage, why did oceanographers doubt the sailors' accounts?</p>
+  <div class="options">
+    <label class="option" data-q="q16" data-v="A" onclick="selectOption(this)"><input type="radio" name="q16" value="A"><span class="option-label">(A)</span><span class="option-text">Ships that met such waves rarely returned to port</span></label>
+    <label class="option" data-q="q16" data-v="B" onclick="selectOption(this)"><input type="radio" name="q16" value="B"><span class="option-label">(B)</span><span class="option-text">Their calculations suggested that such waves almost never occurred</span></label>
+    <label class="option" data-q="q16" data-v="C" onclick="selectOption(this)"><input type="radio" name="q16" value="C"><span class="option-label">(C)</span><span class="option-text">Instruments at sea had failed to detect such waves</span></label>
+    <label class="option" data-q="q16" data-v="D" onclick="selectOption(this)"><input type="radio" name="q16" value="D"><span class="option-label">(D)</span><span class="option-text">Sailors described such waves in conflicting ways</span></label>
+  </div>
+</div>
+
+<!-- Q17: Inference -->
+<div class="question-page" id="page2">
+  <p class="question-text"><span class="question-number">17.</span> Why does the author contrast a device with a frightened observer?</p>
+  <div class="options">
+    <label class="option" data-q="q17" data-v="A" onclick="selectOption(this)"><input type="radio" name="q17" value="A"><span class="option-label">(A)</span><span class="option-text">To suggest that workers on the platform had been in danger</span></label>
+    <label class="option" data-q="q17" data-v="B" onclick="selectOption(this)"><input type="radio" name="q17" value="B"><span class="option-label">(B)</span><span class="option-text">To show that instruments detect waves that people overlook</span></label>
+    <label class="option" data-q="q17" data-v="C" onclick="selectOption(this)"><input type="radio" name="q17" value="C"><span class="option-label">(C)</span><span class="option-text">To explain why the report was taken seriously</span></label>
+    <label class="option" data-q="q17" data-v="D" onclick="selectOption(this)"><input type="radio" name="q17" value="D"><span class="option-label">(D)</span><span class="option-text">To imply that the height had at first been exaggerated</span></label>
+  </div>
+</div>
+
+<!-- Q18: Vocabulary in context -->
+<div class="question-page" id="page3">
+  <p class="question-text"><span class="question-number">18.</span> The word "siphon" in paragraph 3 is closest in meaning to</p>
+  <div class="options">
+    <label class="option" data-q="q18" data-v="A" onclick="selectOption(this)"><input type="radio" name="q18" value="A"><span class="option-label">(A)</span><span class="option-text">conceal</span></label>
+    <label class="option" data-q="q18" data-v="B" onclick="selectOption(this)"><input type="radio" name="q18" value="B"><span class="option-label">(B)</span><span class="option-text">measure</span></label>
+    <label class="option" data-q="q18" data-v="C" onclick="selectOption(this)"><input type="radio" name="q18" value="C"><span class="option-label">(C)</span><span class="option-text">scatter</span></label>
+    <label class="option" data-q="q18" data-v="D" onclick="selectOption(this)"><input type="radio" name="q18" value="D"><span class="option-label">(D)</span><span class="option-text">draw</span></label>
+  </div>
+</div>
+
+<!-- Q19: Rhetorical purpose -->
+<div class="question-page" id="page4">
+  <p class="question-text"><span class="question-number">19.</span> What does the passage suggest about the waters off southeastern Africa?</p>
+  <div class="options">
+    <label class="option" data-q="q19" data-v="A" onclick="selectOption(this)"><input type="radio" name="q19" value="A"><span class="option-label">(A)</span><span class="option-text">A strong current there runs against the waves</span></label>
+    <label class="option" data-q="q19" data-v="B" onclick="selectOption(this)"><input type="radio" name="q19" value="B"><span class="option-label">(B)</span><span class="option-text">Waves from several directions meet there</span></label>
+    <label class="option" data-q="q19" data-v="C" onclick="selectOption(this)"><input type="radio" name="q19" value="C"><span class="option-label">(C)</span><span class="option-text">Instruments there confirmed the North Sea measurement</span></label>
+    <label class="option" data-q="q19" data-v="D" onclick="selectOption(this)"><input type="radio" name="q19" value="D"><span class="option-label">(D)</span><span class="option-text">Forecasters there can give ships precise warnings</span></label>
+  </div>
+</div>
+
+<!-- Q20: Main argument -->
+<div class="question-page" id="page5">
+  <p class="question-text"><span class="question-number">20.</span> Which of the following best describes what is now known about these waves?</p>
+  <div class="options">
+    <label class="option" data-q="q20" data-v="A" onclick="selectOption(this)"><input type="radio" name="q20" value="A"><span class="option-label">(A)</span><span class="option-text">They are more common than once believed, but they seldom threaten large ships</span></label>
+    <label class="option" data-q="q20" data-v="B" onclick="selectOption(this)"><input type="radio" name="q20" value="B"><span class="option-label">(B)</span><span class="option-text">Dangerous conditions can be recognized, but individual waves cannot be predicted</span></label>
+    <label class="option" data-q="q20" data-v="C" onclick="selectOption(this)"><input type="radio" name="q20" value="C"><span class="option-label">(C)</span><span class="option-text">They result from a single mechanism, but its details remain uncertain</span></label>
+    <label class="option" data-q="q20" data-v="D" onclick="selectOption(this)"><input type="radio" name="q20" value="D"><span class="option-label">(D)</span><span class="option-text">They can be measured accurately, but only from fixed platforms</span></label>
+  </div>
+</div>
+
+</div>
+</div>
+
+<div class="bottom-nav">
+  <button class="btn-nav btn-back" id="btnBack" onclick="changePage(-1)">&#8249; Back</button>
+  <button class="btn-nav btn-next" id="btnNext" onclick="changePage(1)">Next &#8250;</button>
+</div>
+
+<!-- COMPLETION OVERLAY -->
+<div class="complete-overlay" id="completeOverlay">
+  <div class="complete-box">
+    <div class="complete-icon">&#10003;</div>
+    <h2 class="complete-title">Reading Section Complete</h2>
+    <p class="complete-desc">You have finished all questions in the Reading section. Your responses have been recorded.</p>
+    <button class="btn-finish" onclick="window.location.href='reading-end.html'">Proceed to Listening</button>
+  </div>
+</div>
+
+<!-- REVIEW OVERLAY -->
+<div class="review-overlay" id="reviewOverlay">
+  <div class="review-box">
+    <button class="review-close" onclick="closeReview()">&times;</button>
+    <h2 style="font-size:1.15em;font-weight:700;color:#0a3d3d;margin-bottom:16px">Review Questions — Module 2</h2>
+    <div id="reviewList"></div>
+  </div>
+</div>
+
+<script>
+/* ===== TIMER ===== */
+var timerSeconds = 7 * 60;
+var timerRunning = true;
+var timerHidden = false;
+var timerInterval = setInterval(function(){
+  if(!timerRunning) return;
+  timerSeconds--;
+  if(timerSeconds <= 0){ clearInterval(timerInterval); timerSeconds = 0; }
+  var m = Math.floor(timerSeconds/60);
+  var s = timerSeconds%60;
+  document.getElementById('timerDisplay').textContent = m+':'+(s<10?'0':'')+s;
+}, 1000);
+function toggleTimer(){
+  timerHidden = !timerHidden;
+  document.getElementById('timerDisplay').style.visibility = timerHidden ? 'hidden' : 'visible';
+  document.getElementById('timerToggle').textContent = timerHidden ? 'Show Time' : 'Hide Time';
+}
+
+/* ===== PAGE STATE ===== */
+var currentPage = 1;
+var totalPages = 5;
+var startQ = 16;
+var userAnswers = {};
+
+function goToPage(p){if(typeof totalPages!=='undefined'&&p>=1&&p<=totalPages){document.getElementById('page'+currentPage).classList.remove('active');currentPage=p;document.getElementById('page'+currentPage).classList.add('active');var l=document.getElementById('qLabel');if(l)l.textContent=(startQ+currentPage-1);var b=document.getElementById('btnBack');if(b)b.disabled=(currentPage===1);var n=document.getElementById('btnNext');if(n){if(currentPage===totalPages){n.onclick=function(){goNext();};}else{n.onclick=function(){changePage(1);};}}}}
+
+function changePage(dir){
+  var next = currentPage + dir;
+  if(next < 1){ window.location.href = 'reading-m2h-academic1.html'; return; }
+  if(next > totalPages){ showComplete(); return; }
+  document.getElementById('page'+currentPage).classList.remove('active');
+  currentPage = next;
+  document.getElementById('page'+currentPage).classList.add('active');
+  document.getElementById('qLabel').textContent = (startQ + currentPage - 1);
+}
+
+function selectOption(el){
+  var q = el.getAttribute('data-q');
+  var v = el.getAttribute('data-v');
+  document.querySelectorAll('.option[data-q="'+q+'"]').forEach(function(o){ o.classList.remove('selected'); });
+  el.classList.add('selected');
+  userAnswers[q] = v;
+}
+
+function saveM2hAcademic2Score(){
+  var correctAnswers = {q16:'B', q17:'C', q18:'D', q19:'A', q20:'B'};
+  var correct = 0;
+  var total = 0;
+  for(var k in correctAnswers){
+    total++;
+    if(userAnswers[k] === correctAnswers[k]) correct++;
+  }
+  localStorage.setItem('m2h_academic2_correct', String(correct));
+  localStorage.setItem('m2h_academic2_total',   String(total));
+}
+
+function goNext(){
+  saveM2hAcademic2Score();
+  window.location.href = 'reading-end.html';
+}
+
+function showComplete(){
+  saveM2hAcademic2Score();
+  clearInterval(timerInterval);
+  document.getElementById('completeOverlay').classList.add('active');
+}
+
+/* ===== REVIEW ===== */
+function openReview(){var qs=window._rq||[];var html='';qs.forEach(function(q,i){var st='Not Answered',cl='not-answered';if(q.no==='1-10'){st='Completed';cl='answered';}else if(userAnswers['q'+q.no]){st='Answered';cl='answered';}html+='<div class="review-row" onclick="showDetail('+i+')" data-idx="'+i+'"><span class="review-no">'+q.no+'</span><span class="review-q">'+q.title+'</span><span class="review-status '+cl+'">'+st+'</span></div>';});document.getElementById('reviewList').innerHTML=html;document.getElementById('reviewOverlay').classList.add('active');showDetail(0);}
+
+/* Review パネルから別ページへ飛ぶ前に、このページの採点を必ず保存する。
+   Next を押さずに離脱すると、そのページぶんの問題が採点されないまま Reading の
+   分母だけが減る（模試3 で Reading が 40 点満点 → 37 点満点になった原因）。
+   各ページは自分の save…Score だけを定義しているので、実際に走るのは 1 つだけ。 */
+function ptSaveBeforeLeave(){
+  var names=['saveM1CTWScore','saveM1RDL1Score','saveM1RDL2Score','saveM1Score',
+             'saveM2eCTWScore','saveM2eRDL1Score','saveM2eRDL2Score',
+             'saveM2hCTWScore','saveM2hAcademic1Score','saveM2hAcademic2Score'];
+  for(var i=0;i<names.length;i++){
+    try{ if(typeof window[names[i]]==='function') window[names[i]](); }catch(e){}
+  }
+}
+
+function showDetail(idx){var q=(window._rq||questions)[idx];document.querySelectorAll('.review-row').forEach(function(r){r.classList.remove('active')});var rows=document.querySelectorAll('.review-row');if(rows[idx])rows[idx].classList.add('active');var btn;if(q.qPage!==undefined&&q.page==='reading-m2h-academic2.html'){btn='<button class="btn-goto" onclick="closeReview();goToPage('+q.qPage+')">Go to Question &#8250;<\/button>';}else if(q.page&&q.page!=='reading-m2h-academic2.html'){btn='<button class="btn-goto" onclick="ptSaveBeforeLeave();window.location.href=\''+q.page+'\'">Go to Question &#8250;<\/button>';}else if(q.page){btn='<button class="btn-goto" onclick="closeReview()">Go to Question &#8250;<\/button>';}else{btn='<button class="btn-goto disabled" disabled>Coming Soon<\/button>';}var _rd=document.getElementById('reviewDetail');if(_rd)_rd.innerHTML='<div class="detail-label">Reading — Module 2<\/div><div class="detail-title">'+q.title+'<\/div><div class="detail-desc">'+q.desc+'<\/div>'+btn;}
+
+function closeReview(){ document.getElementById('reviewOverlay').classList.remove('active'); }
+document.getElementById('reviewOverlay').addEventListener('click', function(e){ if(e.target===this) closeReview(); });
+
+/* ===== AUTH ===== */
+if(typeof Auth !== 'undefined'){ Auth.require(); Auth.showBadge('userBadge'); }
+</script>
+<script src="../../practice-test/js/difficulty-badge.js?v=20261230"></script>
+<script src="../../practice-test/js/auth.js?v=20261230"></script>
+<script src="../../practice-test/js/reading-state.js?v=20261230"></script>
+<script defer src="../../js/tm-footer.js?v=20261230"></script>
+</body>
+</html>
